@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-11-28T10:01:31+00:00",
-  "fonte:San Marino RTV": "2026-11-28T19:01:18+00:00",
-  "fonte:GiornaleSM": "2026-11-28T19:01:18+00:00",
-  "fonte:Insider": "2026-11-28T19:01:19+00:00",
-  "fonte:Libertas": "2026-11-28T19:01:21+00:00",
-  "fonte:Google News": "2026-11-28T19:01:22+00:00",
+  "fonte:San Marino RTV": "2026-11-28T20:01:12+00:00",
+  "fonte:GiornaleSM": "2026-11-28T20:01:12+00:00",
+  "fonte:Insider": "2026-11-28T20:01:16+00:00",
+  "fonte:Libertas": "2026-11-28T20:01:26+00:00",
+  "fonte:Google News": "2026-11-28T20:01:27+00:00",
   "fonte:Consiglio Grande e Generale": "2026-11-28T10:01:31+00:00",
   "fonte:Ordinanze Affari Interni": "2026-11-28T10:01:25+00:00"
  },
@@ -282,6 +282,20 @@
      "nome_fonte_config": "Libertas",
      "parola": "acquaviva",
      "etichette": "AA Slide homepage Attualità San Marino Scuola & Università Società Capitani regenti GerardoGiovagnoli scuole visita William Casali L'articolo I Reggenti Gerardo Giovagnoli e William Casali nelle scuole, la fotocronaca.  Chiesanuova, Acquaviva, Serravalle, Domagnano, Cailungo. (foto Mw) proviene da libertas ."
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "data": "2026-11-28T20:02:14+00:00",
+   "articoli": [
+    {
+     "titolo": "San Marino crea, il Liechtenstein segna: la \"Prima\" della Nazionale femminile si chiude con un immeritato 0-2",
+     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/san-marino-crea-il-liechtenstein-segna-la-prima-della-nazionale-femminile-si-chiude-con-un-immeritato-0-2-a299161",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "nazionale ad acquaviva",
+     "etichette": "Calcio Samm. Storico esordio per le Titane, sconfitte 2-0 dal Liechtenstein in amichevole. Tante le occasioni create da Terenzi, Menin e Benedettini ma nessun gol. Sabato ad Acquaviva arriva Gibilterra per il pronto riscatto delle ragazze della CT Domenichetti."
     }
    ]
   }
@@ -1988,6 +2002,7 @@
   "t:san marino convocazione consiglio grande e generale 23 24 25 26 27 30 novembre 2026": "2026-11-27",
   "t:san marino convocazione della sessione della commissione consiliare permanente iii prevista per il 26 novembre e 3 dicembre 2026": "2026-11-26",
   "t:san marino coppa titano vigilia dei quarti di finale": "2026-11-24",
+  "t:san marino crea il liechtenstein segna la prima della nazionale femminile si chiude con un immeritato 0 2": "2026-11-28",
   "t:san marino da gennaio 2027 la nuova indagine sulla salute dei bambini 0 2 anni": "2026-11-23",
   "t:san marino da gennaio una nuova indagine sulla salute dei bambini da 0 a 2 anni": "2026-11-23",
   "t:san marino da palazzo pubblico alla cricca quando in consiglio si parla di colpo di stato il silenzio e una complicita di enrico lazzari": "2026-11-25",
@@ -4724,6 +4739,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/quarti-coppa-titano-scialbo-0-0-tra-la-fiorita-e-cosmos-a299032": "2026-11-26",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/rossi-mi-e-piaciuta-la-fase-in-cui-abbiamo-sofferto-selva-spero-nanni-batta-il-mio-record-a299033": "2026-11-26",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/san-marino-academy-battuta-a-brescia-le-titane-cedono-2-0-a298897": "2026-11-23",
+  "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/san-marino-crea-il-liechtenstein-segna-la-prima-della-nazionale-femminile-si-chiude-con-un-immeritato-0-2-a299161": "2026-11-28",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/san-marino-grassroots-league-la-prima-edizione-e-dei-tigers-a298918": "2026-11-23",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/san-marino-in-quarta-fascia-nelle-qualificazioni-a-euro-2028-e-dalla-prossima-edizione-cambia-la-nations-league-a298801": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/serie-b-femminile-san-marino-academy-sconfitta-4-0-dal-lumezzane-a298626": "2026-11-20",
