@@ -2,43 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-11-28T10:01:31+00:00",
-  "fonte:San Marino RTV": "2026-11-28T16:58:09+00:00",
-  "fonte:GiornaleSM": "2026-11-28T16:58:09+00:00",
-  "fonte:Insider": "2026-11-28T16:58:10+00:00",
-  "fonte:Libertas": "2026-11-28T16:58:11+00:00",
-  "fonte:Google News": "2026-11-28T16:58:34+00:00",
+  "fonte:San Marino RTV": "2026-11-28T17:01:20+00:00",
+  "fonte:GiornaleSM": "2026-11-28T17:01:21+00:00",
+  "fonte:Insider": "2026-11-28T17:01:23+00:00",
+  "fonte:Libertas": "2026-11-28T17:01:26+00:00",
+  "fonte:Google News": "2026-11-28T17:01:27+00:00",
   "fonte:Consiglio Grande e Generale": "2026-11-28T10:01:31+00:00",
   "fonte:Ordinanze Affari Interni": "2026-11-28T10:01:25+00:00"
  },
  "pubblicati": [
-  {
-   "id": 26,
-   "data": "2026-11-25T17:02:01+00:00",
-   "articoli": [
-    {
-     "titolo": "Calcio Femminile: le convocate del Liechtenstein per l'amichevole di San Marino",
-     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/calcio-femminile-le-convocate-del-liechtenstein-per-l-amichevole-di-san-marino-a299013",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "virtus",
-     "etichette": "Calcio Samm. La gara sarà trasmessa in diretta su San Marino RTV dalle 17:30 di sabato 28 novembre 2026."
-    }
-   ]
-  },
-  {
-   "id": 27,
-   "data": "2026-11-25T17:02:01+00:00",
-   "articoli": [
-    {
-     "titolo": "Futsal, la Juvenes Dogana vince il derby in rimonta e aggancia la Folgore",
-     "url": "https://insider.sm/futsal-la-juvenes-dogana-vince-il-derby-in-rimonta-e-aggancia-la-folgore/",
-     "fonte": "Insider",
-     "nome_fonte_config": "Insider",
-     "parola": "virtus",
-     "etichette": "San Marino Sport La Juvenes Dogana si aggiudica il derby contro la Folgore, imponendosi per 3-2 in rimonta nella sfida valida per l’undicesima giornata del campionato sammarinese di futsal.… L'articolo Futsal, la Juvenes Dogana vince il derby in rimonta e aggancia la Folgore proviene da Insider.sm . La Juvenes Dogan"
-    }
-   ]
-  },
   {
    "id": 28,
    "data": "2026-11-25T18:01:32+00:00",
@@ -1046,6 +1018,7 @@
   "t:insider delle 18 il tg di martedi 24 novembre": "2026-11-24",
   "t:insider delle 18 il tg di mercoledi 25 novembre": "2026-11-25",
   "t:insider delle 18 il tg di sabato 21 novembre": "2026-11-21",
+  "t:insider delle 18 il tg di sabato 28 novembre": "2026-11-28",
   "t:insider delle 18 il tg di venerdi 20 novembre": "2026-11-21",
   "t:insider delle 18 il tg di venerdi 27 novembre": "2026-11-27",
   "t:installazione antenna lettera aperta del gruppo di cittadini di gualdicciolo per la difesa della salute e dell ambiente": "2026-11-20",
@@ -1902,6 +1875,7 @@
   "t:rompere il silenzio rendere visibile la violenza contro le donne anziane e garantire giustizia a ogni eta": "2026-11-25",
   "t:rossi mi e piaciuta la fase in cui abbiamo sofferto selva spero nanni batta il mio record": "2026-11-26",
   "t:rossi psd chiedere scusa non e mai un segno di debolezza ma e un segno di maturita": "2026-11-26",
+  "t:rumori paralleli visti da un iraniano a parigi": "2026-11-28",
   "t:russia potrebbe schierare un arma nucleare nello spazio l allarme degli 007 occidentali": "2026-11-23",
   "t:sabato 21 novembre rimini accende il sogno del natale 100 chilometri di luci dalla citta al mare": "2026-11-20",
   "t:sabato folle di campionato la virtus perde dopo 13 mesi ma la fiorita riprende il tre fiori al 97": "2026-11-27",
@@ -3039,6 +3013,7 @@
   "u:https://insider.sm/insider-delle-18-2026-11-25/": "2026-11-25",
   "u:https://insider.sm/insider-delle-18-2026-11-26/": "2026-11-26",
   "u:https://insider.sm/insider-delle-18-2026-11-27/": "2026-11-27",
+  "u:https://insider.sm/insider-delle-18-2026-11-28/": "2026-11-28",
   "u:https://insider.sm/intelligenza-artificiale-e-lavoro-a-san-marino-la-cdls-chiede-un-tavolo-con-istituzioni-e-parti-sociali/": "2026-11-20",
   "u:https://insider.sm/italia-voto-fuori-sede-domande-entro-il-31-dicembre-per-il-2027/": "2026-11-24",
   "u:https://insider.sm/italiani-uccisi-in-kuwait-tajani-annuncia-una-protesta-con-lambasciata-iraniana/": "2026-11-27",
@@ -4528,6 +4503,7 @@
   "u:https://www.sanmarinortv.sm/news/cultura-c6/parlare-di-guerra-vuol-dire-parlare-di-pace-presentato-alla-reggenza-libro-sulla-linea-gotica-a298639": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/prada-come-disney-a298650": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/premio-chezzi-vince-chiara-giardi-con-sporcare-la-lingua-a298529": "2026-11-20",
+  "u:https://www.sanmarinortv.sm/news/cultura-c6/rumori-paralleli-visti-da-un-iraniano-a-parigi-a299147": "2026-11-28",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/sabato-sera-a-teatro-dall-opera-di-moravia-alla-commedia-dialettale-a298544": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/serata-storica-palestinese-in-terra-sammarinese-a299121": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/sesso-e-amore-l-ambigua-verita-a-turno-a298818": "2026-11-20",
