@@ -33,26 +33,8 @@ acquaviva:
 
 # Queste parole contano solo se nel testo c'è anche una parola di "contesto".
 deboli:
-  - La Serra
-  - Gaviano
   - bocciodromo di Acquaviva
-  - poligono di tiro
-  # Scuole e chiesa del castello (nomi indicati da Gah).
-  # Le notizie che nominano anche "Acquaviva" sono già coperte dalla regola su "Acquaviva".
-  - Faro Bianco
-  - scuola Girotondo
-  - infanzia Girotondo
-  - Il Girotondo
-  - Bruco Verde
-  - Sant'Andrea Apostolo
-  - chiesa di Sant'Andrea
   - ludoteca di Acquaviva
-  - SCM
-  - Mini Max
-  - discoteca La Scala
-  - Ristorante Italo
-  - Bar Italo
-  - da Italo
   # Località del castello (da OpenStreetMap)
   - Brugneto
   - Caitasso
@@ -76,10 +58,7 @@ deboli:
   - Strada Guido Lambertizio
   - Strada Morcione
   - Strada Voltavine
-  - Strada del Colombaro
   - Strada del Poggiaccio
-  - Strada del Re
-  - Strada del Vignale
   - Strada della Creta Rossa
   - Strada delle Moricce
   - Strada di Gaviano
@@ -88,7 +67,6 @@ deboli:
   - Via Brentolo
   - Via Enrico Notaio
   - Via Fabrizio da Montebello
-  - Via Fornacina
   - Via Forte di Ugolino
   - Via Foschino Calcigni
   - Via Genga Petrella
@@ -103,7 +81,6 @@ deboli:
   - Via Marcadante
   - Via Molino dei Frati
   - Via Nino Simoncini
-  - Via Nitella
   - Via Paolino di Simoncino
   - Via Podere del Cipresso
   - Via Prato del Moro
@@ -114,11 +91,37 @@ deboli:
   - Via Tura dal Fiume
   - Via Ugolino di Giovanni Damoli
   - Via Vitola degli Olivi
+  - Via delle Lamaticce
+
+# Nomi che esistono anche altrove ("La Serra" a Bellaria, "Sant'Andrea" in mezza Italia,
+# "SCM" a Rimini...): contano solo se l'articolo nomina anche Acquaviva o una località
+# del castello. Un riferimento generico a San Marino non basta.
+deboli_acquaviva:
+  - La Serra
+  - Gaviano
+  - poligono di tiro
+  - Faro Bianco
+  - scuola Girotondo
+  - infanzia Girotondo
+  - Il Girotondo
+  - Bruco Verde
+  - Sant'Andrea Apostolo
+  - chiesa di Sant'Andrea
+  - SCM
+  - Mini Max
+  - discoteca La Scala
+  - Ristorante Italo
+  - Bar Italo
+  - da Italo
+  - Strada del Re
+  - Strada del Vignale
+  - Strada del Colombaro
   - Via degli Aceri
   - Via del Biancospino
   - Via del Mercurio
   - Via della Margheritina
-  - Via delle Lamaticce
+  - Via Fornacina
+  - Via Nitella
 
 contesto:
   - San Marino

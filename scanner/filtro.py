@@ -25,6 +25,7 @@ class Filtro:
         self.forti = lista("forti")
         self.acquaviva = lista("acquaviva")
         self.deboli = lista("deboli")
+        self.deboli_acquaviva = lista("deboli_acquaviva")
         self.contesto = lista("contesto")
         self.esclusioni = lista("esclusioni")
         sport = parole.get("sport") or {}
@@ -62,6 +63,10 @@ class Filtro:
 
         if contesto:
             for parola in self.deboli:
+                if parola in t:
+                    return parola.strip()
+        if " acquaviva " in t:
+            for parola in self.deboli_acquaviva:
                 if parola in t:
                     return parola.strip()
         return None

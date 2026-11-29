@@ -46,7 +46,9 @@ def test_acquaviva_da_giornale_italiano_serve_contesto():
 def test_parole_deboli():
     assert f.controlla("Italo, nuove tratte per l'estate", sammarinese=False) is None
     assert f.controlla("Treno Italo in ritardo, disagi per i sammarinesi", sammarinese=True) is None
-    assert f.controlla("San Marino: gara al poligono di tiro", sammarinese=True) == "poligono di tiro"
+    # nomi generici: serve che l'articolo nomini Acquaviva
+    assert f.controlla("San Marino: gara al poligono di tiro", sammarinese=True) is None
+    assert f.controlla("Gara al poligono di tiro di Acquaviva", sammarinese=False) is not None
 
 
 def test_parola_intera():
@@ -108,16 +110,17 @@ def test_bocce_e_scuole():
     assert f.controlla("Festa di Natale alla scuola dell'infanzia di Acquaviva", sammarinese=True) == "acquaviva"
     # da un giornale italiano no: potrebbe essere Acquaviva Picena o delle Fonti
     assert f.controlla("Festa di Natale alla scuola dell'infanzia di Acquaviva", sammarinese=False) is None
-    assert f.controlla("San Marino, recita alla scuola Il Faro Bianco", sammarinese=True) == "faro bianco"
+    assert f.controlla("San Marino, recita alla scuola Il Faro Bianco", sammarinese=True) is None
+    assert f.controlla("Recita alla scuola Il Faro Bianco di Acquaviva", sammarinese=False) is not None
 
 
 def test_scuole_e_chiesa():
-    assert f.controlla("San Marino: open day al nido Bruco Verde", sammarinese=True) == "bruco verde"
-    assert f.controlla("Recita di Natale alla scuola dell'infanzia Il Girotondo, San Marino", sammarinese=True) is not None
-    assert f.controlla("Concerto nella chiesa di Sant'Andrea Apostolo, San Marino", sammarinese=True) is not None
-    # senza riferimenti a San Marino non conta (ci sono tante chiese di Sant'Andrea)
+    # nomi diffusi anche altrove: contano solo con Acquaviva nell'articolo
+    assert f.controlla("San Marino: open day al nido Bruco Verde", sammarinese=True) is None
+    assert f.controlla("Open day al nido Bruco Verde di Acquaviva", sammarinese=False) is not None
+    assert f.controlla("Recita alla scuola dell'infanzia Il Girotondo di Acquaviva", sammarinese=False) is not None
+    assert f.controlla("Concerto nella chiesa di Sant'Andrea Apostolo, San Marino", sammarinese=True) is None
     assert f.controlla("Restauro della chiesa di Sant'Andrea Apostolo a Venezia", sammarinese=False) is None
-    # "girotondo" da solo è una parola comune
     assert f.controlla("San Marino, un girotondo in piazza per la pace", sammarinese=True) is None
 
 
@@ -249,3 +252,10 @@ def test_anteprima_partita_senza_parola_calcio():
     assert f.controlla(f"{titolo}\n{corpo}", True, sportivo=True, testa=f"{titolo} {lead}") is None
     # la visita dei Reggenti alla scuola di Acquaviva invece è una notizia del castello
     assert f.controlla("I Reggenti nelle scuole: Chiesanuova, Acquaviva, Serravalle", True) == "acquaviva"
+
+
+def test_nomi_generici_servono_acquaviva():
+    bellaria = ("Bellaria Igea Marina. Dal 29 novembre torna BIM Christmas. Tra le novità figura La Serra in piazza "
+                "Matteotti, con il concerto della San Marino Concert Band.")
+    assert f.controlla(bellaria, sammarinese=True) is None
+    assert f.controlla("Furto al Mini Max di Acquaviva", sammarinese=False) is not None
