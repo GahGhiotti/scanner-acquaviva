@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-11-29T06:02:12+00:00",
-  "fonte:San Marino RTV": "2026-11-29T21:49:26+00:00",
-  "fonte:GiornaleSM": "2026-11-29T21:49:26+00:00",
-  "fonte:Insider": "2026-11-29T21:49:28+00:00",
-  "fonte:Libertas": "2026-11-29T21:49:29+00:00",
-  "fonte:Google News": "2026-11-29T21:49:30+00:00",
+  "fonte:San Marino RTV": "2026-11-29T22:01:20+00:00",
+  "fonte:GiornaleSM": "2026-11-29T22:01:20+00:00",
+  "fonte:Insider": "2026-11-29T22:01:21+00:00",
+  "fonte:Libertas": "2026-11-29T22:01:23+00:00",
+  "fonte:Google News": "2026-11-29T22:01:24+00:00",
   "fonte:Consiglio Grande e Generale": "2026-11-29T06:02:12+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-11-29T21:49:37+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-11-29T22:01:26+00:00"
  },
  "pubblicati": [
   {
@@ -830,6 +830,7 @@
   "t:educazione finanziaria alla scuola superiore": "2026-11-27",
   "t:educazione finanziaria alla scuola superiore parte un laboratorio con bcsm": "2026-11-27",
   "t:elezioni in spagna gli exit poll assegnano il primato ai popolari con vox la destra punta alla maggioranza assoluta": "2026-11-29",
+  "t:elezioni in spagna popolari in testa con vox possibile maggioranza": "2026-11-29",
   "t:elezioni provinciali ammesse due liste per un totale di 22 candidati in corsa per i 12 seggi del consiglio si vota domenica 22 novembre a cesena e a forli": "2026-11-22",
   "t:emanuela orlandi nuovo colpo di scena la voce del telefonista in una cassetta trovata a casa dello zio": "2026-11-26",
   "t:emanuele santi rete non abbiamo alcuna intenzione di dare corda a coloro che cercano di sabotare il processo di associazione con l unione europea": "2026-11-24",
@@ -3138,6 +3139,7 @@
   "u:https://insider.sm/due-cani-liberi-sulla-ciclabile-aggrediscono-un-61enne-nei-guai-le-proprietarie/": "2026-11-24",
   "u:https://insider.sm/due-milioni-di-visitatori-lanno-san-marino-si-racconta-a-roma/": "2026-11-20",
   "u:https://insider.sm/eccellenze-sammarinesi-le-aziende-del-titano-in-francobolli-dartista/": "2026-11-24",
+  "u:https://insider.sm/elezioni-in-spagna-popolari-in-testa-con-vox-possibile-maggioranza/": "2026-11-29",
   "u:https://insider.sm/emanuele-santi-rete-non-abbiamo-alcuna-intenzione-di-dare-corda-a-coloro-che-cercano-di-sabotare-il-processo-di-associazione-con-lunione-europea/": "2026-11-24",
   "u:https://insider.sm/enrico-carattoni-rf-mantenere-alta-la-guardia-per-evitare-che-qualcuno-continui-a-sabotare-questo-percorso/": "2026-11-24",
   "u:https://insider.sm/ex-centrale-del-latte-e-bar-di-ca-rigo-due-bandi/": "2026-11-29",
