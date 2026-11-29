@@ -1,60 +1,16 @@
 {
  "inizializzata": true,
  "ultimo": {
-  "arengo": "2026-11-28T10:01:31+00:00",
-  "fonte:San Marino RTV": "2026-11-29T05:01:35+00:00",
-  "fonte:GiornaleSM": "2026-11-29T05:01:35+00:00",
-  "fonte:Insider": "2026-11-29T05:01:36+00:00",
-  "fonte:Libertas": "2026-11-29T05:01:37+00:00",
-  "fonte:Google News": "2026-11-29T05:01:39+00:00",
-  "fonte:Consiglio Grande e Generale": "2026-11-28T10:01:31+00:00",
+  "arengo": "2026-11-29T06:02:12+00:00",
+  "fonte:San Marino RTV": "2026-11-29T06:01:18+00:00",
+  "fonte:GiornaleSM": "2026-11-29T06:01:18+00:00",
+  "fonte:Insider": "2026-11-29T06:01:20+00:00",
+  "fonte:Libertas": "2026-11-29T06:01:21+00:00",
+  "fonte:Google News": "2026-11-29T06:01:22+00:00",
+  "fonte:Consiglio Grande e Generale": "2026-11-29T06:02:12+00:00",
   "fonte:Ordinanze Affari Interni": "2026-11-28T10:01:25+00:00"
  },
  "pubblicati": [
-  {
-   "id": 29,
-   "data": "2026-11-26T06:02:02+00:00",
-   "articoli": [
-    {
-     "titolo": "Coppa Titano: ok Tre Penne e Virtus, Domagnano-Tre Fiori sospesa per nebbia",
-     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/coppa-titano-ok-tre-penne-e-virtus-domagnano-tre-fiori-sospesa-per-nebbia-a299031",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "virtus",
-     "etichette": "Calcio Samm. lo 0-0 tra La Fiorita e Cosmos è l'unico pari dell'andata dei quarti: Città e Acquaviva di misura su Pennarossa e Folgore, a Domagnano si chiude al 29° sull'1-0 per i giallorossi."
-    },
-    {
-     "titolo": "Coppa Titano, Domagnano-Tre Fiori si recupererà il 9 dicembre",
-     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/coppa-titano-domagnano-tre-fiori-si-recuperera-il-9-dicembre-a299048",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "virtus",
-     "etichette": "Calcio Samm. L'andata dei quarti di finale è stata interrotta dopo 29' per nebbia. Il ritorno slitterà di almeno una settimana"
-    },
-    {
-     "titolo": "Coppa Titano, Domagnano-Tre Fiori si recupererà il 9 dicembre. I giallorossi: \"preso atto con rammarico\"",
-     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/coppa-titano-domagnano-tre-fiori-si-recuperera-il-9-dicembre-i-giallorossi-preso-atto-con-rammarico-a299048",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "virtus",
-     "etichette": "Calcio Samm. L'andata dei quarti di finale è stata interrotta dopo 29' per nebbia. Il ritorno slitterà al 15 dicembre"
-    }
-   ]
-  },
-  {
-   "id": 30,
-   "data": "2026-11-26T06:02:02+00:00",
-   "articoli": [
-    {
-     "titolo": "Quarti Coppa Titano, scialbo 0-0 tra La Fiorita e Cosmos",
-     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/quarti-coppa-titano-scialbo-0-0-tra-la-fiorita-e-cosmos-a299032",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "virtus",
-     "etichette": "Calcio Samm. Poche emozioni a Dogana, il meglio sono la traversa di Ulloa e il salvataggio sulla linea di Matteoni."
-    }
-   ]
-  },
   {
    "id": 31,
    "data": "2026-11-26T11:02:28+00:00",
@@ -298,18 +254,23 @@
      "etichette": "Calcio Samm. Storico esordio per le Titane, sconfitte 2-0 dal Liechtenstein in amichevole. Tante le occasioni create da Terenzi, Menin e Benedettini ma nessun gol. Sabato ad Acquaviva arriva Gibilterra per il pronto riscatto delle ragazze della CT Domenichetti."
     }
    ]
-  }
- ],
- "in_attesa": [
+  },
   {
-   "titolo": "Bellaria Igea Marina. Dal 29 novembre torna BIM Christmas",
-   "url": "https://giornalesm.com/bellaria-igea-marina-dal-29-novembre-torna-bim-christmas/",
-   "fonte": "GiornaleSM",
-   "nome_fonte_config": "GiornaleSM",
-   "parola": "la serra",
-   "etichette": "Notizie Romagna Presentato al Teatro Apollo il calendario “BIM Christmas 2026” a Bellaria Igea Marina: eventi dal 29 novembre al 10 gennaio 2027 tra presepi, pista su ghiaccio e Capodanno Dal 29 novembre 2026 al 10 gennaio 2027 a Bellaria Igea Marina si svolgerà “BIM Christmas”, il calendario di appuntamenti natali"
+   "id": 46,
+   "data": "2026-11-29T06:02:12+00:00",
+   "articoli": [
+    {
+     "titolo": "Bellaria Igea Marina. Dal 29 novembre torna BIM Christmas",
+     "url": "https://giornalesm.com/bellaria-igea-marina-dal-29-novembre-torna-bim-christmas/",
+     "fonte": "GiornaleSM",
+     "nome_fonte_config": "GiornaleSM",
+     "parola": "la serra",
+     "etichette": "Notizie Romagna Presentato al Teatro Apollo il calendario “BIM Christmas 2026” a Bellaria Igea Marina: eventi dal 29 novembre al 10 gennaio 2027 tra presepi, pista su ghiaccio e Capodanno Dal 29 novembre 2026 al 10 gennaio 2027 a Bellaria Igea Marina si svolgerà “BIM Christmas”, il calendario di appuntamenti natali"
+    }
+   ]
   }
  ],
+ "in_attesa": [],
  "visti": {
   "t:1 trofeo internazionale montecerreto san marino capitale internazionale della raffa": "2026-11-22",
   "t:10 turno la fiorita tre penne in diretta su rtv faetano senza portiere col penna": "2026-11-27",
