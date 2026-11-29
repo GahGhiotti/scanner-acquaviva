@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-11-29T06:02:12+00:00",
-  "fonte:San Marino RTV": "2026-11-29T20:01:13+00:00",
-  "fonte:GiornaleSM": "2026-11-29T20:01:14+00:00",
-  "fonte:Insider": "2026-11-29T20:01:15+00:00",
-  "fonte:Libertas": "2026-11-29T20:01:16+00:00",
-  "fonte:Google News": "2026-11-29T20:01:17+00:00",
+  "fonte:San Marino RTV": "2026-11-29T21:01:20+00:00",
+  "fonte:GiornaleSM": "2026-11-29T21:01:20+00:00",
+  "fonte:Insider": "2026-11-29T21:01:22+00:00",
+  "fonte:Libertas": "2026-11-29T21:01:22+00:00",
+  "fonte:Google News": "2026-11-29T21:01:23+00:00",
   "fonte:Consiglio Grande e Generale": "2026-11-29T06:02:12+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-11-29T20:01:19+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-11-29T21:01:28+00:00"
  },
  "pubblicati": [
   {
@@ -302,7 +302,16 @@
    ]
   }
  ],
- "in_attesa": [],
+ "in_attesa": [
+  {
+   "titolo": "Campionato Sammarinese: La Fiorita frena il Tre Penne, la Virtus aggancia la Folgore in vetta",
+   "url": "https://giornalesm.com/campionato-sammarinese-la-fiorita-frena-il-tre-penne-la-virtus-aggancia-la-folgore-in-vetta/",
+   "fonte": "GiornaleSM",
+   "nome_fonte_config": "GiornaleSM",
+   "parola": "virtus",
+   "etichette": "Prima Pagina San Marino Sport La decima giornata del Campionato Sammarinese 2026-27 infiamma la corsa al titolo, compattando cinque squadre nello spazio di appena tre punti. Il pareggio nel big match di Acquaviva tra La Fiorita e Tre Penne permette alla Virtus di superare di misura il Cailungo e raggiungere la Folgore al comando"
+  }
+ ],
  "visti": {
   "t:1 trofeo internazionale montecerreto san marino capitale internazionale della raffa": "2026-11-22",
   "t:10 turno la fiorita tre penne in diretta su rtv faetano senza portiere col penna": "2026-11-27",
@@ -565,9 +574,11 @@
   "t:calendario virtus dilettanti campionato sanmarinese san marino": "2026-11-20",
   "t:cambio al vertice di osla irish de biagi prende il posto di luigi tontini": "2026-11-22",
   "t:campionato la virtus batte la san marino academy": "2026-11-20",
+  "t:campionato sammarinese 10a giornata il domagnano ribalta la libertas al 90 con nanni e conquista tre punti d oro": "2026-11-29",
   "t:campionato sammarinese ecco il calendario sara subito e ancora la fiorita virtus in coppa si apre col derby di fiorentino": "2026-11-20",
   "t:campionato sammarinese folgore in vetta incredibile 6 5 tra faetano e pennarossa": "2026-11-28",
   "t:campionato sammarinese il tre fiori travolge l academy under 22 finisce 4 0": "2026-11-29",
+  "t:campionato sammarinese la fiorita frena il tre penne la virtus aggancia la folgore in vetta": "2026-11-29",
   "t:campionato sammarinese la fiorita tre penne infiamma la corsa al primato": "2026-11-28",
   "t:campionato sammarinese la virtus alla volata finale": "2026-11-20",
   "t:campionato sammarinese tre penne in vetta da solo vincono anche cailungo e academy": "2026-11-22",
@@ -903,6 +914,7 @@
   "t:futsal la fiorita e pennarossa si giocano il primato murata a riposo": "2026-11-21",
   "t:futsal la juvenes dogana vince il derby in rimonta e aggancia la folgore": "2026-11-25",
   "t:futsal la virtus si ferma sul piu bello e il murata allunga": "2026-11-21",
+  "t:futsal murata e virtus avanti nelle semifinali scudetto": "2026-11-29",
   "t:futsal pari nel posticipo della decima giornata": "2026-11-20",
   "t:futsal sammarinese il faetano rimonta la juvenes dogana e strappa il 3 3": "2026-11-20",
   "t:futsal torna a vincere la virtus ma il murata rimane in testa": "2026-11-23",
@@ -923,6 +935,7 @@
   "t:gian matteo zeppa rete questo accordo rappresenta un opportunita per tutti": "2026-11-24",
   "t:gianni de gennaro trovato morto in maremma la procura indaga per istigazione al suicidio": "2026-11-22",
   "t:ginnastica san marino e settimo a livorno": "2026-11-23",
+  "t:giornale san marino oltre due milioni e mezzo di visualizzazioni 83 000 in media al giorno solo su facebook nell ultimo mese giornalesm si conferma punto di riferimento tra san marino romagna e alte marche": "2026-11-29",
   "t:giornata contro la violenza sulle donne a rimini il 21 novembre un cammino aperto alla citta e luci di natale dedicate": "2026-11-21",
   "t:giornata contro la violenza sulle donne dall arte di palazzo graziani a orange the world": "2026-11-26",
   "t:giornata mondiale contro il cancro in anteprima su raiplay il documentario che racconta il male del secolo": "2026-11-23",
@@ -1863,6 +1876,7 @@
   "t:ratificato in consiglio il decreto sulla fatturazione elettronica": "2026-11-28",
   "t:ratificato l accordo di associazione ora occorre lavorare per trarne i benefici": "2026-11-26",
   "t:ratificato l accordo ue 46 favorevoli nessun contrario quattro astenuti": "2026-11-25",
+  "t:ravenna alla classense la presentazione del libro bon d artagnan": "2026-11-29",
   "t:ravenna dal traffico di rame spunta una piscina abusiva avviata la demolizione": "2026-11-28",
   "t:ravenna grave infortunio sul lavoro alla marcegaglia di via baiona operaio 52enne ricoverato in condizioni critiche": "2026-11-27",
   "t:ravenna la soddisfazione e in coda 3 1 alla torres nel finale": "2026-11-29",
@@ -2437,6 +2451,7 @@
   "t:sviluppo fmi chiede a san marino riforma pensioni iva e attenzione alla spesa pubblica": "2026-11-20",
   "t:taekwondo alessandro giovagnoli alla finale europea grand prix 2026 di sarajevo": "2026-11-29",
   "t:taekwondo alessandro giovagnoli argento agli europei di malta": "2026-11-22",
+  "t:taekwondo alessandro giovagnoli in pedana a sarajevo per l eu grand prix final 2026 san marino": "2026-11-29",
   "t:taekwondo san marino conquista 8 medaglie su 8 al malta international open 2026": "2026-11-22",
   "t:taekwondo san marino malta international open 2026 e 2 21 22 11 2026": "2026-11-22",
   "t:taekwondo san marino pieno successo 8 su 8 3 ori 4 argenti 1 bronzo al malta international open 2026 e 2 21 22 11 2026": "2026-11-22",
@@ -2677,6 +2692,8 @@
   "u:https://giornalesm.com/bologna-sequestrati-volatili-selvatici-in-aeroporto/": "2026-11-27",
   "u:https://giornalesm.com/borgo-maggiore-due-giorni-di-festa-natalizia-sotto-i-portici-venerdi-18-e-sabato-19-dicembre-2026/": "2026-11-27",
   "u:https://giornalesm.com/breve-tregua-a-inizio-settimana-poi-vortice-sul-mediterraneo-2/": "2026-11-22",
+  "u:https://giornalesm.com/campionato-sammarinese-10a-giornata-il-domagnano-ribalta-la-libertas-al-90-con-nanni-e-conquista-tre-punti-doro/": "2026-11-29",
+  "u:https://giornalesm.com/campionato-sammarinese-la-fiorita-frena-il-tre-penne-la-virtus-aggancia-la-folgore-in-vetta/": "2026-11-29",
   "u:https://giornalesm.com/campionato-san-marino-virtus-in-vetta-vincono-fiorentino-e-cosmos/": "2026-11-21",
   "u:https://giornalesm.com/cantiano-15enne-gioca-a-nascondino-nella-soffitta-della-chiesa-di-san-nicolo-e-precipita-per-dodici-metri-e-grave-in-prognosi-riservata-sequestrata-la-struttura/": "2026-11-24",
   "u:https://giornalesm.com/caso-madeleine-mccann-le-rivelazioni-dal-carcere-sul-sospettato-tedesco-christian-bruckner/": "2026-11-23",
@@ -2742,6 +2759,7 @@
   "u:https://giornalesm.com/futuro-nazionale-rimini-violenza-sulle-donne-334-richieste-di-aiuto-nel-2026/": "2026-11-24",
   "u:https://giornalesm.com/geko-gold-colui-che-ha-delloro-fa-e-realizza-tutto-cio-che-vuole-al-mondo/": "2026-11-23",
   "u:https://giornalesm.com/gen-sm-aprire-una-srl-a-san-marino-costa-quanto-unutilitaria-nel-resto-deuropa-quanto-una-cena-fuori/": "2026-11-20",
+  "u:https://giornalesm.com/giornale-san-marino-oltre-due-milioni-e-mezzo-di-visualizzazioni-83-000-in-media-al-giorno-su-facebook-giornalesm-si-conferma-punto-di-riferimento-tra-san-marino-romagna-e-alte-marche/": "2026-11-29",
   "u:https://giornalesm.com/giornata-contro-la-violenza-sulle-donne-a-rimini-il-21-novembre-un-cammino-aperto-alla-citta-e-luci-di-natale-dedicate/": "2026-11-21",
   "u:https://giornalesm.com/giudice-cedu-linformazione-chiama-imbarazzo-il-nostro-scoop-forse-perche-non-lhanno-fatto-loro-di-marco-severini/": "2026-11-27",
   "u:https://giornalesm.com/golfo-di-aden-nave-mercantile-battente-bandiera-di-san-marino-sfugge-a-tre-tentativi-di-abbordaggio-dei-pirati-illesi-i-21-marinai-egiziani/": "2026-11-24",
@@ -2810,6 +2828,7 @@
   "u:https://giornalesm.com/rassegna-stampa-la-prima-pagina-dei-quotidiani-nazionali-146/": "2026-11-21",
   "u:https://giornalesm.com/rassegna-stampa-la-prima-pagina-dei-quotidiani-sportivi-115/": "2026-11-21",
   "u:https://giornalesm.com/ratifica-accordo-di-associazione-con-la-eu-il-comunicato-ufficiale-della-segreteria-esteri-san-marino/": "2026-11-25",
+  "u:https://giornalesm.com/ravenna-alla-classense-la-presentazione-del-libro-bon-dartagnan/": "2026-11-29",
   "u:https://giornalesm.com/ravenna-grave-infortunio-sul-lavoro-alla-marcegaglia-di-via-baiona-operaio-52enne-ricoverato-in-condizioni-critiche/": "2026-11-27",
   "u:https://giornalesm.com/ravenna-processo-sulla-morte-per-assunzione-di-metadone-assolte-tutte-e-tre-le-imputate-al-termine-del-dibattimento/": "2026-11-28",
   "u:https://giornalesm.com/ravenna-traffico-illecito-di-novecento-tonnellate-di-cavi-di-rame-sei-indagati-e-sequestri-per-sette-milioni-di-euro/": "2026-11-26",
@@ -2998,6 +3017,7 @@
   "u:https://giornalesm.com/sosta-gratuita-in-centro-per-le-festivita-natalizie-lassessore-allo-sviluppo-economico-lorenzo-plumari-replica-a-fratelli-ditalia-misura-gia-programmata-e-condivisa-con-le/": "2026-11-28",
   "u:https://giornalesm.com/speciale-promo-freeshop-prendi-3-paghi-2/": "2026-11-21",
   "u:https://giornalesm.com/stalking-a-rimini-entra-due-volte-nellarea-vietata-nella-stessa-giornata-scatta-larresto-grazie-allallarme-del-braccialetto-elettronico/": "2026-11-20",
+  "u:https://giornalesm.com/taekwondo-alessandro-giovagnoli-in-pedana-a-sarajevo-per-leu-grand-prix-final-2026-san-marino/": "2026-11-29",
   "u:https://giornalesm.com/taekwondo-san-marino-malta-international-open-2026-e-2-21-22-11-2026/": "2026-11-22",
   "u:https://giornalesm.com/taekwondo-san-marino-pieno-successo-8-su-8-3-ori-4-argenti-1-bronzo-al-malta-international-open-2026-e-2-21-22-11-2026/": "2026-11-22",
   "u:https://giornalesm.com/tavola-rotonda-san-marino-polonia-rafforzare-la-resilienza-contro-la-disinformazione/": "2026-11-20",
@@ -3689,6 +3709,7 @@
   "u:https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWJIMFdIaE15aFBTR3gxQURMMFZ4LVdxQkV5eTJuTkFzb3ZxX0tYd1FtaVh3M0JJTG9uRnJSdVVRdWYyMWFWUEtSOWlwdk9RYjlPS3RIS0lkaDZDZFpaWVRYWFpUeE9wVnQ1SmpIT2dwckNSRFlERXFNVGxWbF9tTXNpdk1abTVPUHlDTF9KS0lsNi1rNGx3MmMwd3liY05WUnRodWVNZzdHOXlGckc1dDNPaFFidw?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMitgFBVV95cUxQOE1QNnJWR2ZvTTQyeldwN0VyckVGQnVkRXJSbUlVdjBvWktGZV9SSGVrTDl5QUN6S0EwaFQxNjM4TTF5ZmZySTc0SzdnR01teVN6R0p3bW1qSkRXUDR6STYxMGlSSFdhMk9wdzBLVWFSaHlUd3FEVTNEQVZrcWpZTWVRZ3AycFFmSUtqbUJqLXlZNW1VUGpzRzlZYzc0ejFnUF9ra3kxV3A0VjFHN1FIYWhxZUlJUQ?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMitwFBVV95cUxNM0dTemIwb2ZiczZUT2h4ek1RN1BGVXc3cms5aFp4bDRQcnhGdEdwb2tLRGR5NmRCQzdzYzlBR093X1JHSmhYWUVKWkpFeVFvQUpnZWJTWTFkX1lrdmNYd2l3X0ktdmFUenMtRFNlU3BVOVptRUdDTHpsTzBIbUR1Q2ZfMnl6OEFRNTFwY1YyeXBOc0lPWXpTbmprUS1FSlo3RjRwQ093ZVBNRHhueURNQ2FFUDhHSWs?oc=5": "2026-11-22",
+  "u:https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3lpRTNFV28xbWNiajVBT2d0dmo1Q2wxdzBINFg3VC1qSlNMQmxuVnJRSXhlbUhvbDNCSlp4ZXdMbFJtUDJwbWJVRWVkWEg5YmZ2WndzMnVZZVJraHFaRkZrNTlMZ01RdXdxcEN1M0xCdE5FcHl4YkZsWF9Wdm4tRjk1eFhMdklXTjBmRVh4cjhpbTRQQVJZbU9NVWFYYWk0S1hjWTRMb1hCcmJKd3plcXhNeVFpdFU?oc=5": "2026-11-29",
   "u:https://news.google.com/rss/articles/CBMitwFBVV95cUxONkgtV0lYN2tRcDRLaG5OUWdldW54MEtOdjliOTZsc1lYRVNRQXRiR0NReDlVbXFvQnI4eDdodnJIWFoxdnVlN2Q1RXFHc3FtaEpDTjZBcV90ZlBKQkdER3YyN3ZNYmV5bDJsbGhBbjJpS2F5UloxbENpOFhXSkdsMkdNUUVfTzFBQjU3WHhFQ2Z2Ynd5VktHN2Z3Y3ZNX2xrbGdZbmJQRlk4ajV2SC1kNXhmZllnRzg?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnpZMUE2STc3YVB3Zl9ISVBWd3pEWEdVSGNWNmZUelFGMzJSNWxwSUF5S1llVWZfdkh1dFJtZTRxQ0I3c18tVDl2ODdMRWpHS290b2ptMFh0cnVOcDFaQTB2ODVfYTg1NzYyenVlb1RrLWZaVE5mNlZ6SFIzcDUtbmdBSVhqcUxGSEJVVEhDSU5TTk5aX3lMdkhrZzM2Zjc3QWE0eUdXWmoxQ1M0bEVUTUVPWnlBTW8?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGxCQzI0aEN1bUppU3lNTy1xb3dGVFl2SjE2VzdVSEJqZG01ZXlWWEZ1ZWp2QzI2SVdJWl81RmQ3QTNocUF6eE50VlpiU280SUFVNE9WYlFWdUtxVkh6eFh3azNSZG94LVlYV2loTjBXc0RFUHUzajNSUC16OE16NlMtOG9fWncxSlNfRWNhajNoZzdWcFZBN2txSklrcDJ3NkJkdHpRMHAycmNnY2xJbHB3REhJbEE?oc=5": "2026-11-21",
