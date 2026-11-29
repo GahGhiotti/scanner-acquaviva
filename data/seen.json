@@ -2,37 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-11-29T06:02:12+00:00",
-  "fonte:San Marino RTV": "2026-11-29T14:01:16+00:00",
-  "fonte:GiornaleSM": "2026-11-29T14:01:16+00:00",
-  "fonte:Insider": "2026-11-29T14:01:18+00:00",
-  "fonte:Libertas": "2026-11-29T14:01:19+00:00",
-  "fonte:Google News": "2026-11-29T14:01:21+00:00",
+  "fonte:San Marino RTV": "2026-11-29T15:01:12+00:00",
+  "fonte:GiornaleSM": "2026-11-29T15:01:12+00:00",
+  "fonte:Insider": "2026-11-29T15:01:13+00:00",
+  "fonte:Libertas": "2026-11-29T15:01:14+00:00",
+  "fonte:Google News": "2026-11-29T15:01:15+00:00",
   "fonte:Consiglio Grande e Generale": "2026-11-29T06:02:12+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-11-28T10:01:25+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-11-29T15:01:24+00:00"
  },
  "pubblicati": [
-  {
-   "id": 32,
-   "data": "2026-11-26T15:01:39+00:00",
-   "articoli": [
-    {
-     "titolo": "La Reggenza visita le scuole, prima tappa a Chiesanuova e Acquaviva",
-     "url": "https://www.sanmarinortv.sm/news/politica-c2/la-reggenza-visita-le-scuole-prima-tappa-a-chiesanuova-e-acquaviva-a299056",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "acquaviva",
-     "etichette": "Politica Presentati i percorsi didattici dei piccoli alunni, alla scoperta delle istituzioni e delle tradizioni della Repubblica"
-    },
-    {
-     "titolo": "San Marino. Visita della Reggenza alle scuole di Chiesanuova e Acquaviva (photo gallery)",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFBuckNLN2JmMWZmMHFWNDVBT2xUa0E3N25aSXNab1M0V3Jxd09jOTFpS2RETS1lQ1FxSGpQUl9yWUxZbnZ4SWtTRENSSlVfbFhnazdLaWUzRHY5UHNDNGE2cmx3dHdyY3UzZmxvTEVnend4Nks0a3B0VkJ5bFlONHJBTjJ6ZVFUY21CWEw3ZXNIcEJ1dV91YWZiRW5LbF9uTTJzYjdPUTRRRm0xSnB6QWpQTkxvc1dNZlE1NnI5amhkQ1IyQlNJbmJyd29ncnVWTGZVZFdhMXBYZw?oc=5",
-     "fonte": "Tribuna Politica Web",
-     "nome_fonte_config": "Google News",
-     "parola": "acquaviva",
-     "etichette": " "
-    }
-   ]
-  },
   {
    "id": 33,
    "data": "2026-11-26T16:02:01+00:00",
@@ -254,6 +232,36 @@
      "etichette": "Notizie Romagna Presentato al Teatro Apollo il calendario “BIM Christmas 2026” a Bellaria Igea Marina: eventi dal 29 novembre al 10 gennaio 2027 tra presepi, pista su ghiaccio e Capodanno Dal 29 novembre 2026 al 10 gennaio 2027 a Bellaria Igea Marina si svolgerà “BIM Christmas”, il calendario di appuntamenti natali"
     }
    ]
+  },
+  {
+   "id": 47,
+   "data": "2026-11-29T15:01:31+00:00",
+   "articoli": [
+    {
+     "titolo": "Ex Centrale del Latte e bar di Ca'Rigo: due bandi per rilanciare spazi pubblici fermi da tempo",
+     "url": "https://www.sanmarinortv.sm/news/comunicati-c9/ex-centrale-del-latte-e-bar-di-ca-rigo-due-bandi-per-rilanciare-spazi-pubblici-fermi-da-tempo-a299173",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "ca martino",
+     "etichette": "Comunicati stampa All'ex Centrale del Latte priorità alla filiera agroalimentare sammarinese e lavori scomputati dal canone. A Ca' Rigo un bar di prossimità con l'affitto dimezzato per i primi due anni: offerte entro il 9 dicembre"
+    },
+    {
+     "titolo": "San Marino. Bandi per ex Centrale del Latte e bar a Ca’ Rigo",
+     "url": "https://giornalesm.com/san-marino-bandi-per-ex-centrale-del-latte-e-bar-a-ca-rigo/",
+     "fonte": "GiornaleSM",
+     "nome_fonte_config": "GiornaleSM",
+     "parola": "ca martino",
+     "etichette": "Prima Pagina San Marino Ex Centrale del Latte e bar di Ca’ Rigo: due bandi per rilanciare spazi pubblici fermi da tempo All’ex Centrale del Latte priorità alla filiera agroalimentare sammarinese e lavori scomputati dal canone. A Ca’ Rigo un bar di prossimità con l’affitto dimezzato per i primi due anni: offerte entro il 9 "
+    },
+    {
+     "titolo": "San Marino, due bandi per rilanciare l’ex Centrale del Latte e riaprire il bar di Ca’ Rigo",
+     "url": "https://insider.sm/san-marino-due-bandi-per-rilanciare-lex-centrale-del-latte-e-riaprire-il-bar-di-ca-rigo/",
+     "fonte": "Insider",
+     "nome_fonte_config": "Insider",
+     "parola": "ca martino",
+     "etichette": "Attualità In evidenza San Marino Due bandi per recuperare altrettanti immobili pubblici da tempo inutilizzati e restituirli al tessuto economico e sociale sammarinese. La Segreteria di Stato per il Territorio e… L'articolo San Marino, due bandi per rilanciare l’ex Centrale del Latte e riaprire il bar di Ca’ Rigo proviene da Insider"
+    }
+   ]
   }
  ],
  "in_attesa": [],
@@ -445,6 +453,8 @@
   "t:autonoleggio due leggi a confronto in consiglio": "2026-11-27",
   "t:aviosuperficie di torraccia a domagnano un confronto pubblico sul futuro della pista": "2026-11-22",
   "t:aviosuperficie di torraccia a domagnano un confronto pubblico sul futuro dello scalo": "2026-11-22",
+  "t:aviosuperficie di torraccia il comitato civico attacca il governo si sospenda l avvio dei lavori": "2026-11-29",
+  "t:aviosuperficie di torraccia il comitato civico attacca il governo sospendere l avvio dei lavori": "2026-11-29",
   "t:aviosuperficie di torraccia il comitato civico contesta il governo impegni disattesi": "2026-11-29",
   "t:aviosuperficie di torraccia l arroganza del potere": "2026-11-29",
   "t:aviosuperficie di torraccia le parti a confronto a domagnano": "2026-11-22",
@@ -775,6 +785,7 @@
   "t:errando 2026 aperte le iscrizioni per la tappa sogliano al rubicone acquaviva": "2026-11-21",
   "t:europa conti pubblici e caso abusi sui minori l agenda del consiglio grande e generale": "2026-11-20",
   "t:evolution forum day 30 edizione segui la diretta": "2026-11-28",
+  "t:ex centrale del latte e bar di ca rigo due bandi per rilanciare spazi pubblici fermi da tempo": "2026-11-29",
   "t:ex tiro a volo al via l iter della legge di iniziativa popolare": "2026-11-27",
   "t:ex tiro a volo di murata intesa per farne un parco pubblico": "2026-11-27",
   "t:f1 las vegas russell il piu veloce delle fp2 8 antonelli": "2026-11-20",
@@ -875,6 +886,7 @@
   "t:gli italiani nel mondo ospitati alla camera dei deputati": "2026-11-27",
   "t:gli usa preparano nuovi dazi per 14 partner commerciali l ue chiede il rispetto del tetto del 15": "2026-11-26",
   "t:golfo di aden nave mercantile battente bandiera di san marino sfugge a tre tentativi di abbordaggio dei pirati illesi i 21 marinai egiziani": "2026-11-24",
+  "t:gp valencia fernandez trionfa nel giorno di marquez": "2026-11-29",
   "t:gran marino riserva premium ventiquattro mesi tra noce e spezie": "2026-11-23",
   "t:grande partecipazione a palazzo graziani per l inaugurazione di vermilion vestige the red thread": "2026-11-26",
   "t:grande successo per il 1 trofeo internazionale montecerreto": "2026-11-22",
@@ -1213,6 +1225,7 @@
   "t:la virtus si garantisce giammario piscitella": "2026-11-21",
   "t:la virtus si prende la vetta momentanea successi importanti per cosmos e fiorentino": "2026-11-21",
   "t:la virtus torna capolista ora ci sono 3 squadre in 5 punti": "2026-11-21",
+  "t:la vl libera pini il contratto del lungo non sara rinnovato": "2026-11-29",
   "t:ladri alla filiale bsm di gualdicciolo bottino di 45mila euro": "2026-11-20",
   "t:ladri in casa mentre due anziani sono in cucina decine di vicini corrono in loro aiuto": "2026-11-28",
   "t:las vegas antonelli il piu veloce in qualifica ma la pole va a verstappen": "2026-11-21",
@@ -1320,6 +1333,7 @@
   "t:nave sammarinese attaccata dai pirati nel golfo di aden": "2026-11-24",
   "t:nazionale femminile le 25 convocate della ct domenichetti": "2026-11-27",
   "t:nazionale femminile u16 spettacolo e gol ad acquaviva san marino georgia 4 7": "2026-11-20",
+  "t:nazionale femminile zafferani abbiamo lavorato un anno e mezzo per arrivare a questo siamo soddisfatti": "2026-11-29",
   "t:nazionale u17 doppio successo per il montenegro u18 ad acquaviva": "2026-11-21",
   "t:nazionale un 2026 con una doppietta storica e un impresa sfiorata a tirana": "2026-11-20",
   "t:nazionali giovanili il 2026 regala speranze per il futuro del calcio sammarinese": "2026-11-20",
@@ -1940,6 +1954,7 @@
   "t:san marino atletica 2027 la nazionale sammarinese in raduno ad ancona": "2026-11-20",
   "t:san marino attivamente 25 novembre donne con disabilita e lavoro i diritti non possono piu attendere": "2026-11-23",
   "t:san marino aviosuperficie torraccia dibattito a domagnano 24 novembre": "2026-11-22",
+  "t:san marino bandi per ex centrale del latte e bar a ca rigo": "2026-11-29",
   "t:san marino baseball arriva lo spagnolo marc rodriguez": "2026-11-20",
   "t:san marino baseball arriva manuel zazza nuovo rinforzo dal nettuno": "2026-11-21",
   "t:san marino baseball colpo sul monte di lancio arriva javier fandino": "2026-11-28",
@@ -2005,6 +2020,7 @@
   "t:san marino donne con disabilita e lavoro attiva mente i diritti non possono restare in attesa": "2026-11-23",
   "t:san marino dopo la ratifica dell accordo ue il governo accelera primi progetti di legge entro 30 60 giorni": "2026-11-26",
   "t:san marino dopo oltre tre mesi finisce l emergenza idrica": "2026-11-20",
+  "t:san marino due bandi per rilanciare l ex centrale del latte e riaprire il bar di ca rigo": "2026-11-29",
   "t:san marino due donne si prendono a botte una condannata per lesioni l altra per percosse": "2026-11-26",
   "t:san marino e acea firmano un accordo quadriennale per acqua energia e ambiente": "2026-11-23",
   "t:san marino e cina devo spiegarmi di marino cecchetti": "2026-11-24",
@@ -2290,6 +2306,7 @@
   "t:serie d tropical coriano ko 2 0 contro la casatese": "2026-11-22",
   "t:serravalle incendio in una palazzina vicino al centro commerciale azzurro": "2026-11-29",
   "t:serravalle incendio in una palazzina vicino al centro commerciale azzurro foto e video": "2026-11-29",
+  "t:serravalle palazzina in fiamme vicino al centro azzurro soccorsa una persona": "2026-11-29",
   "t:sessant anni del sacchificio industriale sammarinese la repubblica di san marino celebra una storia di industria innovazione e impresa": "2026-11-21",
   "t:sesso e amore l ambigua verita a turno": "2026-11-20",
   "t:sette quesiti referendari in udienza il 1 dicembre": "2026-11-23",
@@ -2313,6 +2330,7 @@
   "t:sottostazione elettrica a gualdicciolo la giunta fa quadrato con i cittadini": "2026-11-20",
   "t:sp tre fiori contro ss virtus risultati in diretta testa a testa e formazioni": "2026-11-21",
   "t:spagna a caccia della settima davis alcaraz sono pronto ad aiutare la squadra sinner speriamo torni ancora piu forte": "2026-11-25",
+  "t:spagna al voto affluenza al 45 54 alle 14 oltre cinque punti in piu rispetto al 2023": "2026-11-29",
   "t:spagna bufera su feijoo per il lei stia zitta rivolto ad ada colau": "2026-11-28",
   "t:spagna domenica le elezioni anticipate sanchez alla prova delle urne": "2026-11-26",
   "t:sparviero infortunato alla porta del paese torna a volare a montecerreto": "2026-11-23",
@@ -2771,6 +2789,7 @@
   "u:https://giornalesm.com/san-marino-atletica-2027-la-nazionale-sammarinese-in-raduno-ad-ancona/": "2026-11-20",
   "u:https://giornalesm.com/san-marino-attivamente-25-novembre-donne-con-disabilita-e-lavoro-i-diritti-non-possono-piu-attendere/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-aviosuperficie-torraccia-dibattito-a-domagnano-24-novembre/": "2026-11-22",
+  "u:https://giornalesm.com/san-marino-bandi-per-ex-centrale-del-latte-e-bar-a-ca-rigo/": "2026-11-29",
   "u:https://giornalesm.com/san-marino-bilancio-carisdp-da-534-milioni-il-segretario-di-stato-fabbri-contro-linformazione-quando-i-titoli-anticipano-le-motivazioni-delle-sentenze/": "2026-11-26",
   "u:https://giornalesm.com/san-marino-bilancio-carisp-534-milioni-assolti-i-quattro-imputati-romito-cartanese-borri-e-cotella-per-insufficienza-di-prove-sulla-colpevolezza/": "2026-11-24",
   "u:https://giornalesm.com/san-marino-cantiere-viridis-le-immagini-dei-lavori/": "2026-11-24",
@@ -2962,6 +2981,7 @@
   "u:https://insider.sm/autonoleggio-a-san-marino-in-consiglio-due-proposte-per-riaprire-il-mercato/": "2026-11-27",
   "u:https://insider.sm/autonoleggio-due-leggi-a-confronto-in-consiglio/": "2026-11-27",
   "u:https://insider.sm/aviosuperficie-di-torraccia-a-domagnano-un-confronto-pubblico-sul-futuro-della-pista/": "2026-11-22",
+  "u:https://insider.sm/aviosuperficie-di-torraccia-il-comitato-civico-attacca-il-governo-sospendere-lavvio-dei-lavori/": "2026-11-29",
   "u:https://insider.sm/babbo-natale-arriva-a-campo-bruno-reffi-san-marino-entra-nella-fiaba/": "2026-11-28",
   "u:https://insider.sm/banche-in-europa-servono-cinque-sette-anni/": "2026-11-26",
   "u:https://insider.sm/banche-sammarinesi-passaporto-europeo-entro-cinque-sette-anni-gatti-nuovi-capitali-per-accelerare-i-tempi/": "2026-11-26",
@@ -3150,6 +3170,7 @@
   "u:https://insider.sm/san-marino-donazione-ad-asdos-per-la-prevenzione-del-tumore-al-seno-il-grazie-a-insieme-e-meglio/": "2026-11-27",
   "u:https://insider.sm/san-marino-donne-con-disabilita-e-lavoro-attiva-mente-i-diritti-non-possono-restare-in-attesa/": "2026-11-23",
   "u:https://insider.sm/san-marino-dopo-la-ratifica-dellaccordo-ue-il-governo-accelera-primi-progetti-di-legge-entro-30-60-giorni/": "2026-11-26",
+  "u:https://insider.sm/san-marino-due-bandi-per-rilanciare-lex-centrale-del-latte-e-riaprire-il-bar-di-ca-rigo/": "2026-11-29",
   "u:https://insider.sm/san-marino-e-polonia-a-confronto-sulla-disinformazione-e-sulle-interferenze-straniere/": "2026-11-20",
   "u:https://insider.sm/san-marino-e-stati-uniti-a-philadelphia-la-mostra-dedicata-allo-storico-legame-con-abraham-lincoln/": "2026-11-25",
   "u:https://insider.sm/san-marino-e-venezia-nasce-unopera-darte-che-unira-la-pietra-del-titano-al-vetro-di-murano/": "2026-11-21",
@@ -3223,6 +3244,7 @@
   "u:https://insider.sm/selva-pdcs-la-violenza-nasce-anche-da-comportamenti-di-dominio-e-controllo-che-spesso-sono-diventati-quasi-normali/": "2026-11-26",
   "u:https://insider.sm/sentenza-banca-cis-santi-rete-rete-ha-pagato-un-prezzo-enorme/": "2026-11-24",
   "u:https://insider.sm/serie-b-di-ginnastica-ritmica-settimo-posto-per-la-squadra-sammarinese-a-livorno/": "2026-11-23",
+  "u:https://insider.sm/serravalle-palazzina-in-fiamme-vicino-al-centro-azzurro-soccorsa-una-persona/": "2026-11-29",
   "u:https://insider.sm/sette-quesiti-referendari-in-udienza-il-1-dicembre/": "2026-11-23",
   "u:https://insider.sm/sinner-operato-al-ginocchio-destro-intervento-riuscito/": "2026-11-25",
   "u:https://insider.sm/spagna-bufera-su-feijoo-per-il-lei-stia-zitta-rivolto-ad-ada-colau/": "2026-11-28",
@@ -4442,6 +4464,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/educazione-finanziaria-alla-scuola-superiore-a299090": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/emergenza-casa-libera-il-prossimo-passo-e-investire-a298971": "2026-11-24",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/emozioni-al-teatro-titano-da-bach-a-williams-a299100": "2026-11-27",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/ex-centrale-del-latte-e-bar-di-ca-rigo-due-bandi-per-rilanciare-spazi-pubblici-fermi-da-tempo-a299173": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/gen-sm-sulla-ratifica-dell-accordo-con-l-ue-europa-si-per-chi-vuole-costruire-il-proprio-futuro-a-san-marino-a298996": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/grande-partecipazione-a-palazzo-graziani-per-l-inaugurazione-di-vermilion-vestige-the-red-thread-a299050": "2026-11-26",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-pink-floyd-diventano-danza-e-teatro-con-the-wall-dance-tribute-teatro-nuovo-venerdi-27-novembre-a298955": "2026-11-24",
@@ -4649,12 +4672,14 @@
   "u:https://www.sanmarinortv.sm/news/mondo-c8/manchester-concerto-di-don-toliver-interrotto-oltre-12mila-evacuati-a298899": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/regno-unito-e-unione-europea-piu-vicini-raggiunti-nuovi-accordi-su-commercio-e-giovani-a298829": "2026-11-21",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/russia-potrebbe-schierare-un-arma-nucleare-nello-spazio-l-allarme-degli-007-occidentali-a298938": "2026-11-23",
+  "u:https://www.sanmarinortv.sm/news/mondo-c8/spagna-al-voto-affluenza-al-45-54-alle-14-oltre-cinque-punti-in-piu-rispetto-al-2023-a299176": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/politica-c2/25-novembre-i-capitani-reggenti-donne-non-siete-sole-a299028": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/politica-c2/acceso-scontro-tra-zeppa-e-lonfernini-la-reggenza-sospende-la-seduta-a299128": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/politica-c2/accordo-di-associazione-san-marino-si-prepara-alla-nuova-dimensione-europea-confronto-in-commissione-esteri-a298308": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/politica-c2/accordo-ue-ampio-dibattito-e-mercoledi-la-ratifica-a298964": "2026-11-24",
   "u:https://www.sanmarinortv.sm/news/politica-c2/accordo-ue-la-ratifica-in-programma-la-prossima-settimana-a298682": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/politica-c2/approvata-la-legge-contro-la-violenza-e-le-molestie-sul-lavoro-a299046": "2026-11-26",
+  "u:https://www.sanmarinortv.sm/news/politica-c2/aviosuperficie-di-torraccia-il-comitato-civico-attacca-il-governo-si-sospenda-l-avvio-dei-lavori-a299171": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/politica-c2/beccari-a-dublino-per-il-summit-della-comunita-politica-europea-a298416": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/politica-c2/bilancio-2027-pdcs-manovra-sostenibile-priorita-casa-ed-energia-a298978": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/politica-c2/bilancio-2027-rallenta-la-crescita-aumenta-l-inflazione-a299007": "2026-11-25",
@@ -4718,6 +4743,7 @@
   "u:https://www.sanmarinortv.sm/sport/basket-c18/a2-rimini-passeggia-su-pesaro-e-si-prende-il-derby-dell-adriatico-a299144": "2026-11-28",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/a2-sotto-col-derby-rimini-ospita-pesaro-bologna-attende-caserta-forli-va-a-sassari-a299079": "2026-11-26",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/dell-agnello-primi-20-perfetti-e-finita-li-strobl-mancano-rimbalzi-e-fisicita-serve-un-rinforzo-sotto-canestro-a299143": "2026-11-28",
+  "u:https://www.sanmarinortv.sm/sport/basket-c18/la-vl-libera-pini-il-contratto-del-lungo-non-sara-rinnovato-a299168": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/matteo-tambone-lascia-pesaro-e-va-a-pistoia-a298977": "2026-11-24",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/pallacanestro-titano-sconfitta-in-trasferta-75-56-contro-la-francesco-francia-a298872": "2026-11-22",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/pesaro-crisi-senza-fine-corrono-rimini-e-bologna-a298927": "2026-11-23",
@@ -4775,6 +4801,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/murata-sconfitta-a-tavolino-contro-il-cailungo-ma-la-classifica-non-cambia-a298940": "2026-11-23",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/nanni-fa-doppietta-un-emozione-ancora-da-realizzare-record-di-selva-e-un-obiettivo-a298558": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/nazionale-femminile-le-25-convocate-della-ct-domenichetti-a299122": "2026-11-27",
+  "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/nazionale-femminile-zafferani-abbiamo-lavorato-un-anno-e-mezzo-per-arrivare-a-questo-siamo-soddisfatti-a299172": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/nazionale-un-2026-con-una-doppietta-storica-e-un-impresa-sfiorata-a-tirana-a298643": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/nazionali-giovanili-il-2026-regala-speranze-per-il-futuro-del-calcio-sammarinese-a298684": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/pohjanpalo-san-marino-ha-giocato-molto-bene-a-inizio-secondo-tempo-a298561": "2026-11-20",
@@ -4805,6 +4832,7 @@
   "u:https://www.sanmarinortv.sm/sport/motori-c17/bezzecchi-in-pole-a-valencia-marc-marquez-beffato-all-ultimo-giro-a299140": "2026-11-28",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/colpo-di-scena-a-portimao-marquez-cade-e-rinvia-l-appuntamento-con-il-titolo-prima-sprint-stagionale-per-bezzecchi-a298844": "2026-11-21",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/f1-las-vegas-russell-il-piu-veloce-delle-fp2-80-antonelli-a298802": "2026-11-20",
+  "u:https://www.sanmarinortv.sm/sport/motori-c17/gp-valencia-fernandez-trionfa-nel-giorno-di-marquez-a299170": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/las-vegas-antonelli-il-piu-veloce-in-qualifica-ma-la-pole-va-a-verstappen-a298830": "2026-11-21",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/marc-marquez-da-10-e-lode-si-laurea-campione-del-mondo-nel-gp-del-portogallo-vinto-da-bezzecchi-a298874": "2026-11-22",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/marc-marquez-si-ritira-da-campione-del-mondo-a-valencia-l-ultima-gara-del-93-a299089": "2026-11-27",
