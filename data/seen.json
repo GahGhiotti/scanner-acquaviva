@@ -2,29 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-11-29T06:02:12+00:00",
-  "fonte:San Marino RTV": "2026-11-29T16:01:13+00:00",
-  "fonte:GiornaleSM": "2026-11-29T16:01:13+00:00",
-  "fonte:Insider": "2026-11-29T16:01:15+00:00",
-  "fonte:Libertas": "2026-11-29T16:01:16+00:00",
-  "fonte:Google News": "2026-11-29T16:01:17+00:00",
+  "fonte:San Marino RTV": "2026-11-29T17:01:25+00:00",
+  "fonte:GiornaleSM": "2026-11-29T17:01:25+00:00",
+  "fonte:Insider": "2026-11-29T17:01:34+00:00",
+  "fonte:Libertas": "2026-11-29T17:02:19+00:00",
+  "fonte:Google News": "2026-11-29T17:02:20+00:00",
   "fonte:Consiglio Grande e Generale": "2026-11-29T06:02:12+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-11-29T16:01:19+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-11-29T17:02:21+00:00"
  },
  "pubblicati": [
-  {
-   "id": 33,
-   "data": "2026-11-26T16:02:01+00:00",
-   "articoli": [
-    {
-     "titolo": "Futsal, La Fiorita completa la rincorsa: battuto il Pennarossa, è primo posto",
-     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-la-fiorita-completa-la-rincorsa-battuto-il-pennarossa-e-primo-posto-a299065",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "virtus",
-     "etichette": "Calcio Samm. I gialloblù vincono 1-0, sfruttando il riposo del Murata. Nel primo posticipo dell'11° turno la Juvenes Dogana si prende il derby"
-    }
-   ]
-  },
   {
    "id": 34,
    "data": "2026-11-26T18:01:33+00:00",
@@ -260,6 +246,34 @@
      "nome_fonte_config": "Insider",
      "parola": "ca martino",
      "etichette": "Attualità In evidenza San Marino Due bandi per recuperare altrettanti immobili pubblici da tempo inutilizzati e restituirli al tessuto economico e sociale sammarinese. La Segreteria di Stato per il Territorio e… L'articolo San Marino, due bandi per rilanciare l’ex Centrale del Latte e riaprire il bar di Ca’ Rigo proviene da Insider"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "data": "2026-11-29T17:02:24+00:00",
+   "articoli": [
+    {
+     "titolo": "Il big match finisce 1-1, vincono Virtus, Tre Fiori e Domagnano",
+     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/il-big-match-finisce-1-1-vincono-virtus-tre-fiori-e-domagnano-a299187",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "virtus",
+     "etichette": "Calcio Samm. Tre Penne e La Fiorita pareggiano, rallentandosi a vicenda. Ne approfittano le altre sfidanti per lo scudetto"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "data": "2026-11-29T17:02:24+00:00",
+   "articoli": [
+    {
+     "titolo": "Insider delle 18 | Il TG di domenica 29 novembre",
+     "url": "https://insider.sm/insider-delle-18-2026-11-29/",
+     "fonte": "Insider",
+     "nome_fonte_config": "Insider",
+     "parola": "ca martino",
+     "etichette": "In evidenza Insider delle 18 San Marino Novanta secondi con le notizie di domenica 29 novembre a San Marino: Torraccia, il Comitato civico chiede lo stop ai lavori; Due bandi per la Centrale del Latte e il bar di Ca' Rigo; Accordo con l'Ue, la CDLS: la vera sfida comincia adesso. L'articolo Insider delle 18 | Il TG di domenica 29 novembre"
     }
    ]
   }
@@ -937,6 +951,7 @@
   "t:ieg lancia il pescare show award pubblico al centro tra premiazioni promozione sportiva e attivita speciali": "2026-11-27",
   "t:il 29 novembre comincia lo spettacolo del natale di cesenatico": "2026-11-29",
   "t:il 30 novembre a palazzo pubblico la prima edizione del premio de sanctis san marino per la pace": "2026-11-22",
+  "t:il big match finisce 1 1 vincono virtus tre fiori e domagnano": "2026-11-29",
   "t:il boss a berlino est il documentario": "2026-11-25",
   "t:il caldo frena virtus e la fiorita ad acquaviva e 0 0": "2026-11-21",
   "t:il campo di acquaviva e allagato tre penne folgore di coppa titano spostata a fiorentino": "2026-11-23",
@@ -1011,6 +1026,7 @@
   "t:inquinamento a gualdicciolo i cittadini chiedono controlli su miasmi sostanze cancerogene volatili e scarichi sospetti": "2026-11-22",
   "t:inserimento lavorativo delle persone con disabilita la csdl chiede maggiore responsabilita da parte delle aziende private": "2026-11-29",
   "t:insider delle 18 il tg di domenica 22 novembre": "2026-11-22",
+  "t:insider delle 18 il tg di domenica 29 novembre": "2026-11-29",
   "t:insider delle 18 il tg di giovedi 26 novembre": "2026-11-26",
   "t:insider delle 18 il tg di lunedi 23 novembre": "2026-11-23",
   "t:insider delle 18 il tg di martedi 24 novembre": "2026-11-24",
@@ -1218,6 +1234,7 @@
   "t:la srl piu cara d europa forse ce l abbiamo a san marino": "2026-11-20",
   "t:la sums femminile in visita al castello di acquaviva": "2026-11-24",
   "t:la supercoppa tra virtus e tre fiori si giochera il 23 dicembre": "2026-11-21",
+  "t:la titanica premio come tappa regina del giro d italia d epoca": "2026-11-29",
   "t:la violenza non ha eta l appello dei pensionati contro gli abusi sulle donne anziane": "2026-11-26",
   "t:la virtus batte la fiorita 2 1 e chiude al secondo posto": "2026-11-20",
   "t:la virtus frena il tre fiori riacciuffa la vetta e il tre penne si porta a 3": "2026-11-21",
@@ -1816,6 +1833,7 @@
   "t:reggini per la rubrica di questa settimana la protagonista e volkswagen t roc 1 5 tsi life dsg": "2026-11-26",
   "t:regno unito e unione europea piu vicini raggiunti nuovi accordi su commercio e giovani": "2026-11-21",
   "t:renzi rf prima che venga compiuto il passaggio relativo all applicazione provvisoria dell accordo vogliamo avere a disposizione un progetto preciso": "2026-11-25",
+  "t:repubblica futura ancora tasse": "2026-11-29",
   "t:repubblica futura l indipendenza economica e fondamentale per la liberta delle donne": "2026-11-25",
   "t:repubblica futura servono interventi su banche pensioni e spesa pubblica": "2026-11-20",
   "t:restano gli ultimi 3 posti per il corso di michael felici come si comunica nel 2027": "2026-11-20",
@@ -2312,6 +2330,7 @@
   "t:serie c il ravenna espugna livorno e si porta a 4 dallo spezia": "2026-11-22",
   "t:serie c la capolista frena in sardegna al vanni sanna la torres ferma lo spezia sull 1 1": "2026-11-22",
   "t:serie d di maio siamo stati sottotono tosi dovevamo dare di piu": "2026-11-22",
+  "t:serie d il tropical coriano raggiunge la pro patria allo scadere": "2026-11-29",
   "t:serie d tropical coriano ko 2 0 contro la casatese": "2026-11-22",
   "t:serravalle incendio in una palazzina vicino al centro commerciale azzurro": "2026-11-29",
   "t:serravalle incendio in una palazzina vicino al centro commerciale azzurro foto e video": "2026-11-29",
@@ -3087,6 +3106,7 @@
   "u:https://insider.sm/insider-delle-18-2026-11-26/": "2026-11-26",
   "u:https://insider.sm/insider-delle-18-2026-11-27/": "2026-11-27",
   "u:https://insider.sm/insider-delle-18-2026-11-28/": "2026-11-28",
+  "u:https://insider.sm/insider-delle-18-2026-11-29/": "2026-11-29",
   "u:https://insider.sm/intelligenza-artificiale-e-lavoro-a-san-marino-la-cdls-chiede-un-tavolo-con-istituzioni-e-parti-sociali/": "2026-11-20",
   "u:https://insider.sm/italia-voto-fuori-sede-domande-entro-il-31-dicembre-per-il-2027/": "2026-11-24",
   "u:https://insider.sm/italiani-uccisi-in-kuwait-tajani-annuncia-una-protesta-con-lambasciata-iraniana/": "2026-11-27",
@@ -4525,6 +4545,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/psd-dalla-ratifica-dell-accordo-ue-a-un-nuovo-progetto-di-paese-a299025": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/ratificato-dal-consiglio-l-accordo-di-associazione-con-l-ue-il-commento-del-partito-socialista-a299067": "2026-11-26",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/ratificato-l-accordo-di-associazione-ora-occorre-lavorare-per-trarne-i-benefici-a299062": "2026-11-26",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/repubblica-futura-ancora-tasse-a299184": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/rf-bevitori-si-fa-bello-con-il-lago-del-torello-a298794": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/rf-sulla-giornata-contro-la-violenza-sulle-donne-a298990": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/rinnovati-i-vertici-di-osla-irish-de-biagi-eletto-nuovo-presidente-dialogo-necessario-per-la-crescita-del-paese-a298811": "2026-11-20",
@@ -4789,6 +4810,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/serie-c-il-ravenna-espugna-livorno-e-si-porta-a-4-dallo-spezia-a298881": "2026-11-22",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/serie-c-la-capolista-frena-in-sardegna-al-vanni-sanna-la-torres-ferma-lo-spezia-sull-1-1-a298883": "2026-11-22",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/serie-d-di-maio-siamo-stati-sottotono-tosi-dovevamo-dare-di-piu-a298890": "2026-11-22",
+  "u:https://www.sanmarinortv.sm/sport/calcio-c14/serie-d-il-tropical-coriano-raggiunge-la-pro-patria-allo-scadere-a299186": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/serie-d-tropical-coriano-ko-2-0-contro-la-casatese-a298889": "2026-11-22",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/tropical-coriano-matteo-guiducci-pensiamo-di-poter-raggiungere-la-salvezza-a298982": "2026-11-24",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/100-turno-la-fiorita-tre-penne-in-diretta-su-rtv-faetano-senza-portiere-col-penna-a299076": "2026-11-27",
@@ -4807,6 +4829,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-la-fiorita-completa-la-rincorsa-battuto-il-pennarossa-e-primo-posto-a299065": "2026-11-26",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-pari-nel-posticipo-della-decima-giornata-a298803": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/guidotti-inconsciamente-l-abbiamo-sottovalutata-rivas-siamo-un-bel-gruppo-possiamo-far-girare-la-ruota-a298862": "2026-11-21",
+  "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/il-big-match-finisce-1-1-vincono-virtus-tre-fiori-e-domagnano-a299187": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/il-cosmos-batte-4-1-un-faetano-rimasto-senza-portiere-a298860": "2026-11-21",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/il-festival-del-goal-premia-il-faetano-6-5-al-pennarossa-a299152": "2026-11-28",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/la-fiorita-batte-la-folgore-nel-recupero-vince-anche-il-tre-fiori-a298831": "2026-11-21",
@@ -4870,6 +4893,7 @@
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/gregoroni-soddisfatta-di-dakar-2026-ma-gia-concentrata-sui-prossimi-obiettivi-a298315": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/i-lunghi-archi-finale-di-campionato-sammarinese-con-16-nuovi-tesserati-al-tiro-a299081": "2026-11-26",
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/javier-fandino-al-san-marino-baseball-a299138": "2026-11-28",
+  "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/la-titanica-premio-come-tappa-regina-del-giro-d-italia-d-epoca-a299185": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/marco-pondini-ceccoli-vince-il-trofeo-senza-frontiere-a298531": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/nations-league-san-marino-bielorussia-in-diretta-su-san-marino-rtv-a298412": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/nuoto-giacomo-casadei-a-pechino-per-i-mondiali-in-vasca-corta-a299120": "2026-11-27",
