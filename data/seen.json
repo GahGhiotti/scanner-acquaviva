@@ -2,29 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-11-29T06:02:12+00:00",
-  "fonte:San Marino RTV": "2026-11-29T17:01:25+00:00",
-  "fonte:GiornaleSM": "2026-11-29T17:01:25+00:00",
-  "fonte:Insider": "2026-11-29T17:01:34+00:00",
-  "fonte:Libertas": "2026-11-29T17:02:19+00:00",
-  "fonte:Google News": "2026-11-29T17:02:20+00:00",
+  "fonte:San Marino RTV": "2026-11-29T18:01:12+00:00",
+  "fonte:GiornaleSM": "2026-11-29T18:01:12+00:00",
+  "fonte:Insider": "2026-11-29T18:01:14+00:00",
+  "fonte:Libertas": "2026-11-29T18:01:15+00:00",
+  "fonte:Google News": "2026-11-29T18:01:16+00:00",
   "fonte:Consiglio Grande e Generale": "2026-11-29T06:02:12+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-11-29T17:02:21+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-11-29T18:01:21+00:00"
  },
  "pubblicati": [
-  {
-   "id": 34,
-   "data": "2026-11-26T18:01:33+00:00",
-   "articoli": [
-    {
-     "titolo": "Cevoli: \"Nei sorteggi per Euro '28 spero in un girone da 5. Della Balda mi ha impressionato\"",
-     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/cevoli-nei-sorteggi-per-euro-28-spero-in-un-girone-da-5-della-balda-mi-ha-impressionato-a299073",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "virtus",
-     "etichette": "Calcio Samm. Il commento del CT della Nazionale sammarinese in attesa dei sorteggi per le qualificazioni a Euro 2028"
-    }
-   ]
-  },
   {
    "id": 35,
    "data": "2026-11-27T07:02:13+00:00",
@@ -246,6 +232,14 @@
      "nome_fonte_config": "Insider",
      "parola": "ca martino",
      "etichette": "Attualità In evidenza San Marino Due bandi per recuperare altrettanti immobili pubblici da tempo inutilizzati e restituirli al tessuto economico e sociale sammarinese. La Segreteria di Stato per il Territorio e… L'articolo San Marino, due bandi per rilanciare l’ex Centrale del Latte e riaprire il bar di Ca’ Rigo proviene da Insider"
+    },
+    {
+     "titolo": "San Marino, due bandi per rilanciare l’ex Centrale del Latte e il bar di Ca’ Rigo",
+     "url": "https://www.libertas.sm/san-marino-due-bandi-per-rilanciare-lex-centrale-del-latte-e-il-bar-di-ca-rigo/",
+     "fonte": "Libertas",
+     "nome_fonte_config": "Libertas",
+     "parola": "ca martino",
+     "etichette": "AA Slide homepage Attualità Politica San Marino Società Acquaviva bandi pubblici bar Ca' Rigo Borgo Maggiore Ca' Martino Ca’ Rigo ex Centrale del Latte filiera agroalimentare sammarinese Matteo Ciacci patrimonio pubblico riqualificazione immobili pubblici Segreteria di Stato per il Territorio SAN MARINO – Due immobili pubblici da tempo inutilizzati tornano al centro di un progetto di recupero e valorizzazione. La L'articolo San Marino, due bandi per rilanciare l’ex Centrale del Latte e il bar di Ca’ Rigo proviene da libertas ."
     }
    ]
   },
@@ -274,6 +268,20 @@
      "nome_fonte_config": "Insider",
      "parola": "ca martino",
      "etichette": "In evidenza Insider delle 18 San Marino Novanta secondi con le notizie di domenica 29 novembre a San Marino: Torraccia, il Comitato civico chiede lo stop ai lavori; Due bandi per la Centrale del Latte e il bar di Ca' Rigo; Accordo con l'Ue, la CDLS: la vera sfida comincia adesso. L'articolo Insider delle 18 | Il TG di domenica 29 novembre"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "data": "2026-11-29T18:01:30+00:00",
+   "articoli": [
+    {
+     "titolo": "La Fiorita frena il Tre Penne, Virtus e Folgore insieme in vetta",
+     "url": "https://insider.sm/la-fiorita-frena-il-tre-penne-virtus-e-folgore-insieme-in-vetta/",
+     "fonte": "Insider",
+     "nome_fonte_config": "Insider",
+     "parola": "virtus",
+     "etichette": "In evidenza San Marino Sport Si accende la corsa al vertice del campionato sammarinese. Il pareggio tra La Fiorita e Tre Penne permette alla Virtus di agganciare la Folgore al comando… L'articolo La Fiorita frena il Tre Penne, Virtus e Folgore insieme in vetta proviene da Insider.sm . Si accende la corsa al vertice del campiona"
     }
    ]
   }
@@ -505,6 +513,8 @@
   "t:bilancio 2027 prima lettura chiusa casa e bollette al centro": "2026-11-26",
   "t:bilancio 2027 rallenta la crescita aumenta l inflazione": "2026-11-25",
   "t:bilancio carisp da 534 milioni di perdite assolti i quattro ex amministratori": "2026-11-24",
+  "t:bilancio dello stato domani motus liberi dove finiscono i soldi di tutti": "2026-11-29",
+  "t:bilancio dello stato i soldi sono di tutti bisogna sapere come vengono spesi": "2026-11-29",
   "t:bilancio positivo per la juvenes nella quarta giornata dei campionati a squadre": "2026-11-20",
   "t:bilancio ue trattativa fino a notte a bruxelles meloni chiede garanzie su agricoltura e coesione": "2026-11-27",
   "t:biteseeing": "2026-11-21",
@@ -559,6 +569,7 @@
   "t:caro impresa ventimila euro per aprire una srl": "2026-11-23",
   "t:caro inedito jova": "2026-11-20",
   "t:caro vita gli anziani costretti a vendere casa per arrivare a fine mese": "2026-11-20",
+  "t:carovita e bollette libera servono soluzioni concrete non slogan": "2026-11-29",
   "t:carovita tariffe per i rifiuti in aumento botta e risposta rf libera": "2026-11-26",
   "t:casa paradiso si presenta alla citta": "2026-11-27",
   "t:casa zanotti libera replica all opposizione la legge di bilancio puo essere la sede giusta per introdurre ulteriori misure": "2026-11-24",
@@ -584,6 +595,7 @@
   "t:cattolica tentato furto notturno in una struttura alberghiera dismessa di via verdi i carabinieri arrestano in flagranza tre uomini originari della provincia di taranto": "2026-11-26",
   "t:causa motus michela pelliccioni dall udp via libera alla tutela legale per la consigliera": "2026-11-22",
   "t:cda san marino rtv previsione di terzo bilancio positivo": "2026-11-27",
+  "t:cdls la vera sfida con l europa comincia adesso": "2026-11-29",
   "t:centedario fo a 10 anni dalla morte": "2026-11-20",
   "t:cento domande per le case popolari gli alloggi sono sessanta": "2026-11-27",
   "t:centro estivo acquaviva accolte le richieste delle famiglie": "2026-11-22",
@@ -635,6 +647,7 @@
   "t:commissione covid scontro tra bignami fdi e conte m5s": "2026-11-23",
   "t:comunicato stampa ordine avvocati e notai san marino in occasione della giornata internazionale per l eliminazione della violenza contro le donne": "2026-11-24",
   "t:con la scomparsa di corrado augias stiamo assistendo a uno spettacolo tanto prevedibile quanto grottesco di gianni toffali": "2026-11-21",
+  "t:con un gol per tempo il rimini riparte e batte la comacchiese": "2026-11-29",
   "t:concerto a montecerreto": "2026-11-23",
   "t:concerto emozioni della camerata al teatro titano domenica 29 novembre alle 16 30 al teatro titano di san marino": "2026-11-24",
   "t:conclusa la missione del fondo monetario feedback positivo sull economia sammarinese": "2026-11-20",
@@ -800,6 +813,7 @@
   "t:errando 2026 aperte le iscrizioni per la tappa sogliano al rubicone acquaviva": "2026-11-21",
   "t:europa conti pubblici e caso abusi sui minori l agenda del consiglio grande e generale": "2026-11-20",
   "t:evolution forum day 30 edizione segui la diretta": "2026-11-28",
+  "t:evolution forum sette personalita del panorama nazionale e 1 200 partecipanti nell auditorium della comunita di san patrignano": "2026-11-29",
   "t:ex centrale del latte e bar di ca rigo due bandi per rilanciare spazi pubblici fermi da tempo": "2026-11-29",
   "t:ex tiro a volo al via l iter della legge di iniziativa popolare": "2026-11-27",
   "t:ex tiro a volo di murata intesa per farne un parco pubblico": "2026-11-27",
@@ -1204,6 +1218,7 @@
   "t:la finanza entra in classe al via un laboratorio alla scuola superiore": "2026-11-27",
   "t:la finanza entra in classe studenti a lezione da banca centrale": "2026-11-27",
   "t:la fiorita batte la folgore nel recupero vince anche il tre fiori": "2026-11-21",
+  "t:la fiorita frena il tre penne virtus e folgore insieme in vetta": "2026-11-29",
   "t:la fiorita mularoni importante vincere contro la folgore per accorciare cosmos cipriani ci godiamo il momento": "2026-11-25",
   "t:la fiorita piega la folgore nel recupero il tre fiori accorcia sulla vetta": "2026-11-21",
   "t:la fiorita ribalta la folgore con due gol nel recupero": "2026-11-21",
@@ -1794,6 +1809,7 @@
   "t:pubblica amministrazione ed europa dialogo zangrillo belluzzi nuove collaborazioni tra italia e san marino": "2026-11-28",
   "t:quanto costa dire basta a una molestia sul lavoro di giulia muratori": "2026-11-23",
   "t:quarti coppa titano scialbo 0 0 tra la fiorita e cosmos": "2026-11-26",
+  "t:quasi 900 milioni di spesa d ml chiede conto al governo": "2026-11-29",
   "t:quattro stagioni a rischio chiusura c e mercato ma ci serve aiuto": "2026-11-21",
   "t:questa sera la finale di coppa titano tra virtus e tre fiori le sensazioni di prandelli e sabato": "2026-11-25",
   "t:questo natale scegli la solidarieta con aslem san marino": "2026-11-25",
@@ -1850,6 +1866,7 @@
   "t:riccione multa da 20mila euro a un bar ristorante sul lungomare per abusi edilizi il tar annulla la sanzione": "2026-11-20",
   "t:rifiuti domestici nel cestino stradale ai piedi di via delle scalette nel castello di citta la segnalazione di un cittadino": "2026-11-26",
   "t:rifiuti la tariffa aumenta del 50 scontro in commissione finanze si passa da 175 a 265 euro": "2026-11-26",
+  "t:rifiuti repubblica futura attacca il governo ancora tasse nessuna soluzione": "2026-11-29",
   "t:rifiuti volano le tariffe di ranfo": "2026-11-27",
   "t:riflettere e mettersi in gioco contro la violenza sulle donne il 21 e 22 novembre a san marino c e il percorso del rispetto": "2026-11-21",
   "t:riforme istituzionali il confronto entra nel vivo sull efficacia dei tempi": "2026-11-20",
@@ -2043,6 +2060,7 @@
   "t:san marino donne con disabilita e lavoro attiva mente i diritti non possono restare in attesa": "2026-11-23",
   "t:san marino dopo la ratifica dell accordo ue il governo accelera primi progetti di legge entro 30 60 giorni": "2026-11-26",
   "t:san marino dopo oltre tre mesi finisce l emergenza idrica": "2026-11-20",
+  "t:san marino due bandi per rilanciare l ex centrale del latte e il bar di ca rigo": "2026-11-29",
   "t:san marino due bandi per rilanciare l ex centrale del latte e riaprire il bar di ca rigo": "2026-11-29",
   "t:san marino due donne si prendono a botte una condannata per lesioni l altra per percosse": "2026-11-26",
   "t:san marino e acea firmano un accordo quadriennale per acqua energia e ambiente": "2026-11-23",
@@ -2359,6 +2377,7 @@
   "t:sp tre fiori contro ss virtus risultati in diretta testa a testa e formazioni": "2026-11-21",
   "t:spagna a caccia della settima davis alcaraz sono pronto ad aiutare la squadra sinner speriamo torni ancora piu forte": "2026-11-25",
   "t:spagna al voto affluenza al 45 54 alle 14 oltre cinque punti in piu rispetto al 2023": "2026-11-29",
+  "t:spagna al voto affluenza record alle 18 ha votato il 68 13 15 punti in piu rispetto al 2023": "2026-11-29",
   "t:spagna bufera su feijoo per il lei stia zitta rivolto ad ada colau": "2026-11-28",
   "t:spagna domenica le elezioni anticipate sanchez alla prova delle urne": "2026-11-26",
   "t:sparviero infortunato alla porta del paese torna a volare a montecerreto": "2026-11-23",
@@ -2386,6 +2405,7 @@
   "t:successo per il 1 trofeo internazionale montecerreto oltre 250 atleti al bocciodromo di san marino": "2026-11-22",
   "t:svelati gli avversari di tre fiori la fiorita e virtus in champions e conference league": "2026-11-20",
   "t:sviluppo fmi chiede a san marino riforma pensioni iva e attenzione alla spesa pubblica": "2026-11-20",
+  "t:taekwondo alessandro giovagnoli alla finale europea grand prix 2026 di sarajevo": "2026-11-29",
   "t:taekwondo alessandro giovagnoli argento agli europei di malta": "2026-11-22",
   "t:taekwondo san marino conquista 8 medaglie su 8 al malta international open 2026": "2026-11-22",
   "t:taekwondo san marino malta international open 2026 e 2 21 22 11 2026": "2026-11-22",
@@ -3113,6 +3133,7 @@
   "u:https://insider.sm/kimi-antonelli-compra-un-capannone-per-la-sua-collezione-di-auto/": "2026-11-21",
   "u:https://insider.sm/la-conta-dei-silenzi-ed-i-perche-del-25-novembre-di-michele-muratori/": "2026-11-24",
   "u:https://insider.sm/la-finanza-entra-in-classe-studenti-a-lezione-da-banca-centrale/": "2026-11-27",
+  "u:https://insider.sm/la-fiorita-frena-il-tre-penne-virtus-e-folgore-insieme-in-vetta/": "2026-11-29",
   "u:https://insider.sm/la-fiorita-piega-la-folgore-nel-recupero-il-tre-fiori-accorcia-sulla-vetta/": "2026-11-21",
   "u:https://insider.sm/la-fiorita-ribalta-la-folgore-con-due-gol-nel-recupero/": "2026-11-21",
   "u:https://insider.sm/la-pedina-la-minaccia-e-la-chiama-129-volte-in-un-giorno-arrestato-lex-compagno/": "2026-11-26",
@@ -3159,6 +3180,7 @@
   "u:https://insider.sm/professori-e-allievi-sullo-stesso-palco/": "2026-11-21",
   "u:https://insider.sm/protesta-studentesca-a-roma-petardi-e-bottiglie-contro-le-forze-dellordine/": "2026-11-21",
   "u:https://insider.sm/quanto-costa-dire-basta-a-una-molestia-sul-lavoro-di-giulia-muratori/": "2026-11-23",
+  "u:https://insider.sm/quasi-900-milioni-di-spesa-d-ml-chiede-conto-al-governo/": "2026-11-29",
   "u:https://insider.sm/rally-del-brunello-la-scuderia-san-marino-protagonista-del-gran-finale-di-stagione/": "2026-11-27",
   "u:https://insider.sm/renzi-rf-prima-che-venga-compiuto-il-passaggio-relativo-allapplicazione-provvisoria-dellaccordo-vogliamo-avere-a-disposizione-un-progetto-preciso/": "2026-11-25",
   "u:https://insider.sm/riccione-daniela-angelini-rompe-gli-indugi-mi-ricandido-a-sindaca/": "2026-11-21",
@@ -4238,15 +4260,18 @@
   "u:https://www.libertas.sm/beccari-co-presiede-a-dublino-una-tavola-rotonda-sulla-competitivita-europea/": "2026-11-20",
   "u:https://www.libertas.sm/biennale-di-venezia-oltre-40-studenti-sammarinesi-in-visita-al-padiglione-della-repubblica/": "2026-11-21",
   "u:https://www.libertas.sm/bilancio-2027-il-pdcs-indica-casa-ed-energia-come-priorita/": "2026-11-24",
+  "u:https://www.libertas.sm/bilancio-dello-stato-domani-motus-liberi-dove-finiscono-i-soldi-di-tutti/": "2026-11-29",
   "u:https://www.libertas.sm/borgo-maggiore-e-san-marino-citta-un-weekend-dedicato-al-rispetto-e-alla-prevenzione-della-violenza-di-genere/": "2026-11-20",
   "u:https://www.libertas.sm/calcio-workshop-sullintegrita-sportiva-per-le-nazionali-sammarinesi-under-17-e-under-19/": "2026-11-20",
   "u:https://www.libertas.sm/campionato-sammarinese-tre-penne-in-vetta-da-solo-vincono-anche-cailungo-e-academy/": "2026-11-22",
   "u:https://www.libertas.sm/cani-avvelenati-prima-udienza-per-cellarosi-apas-si-costituisce-parte-civile/": "2026-11-20",
   "u:https://www.libertas.sm/caro-vita-gli-anziani-costretti-a-vendere-casa-per-arrivare-a-fine-mese/": "2026-11-20",
+  "u:https://www.libertas.sm/carovita-e-bollette-libera-servono-soluzioni-concrete-non-slogan/": "2026-11-29",
   "u:https://www.libertas.sm/caso-carisp-i-legali-di-cartanese-si-chiude-una-pagina-dolorosa/": "2026-11-24",
   "u:https://www.libertas.sm/caso-microspia-sullauto-del-generale-cecchi-le-motivazioni-della-sentenza-chiariscono-motivi-dellassoluzione-e-contorni-della-vicenda-ma-restano-punti-da-chiarire/": "2026-11-29",
   "u:https://www.libertas.sm/caso-pedofilo-james-condannato-anche-per-le-false-dichiarazioni-2/": "2026-11-20",
   "u:https://www.libertas.sm/caso-promovacanze-confermate-in-appello-le-assoluzioni-dei-tre-imputati/": "2026-11-20",
+  "u:https://www.libertas.sm/cdls-la-vera-sfida-con-leuropa-comincia-adesso/": "2026-11-29",
   "u:https://www.libertas.sm/colletta-alimentare-a-san-marino-raccolte-oltre-15-tonnellate-di-alimenti/": "2026-11-20",
   "u:https://www.libertas.sm/commercialisti-al-via-la-ventesima-edizione-del-corso-per-lesame-di-stato/": "2026-11-20",
   "u:https://www.libertas.sm/conseguenze-della-fine-dellemergenza-idrica-di-ranfo/": "2026-11-20",
@@ -4320,6 +4345,7 @@
   "u:https://www.libertas.sm/repubblica-futura-lindipendenza-economica-e-fondamentale-per-la-liberta-delle-donne/": "2026-11-25",
   "u:https://www.libertas.sm/repubblica-futura-servono-interventi-su-banche-pensioni-e-spesa-pubblica/": "2026-11-20",
   "u:https://www.libertas.sm/rifiuti-la-tariffa-aumenta-del-50-scontro-in-commissione-finanze-si-passa-da-175-a-265-euro/": "2026-11-26",
+  "u:https://www.libertas.sm/rifiuti-repubblica-futura-attacca-il-governo-ancora-tasse-nessuna-soluzione/": "2026-11-29",
   "u:https://www.libertas.sm/rifiuti-volano-le-tariffe-di-ranfo/": "2026-11-27",
   "u:https://www.libertas.sm/rimini-accordo-tra-comune-e-universita-di-san-marino-gli-studenti-reinterpretano-fellini/": "2026-11-20",
   "u:https://www.libertas.sm/rimini-anni-di-stalking-e-minacce-allex-compagna-arrestato-un-uomo/": "2026-11-26",
@@ -4336,6 +4362,7 @@
   "u:https://www.libertas.sm/san-marino-commercio-veicoli-legge-separazione-ex-tiro-a-volo-resoconto-integrale-del-consiglio-grande-e-generale-di-giovedi-26-novembre-pomeriggio-askanews/": "2026-11-27",
   "u:https://www.libertas.sm/san-marino-consiglio-grande-e-generale-diretta-streaming-18/": "2026-11-23",
   "u:https://www.libertas.sm/san-marino-da-gennaio-2027-la-nuova-indagine-sulla-salute-dei-bambini-0-2-anni/": "2026-11-23",
+  "u:https://www.libertas.sm/san-marino-due-bandi-per-rilanciare-lex-centrale-del-latte-e-il-bar-di-ca-rigo/": "2026-11-29",
   "u:https://www.libertas.sm/san-marino-due-donne-si-prendono-a-botte-una-condannata-per-lesioni-laltra-per-percosse/": "2026-11-26",
   "u:https://www.libertas.sm/san-marino-e-acea-firmano-un-accordo-quadriennale-per-acqua-energia-e-ambiente/": "2026-11-23",
   "u:https://www.libertas.sm/san-marino-e-cina-devo-spiegarmi-di-marino-cecchetti/": "2026-11-24",
@@ -4368,6 +4395,7 @@
   "u:https://www.libertas.sm/sentenza-assoluzione-carisp-rf-si-sta-sgretolando-teorema-politico-del-passato/": "2026-11-27",
   "u:https://www.libertas.sm/simula-libretto-di-minicar-per-un-preventivo-assicurativo-condannato-per-falso/": "2026-11-20",
   "u:https://www.libertas.sm/stili-di-vita-di-ranfo/": "2026-11-20",
+  "u:https://www.libertas.sm/taekwondo-alessandro-giovagnoli-alla-finale-europea-grand-prix-2026-di-sarajevo/": "2026-11-29",
   "u:https://www.libertas.sm/taekwondo-san-marino-conquista-8-medaglie-su-8-al-malta-international-open-2026/": "2026-11-22",
   "u:https://www.libertas.sm/teatro-galli-torna-a-teatro-con-soroptimist-coinvolti-18-studenti-riminesi/": "2026-11-20",
   "u:https://www.libertas.sm/tennistavolo-tre-vittorie-per-la-juvenes-nella-terza-giornata-dei-campionati-a-squadre/": "2026-11-20",
@@ -4411,6 +4439,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/dreaming-san-marino-song-contest-gia-candidati-oltre-500-artisti-da-42-paesi-a298616": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/economia-istituzioni-e-prospettive-di-integrazione-per-san-marino-in-un-evento-al-teatro-tiberio-di-rimini-a298786": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/emilia-romagna-giovani-in-crisi-8-studenti-su-10-ansiosi-ed-insicuri-a298933": "2026-11-23",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/evolution-forum-sette-personalita-del-panorama-nazionale-e-1-200-partecipanti-nell-auditorium-della-comunita-di-san-patrignano-a299189": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/giornata-nazionale-dell-albero-segreteria-al-territorio-e-ugraa-piantano-2-piante-da-tartufo-a298814": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/giornata-nazionale-dell-albero-segreteria-al-territorio-e-ugraa-piantano-2-piante-di-tartufo-a298814": "2026-11-22",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/gta-6-e-gia-un-fenomeno-mondiale-vendite-da-capogiro-e-milioni-di-giocatori-a-vice-city-a298678": "2026-11-20",
@@ -4483,6 +4512,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/banca-centrale-vendita-di-realizzo-di-abbigliamento-scarpe-arredi-componentistica-biciclette-macchinari-elettromedicali-e-beni-vari-a298771": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/bando-per-la-locazione-dell-immobile-di-ca-rigo-numerose-le-richieste-pervenute-avviso-ancora-aperto-fino-al-9-dicembre-a299091": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/bilancio-2027-pdcs-conti-pubblici-casa-ed-energia-al-centro-del-confronto-a298968": "2026-11-24",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/bilancio-dello-stato-i-soldi-sono-di-tutti-bisogna-sapere-come-vengono-spesi-a299190": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/casa-paradiso-si-presenta-alla-citta-a299111": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/cimiteri-prosegue-nei-castelli-il-percorso-di-informazione-e-confronto-con-i-cittadini-a-dicembre-quattro-serate-pubbliche-a299099": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/cittadinanza-sammarinese-sabato-21-novembre-la-terza-sessione-del-test-di-conoscenza-della-storia-e-delle-istituzioni-della-repubblica-a298960": "2026-11-24",
@@ -4712,6 +4742,7 @@
   "u:https://www.sanmarinortv.sm/news/mondo-c8/regno-unito-e-unione-europea-piu-vicini-raggiunti-nuovi-accordi-su-commercio-e-giovani-a298829": "2026-11-21",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/russia-potrebbe-schierare-un-arma-nucleare-nello-spazio-l-allarme-degli-007-occidentali-a298938": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/spagna-al-voto-affluenza-al-45-54-alle-14-oltre-cinque-punti-in-piu-rispetto-al-2023-a299176": "2026-11-29",
+  "u:https://www.sanmarinortv.sm/news/mondo-c8/spagna-al-voto-affluenza-record-alle-18-ha-votato-il-68-13-15-punti-in-piu-rispetto-al-2023-a299176": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/politica-c2/25-novembre-i-capitani-reggenti-donne-non-siete-sole-a299028": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/politica-c2/acceso-scontro-tra-zeppa-e-lonfernini-la-reggenza-sospende-la-seduta-a299128": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/politica-c2/accordo-di-associazione-san-marino-si-prepara-alla-nuova-dimensione-europea-confronto-in-commissione-esteri-a298308": "2026-11-20",
@@ -4794,6 +4825,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/champions-inter-ancora-ok-la-roma-strappa-un-punto-al-psg-a299047": "2026-11-26",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/champions-league-stasera-in-campo-inter-e-roma-per-il-50-turno-di-champions-a298983": "2026-11-25",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/champions-league-stasera-in-campo-napoli-e-como-a298939": "2026-11-24",
+  "u:https://www.sanmarinortv.sm/sport/calcio-c14/con-un-gol-per-tempo-il-rimini-riparte-e-batte-la-comacchiese-a299188": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/continua-la-crisi-della-samb-il-perugia-passa-4-1-a298922": "2026-11-23",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/il-derby-abruzzese-tra-pineto-e-pescara-finisce-1-1-a298892": "2026-11-22",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/il-forli-aggancia-la-reggiana-nel-finale-a298908": "2026-11-23",
