@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-11-30T03:01:32+00:00",
-  "fonte:San Marino RTV": "2026-11-30T15:42:19+00:00",
-  "fonte:GiornaleSM": "2026-11-30T15:42:19+00:00",
-  "fonte:Insider": "2026-11-30T15:42:21+00:00",
-  "fonte:Libertas": "2026-11-30T15:42:21+00:00",
-  "fonte:Google News": "2026-11-30T15:42:23+00:00",
+  "fonte:San Marino RTV": "2026-11-30T16:01:20+00:00",
+  "fonte:GiornaleSM": "2026-11-30T16:01:20+00:00",
+  "fonte:Insider": "2026-11-30T16:01:22+00:00",
+  "fonte:Libertas": "2026-11-30T16:01:23+00:00",
+  "fonte:Google News": "2026-11-30T16:01:25+00:00",
   "fonte:Consiglio Grande e Generale": "2026-11-30T03:01:32+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-11-30T15:42:25+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-11-30T16:01:26+00:00"
  },
  "pubblicati": [
   {
@@ -1821,6 +1821,7 @@
   "t:prevenzione del diabete open day nella giornata mondiale": "2026-11-20",
   "t:previsioni meteo orarie per acquaviva san marino": "2026-11-20",
   "t:previsioni meteo orarie per gualdicciolo acquaviva": "2026-11-21",
+  "t:prima edizione del premio de sanctis san marino per la pace conferiti i riconoscimenti a tahani abbas e andrea riccardi": "2026-11-30",
   "t:prima puntata democragia a san marino figli desiderati figli possibili il divario che pesa sul futuro del paese dal serenissima sera": "2026-11-23",
   "t:prima vittoria in carriera per lara colturi nello slalom di grugl e in testa alla classifica di coppa del mondo": "2026-11-21",
   "t:pro san marino noi vi diremo ve lo avevamo detto": "2026-11-25",
@@ -4791,6 +4792,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/pisanu-e-torelli-alla-rassegna-musicale-d-autunno-a298763": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/pisanu-e-torelli-incantano-il-pubblico-della-rassegna-musicale-d-autunno-a298875": "2026-11-22",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/presentazione-del-suo-libro-fotografico-miramar-a298951": "2026-11-24",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/prima-edizione-del-premio-de-sanctis-san-marino-per-la-pace-conferiti-i-riconoscimenti-a-tahani-abbas-e-andrea-riccardi-a299244": "2026-11-30",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/processo-bilancio-carisp-il-comunicato-degli-avvocati-santi-e-sisto-a298973": "2026-11-24",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/psd-dalla-ratifica-dell-accordo-ue-a-un-nuovo-progetto-di-paese-a299025": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/ratificato-dal-consiglio-l-accordo-di-associazione-con-l-ue-il-commento-del-partito-socialista-a299067": "2026-11-26",
