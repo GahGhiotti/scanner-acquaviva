@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-11-30T03:01:32+00:00",
-  "fonte:San Marino RTV": "2026-11-30T20:01:18+00:00",
-  "fonte:GiornaleSM": "2026-11-30T20:01:18+00:00",
-  "fonte:Insider": "2026-11-30T20:01:20+00:00",
-  "fonte:Libertas": "2026-11-30T20:01:21+00:00",
-  "fonte:Google News": "2026-11-30T20:01:22+00:00",
+  "fonte:San Marino RTV": "2026-11-30T21:01:19+00:00",
+  "fonte:GiornaleSM": "2026-11-30T21:01:19+00:00",
+  "fonte:Insider": "2026-11-30T21:01:21+00:00",
+  "fonte:Libertas": "2026-11-30T21:01:22+00:00",
+  "fonte:Google News": "2026-11-30T21:01:24+00:00",
   "fonte:Consiglio Grande e Generale": "2026-11-30T03:01:32+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-11-30T20:01:24+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-11-30T21:01:25+00:00"
  },
  "pubblicati": [
   {
@@ -260,6 +260,7 @@
   "t:accordo con l ue tutto quello che beccari non ha detto in aula spiegato a tutti punto per punto di marco severini": "2026-11-24",
   "t:accordo con l unione europea una scelta di liberta per la nostra generazione ora la sfida e l attuazione": "2026-11-27",
   "t:accordo di associazione con l ue dopo la ratifica si apre la partita dell attuazione ecco la road map dei prossimi mesi": "2026-11-29",
+  "t:accordo di associazione con l ue la reggenza promulga il decreto di ratifica": "2026-11-30",
   "t:accordo di associazione con l unione europea il consiglio grande e generale approva la ratifica": "2026-11-25",
   "t:accordo di associazione con l unione europea il governo al lavoro sull attuazione primi progetti di legge entro 30 60 giorni": "2026-11-26",
   "t:accordo di associazione fabio righi d ml e arrivato il tempo della serieta e della responsabilita": "2026-11-24",
@@ -3195,6 +3196,7 @@
   "u:https://insider.sm/accordo-con-lue-selva-pdcs-siamo-gia-nel-mercato-europeo-bisogna-competere-ad-armi-pari-con-le-stesse-possibilita/": "2026-11-23",
   "u:https://insider.sm/accordo-con-lue-senza-referendum-troina-d-ml-unoccasione-enorme-persa-per-la-democrazia-di-questo-paese/": "2026-11-24",
   "u:https://insider.sm/accordo-di-associazione-con-lue-dopo-la-ratifica-si-apre-la-partita-dellattuazione-ecco-la-road-map-dei-prossimi-mesi/": "2026-11-29",
+  "u:https://insider.sm/accordo-di-associazione-con-lue-la-reggenza-promulga-il-decreto-di-ratifica/": "2026-11-30",
   "u:https://insider.sm/accordo-di-associazione-fabio-righi-d-ml-e-arrivato-il-tempo-della-serieta-e-della-responsabilita/": "2026-11-24",
   "u:https://insider.sm/accordo-ue-alleanza-riformista-non-possiamo-delegare-alleuropa-le-scelte-che-spettano-alla-nostra-politica/": "2026-11-25",
   "u:https://insider.sm/accordo-ue-antonella-mularoni-rf-oggi-si-apre-quindi-una-pagina-nuova-nella-storia-del-nostro-paese/": "2026-11-24",
