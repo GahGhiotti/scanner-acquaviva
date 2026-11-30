@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-11-30T03:01:32+00:00",
-  "fonte:San Marino RTV": "2026-11-30T05:01:42+00:00",
-  "fonte:GiornaleSM": "2026-11-30T05:01:42+00:00",
-  "fonte:Insider": "2026-11-30T05:01:43+00:00",
-  "fonte:Libertas": "2026-11-30T05:01:45+00:00",
-  "fonte:Google News": "2026-11-30T05:01:46+00:00",
+  "fonte:San Marino RTV": "2026-11-30T06:01:27+00:00",
+  "fonte:GiornaleSM": "2026-11-30T06:01:27+00:00",
+  "fonte:Insider": "2026-11-30T06:01:29+00:00",
+  "fonte:Libertas": "2026-11-30T06:01:30+00:00",
+  "fonte:Google News": "2026-11-30T06:01:31+00:00",
   "fonte:Consiglio Grande e Generale": "2026-11-30T03:01:32+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-11-30T05:01:52+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-11-30T06:02:09+00:00"
  },
  "pubblicati": [
   {
@@ -292,6 +292,14 @@
      "etichette": "Calcio Samm. A Pieri risponde Errico, il cui ingresso cambia la partita: ora Città è a -1 dalla Folgore e dalla Virtus, sua prossima avversaria nell'infrasettimanale di mercoledì."
     },
     {
+     "titolo": "Campionato Sammarinese: La Fiorita frena il Tre Penne, la Virtus aggancia la Folgore in vetta",
+     "url": "https://giornalesm.com/campionato-sammarinese-la-fiorita-frena-il-tre-penne-la-virtus-aggancia-la-folgore-in-vetta/",
+     "fonte": "GiornaleSM",
+     "nome_fonte_config": "GiornaleSM",
+     "parola": "virtus",
+     "etichette": "Prima Pagina San Marino Sport La decima giornata del Campionato Sammarinese 2026-27 infiamma la corsa al titolo, compattando cinque squadre nello spazio di appena tre punti. Il pareggio nel big match di Acquaviva tra La Fiorita e Tre Penne permette alla Virtus di superare di misura il Cailungo e raggiungere la Folgore al comando"
+    },
+    {
      "titolo": "La Fiorita frena il Tre Penne, Virtus e Folgore insieme in vetta",
      "url": "https://insider.sm/la-fiorita-frena-il-tre-penne-virtus-e-folgore-insieme-in-vetta/",
      "fonte": "Insider",
@@ -302,16 +310,7 @@
    ]
   }
  ],
- "in_attesa": [
-  {
-   "titolo": "Campionato Sammarinese: La Fiorita frena il Tre Penne, la Virtus aggancia la Folgore in vetta",
-   "url": "https://giornalesm.com/campionato-sammarinese-la-fiorita-frena-il-tre-penne-la-virtus-aggancia-la-folgore-in-vetta/",
-   "fonte": "GiornaleSM",
-   "nome_fonte_config": "GiornaleSM",
-   "parola": "virtus",
-   "etichette": "Prima Pagina San Marino Sport La decima giornata del Campionato Sammarinese 2026-27 infiamma la corsa al titolo, compattando cinque squadre nello spazio di appena tre punti. Il pareggio nel big match di Acquaviva tra La Fiorita e Tre Penne permette alla Virtus di superare di misura il Cailungo e raggiungere la Folgore al comando"
-  }
- ],
+ "in_attesa": [],
  "visti": {
   "t:1 trofeo internazionale montecerreto san marino capitale internazionale della raffa": "2026-11-22",
   "t:10 turno la fiorita tre penne in diretta su rtv faetano senza portiere col penna": "2026-11-27",
@@ -1316,6 +1315,7 @@
   "t:le emozioni degli scambi giovanili e del cammino di santiago": "2026-11-20",
   "t:le finali del tour music fest tornano a san marino dal 21 al 29 novembre": "2026-11-20",
   "t:le nazionali sammarinesi under 15 e 16 in campo ad acquaviva": "2026-11-21",
+  "t:lego celebra star wars": "2026-11-30",
   "t:lettera sull incontro di bergoglio con il diavolo di gianni toffali": "2026-11-25",
   "t:libera 25 novembre oltre la ricorrenza si da avvio alla legge contro la violenza sul lavoro": "2026-11-25",
   "t:libera carovita bollette e servizi affrontare i problemi con serieta e concretezza": "2026-11-29",
@@ -4869,6 +4869,7 @@
   "u:https://www.sanmarinortv.sm/radio/music-news-c25/il-boss-a-berlino-est-il-documentario-a298943": "2026-11-25",
   "u:https://www.sanmarinortv.sm/radio/music-news-c25/la-rivoluzione-dei-contenitori-a298894": "2026-11-24",
   "u:https://www.sanmarinortv.sm/radio/music-news-c25/la-sfida-di-federico-a299036": "2026-11-27",
+  "u:https://www.sanmarinortv.sm/radio/music-news-c25/lego-celebra-star-wars-a299203": "2026-11-30",
   "u:https://www.sanmarinortv.sm/radio/music-news-c25/pet-economy-a298789": "2026-11-20",
   "u:https://www.sanmarinortv.sm/radio/music-news-c25/torna-la-corriera-di-natale-a298893": "2026-11-23",
   "u:https://www.sanmarinortv.sm/sport/altri-sport-c19/alcaraz-conquista-le-sue-prime-atp-finals-zverev-battuto-in-due-set-a298903": "2026-11-23",
