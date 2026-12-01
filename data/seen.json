@@ -1,14 +1,14 @@
 {
  "inizializzata": true,
  "ultimo": {
-  "arengo": "2026-11-30T23:01:41+00:00",
-  "fonte:San Marino RTV": "2026-12-01T18:01:28+00:00",
-  "fonte:GiornaleSM": "2026-12-01T18:01:28+00:00",
-  "fonte:Insider": "2026-12-01T18:01:30+00:00",
-  "fonte:Libertas": "2026-12-01T18:01:31+00:00",
-  "fonte:Google News": "2026-12-01T18:01:32+00:00",
-  "fonte:Consiglio Grande e Generale": "2026-11-30T23:01:41+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-01T18:01:53+00:00"
+  "arengo": "2026-12-01T19:02:33+00:00",
+  "fonte:San Marino RTV": "2026-12-01T19:01:52+00:00",
+  "fonte:GiornaleSM": "2026-12-01T19:01:52+00:00",
+  "fonte:Insider": "2026-12-01T19:01:53+00:00",
+  "fonte:Libertas": "2026-12-01T19:01:55+00:00",
+  "fonte:Google News": "2026-12-01T19:02:15+00:00",
+  "fonte:Consiglio Grande e Generale": "2026-12-01T19:02:33+00:00",
+  "fonte:Ordinanze Affari Interni": "2026-12-01T19:02:28+00:00"
  },
  "pubblicati": [
   {
@@ -228,6 +228,20 @@
      "etichette": "San Marino Sport Domagnano – Virtus 1-5 DOMAGNANO – VIRTUS 1-5 (0-3) Marcatori: 11′, 45′ G. Dolcini (V), 12′ Beccari (V), 19′ Morganti (V), 49′ W. Cavalli (D), 53′ Lonfernini (V) Dodicesima giornata campionato di futsal DOMAGNANO: Agostini, Muraccini, Santarini, Meghi, Villa, Hidri, Vagnini, W. Cavalli, Ciarmatori, "
     }
    ]
+  },
+  {
+   "id": 56,
+   "data": "2026-12-01T19:02:37+00:00",
+   "articoli": [
+    {
+     "titolo": "Scontro tra un mezzo pesante e due auto ad Acquaviva",
+     "url": "https://insider.sm/scontro-tra-un-mezzo-pesante-e-due-auto-ad-acquaviva/",
+     "fonte": "Insider",
+     "nome_fonte_config": "Insider",
+     "parola": "ca martino",
+     "etichette": "Attualità Cronaca In evidenza Un mezzo pesante e due auto si sono scontrati a Genghe di Atto, ad Acquaviva, sul rettilineo sopra la zona industriale di Ca’ Martino. Sull’asfalto sono… L'articolo Scontro tra un mezzo pesante e due auto ad Acquaviva proviene da Insider.sm . Un mezzo pesante e due auto si sono scontrati a Genghe di"
+    }
+   ]
   }
  ],
  "in_attesa": [],
@@ -430,6 +444,7 @@
   "t:assalto al bancomat gualdicciolo filiale carisp chiusa tutto il giorno": "2026-11-26",
   "t:assegnati i mondiali femminili 2031 e 2035": "2026-11-24",
   "t:assemblea anis le imprese chiedono competitivita le infrastrutture e le riforme sono una condizione necessaria per lo sviluppo delle imprese": "2026-12-01",
+  "t:assemblea anis le imprese chiedono infrastrutture riforme e costi energetici competitivi": "2026-12-01",
   "t:assemblea generale anis al kursaal di san marino le imprese chiedono infrastrutture riforme ed energia competitiva per crescere": "2026-12-01",
   "t:assemblea generale anis quadro economico positivo ma il contesto globale mette alla prova": "2026-12-01",
   "t:assemblea pubblica a gualdicciolo incontro sulla cartiera ciacci": "2026-11-20",
@@ -964,6 +979,7 @@
   "t:giornata contro la violenza sulle donne a rimini il 21 novembre un cammino aperto alla citta e luci di natale dedicate": "2026-11-21",
   "t:giornata contro la violenza sulle donne dall arte di palazzo graziani a orange the world": "2026-11-26",
   "t:giornata dei diritti umani canti servono azioni riforme e garanzie concrete per ogni persona": "2026-12-01",
+  "t:giornata dei diritti umani san marino rilancia l impegno per giustizia e liberta": "2026-12-01",
   "t:giornata internazionale dei diritti umani san marino rinnova il proprio impegno": "2026-12-01",
   "t:giornata internazionale dei diritti umani san marino rinnova il suo impegno le parole del segretario di stato stefano canti": "2026-12-01",
   "t:giornata mondiale contro il cancro in anteprima su raiplay il documentario che racconta il male del secolo": "2026-11-23",
@@ -2914,6 +2930,7 @@
   "t:zelensky l ucraina rispetta la sovranita della libia": "2026-11-30",
   "t:zelensky rivendica l attacco alle navi russe in libia e chiede aiuto alla nato": "2026-11-24",
   "t:zenoni ispira la virtus academy ko 3 0": "2026-11-21",
+  "t:zeppa contro l aumento dei compensi ai magistrati": "2026-12-01",
   "t:zeppa rete sul caso ingrid casali a casa mia e un accusa": "2026-11-24",
   "t:zonzini rete il costo di una casa equivale a circa 18 anni di stipendi lordi nelle prossime settimane depositeremo un progetto di legge": "2026-11-23",
   "u:https://giornalesm.com/1233721-2/": "2026-11-24",
@@ -3859,6 +3876,7 @@
   "u:https://insider.sm/zelensky-attacca-putin-e-manda-un-messaggio-a-trump-non-puo-essere-un-amico/": "2026-11-29",
   "u:https://insider.sm/zelensky-lucraina-rispetta-la-sovranita-della-libia/": "2026-11-30",
   "u:https://insider.sm/zelensky-rivendica-lattacco-alle-navi-russe-in-libia-e-chiede-aiuto-alla-nato/": "2026-11-24",
+  "u:https://insider.sm/zeppa-contro-laumento-dei-compensi-ai-magistrati/": "2026-12-01",
   "u:https://insider.sm/zeppa-rete-sul-caso-ingrid-casali-a-casa-mia-e-unaccusa/": "2026-11-24",
   "u:https://insider.sm/zonzini-rete-il-costo-di-una-casa-equivale-a-circa-18-anni-di-stipendi-lordi-nelle-prossime-settimane-depositeremo-un-progetto-di-legge/": "2026-11-23",
   "u:https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRDY0dDdCdnU4ZUQ1LUF1V0t1VUI1STRhV2R6dDY1a2Vib0h0Vnlxb0dpdDJPbDNuQ3RUN0pBVzRiZHhvN3o1V3N0R0J3RkFrSnNVNzlodERIMG5aV2ZkN0lNeTNqVEpFU1E2ZWlRb1NCQ004U0wwQnlvZUFGbmJLSm1paF9zeU9mTE1EYVlqSUg0a3ZBNFZOQ05FMzl2ZDFzZkc3ZFRKWDQtdDVjcXBsRWhEbUNOaHdTdEJYMWxwMXQ2M1ROMU05blNJelhqUENN?oc=5": "2026-11-23",
@@ -4774,6 +4792,7 @@
   "u:https://www.libertas.sm/anis-al-governo-tariffe-energetiche-competitive-e-accelerare-gli-investimenti-nelle-infrastrutture/": "2026-11-20",
   "u:https://www.libertas.sm/approvata-risoluzione-della-russia-allonu-contro-il-nazismo-espediente-usato-per-giustificare-linvasione-dellucrania-san-marino-vota-no-con-andorra-monaco-stati-uniti-e/": "2026-11-20",
   "u:https://www.libertas.sm/asdos-ringrazia-insieme-e-meglio-per-la-donazione-a-sostegno-della-prevenzione-senologica/": "2026-11-27",
+  "u:https://www.libertas.sm/assemblea-anis-le-imprese-chiedono-infrastrutture-riforme-e-costi-energetici-competitivi/": "2026-12-01",
   "u:https://www.libertas.sm/atletica-la-federazione-sammarinese-presenta-il-programma-tecnico-per-il-2027/": "2026-11-20",
   "u:https://www.libertas.sm/atletica-la-nazionale-sammarinese-si-prepara-al-2027-26-atleti-in-raduno-ad-ancona/": "2026-11-21",
   "u:https://www.libertas.sm/attiva-mente-guarda-al-2027-e-lancia-un-appello-alla-comunita-per-sostenere-i-diritti-e-linclusione/": "2026-11-30",
@@ -4832,6 +4851,7 @@
   "u:https://www.libertas.sm/gaza-tende-allagate-e-bambini-esposti-al-freddo-avaaz-lancia-una-petizione-per-sbloccare-gli-aiuti-umanitari/": "2026-11-20",
   "u:https://www.libertas.sm/gen-sm-a-roma-con-i-giovani-democratici-per-il-futuro-europeo/": "2026-11-20",
   "u:https://www.libertas.sm/generazione-libera-lancia-generamente-incontri-aperti-alla-cittadinanza/": "2026-11-20",
+  "u:https://www.libertas.sm/giornata-dei-diritti-umani-san-marino-rilancia-limpegno-per-giustizia-e-liberta/": "2026-12-01",
   "u:https://www.libertas.sm/giornata-mondiale-dellinfanzia-unicef-italia-dedica-il-2026-al-diritto-alla-pace/": "2026-11-20",
   "u:https://www.libertas.sm/giornata-per-la-lotta-alla-violenza-sulle-donne-di-ranfo/": "2026-11-25",
   "u:https://www.libertas.sm/giudice-cedu-il-governo-sceglie-la-terna-tre-candidati-italiani-imbarazzante-fuga-di-notizie/": "2026-11-27",
