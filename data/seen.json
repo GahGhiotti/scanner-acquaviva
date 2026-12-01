@@ -2,29 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-01T19:02:33+00:00",
-  "fonte:San Marino RTV": "2026-12-01T20:01:17+00:00",
-  "fonte:GiornaleSM": "2026-12-01T20:01:17+00:00",
-  "fonte:Insider": "2026-12-01T20:01:19+00:00",
-  "fonte:Libertas": "2026-12-01T20:01:20+00:00",
-  "fonte:Google News": "2026-12-01T20:01:21+00:00",
+  "fonte:San Marino RTV": "2026-12-01T21:01:21+00:00",
+  "fonte:GiornaleSM": "2026-12-01T21:01:22+00:00",
+  "fonte:Insider": "2026-12-01T21:01:23+00:00",
+  "fonte:Libertas": "2026-12-01T21:01:24+00:00",
+  "fonte:Google News": "2026-12-01T21:01:26+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-01T19:02:33+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-01T20:01:26+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-01T21:01:29+00:00"
  },
  "pubblicati": [
-  {
-   "id": 45,
-   "data": "2026-11-28T20:02:14+00:00",
-   "articoli": [
-    {
-     "titolo": "San Marino crea, il Liechtenstein segna: la \"Prima\" della Nazionale femminile si chiude con un immeritato 0-2",
-     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/san-marino-crea-il-liechtenstein-segna-la-prima-della-nazionale-femminile-si-chiude-con-un-immeritato-0-2-a299161",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "nazionale ad acquaviva",
-     "etichette": "Calcio Samm. Storico esordio per le Titane, sconfitte 2-0 dal Liechtenstein in amichevole. Tante le occasioni create da Terenzi, Menin e Benedettini ma nessun gol. Sabato ad Acquaviva arriva Gibilterra per il pronto riscatto delle ragazze della CT Domenichetti."
-    }
-   ]
-  },
   {
    "id": 46,
    "data": "2026-11-29T06:02:12+00:00",
