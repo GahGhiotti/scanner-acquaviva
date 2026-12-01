@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-01T19:02:33+00:00",
-  "fonte:San Marino RTV": "2026-12-01T19:01:52+00:00",
-  "fonte:GiornaleSM": "2026-12-01T19:01:52+00:00",
-  "fonte:Insider": "2026-12-01T19:01:53+00:00",
-  "fonte:Libertas": "2026-12-01T19:01:55+00:00",
-  "fonte:Google News": "2026-12-01T19:02:15+00:00",
+  "fonte:San Marino RTV": "2026-12-01T20:01:17+00:00",
+  "fonte:GiornaleSM": "2026-12-01T20:01:17+00:00",
+  "fonte:Insider": "2026-12-01T20:01:19+00:00",
+  "fonte:Libertas": "2026-12-01T20:01:20+00:00",
+  "fonte:Google News": "2026-12-01T20:01:21+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-01T19:02:33+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-01T19:02:28+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-01T20:01:26+00:00"
  },
  "pubblicati": [
   {
@@ -240,6 +240,28 @@
      "nome_fonte_config": "Insider",
      "parola": "ca martino",
      "etichette": "Attualità Cronaca In evidenza Un mezzo pesante e due auto si sono scontrati a Genghe di Atto, ad Acquaviva, sul rettilineo sopra la zona industriale di Ca’ Martino. Sull’asfalto sono… L'articolo Scontro tra un mezzo pesante e due auto ad Acquaviva proviene da Insider.sm . Un mezzo pesante e due auto si sono scontrati a Genghe di"
+    },
+    {
+     "titolo": "Scontro tra un mezzo pesante e due auto ad Acquaviva",
+     "url": "https://insider.sm/scontro-tra-un-mezzo-pesante-e-due-auto-ad-acquaviva/",
+     "fonte": "Insider",
+     "nome_fonte_config": "Insider",
+     "parola": "ca martino",
+     "etichette": "Attualità Cronaca In evidenza Un mezzo pesante e due auto si sono scontrati a Genghe di Atto, ad Acquaviva, sul rettilineo sopra la zona industriale di Ca’ Martino. Sull’asfalto sono… L'articolo Scontro tra un mezzo pesante e due auto ad Acquaviva proviene da Insider.sm . Un mezzo pesante e due auto si sono scontrati a Genghe di"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "data": "2026-12-01T20:01:28+00:00",
+   "articoli": [
+    {
+     "titolo": "San Marino, partito il Day12: la Virtus si prende lo scontro diretto, il Tre Penne suona la settima",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUERqZGtpc0M0YXk5VjRSNHBCYWVwTnRQNTZwZ014WDY2bElqR3VFaVlhRkZldGNOSU0ybDg2aEg0NmpocGl3VG1MTDQxbXcwTjNKUXdhM1E1M0EwN1RTWV9qQnJJQ1RpeUM2OEdaOVA2VXR3UVBNc0VOOEtDdEM3MXgtdzZoVFNMTEVLMHhaeEJrT09zNFZKN3l4NUhwY3c3bmxkQnNMWkllOVpWRVZNVWc1MVBYMnp4UDBNbDQ5ZTN4eElLaUtmcUl3?oc=5",
+     "fonte": "Calcio a 5 Anteprima",
+     "nome_fonte_config": "Google News",
+     "parola": "virtus",
+     "etichette": " "
     }
    ]
   }
@@ -551,6 +573,7 @@
   "t:campionato sammarinese 10a giornata il domagnano ribalta la libertas al 90 con nanni e conquista tre punti d oro": "2026-11-29",
   "t:campionato sammarinese ecco il calendario sara subito e ancora la fiorita virtus in coppa si apre col derby di fiorentino": "2026-11-20",
   "t:campionato sammarinese folgore in vetta incredibile 6 5 tra faetano e pennarossa": "2026-11-28",
+  "t:campionato sammarinese gli under 22 pronti al riscatto contro il domagnano bullini archiviato il tre fiori possiamo giocarcela": "2026-12-01",
   "t:campionato sammarinese il tre fiori travolge l academy under 22 finisce 4 0": "2026-11-29",
   "t:campionato sammarinese la fiorita frena il tre penne la virtus aggancia la folgore in vetta": "2026-11-29",
   "t:campionato sammarinese la fiorita tre penne infiamma la corsa al primato": "2026-11-28",
@@ -1336,6 +1359,7 @@
   "t:l ue prepara nuove sanzioni contro mosca nel mirino 60 banche russe": "2026-11-24",
   "t:l universita di san marino al lavoro sul prossimo piano strategico intelligenza artificiale e calo demografico tra le sfide": "2026-11-25",
   "t:l uomo rischia di diventare superfluo l allarme di marcello veneziani a mementi": "2026-11-20",
+  "t:l usl la pensione del figlio disabile non e un reddito": "2026-12-01",
   "t:la banda dei bancomat altro colpo a san marino quarto assalto in due mesi vigilante spara in aria": "2026-11-26",
   "t:la banda ultralarga di san marino e i piccioni viaggiatori di gualdicciolo il cortocircuito del partito del no di enrico lazzari": "2026-11-22",
   "t:la batteria non ti regge piu la giornata ilabstore cambia le batterie a partire da 29": "2026-11-27",
@@ -2467,6 +2491,7 @@
   "t:san marino ospita il mondiale csit di danza sportiva oltre 700 atleti al multieventi": "2026-11-21",
   "t:san marino ottobre rosa l opera con cura collocata nella sala mammografica dell ospedale": "2026-11-27",
   "t:san marino partecipera a expo belgrado 2027 filippo francini sara il commissario": "2026-11-20",
+  "t:san marino partito il day12 la virtus si prende lo scontro diretto il tre penne suona la settima": "2026-12-01",
   "t:san marino pauroso incidente ad acquaviva": "2026-11-21",
   "t:san marino pauroso scontro frontale ad acquaviva in due finiscono all ospedale": "2026-11-21",
   "t:san marino pdcs vince la spagna moderata europeista e riformatrice un risultato che rafforza tutta la famiglia del partito popolare europeo": "2026-11-30",
@@ -2604,6 +2629,7 @@
   "t:scontro frontale tra tir e auto in via montescudo grave una donna": "2026-11-30",
   "t:scontro tra auto e moto ad acquaviva ferito un motociclista video": "2026-11-21",
   "t:scontro tra lonfernini e zeppa bagarre in consiglio sul decreto per il benessere scolastico": "2026-11-27",
+  "t:scontro tra un mezzo pesante e due auto ad acquaviva": "2026-12-01",
   "t:scuderia san marino il rally del brunello crocevia della stagione su terra e dell europeo storico": "2026-11-27",
   "t:scuola la 5 elementare di acquaviva in visita alla san marino rtv": "2026-11-21",
   "t:scuola superiore chiavi agitate contro la violenza sulle donne un gesto collettivo contro il silenzio": "2026-11-25",
@@ -2644,6 +2670,7 @@
   "t:sessant anni del sacchificio industriale sammarinese la repubblica di san marino celebra una storia di industria innovazione e impresa": "2026-11-21",
   "t:sesso e amore l ambigua verita a turno": "2026-11-20",
   "t:sette quesiti referendari in udienza il 1 dicembre": "2026-11-23",
+  "t:sette referendum ai garanti presentati da i capifamiglia ma anche uno da pro san marino": "2026-12-01",
   "t:settimana mondiale dell antibiotico resistenza preservare l efficacia di farmaci essenziali": "2026-11-20",
   "t:sfida impossibile a san marino protagonista della nuova puntata l ex calciatore nicola ventola": "2026-11-20",
   "t:sfida impossibile a san marino protagonista della nuova puntata l ex calciatore nicola ventola sabato 21 novembre alle 14 30 su italia 1": "2026-11-21",
@@ -2977,6 +3004,7 @@
   "u:https://giornalesm.com/breve-tregua-a-inizio-settimana-poi-vortice-sul-mediterraneo-2/": "2026-11-22",
   "u:https://giornalesm.com/campigna-scivola-sulla-neve-mentre-gioca-con-la-figlia-soccorso-un-44enne-di-forli/": "2026-11-30",
   "u:https://giornalesm.com/campionato-sammarinese-10a-giornata-il-domagnano-ribalta-la-libertas-al-90-con-nanni-e-conquista-tre-punti-doro/": "2026-11-29",
+  "u:https://giornalesm.com/campionato-sammarinese-gli-under-22-pronti-al-riscatto-contro-il-domagnano-bullini-archiviato-il-tre-fiori-possiamo-giocarcela/": "2026-12-01",
   "u:https://giornalesm.com/campionato-sammarinese-la-fiorita-frena-il-tre-penne-la-virtus-aggancia-la-folgore-in-vetta/": "2026-11-29",
   "u:https://giornalesm.com/campionato-san-marino-san-marino-tre-penne-contro-virtus/": "2026-12-01",
   "u:https://giornalesm.com/campionato-san-marino-virtus-in-vetta-vincono-fiorentino-e-cosmos/": "2026-11-21",
@@ -3656,6 +3684,7 @@
   "u:https://insider.sm/luce-e-gas-prezzo-bloccato-per-un-anno-si-decide-entro-il-30/": "2026-11-28",
   "u:https://insider.sm/luce-e-gas-prezzo-fisso-per-un-anno-ce-tempo-fino-al-30-novembre-forcellini-a-a-s-s-non-esiste-una-soluzione-universalmente-piu-conveniente/": "2026-11-28",
   "u:https://insider.sm/lue-prepara-nuove-sanzioni-contro-mosca-nel-mirino-60-banche-russe/": "2026-11-24",
+  "u:https://insider.sm/lusl-la-pensione-del-figlio-disabile-non-e-un-reddito/": "2026-12-01",
   "u:https://insider.sm/maltempo-negli-stati-uniti-oltre-260mila-persone-senza-corrente-caos-negli-aeroporti/": "2026-11-29",
   "u:https://insider.sm/manchester-evacuata-larena-durante-il-concerto-di-don-toliver/": "2026-11-23",
   "u:https://insider.sm/manovra-salvini-annuncia-850-milioni-per-quota-64/": "2026-11-25",
@@ -3824,6 +3853,7 @@
   "u:https://insider.sm/sciopero-generale-cortei-in-tutta-italia-landini-siamo-ampiamente-piu-di-un-milione-nelle-oltre-cento-piazze/": "2026-11-20",
   "u:https://insider.sm/sciopero-generale-lavoratori-e-studenti-in-piazza-la-cgil-chiede-di-cambiare-la-manovra/": "2026-11-20",
   "u:https://insider.sm/scontro-tra-lonfernini-e-zeppa-bagarre-in-consiglio-sul-decreto-per-il-benessere-scolastico/": "2026-11-27",
+  "u:https://insider.sm/scontro-tra-un-mezzo-pesante-e-due-auto-ad-acquaviva/": "2026-12-01",
   "u:https://insider.sm/sei-giorni-di-consiglio-si-vota-laccordo-con-leuropa/": "2026-11-22",
   "u:https://insider.sm/selva-pdcs-la-violenza-nasce-anche-da-comportamenti-di-dominio-e-controllo-che-spesso-sono-diventati-quasi-normali/": "2026-11-26",
   "u:https://insider.sm/sentenza-banca-cis-santi-rete-rete-ha-pagato-un-prezzo-enorme/": "2026-11-24",
@@ -4291,6 +4321,7 @@
   "u:https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc01hVldHZHlUMnNiRUZreGRZSUVqQU1kc01pZEhTc0ZFSWdmQnVPbWNSUy0xYkJCZDhyeTZyYmhxbUtiVFpOaUVhazNoU1hQemE3akxCRWxjMjZhSDVDZ0VrcU42RDc5UVBuaERqZkhUZHEwbzR2czdSNmpXeW5rekZ4eHFpc3BKQ1o3ZFMyZzRVTTZDVGRNam9QRmFDdzZ0d3R6N3ZzaEFSRDdhaTFvRUlRc0tvMEpjb3hLTkdRSTl1dWNCaFkzVA?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVDRMWDJwa2tUcFFpUUI5MjJYM2taVVJieU5iLVlScEp2YXAyVXRHRFNrU0RVSkdYNC14NXFWcUpDZkR3TFlEMF9kZGlJaTVUeVVlUk5kYjNGWVM1UG9TTURGSFZtck9FcWZpV2cwSHcwTVFJMUJJLWhWamVnUDVZdnRHcE5WU2RNTllGdVlaQW5BWjNMbl92NW1pU2YtQ1AtUml1YUtVSVlpbjItcmV3Vk1YQUdqTGs4TFUzcTJSSGtiVW1Rb2lGMA?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkNpV3F4d0JXR09YMGZhMUJZZTNkdU8xa2N3SEMwYzlWQkRBSVhLN2VOTVJ5S1E0amROU2N4b0ZjZkJtRGNfeUFaSjVvSzZtWUJiYlBXSjFQWDY5SHFiaG9acXdSNEx5bmdsVU5aYUFJYnIxcTN2OHRyQ0p5dlFIdzRnOE0wNXlJVGtQb2hUSmRTWGRaMnZaVHJvVUNOQ1hrY3FyME95R25sUzkxRndxc1puc29mclhxRk93ZFBEbzBfemM2cnRhSDRB?oc=5": "2026-11-21",
+  "u:https://news.google.com/rss/articles/CBMiygFBVV95cUxNUERqZGtpc0M0YXk5VjRSNHBCYWVwTnRQNTZwZ014WDY2bElqR3VFaVlhRkZldGNOSU0ybDg2aEg0NmpocGl3VG1MTDQxbXcwTjNKUXdhM1E1M0EwN1RTWV9qQnJJQ1RpeUM2OEdaOVA2VXR3UVBNc0VOOEtDdEM3MXgtdzZoVFNMTEVLMHhaeEJrT09zNFZKN3l4NUhwY3c3bmxkQnNMWkllOVpWRVZNVWc1MVBYMnp4UDBNbDQ5ZTN4eElLaUtmcUl3?oc=5": "2026-12-01",
   "u:https://news.google.com/rss/articles/CBMiygFBVV95cUxNVFMtaVRWZWctc2w5V2VZdW5oQW9UUmJKdnFQYkRiNFRqRFVjSXA1V0ZqQmZuaUdhUjRwb21pN2lUR2lIZ0tRN1ZfakFvTkg3SGVRcEZRMmtUbVp5bDRMM3p2enpVZEw0MTFKOG1ZUWxleE9Hbm5xSWNtbWdOYkJBR2FrVWJlY0o2NVJMcjVpeUdkYmM4bnd5TjRSS2tiVTNIQTNsVGF2VWVMUmFqQVY5YjIxcGstNEJna2hkQkFfUG9ud0I2STR6OGVR?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMiygFBVV95cUxNVXFNLWlpbl9EaDhnNHpDeUVzM3VTNlRLWENvZXNKRHpONUpXVjhlMnJhLXl2MVhpbG9FZ3p6MVZMbHM1VzJnX3lzcnc0ZHhTOW5wV3VzU2pvWmJSTlpNQzk5WjJnZkNveG1KX0lNalVwZmtrcmgtNjV3Ri1ET09ZRktnaG5RQ080VVVMQlIyV0JXbmRFWVlPY2J3ajkxRXRsMXE5ZkNNWDNrZXZYSHItajB1S09KWGRaLUFyeXhFQTJMS3lvVFpNcXpn?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMiygFBVV95cUxONFM3U0dUNDNuZlh6SjlIWGJsUnF3UGlYTGFDZkdEMHJSbXNzMXNfUVozMF9zT1puQnJuWFpUNG5lMVVuc2h1b0ZNV09CXzAwR2VfQjhwTmhUNnBiQTQtb1hsZjgwaTJsU1g2RGtpR3M1clR0czd6ZExLV3h0Y09UaUxDNEhoQjE1QVJRSFJtRl9uaUZFMERBQUwtSjJTNFN1eVdveHFFSWpfdlRtR3paTU1CaTdzN1lMS0RaOFN2OUkzdkVFYWluMVp3?oc=5": "2026-11-21",
@@ -5187,6 +5218,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/san-marino-ue-spinelli-l-accordo-e-un-punto-di-partenza-ora-italia-e-san-marino-devono-camminare-insieme-a298806": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/segreteria-lavoro-fabbisogni-formativi-scuola-e-mondo-del-lavoro-sempre-piu-vicini-conclusa-la-rilevazione-rivolta-alle-imprese-sammarinesi-a299280": "2026-12-01",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/selezione-di-personale-presso-l-agenzia-di-informazione-finanziaria-a299115": "2026-11-27",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/sette-referendum-ai-garanti-presentati-da-i-capifamiglia-ma-anche-uno-da-pro-san-marino-a299311": "2026-12-01",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/settimana-mondiale-dell-antibiotico-resistenza-preservare-l-efficacia-di-farmaci-essenziali-a298810": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/sfida-impossibile-a-san-marino-protagonista-della-nuova-puntata-l-ex-calciatore-nicola-ventola-a298773": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/smac-3-0-dal-10-gennaio-2027-cambiano-le-regole-per-gli-esercenti-a298916": "2026-11-23",
