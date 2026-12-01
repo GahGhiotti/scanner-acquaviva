@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-11-30T23:01:41+00:00",
-  "fonte:San Marino RTV": "2026-12-01T05:01:22+00:00",
-  "fonte:GiornaleSM": "2026-12-01T05:01:23+00:00",
-  "fonte:Insider": "2026-12-01T05:01:24+00:00",
-  "fonte:Libertas": "2026-12-01T05:01:25+00:00",
-  "fonte:Google News": "2026-12-01T05:01:27+00:00",
+  "fonte:San Marino RTV": "2026-12-01T06:01:20+00:00",
+  "fonte:GiornaleSM": "2026-12-01T06:01:20+00:00",
+  "fonte:Insider": "2026-12-01T06:01:23+00:00",
+  "fonte:Libertas": "2026-12-01T06:01:24+00:00",
+  "fonte:Google News": "2026-12-01T06:01:25+00:00",
   "fonte:Consiglio Grande e Generale": "2026-11-30T23:01:41+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-01T05:01:31+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-01T06:01:28+00:00"
  },
  "pubblicati": [
   {
@@ -1395,6 +1395,7 @@
   "t:noleggio auto verso la modifica delle regole": "2026-11-26",
   "t:nordio apre al dialogo con i magistrati stiamo superando i dissidi sugli arretrati propone la rateizzazione": "2026-11-29",
   "t:novita smac dal primo gennaio convegno a domagnano per gli operatori economici focus su app san marino pay": "2026-11-27",
+  "t:nt capital sg finanza semplice cos e un etf": "2026-12-01",
   "t:nt capital sg finanza semplice cos e un fondo comune d investimento": "2026-11-24",
   "t:nt holding punta sulla crescita nasce un advisory board con quattro esperti": "2026-11-20",
   "t:nuoto giacomo casadei a pechino per i mondiali in vasca corta": "2026-11-27",
@@ -2261,6 +2262,7 @@
   "t:san marino meteo debutto di dicembre tra sole e freddo al mattino settimana stabile fino al weekend": "2026-11-30",
   "t:san marino meteo sabato soleggiato ma freddo domenica torna la pioggia inizio settimana variabile con rialzo termico": "2026-11-20",
   "t:san marino meteo vento da moderato a forte fino a venerdi sabato soleggiato e gradevole sul titano domenica torna la pioggia": "2026-11-20",
+  "t:san marino miracolo sulle bollette lo stato scopre con quattro anni di ritardo che puo chiedere meno soldi ai cittadini meglio tardi che mai di enrico lazzari": "2026-12-01",
   "t:san marino molestie sul lavoro congedi retribuiti fino a 100 giorni per le vittime bevitori orgogliosi di questo provvedimento": "2026-11-26",
   "t:san marino motus accordo ue la maggioranza procede con la ratifica e blocca il referendum": "2026-11-23",
   "t:san marino naturalizzazioni elenco 106 nuove cittadinanze sammarinesi tutti i 112 beneficiari letti in aula dal segretario di stato andrea belluzzi": "2026-11-23",
@@ -2910,6 +2912,7 @@
   "u:https://giornalesm.com/nasce-il-liceo-delle-scienze-umane-e-si-completa-il-triennio-tecnico-tecnologico-tutte-le-novita-agli-open-day-della-scuola-superiore-di-san-marino/": "2026-11-20",
   "u:https://giornalesm.com/natale-2026-catalogo-dei-prodotti-delle-monache-delladorazione-perpetua-di-pietrarubbia-e-san-marino/": "2026-11-23",
   "u:https://giornalesm.com/natale-delle-meraviglie-2026-2027-si-accendono-le-luminarie-nel-cuore-del-centro-storico-sabato-inaugura-il-villaggio-degli-elfi/": "2026-11-26",
+  "u:https://giornalesm.com/nt-capital-sg-%c2%b7-finanza-semplice-cose-un-etf/": "2026-12-01",
   "u:https://giornalesm.com/nt-capital-sg-%c2%b7-finanza-semplice-cose-un-fondo-comune-dinvestimento/": "2026-11-24",
   "u:https://giornalesm.com/nuova-rubrica-tutta-la-cronaca-di-oggi-in-un-solo-articolo-guarda-cosa-e-successo/": "2026-11-21",
   "u:https://giornalesm.com/nuovo-arrivo-bmw-x3-20d-xdrive-m-sport-da-easyclass/": "2026-11-26",
@@ -3091,6 +3094,7 @@
   "u:https://giornalesm.com/san-marino-matteo-zeppa-rete-sulla-vicenda-banca-cis-il-colpo-di-stato-era-vero-ed-e-stato-certificato-in-tribunale-sul-caso-casali-non-ci-sto-a-usare-le-persone-come-arma-per-fare-battaglia-po/": "2026-11-24",
   "u:https://giornalesm.com/san-marino-mercoledi-25-novembre-la-trappola-di-venere-torna-a-domagnano/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-mercoledi-25-novembre-serata-degustazione-primi-al-piccolo-prenota-subito-366-845-2991/": "2026-11-24",
+  "u:https://giornalesm.com/san-marino-miracolo-sulle-bollette-lo-stato-scopre-con-quattro-anni-di-ritardo-che-puo-chiedere-meno-soldi-ai-cittadini-meglio-tardi-che-mai-di-enrico-lazzari/": "2026-12-01",
   "u:https://giornalesm.com/san-marino-motus-accordo-ue-la-maggioranza-procede-con-la-ratifica-e-blocca-il-referendum/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-naturalizzazioni-elenco-106-nuove-cittadinanze-sammarinesi-tutti-i-112-beneficiari-letti-in-aula-dal-segretario-di-stato-andrea-belluzzi/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-nigretti-sfida-il-tre-penne-servira-unaltra-battaglia/": "2026-11-28",
