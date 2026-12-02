@@ -2,81 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-02T16:01:39+00:00",
-  "fonte:San Marino RTV": "2026-12-02T17:01:28+00:00",
-  "fonte:GiornaleSM": "2026-12-02T17:01:29+00:00",
-  "fonte:Insider": "2026-12-02T17:01:33+00:00",
-  "fonte:Libertas": "2026-12-02T17:01:34+00:00",
-  "fonte:Google News": "2026-12-02T17:01:35+00:00",
+  "fonte:San Marino RTV": "2026-12-02T18:01:38+00:00",
+  "fonte:GiornaleSM": "2026-12-02T18:01:38+00:00",
+  "fonte:Insider": "2026-12-02T18:01:40+00:00",
+  "fonte:Libertas": "2026-12-02T18:01:41+00:00",
+  "fonte:Google News": "2026-12-02T18:01:42+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-02T16:01:39+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-02T17:01:40+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-02T18:01:43+00:00"
  },
  "pubblicati": [
-  {
-   "id": 48,
-   "data": "2026-11-29T17:02:24+00:00",
-   "articoli": [
-    {
-     "titolo": "Il big match finisce 1-1, vincono Virtus, Tre Fiori e Domagnano",
-     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/il-big-match-finisce-1-1-vincono-virtus-tre-fiori-e-domagnano-a299187",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "virtus",
-     "etichette": "Calcio Samm. Tre Penne e La Fiorita pareggiano, rallentandosi a vicenda. Ne approfittano le altre sfidanti per lo scudetto"
-    }
-   ]
-  },
-  {
-   "id": 49,
-   "data": "2026-11-29T17:02:24+00:00",
-   "articoli": [
-    {
-     "titolo": "Insider delle 18 | Il TG di domenica 29 novembre",
-     "url": "https://insider.sm/insider-delle-18-2026-11-29/",
-     "fonte": "Insider",
-     "nome_fonte_config": "Insider",
-     "parola": "ca martino",
-     "etichette": "In evidenza Insider delle 18 San Marino Novanta secondi con le notizie di domenica 29 novembre a San Marino: Torraccia, il Comitato civico chiede lo stop ai lavori; Due bandi per la Centrale del Latte e il bar di Ca' Rigo; Accordo con l'Ue, la CDLS: la vera sfida comincia adesso. L'articolo Insider delle 18 | Il TG di domenica 29 novembre"
-    }
-   ]
-  },
-  {
-   "id": 50,
-   "data": "2026-11-29T18:01:30+00:00",
-   "articoli": [
-    {
-     "titolo": "La Fiorita impone l'1-1 al Tre Penne e lo toglie dalla vetta",
-     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/la-fiorita-impone-l-1-1-al-tre-penne-e-lo-toglie-dalla-vetta-a299195",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "virtus",
-     "etichette": "Calcio Samm. A Pieri risponde Errico, il cui ingresso cambia la partita: ora Città è a -1 dalla Folgore e dalla Virtus, sua prossima avversaria nell'infrasettimanale di mercoledì."
-    },
-    {
-     "titolo": "Campionato Sammarinese: La Fiorita frena il Tre Penne, la Virtus aggancia la Folgore in vetta",
-     "url": "https://giornalesm.com/campionato-sammarinese-la-fiorita-frena-il-tre-penne-la-virtus-aggancia-la-folgore-in-vetta/",
-     "fonte": "GiornaleSM",
-     "nome_fonte_config": "GiornaleSM",
-     "parola": "virtus",
-     "etichette": "Prima Pagina San Marino Sport La decima giornata del Campionato Sammarinese 2026-27 infiamma la corsa al titolo, compattando cinque squadre nello spazio di appena tre punti. Il pareggio nel big match di Acquaviva tra La Fiorita e Tre Penne permette alla Virtus di superare di misura il Cailungo e raggiungere la Folgore al comando"
-    },
-    {
-     "titolo": "Campionato San Marino. San Marino. Tre Penne contro Virtus",
-     "url": "https://giornalesm.com/campionato-san-marino-san-marino-tre-penne-contro-virtus/",
-     "fonte": "GiornaleSM",
-     "nome_fonte_config": "GiornaleSM",
-     "parola": "virtus",
-     "etichette": "Prima Pagina San Marino Sport Sfida decisiva per la vetta del Campionato Sammarinese tra Tre Penne e Virtus ad Acquaviva nella undicesima giornata. Il programma dell’undicesima giornata del Campionato Sammarinese 2026-27 mette in palio punti fondamentali per la corsa al titolo e all’accesso alla UEFA Champions League. A un terzo"
-    },
-    {
-     "titolo": "La Fiorita frena il Tre Penne, Virtus e Folgore insieme in vetta",
-     "url": "https://insider.sm/la-fiorita-frena-il-tre-penne-virtus-e-folgore-insieme-in-vetta/",
-     "fonte": "Insider",
-     "nome_fonte_config": "Insider",
-     "parola": "virtus",
-     "etichette": "In evidenza San Marino Sport Si accende la corsa al vertice del campionato sammarinese. Il pareggio tra La Fiorita e Tre Penne permette alla Virtus di agganciare la Folgore al comando… L'articolo La Fiorita frena il Tre Penne, Virtus e Folgore insieme in vetta proviene da Insider.sm . Si accende la corsa al vertice del campiona"
-    }
-   ]
-  },
   {
    "id": 51,
    "data": "2026-11-30T11:02:09+00:00",
@@ -520,6 +454,7 @@
   "t:bilancio dello stato i soldi sono di tutti bisogna sapere come vengono spesi": "2026-11-29",
   "t:bilancio positivo per la juvenes nella quarta giornata dei campionati a squadre": "2026-11-20",
   "t:bilancio ue trattativa fino a notte a bruxelles meloni chiede garanzie su agricoltura e coesione": "2026-11-27",
+  "t:bis di ori per daniele mazza ai mondiali di parasport freediving a lignano sabbiadoro": "2026-12-02",
   "t:biteseeing": "2026-11-21",
   "t:black friday da record negli usa boom degli acquisti online": "2026-11-30",
   "t:black friday freeshop sconti fino al 50": "2026-11-25",
@@ -629,6 +564,7 @@
   "t:centrosinistra al fulgor applausi per angelini ma resta il nodo candidatura": "2026-11-23",
   "t:cercasi sede per l ufficio del lavoro 400 metri quadri e 40 posti auto": "2026-11-28",
   "t:cervia cade dal monopattino in via pinarella positivo all alcoltest 1 80 g l senza casco ne assicurazione e con divieto di ritorno in citta": "2026-12-02",
+  "t:cervia tre furti di generi alimentari in due supermercati denunciata una 24enne": "2026-12-02",
   "t:cesena alcol al volante carabinieri denunciano sei automobilisti": "2026-11-30",
   "t:cesena carta d identita falsificata giovane denunciato": "2026-11-30",
   "t:cesena dal 27 al 29 novembre 2027 il festival dell oriente": "2026-11-27",
@@ -1090,6 +1026,7 @@
   "t:icee belluzzi c e un area che non vuole questo strumento e ha la prima scusa buona per dire che bisogna fermarsi": "2026-12-01",
   "t:icee belluzzi ci sono problemi sull applicativo stiamo cercando di risolverli confrontandoci con l osservatorio": "2026-11-23",
   "t:icee doveva garantire equita ora rischia di diventare uno strumento di controllo sui cittadini": "2026-11-20",
+  "t:icee la segreteria nessun rinvio al 2027": "2026-12-02",
   "t:icee lazzari psd da solo l icee non da e non toglie niente": "2026-12-01",
   "t:icee mularoni pdcs e uno strumento di giustizia sociale le difficolta non possono pesare sui cittadini": "2026-12-01",
   "t:icee nessun rinvio della riforma prosegue il percorso previsto dalla legge": "2026-12-02",
@@ -2307,11 +2244,13 @@
   "t:san marino baseball arriva manuel zazza nuovo rinforzo dal nettuno": "2026-11-21",
   "t:san marino baseball colpo sul monte di lancio arriva javier fandino": "2026-11-28",
   "t:san marino baseball tre giovani talenti nella rosa per la stagione 2027": "2026-11-25",
+  "t:san marino beccari all aia il diritto internazionale deve essere rispettato da tutti": "2026-12-02",
   "t:san marino biglietti per il motomondiale a chi usa il bus il green festival critica aass": "2026-12-01",
   "t:san marino bilancio 2027 deficit a 22 milioni pil in frenata all 1 e inflazione al 3 5": "2026-11-25",
   "t:san marino bilancio 2027 la dc chiede piu risorse per casa ed energia": "2026-11-24",
   "t:san marino bilancio carisdp da 534 milioni il segretario di stato fabbri contro l informazione quando i titoli anticipano le motivazioni delle sentenze": "2026-11-26",
   "t:san marino bilancio carisp 534 milioni assolti i quattro imputati romito cartanese borri e cotella per insufficienza di prove sulla colpevolezza": "2026-11-24",
+  "t:san marino bis di ori per daniele mazza ai mondiali di parasport freediving a lignano sabbiadoro": "2026-12-02",
   "t:san marino blackout nelle scorse ore a borgo ed acquaviva ripristinato il normale funzionamento dopo l intervento dei tecnici": "2026-11-21",
   "t:san marino calcio 27a giornata di campionato tre penne virtus fuori una dalla corsa scudetto": "2026-11-21",
   "t:san marino calcio domagnano virtus 1 5": "2026-12-01",
@@ -2407,6 +2346,7 @@
   "t:san marino fattura elettronica interna obbligatoria dal 1 gennaio 2027": "2026-11-28",
   "t:san marino fatturazione elettronica obbligatoria dal 2027 via libera del consiglio": "2026-11-28",
   "t:san marino fc domagnano amati soddisfatto per la vittoria in rimonta avevamo l urgenza di fare punti": "2026-11-30",
+  "t:san marino federazione sammarinese tennis alletti sconfitta al primo turno ad antalya": "2026-12-02",
   "t:san marino federazione sammarinese tennis silvia alletti nel main draw ad antalya weekend di successi per il settore giovanile": "2026-12-01",
   "t:san marino federazione sammarinese tennis silvia alletti supera la testa di serie numero 1 e si gioca l accesso al main draw ad antalya": "2026-11-30",
   "t:san marino femminile l esordio internazionale sara ad acquaviva": "2026-11-20",
@@ -2459,7 +2399,9 @@
   "t:san marino il natale delle meraviglie sostiene la solidarieta": "2026-11-30",
   "t:san marino il pdcs celebra la ratifica dell accordo con l unione europea": "2026-11-25",
   "t:san marino il premio de sanctis per la pace a tahani abbas e andrea riccardi": "2026-11-27",
+  "t:san marino il segretario di stato luca beccari all assemblea della cpi all aia difesa dell indipendenza della corte e contributo da 20mila euro per le vittime": "2026-12-02",
   "t:san marino il sogno della virtus acquaviva si chiama conference league": "2026-11-20",
+  "t:san marino il soprano eleonora buratto porta sul titano il terzo butterfly gala concerto benefico il 28 dicembre al kursaal per i bambini farfalla": "2026-12-02",
   "t:san marino immobile di ca rigo in locazione bando al 9 dicembre": "2026-11-27",
   "t:san marino imprese scambi e tutela dei frontalieri spinelli sottolinea l importanza dei tavoli tematici del governo italiano per il futuro del titano": "2026-11-20",
   "t:san marino in commissione finanze l intesa con l italia sulla vigilanza bancaria e il nodo delle patenti": "2026-11-20",
@@ -2551,6 +2493,7 @@
   "t:san marino nigretti sfida il tre penne servira un altra battaglia": "2026-11-28",
   "t:san marino noleggio veicoli due progetti di legge a confronto tra rilancio del mercato controlli e regole europee dal serenissima sera": "2026-11-30",
   "t:san marino non esistono scuole di serie b e nemmeno ragazzi di serie b di prof ssa alba montanari": "2026-11-24",
+  "t:san marino non lavoreremo gratis la csdl aderisce alla petizione europea della ces per vietare i tirocini non retribuiti": "2026-12-02",
   "t:san marino nuova antenna per la telefonia mobile a gualdicciolo venerdi 23 ottobre 2026 serata pubblica informativa": "2026-11-22",
   "t:san marino nuova sorveglianza bambini 0 2 anni da gennaio 2027": "2026-11-23",
   "t:san marino oltre 40 studenti alla biennale di venezia grazie alla sums": "2026-11-21",
@@ -3125,6 +3068,7 @@
   "u:https://giornalesm.com/cattolica-cade-in-casa-e-resta-a-terra-per-quasi-24-ore-88enne-salvata-dai-carabinieri/": "2026-11-20",
   "u:https://giornalesm.com/cattolica-tentato-furto-notturno-in-una-struttura-alberghiera-dismessa-di-via-verdi-i-carabinieri-arrestano-in-flagranza-tre-uomini-originari-della-provincia-di-taranto/": "2026-11-26",
   "u:https://giornalesm.com/cervia-cade-dal-monopattino-in-via-pinarella-positivo-allalcoltest-180-g-l-senza-casco-ne-assicurazione-e-con-divieto-di-ritorno-in-citta/": "2026-12-02",
+  "u:https://giornalesm.com/cervia-tre-furti-di-generi-alimentari-in-due-supermercati-denunciata-una-24enne/": "2026-12-02",
   "u:https://giornalesm.com/cesena-alcol-al-volante-carabinieri-denunciano-sei-automobilisti/": "2026-11-30",
   "u:https://giornalesm.com/cesena-carta-didentita-falsificata-giovane-denunciato/": "2026-11-30",
   "u:https://giornalesm.com/cesena-dal-27-al-29-novembre-2027-il-festival-delloriente/": "2026-11-27",
@@ -3432,6 +3376,7 @@
   "u:https://giornalesm.com/san-marino-bandi-per-ex-centrale-del-latte-e-bar-a-ca-rigo/": "2026-11-29",
   "u:https://giornalesm.com/san-marino-bilancio-carisdp-da-534-milioni-il-segretario-di-stato-fabbri-contro-linformazione-quando-i-titoli-anticipano-le-motivazioni-delle-sentenze/": "2026-11-26",
   "u:https://giornalesm.com/san-marino-bilancio-carisp-534-milioni-assolti-i-quattro-imputati-romito-cartanese-borri-e-cotella-per-insufficienza-di-prove-sulla-colpevolezza/": "2026-11-24",
+  "u:https://giornalesm.com/san-marino-bis-di-ori-per-daniele-mazza-ai-mondiali-di-parasport-freediving-a-lignano-sabbiadoro/": "2026-12-02",
   "u:https://giornalesm.com/san-marino-calcio-domagnano-virtus-1-5/": "2026-12-01",
   "u:https://giornalesm.com/san-marino-cantiere-viridis-le-immagini-dei-lavori/": "2026-11-24",
   "u:https://giornalesm.com/san-marino-carisp-il-miracolo-dei-534-milioni-assolti-gli-amministratori-qualcuno-vorrebbe-assolvere-anche-il-bilancio-e-magari-pure-la-storia-di-enrico-lazzari/": "2026-11-26",
@@ -3463,6 +3408,7 @@
   "u:https://giornalesm.com/san-marino-fabbisogni-delle-imprese-incrocio-tra-domanda-e-offerta-di-lavoro-ce-tempo-fino-al-30-novembre/": "2026-11-30",
   "u:https://giornalesm.com/san-marino-fattura-elettronica-interna-obbligatoria-dal-1-gennaio-2027/": "2026-11-28",
   "u:https://giornalesm.com/san-marino-fc-domagnano-amati-soddisfatto-per-la-vittoria-in-rimonta-avevamo-lurgenza-di-fare-punti/": "2026-11-30",
+  "u:https://giornalesm.com/san-marino-federazione-sammarinese-tennis-alletti-sconfitta-al-primo-turno-ad-antalya/": "2026-12-02",
   "u:https://giornalesm.com/san-marino-federazione-sammarinese-tennis-silvia-alletti-nel-main-draw-ad-antalya-weekend-di-successi-per-il-settore-giovanile/": "2026-12-01",
   "u:https://giornalesm.com/san-marino-federazione-sammarinese-tennis-silvia-alletti-supera-la-testa-di-serie-numero-1-e-si-gioca-laccesso-al-main-draw-ad-antalya/": "2026-11-30",
   "u:https://giornalesm.com/san-marino-firmata-a-venezia-lintesa-tra-aaslp-e-fornace-schiavon/": "2026-11-21",
@@ -3486,6 +3432,8 @@
   "u:https://giornalesm.com/san-marino-il-natale-delle-meraviglie-si-accende-al-teatro-titano-con-il-concerto-a-lume-di-candela-il-natale-in-un-alfabeto-di-note/": "2026-12-01",
   "u:https://giornalesm.com/san-marino-il-natale-delle-meraviglie-sostiene-la-solidarieta/": "2026-11-30",
   "u:https://giornalesm.com/san-marino-il-pdcs-celebra-la-ratifica-dellaccordo-con-lunione-europea/": "2026-11-25",
+  "u:https://giornalesm.com/san-marino-il-segretario-di-stato-luca-beccari-allassemblea-della-cpi-allaia-difesa-dellindipendenza-della-corte-e-contributo-da-20mila-euro-per-le-vittime/": "2026-12-02",
+  "u:https://giornalesm.com/san-marino-il-soprano-eleonora-buratto-porta-sul-titano-il-terzo-butterfly-gala-concerto-benefico-il-28-dicembre-al-kursaal-per-i-bambini-farfalla/": "2026-12-02",
   "u:https://giornalesm.com/san-marino-immobile-di-ca-rigo-in-locazione-bando-al-9-dicembre/": "2026-11-27",
   "u:https://giornalesm.com/san-marino-imprese-scambi-e-tutela-dei-frontalieri-spinelli-sottolinea-limportanza-dei-tavoli-tematici-del-governo-italiano-per-il-futuro-del-titano/": "2026-11-20",
   "u:https://giornalesm.com/san-marino-in-consiglio-grande-e-generale-prosegue-il-confronto-sulla-legge-di-bilancio-tra-investimenti-sulle-infrastrutture-e-misure-per-le-famiglie/": "2026-11-26",
@@ -3533,6 +3481,7 @@
   "u:https://giornalesm.com/san-marino-nigretti-sfida-il-tre-penne-servira-unaltra-battaglia/": "2026-11-28",
   "u:https://giornalesm.com/san-marino-noleggio-veicoli-due-progetti-di-legge-a-confronto-tra-rilancio-del-mercato-controlli-e-regole-europee-dal-serenissima-sera/": "2026-11-30",
   "u:https://giornalesm.com/san-marino-non-esistono-scuole-di-serie-b-e-nemmeno-ragazzi-di-serie-b-di-prof-ssa-alba-montanari/": "2026-11-24",
+  "u:https://giornalesm.com/san-marino-non-lavoreremo-gratis-la-csdl-aderisce-alla-petizione-europea-della-ces-per-vietare-i-tirocini-non-retribuiti/": "2026-12-02",
   "u:https://giornalesm.com/san-marino-nuova-rubrica-tutto-quello-che-e-successo-sul-titano-oggii-lelenco-di-tutti-gli-articoli-pubblicati-in-una-sola-pagina/": "2026-11-21",
   "u:https://giornalesm.com/san-marino-nuova-sorveglianza-bambini-0-2-anni-da-gennaio-2027/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-oltre-quaranta-studenti-della-scuola-secondaria-superiore-di-san-marino-con-la-sums/": "2026-11-21",
@@ -3701,6 +3650,7 @@
   "u:https://insider.sm/bilancio-2027-prima-lettura-chiusa-casa-e-bollette-al-centro/": "2026-11-26",
   "u:https://insider.sm/bilancio-carisp-da-534-milioni-di-perdite-assolti-i-quattro-ex-amministratori/": "2026-11-24",
   "u:https://insider.sm/bilancio-ue-trattativa-fino-a-notte-a-bruxelles-meloni-chiede-garanzie-su-agricoltura-e-coesione/": "2026-11-27",
+  "u:https://insider.sm/bis-di-ori-per-daniele-mazza-ai-mondiali-di-parasport-freediving-a-lignano-sabbiadoro/": "2026-12-02",
   "u:https://insider.sm/black-friday-da-record-negli-usa-boom-degli-acquisti-online/": "2026-11-30",
   "u:https://insider.sm/borse-europee-in-calo-milano-perde-il-248/": "2026-11-21",
   "u:https://insider.sm/bullismo-e-violenza-online-lezione-al-teatro-concordia/": "2026-11-29",
@@ -3794,6 +3744,7 @@
   "u:https://insider.sm/i-capitani-reggenti-tra-i-banchi-dialetto-sport-e-teatro/": "2026-11-28",
   "u:https://insider.sm/icee-belluzzi-ce-unarea-che-non-vuole-questo-strumento-e-ha-la-prima-scusa-buona-per-dire-che-bisogna-fermarsi/": "2026-12-01",
   "u:https://insider.sm/icee-belluzzi-ci-sono-problemi-sullapplicativo-stiamo-cercando-di-risolverli-confrontandoci-con-losservatorio/": "2026-11-23",
+  "u:https://insider.sm/icee-la-segreteria-nessun-rinvio-al-2027/": "2026-12-02",
   "u:https://insider.sm/icee-lazzari-psd-da-solo-licee-non-da-e-non-toglie-niente/": "2026-12-01",
   "u:https://insider.sm/icee-mularoni-pdcs-e-uno-strumento-di-giustizia-sociale-le-difficolta-non-possono-pesare-sui-cittadini/": "2026-12-01",
   "u:https://insider.sm/icee-renzi-rf-il-sistema-ha-fatto-crack-non-diventi-il-colpo-di-grazia-al-ceto-medio/": "2026-12-01",
@@ -3926,6 +3877,7 @@
   "u:https://insider.sm/san-marino-baseball-arriva-manuel-zazza-nuovo-rinforzo-dal-nettuno/": "2026-11-21",
   "u:https://insider.sm/san-marino-baseball-colpo-sul-monte-di-lancio-arriva-javier-fandino/": "2026-11-28",
   "u:https://insider.sm/san-marino-baseball-tre-giovani-talenti-nella-rosa-per-la-stagione-2027/": "2026-11-25",
+  "u:https://insider.sm/san-marino-beccari-allaia-il-diritto-internazionale-deve-essere-rispettato-da-tutti/": "2026-12-02",
   "u:https://insider.sm/san-marino-biglietti-per-il-motomondiale-a-chi-usa-il-bus-il-green-festival-critica-aass/": "2026-12-01",
   "u:https://insider.sm/san-marino-bilancio-2027-deficit-a-22-milioni-pil-in-frenata-all1-e-inflazione-al-35/": "2026-11-25",
   "u:https://insider.sm/san-marino-bilancio-2027-la-dc-chiede-piu-risorse-per-casa-ed-energia/": "2026-11-24",
