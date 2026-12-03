@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-02T16:01:39+00:00",
-  "fonte:San Marino RTV": "2026-12-03T05:13:28+00:00",
-  "fonte:GiornaleSM": "2026-12-03T05:13:28+00:00",
-  "fonte:Insider": "2026-12-03T05:13:30+00:00",
-  "fonte:Libertas": "2026-12-03T05:13:31+00:00",
-  "fonte:Google News": "2026-12-03T05:13:33+00:00",
+  "fonte:San Marino RTV": "2026-12-03T06:01:27+00:00",
+  "fonte:GiornaleSM": "2026-12-03T06:01:27+00:00",
+  "fonte:Insider": "2026-12-03T06:01:30+00:00",
+  "fonte:Libertas": "2026-12-03T06:01:31+00:00",
+  "fonte:Google News": "2026-12-03T06:01:32+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-02T16:01:39+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-03T05:01:36+00:00"
  },
@@ -136,6 +136,14 @@
      "nome_fonte_config": "San Marino RTV",
      "parola": "virtus",
      "etichette": "Calcio Samm. Sapucci e Malaponti decidono la sfida con il Faetano in un minuto. Il Murata centra la seconda vittoria consecutiva. Pari a reti inviolate tra San Giovanni e Juvenes Dogana"
+    },
+    {
+     "titolo": "Tre Penne-Virtus, uno 0-0 che premia la Folgore",
+     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/tre-penne-virtus-uno-0-0-che-premia-la-folgore-a299364",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "virtus",
+     "etichette": "Calcio Samm. Ai punti meglio i neroverdi, che però non vanno oltre al palo di Buonocunto e lasciano il primato in solitaria a Falciano."
     }
    ]
   },
@@ -166,26 +174,23 @@
      "etichette": "Attualità Piccole candele profumate a forma di cuore per raccogliere fondi da destinare alle popolazioni colpite dal conflitto. Il ricavato verrà destinato all'associazione Papa Giovanni XXIII"
     }
    ]
-  }
- ],
- "in_attesa": [
-  {
-   "titolo": "Folgore prima da sola, Tre Fiori 2°, il Cailungo beffa il Cosmos",
-   "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/folgore-prima-da-sola-tre-fiori-20-il-cailungo-beffa-il-cosmos-a299363",
-   "fonte": "San Marino RTV",
-   "nome_fonte_config": "San Marino RTV",
-   "parola": "virtus",
-   "etichette": "Calcio Samm. Lo 0-0 tra Tre Penne e Virtus dà a Falciano la vetta in solitaria. La Fiorita ok, 0-0 in Domagnano-SM Academy."
   },
   {
-   "titolo": "Tre Penne-Virtus, uno 0-0 che premia la Folgore",
-   "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/tre-penne-virtus-uno-0-0-che-premia-la-folgore-a299364",
-   "fonte": "San Marino RTV",
-   "nome_fonte_config": "San Marino RTV",
-   "parola": "virtus",
-   "etichette": "Calcio Samm. Ai punti meglio i neroverdi, che però non vanno oltre al palo di Buonocunto e lasciano il primato in solitaria a Falciano."
+   "id": 61,
+   "data": "2026-12-03T06:02:17+00:00",
+   "articoli": [
+    {
+     "titolo": "Folgore prima da sola, Tre Fiori 2°, il Cailungo beffa il Cosmos",
+     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/folgore-prima-da-sola-tre-fiori-20-il-cailungo-beffa-il-cosmos-a299363",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "virtus",
+     "etichette": "Calcio Samm. Lo 0-0 tra Tre Penne e Virtus dà a Falciano la vetta in solitaria. La Fiorita ok, 0-0 in Domagnano-SM Academy."
+    }
+   ]
   }
  ],
+ "in_attesa": [],
  "visti": {
   "t:1 trofeo internazionale montecerreto san marino capitale internazionale della raffa": "2026-11-22",
   "t:10 turno la fiorita tre penne in diretta su rtv faetano senza portiere col penna": "2026-11-27",
