@@ -267,3 +267,18 @@ def test_virtus_solo_nel_titolo_non_nel_riepilogo():
     assert esce("Folgore prima da sola, Tre Fiori 2°, il Cailungo beffa il Cosmos",
                 "Lo 0-0 tra Tre Penne e Virtus dà a Falciano la vetta in solitaria.") is None
     assert esce("Tre Penne-Virtus, uno 0-0 che premia la Folgore", "Ai punti meglio i neroverdi") == "virtus"
+
+
+def test_categorie_altri_sport():
+    from scanner.fonti import Articolo
+    from scanner.telegram import categoria
+    cfg = yaml.safe_load((Path(__file__).parent.parent / "config" / "config.yaml").read_text(encoding="utf-8"))
+    a = Articolo("San Marino. Quinta edizione de “Il Sogno di Elly”: esibizioni e grandi campioni ad Acquaviva",
+                 "https://giornalesm.com/x", "GiornaleSM", True,
+                 etichette="Eventi San Marino Sport La Federazione Sammarinese Roller Sports rinnova l'appuntamento, "
+                           "con una giornata di sport. Pattinodromo di San Marino.")
+    assert categoria(a, cfg)[1] == "Sport · Pattinaggio"
+    b = Articolo("Virtus Bike, granfondo ad Acquaviva", "https://x", "Insider", True)
+    assert categoria(b, cfg)[1] == "Sport · Ciclismo"
+    c = Articolo("Virtus-Tre Fiori 2-1", "https://x", "Insider", True)
+    assert categoria(c, cfg)[1] == "Sport · Calcio"
