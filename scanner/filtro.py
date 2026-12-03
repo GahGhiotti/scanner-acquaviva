@@ -34,7 +34,8 @@ class Filtro:
         self.solo_campo = [normalizza(p) for p in sport.get("solo_campo") or []]
         self.passaggio = [normalizza(p) for p in sport.get("passaggio") or []]
 
-    def controlla(self, testo: str, sammarinese: bool, sportivo: bool = False, testa: str = "") -> str | None:
+    def controlla(self, testo: str, sammarinese: bool, sportivo: bool = False, testa: str = "",
+                  titolo: str = "") -> str | None:
         """Restituisce la parola che ha fatto scattare la pubblicazione, oppure None.
 
         Con sportivo=True (notizia di sport) "Acquaviva" da sola non basta:
@@ -49,7 +50,7 @@ class Filtro:
                 t = t.replace(frase, " ")
 
         if sportivo:
-            return self._controlla_sport(t, testa, sammarinese)
+            return self._controlla_sport(t, testa, sammarinese, titolo)
 
         for parola in self.forti:
             if parola in t:
@@ -78,18 +79,21 @@ class Filtro:
                 t = t.replace(frase, " ")
         return t
 
-    def _controlla_sport(self, t: str, testa: str, sammarinese: bool) -> str | None:
+    def _controlla_sport(self, t: str, testa: str, sammarinese: bool, titolo: str = "") -> str | None:
         """Regole per lo sport.
 
-        - squadra di casa (Virtus, Bocciofila Montecerreto) nel titolo o nelle prime righe;
+        - squadra di casa (Virtus, Bocciofila Montecerreto) nel titolo;
         - ospite ammesso (Nazionale, partite di beneficenza...) nel titolo o nelle prime righe,
           e Acquaviva nominata nell'articolo (si gioca lì);
         - località forte o "Acquaviva" (non come semplice campo di gioco) nel titolo o nelle prime righe.
         """
         h = self._togli_esclusioni(normalizza(testa)) if testa else t
+        # La squadra di casa deve essere nel TITOLO: nelle prime righe dei riepiloghi
+        # di giornata ("Folgore prima da sola...") la Virtus è citata solo tra i risultati.
+        ht = self._togli_esclusioni(normalizza(titolo)) if titolo else h
         contesto = any(c in t for c in self.contesto)
         for squadra in self.squadre_di_casa:
-            if squadra in h and (sammarinese or contesto):
+            if squadra in ht and (sammarinese or contesto):
                 return squadra.strip()
         ad_acquaviva = " acquaviva " in t
         for ospite in self.ospiti_ammessi:

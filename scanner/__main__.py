@@ -159,11 +159,11 @@ def main() -> int:
         sportivo = categoria(art, cfg)[1].startswith("Sport")
         testa = f"{art.titolo} {art.etichette}"  # titolo + prime righe del giornale
         testo = f"{art.titolo}\n{art.testo}"
-        parola = filtro.controlla(testo, art.sammarinese, sportivo, testa)
+        parola = filtro.controlla(testo, art.sammarinese, sportivo, testa, art.titolo)
         if not parola and art.testo_completo:
             time.sleep(0.5)
             testo = f"{art.titolo}\n{art.testo_completo()}"
-            parola = filtro.controlla(testo, art.sammarinese, sportivo, testa)
+            parola = filtro.controlla(testo, art.sammarinese, sportivo, testa, art.titolo)
         memoria.segna(art.url, art.titolo)
         if parola:
             art.parola = parola

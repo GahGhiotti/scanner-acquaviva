@@ -259,3 +259,11 @@ def test_nomi_generici_servono_acquaviva():
                 "Matteotti, con il concerto della San Marino Concert Band.")
     assert f.controlla(bellaria, sammarinese=True) is None
     assert f.controlla("Furto al Mini Max di Acquaviva", sammarinese=False) is not None
+
+
+def test_virtus_solo_nel_titolo_non_nel_riepilogo():
+    def esce(titolo, lead, corpo="Notizie da San Marino."):
+        return f.controlla(f"{titolo}\n{lead}\n{corpo}", True, sportivo=True, testa=f"{titolo} {lead}", titolo=titolo)
+    assert esce("Folgore prima da sola, Tre Fiori 2°, il Cailungo beffa il Cosmos",
+                "Lo 0-0 tra Tre Penne e Virtus dà a Falciano la vetta in solitaria.") is None
+    assert esce("Tre Penne-Virtus, uno 0-0 che premia la Folgore", "Ai punti meglio i neroverdi") == "virtus"
