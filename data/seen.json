@@ -2,51 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-04T09:01:35+00:00",
-  "fonte:San Marino RTV": "2026-12-04T19:01:24+00:00",
-  "fonte:GiornaleSM": "2026-12-04T19:01:24+00:00",
-  "fonte:Insider": "2026-12-04T19:01:26+00:00",
-  "fonte:Libertas": "2026-12-04T19:01:27+00:00",
-  "fonte:Google News": "2026-12-04T19:01:28+00:00",
+  "fonte:San Marino RTV": "2026-12-04T20:01:39+00:00",
+  "fonte:GiornaleSM": "2026-12-04T20:01:39+00:00",
+  "fonte:Insider": "2026-12-04T20:01:42+00:00",
+  "fonte:Libertas": "2026-12-04T20:01:43+00:00",
+  "fonte:Google News": "2026-12-04T20:01:44+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-04T09:01:35+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-04T19:01:42+00:00"
  },
  "pubblicati": [
-  {
-   "id": 56,
-   "data": "2026-12-01T19:02:37+00:00",
-   "articoli": [
-    {
-     "titolo": "Scontro tra un mezzo pesante e due auto ad Acquaviva",
-     "url": "https://insider.sm/scontro-tra-un-mezzo-pesante-e-due-auto-ad-acquaviva/",
-     "fonte": "Insider",
-     "nome_fonte_config": "Insider",
-     "parola": "ca martino",
-     "etichette": "Attualità Cronaca In evidenza Un mezzo pesante e due auto si sono scontrati a Genghe di Atto, ad Acquaviva, sul rettilineo sopra la zona industriale di Ca’ Martino. Sull’asfalto sono… L'articolo Scontro tra un mezzo pesante e due auto ad Acquaviva proviene da Insider.sm . Un mezzo pesante e due auto si sono scontrati a Genghe di"
-    },
-    {
-     "titolo": "Scontro tra un mezzo pesante e due auto ad Acquaviva",
-     "url": "https://insider.sm/scontro-tra-un-mezzo-pesante-e-due-auto-ad-acquaviva/",
-     "fonte": "Insider",
-     "nome_fonte_config": "Insider",
-     "parola": "ca martino",
-     "etichette": "Attualità Cronaca In evidenza Un mezzo pesante e due auto si sono scontrati a Genghe di Atto, ad Acquaviva, sul rettilineo sopra la zona industriale di Ca’ Martino. Sull’asfalto sono… L'articolo Scontro tra un mezzo pesante e due auto ad Acquaviva proviene da Insider.sm . Un mezzo pesante e due auto si sono scontrati a Genghe di"
-    }
-   ]
-  },
-  {
-   "id": 57,
-   "data": "2026-12-01T20:01:28+00:00",
-   "articoli": [
-    {
-     "titolo": "San Marino, partito il Day12: la Virtus si prende lo scontro diretto, il Tre Penne suona la settima",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUERqZGtpc0M0YXk5VjRSNHBCYWVwTnRQNTZwZ014WDY2bElqR3VFaVlhRkZldGNOSU0ybDg2aEg0NmpocGl3VG1MTDQxbXcwTjNKUXdhM1E1M0EwN1RTWV9qQnJJQ1RpeUM2OEdaOVA2VXR3UVBNc0VOOEtDdEM3MXgtdzZoVFNMTEVLMHhaeEJrT09zNFZKN3l4NUhwY3c3bmxkQnNMWkllOVpWRVZNVWc1MVBYMnp4UDBNbDQ5ZTN4eElLaUtmcUl3?oc=5",
-     "fonte": "Calcio a 5 Anteprima",
-     "nome_fonte_config": "Google News",
-     "parola": "virtus",
-     "etichette": " "
-    }
-   ]
-  },
   {
    "id": 58,
    "data": "2026-12-02T07:01:45+00:00",
