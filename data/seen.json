@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-05T05:02:15+00:00",
-  "fonte:San Marino RTV": "2026-12-05T07:01:29+00:00",
-  "fonte:GiornaleSM": "2026-12-05T07:01:29+00:00",
-  "fonte:Insider": "2026-12-05T07:01:32+00:00",
-  "fonte:Libertas": "2026-12-05T07:01:32+00:00",
-  "fonte:Google News": "2026-12-05T07:01:34+00:00",
+  "fonte:San Marino RTV": "2026-12-05T08:01:18+00:00",
+  "fonte:GiornaleSM": "2026-12-05T08:01:18+00:00",
+  "fonte:Insider": "2026-12-05T08:01:20+00:00",
+  "fonte:Libertas": "2026-12-05T08:01:21+00:00",
+  "fonte:Google News": "2026-12-05T08:01:23+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-05T05:02:15+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-05T04:28:04+00:00"
  },
@@ -106,6 +106,20 @@
      "nome_fonte_config": "Insider",
      "parola": "solidarieta ad acquaviva",
      "etichette": "Attualità In evidenza San Marino Sport e solidarietà nel ricordo di Elly Mattiuzzo. Domenica 6 dicembre, alle 16.30, la palestra della scuola elementare di Acquaviva ospiterà la quinta edizione de Il… L'articolo Torna il Sogno di Elly, una giornata di sport per il futuro pattinodromo di San Marino proviene da Insider.sm . Sport e s"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "data": "2026-12-05T08:02:19+00:00",
+   "articoli": [
+    {
+     "titolo": "Nazionale femminile, oggi San Marino sfida Gibilterra ad Acquaviva",
+     "url": "https://insider.sm/nazionale-femminile-oggi-san-marino-sfida-gibilterra-ad-acquaviva/",
+     "fonte": "Insider",
+     "nome_fonte_config": "Insider",
+     "parola": "nazionale ad acquaviva",
+     "etichette": "Attualità In evidenza San Marino Sport La nazionale femminile di San Marino torna in campo oggi alle 17.30 contro Gibilterra. Allo stadio di Acquaviva le ragazze di Giulia Domenichetti cercano il primo… L'articolo Nazionale femminile, oggi San Marino sfida Gibilterra ad Acquaviva proviene da Insider.sm . La nazionale femminile di San Mar"
     }
    ]
   }
@@ -908,6 +922,7 @@
   "t:francesco totti oltre il mito a san marino il racconto di una vita dopo il calcio con la presentazione dell autobiografia oltre da fabbri ca a montegiardino il 2 dicembre": "2026-12-02",
   "t:frontalieri a domagnano confronto sulla doppia tassazione delle pensioni": "2026-12-04",
   "t:frontalieri e pensioni partecipazione all incontro a f i s a domagnano al centro la doppia tassazione": "2026-12-04",
+  "t:frontalieri il dialogo tra italia e san marino alla prova delle pensioni": "2026-12-05",
   "t:fsgc business team un sistema di valori condivisi che cresce": "2026-12-02",
   "t:fsgc e gendarmeria di san marino al forum uefa sulla sicurezza a malta": "2026-12-04",
   "t:furti ad acquaviva e borgo maggiore": "2026-11-20",
@@ -1614,6 +1629,7 @@
   "t:nations league san marino bielorussia in diretta su san marino rtv": "2026-11-20",
   "t:nave sammarinese attaccata dai pirati nel golfo di aden": "2026-11-24",
   "t:nazionale femminile le 25 convocate della ct domenichetti": "2026-11-27",
+  "t:nazionale femminile oggi san marino sfida gibilterra ad acquaviva": "2026-12-05",
   "t:nazionale femminile u16 spettacolo e gol ad acquaviva san marino georgia 4 7": "2026-11-20",
   "t:nazionale femminile zafferani abbiamo lavorato un anno e mezzo per arrivare a questo siamo soddisfatti": "2026-11-29",
   "t:nazionale u17 doppio successo per il montenegro u18 ad acquaviva": "2026-11-21",
@@ -2272,6 +2288,7 @@
   "t:rimini nabucco apre il 2027 al teatro amintore galli": "2026-12-03",
   "t:rimini notte di tensione in centro storico tra rissa in piazza malatesta e tentata spaccata al nuovo caffe turismo": "2026-11-23",
   "t:rimini oggetti rinvenuti ok in commissione al nuovo regolamento verbali digitali tariffe fisse e donazioni per i beni non ritirati": "2026-11-30",
+  "t:rimini oltre 7 4 milioni di pernottamenti in dieci mesi gia superato il totale del 2025": "2026-12-05",
   "t:rimini oltre seimilaquattrocento multe dall inizio dell anno per passaggio con il semaforo rosso viale regina margherita guida la classifica delle infrazioni": "2026-11-26",
   "t:rimini omicidio pierina paganelli depositate le motivazioni dell assoluzione di louis dassilva": "2026-12-01",
   "t:rimini omicidio pierina paganelli la corte d assise esamina le piste alternative nessun altro colpevole individuato": "2026-12-02",
@@ -2343,6 +2360,7 @@
   "t:san lazzaro di savena fuga di monossido in ristorante il casale muore simone dainese e 12 persone all ospedale": "2026-12-01",
   "t:san lazzaro di savena italiano arrestato per stalking a minore": "2026-12-04",
   "t:san lazzaro sospetta fuga di monossido al ristorante muore un 51enne 11 persone soccorse": "2026-12-01",
+  "t:san leo artist festival celebra il centenario del premio nobel a grazia deledda con i racconti natalizi": "2026-12-05",
   "t:san leo nuovo percorso museale per la fortezza interventi su accessibilita e ricostruzioni 3d": "2026-11-30",
   "t:san marini ladri ad acquaviva la presa di posizione sulla sicurezza di nicola selva upr": "2026-11-23",
   "t:san marino 12 bambini nati prematuri nel 2026 le tre torri si illuminano di viola": "2026-11-20",
@@ -2722,6 +2740,7 @@
   "t:san marino pelliccioni attacca l icee nato per garantire equita ora rischia di diventare un controllo sui cittadini": "2026-11-21",
   "t:san marino pelliccioni le istituzioni hanno scelto la liberta a motus resta il rumore": "2026-11-22",
   "t:san marino per la palestina donati 2 700 euro alla mezzaluna rossa e a educaid": "2026-11-20",
+  "t:san marino per la prima volta alla plenaria della cosac": "2026-12-05",
   "t:san marino permessi per l emergenza ucraina prorogati al 2027 dal prossimo anno fatturazione elettronica obbligatoria": "2026-11-28",
   "t:san marino piccione trovato morto sulle scale l apas gli hanno sparato": "2026-11-22",
   "t:san marino piccolo tamponamento prima della rotatoria per acquaviva le foto": "2026-11-23",
@@ -2785,6 +2804,7 @@
   "t:san marino scontro in aula sulle sentenze cedu il segretario massimo ugolini affonda su cricca e repubblica futura": "2026-11-23",
   "t:san marino scontro in aula sulle sentenze cedu il segretario rossano fabbri punta il dito sulla politica grande assente nei processi": "2026-11-23",
   "t:san marino scontro tra lonfernini e zeppa seduta sospesa ecco cosa e successo": "2026-11-28",
+  "t:san marino scuola media su cinque giorni e coabitazione tra i decreti da ratificare": "2026-12-05",
   "t:san marino segnalazione anonima affitti alle stelle e 15 mensilita anticipate per un monolocale siamo alla follia": "2026-11-21",
   "t:san marino sei giovani del taekwondo in gara a meldola": "2026-12-02",
   "t:san marino seminario nazionale acr a valdragone il 21 e 22 novembre": "2026-11-21",
@@ -4186,6 +4206,7 @@
   "u:https://insider.sm/fra-due-e-otto-gradi-il-viaggio-di-un-farmaco-oncologico/": "2026-11-25",
   "u:https://insider.sm/francesco-mussoni-pdcs-laccordo-con-lunione-europea-rappresenta-davvero-la-partita-del-futuro/": "2026-11-24",
   "u:https://insider.sm/frontalieri-a-domagnano-confronto-sulla-doppia-tassazione-delle-pensioni/": "2026-12-04",
+  "u:https://insider.sm/frontalieri-il-dialogo-tra-italia-e-san-marino-alla-prova-delle-pensioni/": "2026-12-05",
   "u:https://insider.sm/futsal-il-tre-penne-batte-la-virtus-nel-finale-e-avvicina-il-quarto-posto/": "2026-11-27",
   "u:https://insider.sm/futsal-la-fiorita-batte-il-pennarossa-e-vola-sola-al-comando/": "2026-11-24",
   "u:https://insider.sm/futsal-la-fiorita-e-pennarossa-si-giocano-il-primato-murata-a-riposo/": "2026-11-21",
@@ -4297,6 +4318,7 @@
   "u:https://insider.sm/natale-delle-meraviglie-quattro-giorni-di-spettacoli-e-musica-nel-cuore-di-san-marino/": "2026-12-04",
   "u:https://insider.sm/natale-delle-meraviglie-san-marino-si-prepara-al-ponte-dellimmacolata-quattro-giorni-di-musica-spettacoli-e-mercatini/": "2026-12-03",
   "u:https://insider.sm/natale-delle-meraviglie-spazio-alla-solidarieta-con-i-mercatini-delle-associazioni-sammarinesi/": "2026-11-30",
+  "u:https://insider.sm/nazionale-femminile-oggi-san-marino-sfida-gibilterra-ad-acquaviva/": "2026-12-05",
   "u:https://insider.sm/nero-marino-il-pecorino-a-buccia-nera-della-fabbrica-sammarinese/": "2026-11-30",
   "u:https://insider.sm/new-york-battaglia-legale-sulla-tassa-per-le-seconde-case-di-lusso/": "2026-12-04",
   "u:https://insider.sm/nordio-apre-al-dialogo-con-i-magistrati-stiamo-superando-i-dissidi-sugli-arretrati-propone-la-rateizzazione/": "2026-11-29",
@@ -4438,6 +4460,7 @@
   "u:https://insider.sm/san-marino-oltre-40-studenti-alla-biennale-di-venezia-grazie-alla-sums/": "2026-11-21",
   "u:https://insider.sm/san-marino-otto-cerca-casa-lappello-dellapas-per-trovare-una-famiglia/": "2026-12-03",
   "u:https://insider.sm/san-marino-partecipera-a-expo-belgrado-2027-filippo-francini-sara-il-commissario/": "2026-11-20",
+  "u:https://insider.sm/san-marino-per-la-prima-volta-alla-plenaria-della-cosac/": "2026-12-05",
   "u:https://insider.sm/san-marino-piccione-trovato-morto-sulle-scale-lapas-gli-hanno-sparato/": "2026-11-22",
   "u:https://insider.sm/san-marino-presentato-alla-reggenza-il-catalogo-della-mostra-the-red-thread-2/": "2026-12-03",
   "u:https://insider.sm/san-marino-quali-figure-professionali-cercano-le-imprese-conclusa-lindagine-sui-fabbisogni-formativi/": "2026-12-01",
@@ -4455,6 +4478,7 @@
   "u:https://insider.sm/san-marino-ritirata-lordinanza-sullacqua-repubblica-futura-attacca-bevitori-sul-lago-del-torello/": "2026-11-20",
   "u:https://insider.sm/san-marino-roberta-vinci-protagonista-di-sfida-impossibile-su-italia-1/": "2026-11-26",
   "u:https://insider.sm/san-marino-sceglie-di-diventare-grande-ma-senza-perdere-se-stessa-di-michele-muratori/": "2026-12-01",
+  "u:https://insider.sm/san-marino-scuola-media-su-cinque-giorni-e-coabitazione-tra-i-decreti-da-ratificare/": "2026-12-05",
   "u:https://insider.sm/san-marino-sentenza-carisp-repubblica-futura-il-teorema-delle-responsabilita-politiche-si-sta-sgretolando/": "2026-11-26",
   "u:https://insider.sm/san-marino-si-cerca-una-nuova-sede-per-lufficio-del-lavoro-servono-almeno-400-metri-quadrati-e-40-posti-auto/": "2026-11-27",
   "u:https://insider.sm/san-marino-simone-grana-a-nyon-per-il-comitato-medico-della-uefa/": "2026-11-27",
@@ -5981,6 +6005,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/roberta-vinci-protagonista-di-una-nuova-puntata-di-sfida-impossibile-a-san-marino-a299043": "2026-11-26",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/rompere-il-silenzio-rendere-visibile-la-violenza-contro-le-donne-anziane-e-garantire-giustizia-a-ogni-eta-a299024": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/salute-dei-bambini-nei-primi-due-anni-di-vita-san-marino-avvia-la-nuova-indagine-a298924": "2026-11-23",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/san-leo-artist-festival-celebra-il-centenario-del-premio-nobel-a-grazia-deledda-con-i-racconti-natalizi-a299455": "2026-12-05",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/san-marino-al-1120-general-meeting-della-european-travel-commission-a-monaco-a299108": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/san-marino-e-venezia-unite-dall-arte-firmata-una-dichiarazione-d-intenti-per-la-realizzazione-di-un-opera-a298850": "2026-11-21",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/san-marino-for-the-children-doposcuola-all-aperto-giocare-fuori-a299230": "2026-11-30",
@@ -6178,6 +6203,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/riccione-festeggia-giuseppe-droghini-104-anni-per-il-cittadino-piu-longevo-a299284": "2026-12-01",
   "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-12-500-euro-per-una-specializzazione-mai-iniziata-dottoressa-chiede-i-danni-a299279": "2026-12-01",
   "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-madre-81enne-picchiata-e-fatta-cadere-dalle-scale-arrestato-il-figlio-a298981": "2026-11-24",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-oltre-7-4-milioni-di-pernottamenti-in-dieci-mesi-gia-superato-il-totale-del-2025-a299440": "2026-12-05",
   "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-quattro-chili-di-cocaina-tra-abitazione-e-garage-arrestato-un-40enne-a299088": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-rubano-un-audi-a6-e-fuggono-dalla-polizia-fermati-tre-giovani-a299263": "2026-12-01",
   "u:https://www.sanmarinortv.sm/news/italia-c7/riviera-un-negozio-su-cinque-ha-chiuso-il-commercio-di-vicinato-rischia-di-scomparire-a298827": "2026-11-21",
