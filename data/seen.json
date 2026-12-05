@@ -2,29 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-05T05:02:15+00:00",
-  "fonte:San Marino RTV": "2026-12-05T14:01:13+00:00",
-  "fonte:GiornaleSM": "2026-12-05T14:01:13+00:00",
-  "fonte:Insider": "2026-12-05T14:01:16+00:00",
-  "fonte:Libertas": "2026-12-05T14:01:17+00:00",
-  "fonte:Google News": "2026-12-05T14:01:19+00:00",
+  "fonte:San Marino RTV": "2026-12-05T14:28:49+00:00",
+  "fonte:GiornaleSM": "2026-12-05T14:28:49+00:00",
+  "fonte:Insider": "2026-12-05T14:28:52+00:00",
+  "fonte:Libertas": "2026-12-05T14:28:52+00:00",
+  "fonte:Google News": "2026-12-05T14:28:54+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-05T05:02:15+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-05T14:01:20+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-05T14:28:55+00:00"
  },
  "pubblicati": [
-  {
-   "id": 60,
-   "data": "2026-12-02T14:01:45+00:00",
-   "articoli": [
-    {
-     "titolo": "“Una luce per l'Ucraina”: il progetto solidale di raccolta fondi per le popolazioni colpite dalla guerra",
-     "url": "https://www.sanmarinortv.sm/news/attualita-c4/una-luce-per-l-ucraina-il-progetto-solidale-di-raccolta-fondi-per-le-popolazioni-colpite-dalla-guerra-a299330",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "acquaviva",
-     "etichette": "Attualità Piccole candele profumate a forma di cuore per raccogliere fondi da destinare alle popolazioni colpite dal conflitto. Il ricavato verrà destinato all'associazione Papa Giovanni XXIII"
-    }
-   ]
-  },
   {
    "id": 61,
    "data": "2026-12-03T06:02:17+00:00",
@@ -3090,6 +3076,7 @@
   "t:tenta di disfarsi dell eroina e urla davanti al portone per avvisare i complici 26enne arrestato dai carabinieri della stazione bologna pilastro": "2026-12-04",
   "t:tentata rapina alla carisp di gualdicciolo arrestati due uomini dalla squadra mobile di rimini": "2026-11-22",
   "t:tentata rapina in banca a san marino e colpo in farmacia emergono nuovi dettagli sugli arresti": "2026-11-22",
+  "t:tentato assalto al bancomat della cassa di risparmio a murata nella notte sventato il colpo grazie all allarme e alla guardia giurata": "2026-12-05",
   "t:tentato furto alla minimax di gualdicciolo": "2026-11-20",
   "t:terminati ad acquaviva i lavori di ristrutturazione della sede di fsss": "2026-11-23",
   "t:termovalorizzatore coro di no nessun impianto e senza rischi": "2026-11-22",
@@ -4038,6 +4025,7 @@
   "u:https://giornalesm.com/taekwondo-san-marino-pieno-successo-8-su-8-3-ori-4-argenti-1-bronzo-al-malta-international-open-2026-e-2-21-22-11-2026/": "2026-11-22",
   "u:https://giornalesm.com/tavola-rotonda-san-marino-polonia-rafforzare-la-resilienza-contro-la-disinformazione/": "2026-11-20",
   "u:https://giornalesm.com/tenta-di-disfarsi-delleroina-e-urla-davanti-al-portone-per-avvisare-i-complici-26enne-arrestato-dai-carabinieri-della-stazione-bologna-pilastro/": "2026-12-04",
+  "u:https://giornalesm.com/tentato-assalto-al-bancomat-della-cassa-di-risparmio-a-murata-nella-notte-sventato-il-colpo-grazie-allallarme-e-alla-guardia-giurata/": "2026-12-05",
   "u:https://giornalesm.com/terza-sessione-del-test-di-cittadinanza-a-san-marino-il-21-novembre-157-candidati-presenti-su-178-iscritti-il-19-dicembre-i-giuramenti-di-143-aventi-diritto-a-palazzo-pubblico/": "2026-11-24",
   "u:https://giornalesm.com/tim-san-marino-smartphone-di-ultima-generazione-fibra-wifi-fino-a-25-giga-offerte-5g-e-intrattenimento-per-ogni-esigenza/": "2026-12-04",
   "u:https://giornalesm.com/tintoretto-%c2%b7-alberghi-perche-conviene-rinnovare-le-pareti-in-bassa-stagione-3/": "2026-11-25",
