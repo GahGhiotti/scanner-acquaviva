@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-05T05:02:15+00:00",
-  "fonte:San Marino RTV": "2026-12-05T15:01:21+00:00",
-  "fonte:GiornaleSM": "2026-12-05T15:01:21+00:00",
-  "fonte:Insider": "2026-12-05T15:01:23+00:00",
-  "fonte:Libertas": "2026-12-05T15:01:24+00:00",
-  "fonte:Google News": "2026-12-05T15:01:25+00:00",
+  "fonte:San Marino RTV": "2026-12-05T16:01:30+00:00",
+  "fonte:GiornaleSM": "2026-12-05T16:01:30+00:00",
+  "fonte:Insider": "2026-12-05T16:01:32+00:00",
+  "fonte:Libertas": "2026-12-05T16:01:33+00:00",
+  "fonte:Google News": "2026-12-05T16:01:34+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-05T05:02:15+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-05T15:01:27+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-05T16:01:36+00:00"
  },
  "pubblicati": [
   {
@@ -92,6 +92,20 @@
      "nome_fonte_config": "Insider",
      "parola": "nazionale ad acquaviva",
      "etichette": "Attualità In evidenza San Marino Sport La nazionale femminile di San Marino torna in campo oggi alle 17.30 contro Gibilterra. Allo stadio di Acquaviva le ragazze di Giulia Domenichetti cercano il primo… L'articolo Nazionale femminile, oggi San Marino sfida Gibilterra ad Acquaviva proviene da Insider.sm . La nazionale femminile di San Mar"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "data": "2026-12-05T16:01:41+00:00",
+   "articoli": [
+    {
+     "titolo": "San Marino-Gibilterra, femminile in campo ad Acquaviva",
+     "url": "https://insider.sm/san-marino-gibilterra-femminile-in-campo-ad-acquaviva/",
+     "fonte": "Insider",
+     "nome_fonte_config": "Insider",
+     "parola": "nazionale ad acquaviva",
+     "etichette": "Videonotizie Attualità San Marino Sport 24 convocate, ingresso libero e navette dal Tiro a Segno: oggi ad Acquaviva la nazionale femminile sammarinese cerca il suo primo punto. L'articolo San Marino-Gibilterra, femminile in campo ad Acquaviva proviene da Insider.sm . 24 convocate, ingresso libero e navette dal Tiro a Segno: oggi ad Acquav"
     }
    ]
   }
@@ -710,6 +724,7 @@
   "t:da nuove idee nuove imprese alle partnership con i grandi gruppi industriali 25 anni di startup che crescono e attraggono investimenti e riconoscimenti": "2026-11-20",
   "t:da sarsina a rimini il lavoro nei campi e i pranzi della domenica con i nipoti la storia di antonia bettini che compie 100 anni": "2026-12-01",
   "t:da segreteria e aass iniziative poco sostenibili": "2026-12-01",
+  "t:da venezia a san marino il padiglione della biennale a palazzo sums": "2026-12-05",
   "t:dagli sbuffi all entusiasmo di don luca bernardi": "2026-11-23",
   "t:dai classici latini alla fantascienza cyberpunk i prossimi appuntamenti culturali promossi dalla biblioteca comunale di bellaria igea marina": "2026-12-02",
   "t:dal 2 al 4 dicembre una rappresentanza di attiva mente tornera a bruxelles per partecipare all european day of persons with disabilities 2026": "2026-12-02",
@@ -1006,6 +1021,7 @@
   "t:gli usa preparano nuovi dazi per 14 partner commerciali l ue chiede il rispetto del tetto del 15": "2026-11-26",
   "t:global crisis group dimissioni del segretario roberto raschi l associazione ringrazia per l impegno e la professionalita dimostrati": "2026-12-01",
   "t:golfo di aden nave mercantile battente bandiera di san marino sfugge a tre tentativi di abbordaggio dei pirati illesi i 21 marinai egiziani": "2026-11-24",
+  "t:gp abu dhabi l ultima pole dell anno e di hadjar": "2026-12-05",
   "t:gp valencia fernandez trionfa nel giorno di marquez": "2026-11-29",
   "t:gran marino riserva premium ventiquattro mesi tra noce e spezie": "2026-11-23",
   "t:grande partecipazione a palazzo graziani per l inaugurazione di vermilion vestige the red thread": "2026-11-26",
@@ -1210,6 +1226,7 @@
   "t:israele eisenkot trova l intesa con bennett per il nuovo governo": "2026-12-02",
   "t:iss al via lo screening per la diagnosi precoce del tumore del polmone": "2026-11-20",
   "t:iss precisa montalbo esumazione delle tombe degli animali per ragioni di salute pubblica i costi a carico dei proprietari": "2026-11-20",
+  "t:iss se l attesa supera il doppio del tempo massimo si puo chiedere il rimborso del privato": "2026-12-05",
   "t:istanza d arengo n 1 del 04 10 2026 affinche venga riformato il sistema di attuazione e monitoraggio della convenzione onu sui diritti delle persone con disabilita": "2026-11-20",
   "t:istanza d arengo n 1 del 05 04 2026 affinche si avvii un piano organico e strutturale per la messa in sicurezza della superstrada": "2026-11-20",
   "t:istanza d arengo n 1 del 05 10 2025 per una modifica normativa riguardante in particolare il maturamento del trattamento pensionistico relativo ai lavoratori che offrono assistenza continua a persone anziane o con disabilita": "2026-11-20",
@@ -1385,6 +1402,7 @@
   "t:la caritas si racconta nel libro custodi del domani": "2026-11-21",
   "t:la compagnia dei reietti al fronte": "2026-12-04",
   "t:la conta dei silenzi ed i perche del 25 novembre di michele muratori": "2026-11-24",
+  "t:la corsa al riarmo dell europa quanto aumenta la spesa per la difesa in un nuovo studio iai": "2026-12-05",
   "t:la dante alighieri il premio per la pace ad andrea riccardi e la xviii edizione di identita sammarinese": "2026-12-03",
   "t:la fame del cuore di nanni moretti al cinema": "2026-12-03",
   "t:la famiglia del bosco scandinava": "2026-11-24",
@@ -2560,6 +2578,7 @@
   "t:san marino gatti presenta la manovra 2027 2029 revisione della spesa pubblica e riduzione del debito": "2026-11-25",
   "t:san marino gen sm propone una srl con un euro di capitale per facilitare l avvio di nuove imprese": "2026-11-20",
   "t:san marino gensm sulla ratifica dell accordo di associazione con la ue": "2026-11-25",
+  "t:san marino gibilterra femminile in campo ad acquaviva": "2026-12-05",
   "t:san marino ginnastica fsss vince la coppa di squadra a genova": "2026-11-24",
   "t:san marino giorgio fidelbo giura come giudice penale di terza istanza": "2026-12-02",
   "t:san marino giornata mondiale contro l aids prevenzione test e accesso alle cure al centro dell attenzione": "2026-11-30",
@@ -4435,6 +4454,7 @@
   "u:https://insider.sm/san-marino-fatturazione-elettronica-obbligatoria-dal-2027-via-libera-del-consiglio/": "2026-11-28",
   "u:https://insider.sm/san-marino-gatti-presenta-la-manovra-2027-2029-revisione-della-spesa-pubblica-e-riduzione-del-debito/": "2026-11-25",
   "u:https://insider.sm/san-marino-gen-sm-propone-una-srl-con-un-euro-di-capitale-per-facilitare-lavvio-di-nuove-imprese/": "2026-11-20",
+  "u:https://insider.sm/san-marino-gibilterra-femminile-in-campo-ad-acquaviva/": "2026-12-05",
   "u:https://insider.sm/san-marino-giorgio-fidelbo-giura-come-giudice-penale-di-terza-istanza/": "2026-12-02",
   "u:https://insider.sm/san-marino-giustizia-tra-riforme-e-nuove-sfide-lintervento-di-marco-mularoni-pdcs/": "2026-12-01",
   "u:https://insider.sm/san-marino-i-campioni-delle-bocce-si-raccontano-al-panathlon-37-medaglie-e-15-ori/": "2026-11-24",
@@ -5824,6 +5844,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/il-segretario-lonfernini-a-podgorica-per-la-conferenza-ministeriale-del-consiglio-d-europa-a299436": "2026-12-04",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/il-supermercato-diventa-teatro-di-denuncia-con-ancora-in-cerca-di-guai-no-grazie-amore-mio-a298796": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/intelligenza-artificiale-due-anni-dopo-il-confronto-cdls-sulle-scelte-strategiche-per-il-titano-a298784": "2026-11-20",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/iss-se-l-attesa-supera-il-doppio-del-tempo-massimo-si-puo-chiedere-il-rimborso-del-privato-a299474": "2026-12-05",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/l-assenza-ha-un-nome-al-via-domani-il-podcast-ideato-da-sara-bucci-e-marlu-a298957": "2026-11-24",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/l-opera-anima-e-corpo-collocata-nella-sala-mammografia-dell-ospedale-a299069": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/la-banda-rulli-frulli-porta-a-san-marino-musica-e-inclusione-a299439": "2026-12-04",
@@ -6107,6 +6128,7 @@
   "u:https://www.sanmarinortv.sm/news/cultura-c6/centedario-fo-a-10-anni-dalla-morte-a298680": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/chicco-giuliani-torna-a-san-marino-con-il-suo-primo-romanzo-a299040": "2026-11-26",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/con-stalker-nuovo-ciclo-di-incontri-di-pagine-ribelli-book-club-e-mediateca-a299441": "2026-12-05",
+  "u:https://www.sanmarinortv.sm/news/cultura-c6/da-venezia-a-san-marino-il-padiglione-della-biennale-a-palazzo-sums-a299473": "2026-12-05",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/fine-storia-d-un-italiana-di-origine-pakistana-a299334": "2026-12-02",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/giornata-contro-la-violenza-sulle-donne-dall-arte-di-palazzo-graziani-a-orange-the-world-a299072": "2026-11-26",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/giornata-disabilita-csd-onu-inaugura-la-rassegna-oltre-lo-sguardo-a299431": "2026-12-04",
@@ -6258,6 +6280,7 @@
   "u:https://www.sanmarinortv.sm/news/mondo-c8/da-dicembre-scattano-limiti-ue-all-import-di-ibride-da-cina-e-altri-paesi-a298950": "2026-11-24",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/kiev-rivendica-l-attacco-a-due-raffinerie-russe-a299026": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/kuwait-due-tecnici-italiani-uccisi-in-un-attacco-con-droni-erano-nel-paese-per-lavoro-a299085": "2026-11-27",
+  "u:https://www.sanmarinortv.sm/news/mondo-c8/la-corsa-al-riarmo-dell-europa-quanto-aumenta-la-spesa-per-la-difesa-in-un-nuovo-studio-iai-a299471": "2026-12-05",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/la-spagna-svolta-a-destra-feijoo-vince-e-vox-e-decisivo-per-la-maggioranza-a299204": "2026-11-30",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/manchester-concerto-di-don-toliver-interrotto-oltre-12mila-evacuati-a298899": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/morto-warren-buffett-addio-all-oracolo-di-omaha-a299314": "2026-12-02",
@@ -6517,6 +6540,7 @@
   "u:https://www.sanmarinortv.sm/sport/motori-c17/bezzecchi-in-pole-a-valencia-marc-marquez-beffato-all-ultimo-giro-a299140": "2026-11-28",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/colpo-di-scena-a-portimao-marquez-cade-e-rinvia-l-appuntamento-con-il-titolo-prima-sprint-stagionale-per-bezzecchi-a298844": "2026-11-21",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/f1-las-vegas-russell-il-piu-veloce-delle-fp2-80-antonelli-a298802": "2026-11-20",
+  "u:https://www.sanmarinortv.sm/sport/motori-c17/gp-abu-dhabi-l-ultima-pole-dell-anno-e-di-hadjar-a299475": "2026-12-05",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/gp-valencia-fernandez-trionfa-nel-giorno-di-marquez-a299170": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/kimi-antonelli-trionfa-in-qatar-decima-vittoria-stagionale-a299192": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/las-vegas-antonelli-il-piu-veloce-in-qualifica-ma-la-pole-va-a-verstappen-a298830": "2026-11-21",
