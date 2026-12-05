@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-04T09:01:35+00:00",
-  "fonte:San Marino RTV": "2026-12-05T04:01:15+00:00",
-  "fonte:GiornaleSM": "2026-12-05T04:01:15+00:00",
-  "fonte:Insider": "2026-12-05T04:02:00+00:00",
-  "fonte:Libertas": "2026-12-05T04:02:01+00:00",
-  "fonte:Google News": "2026-12-05T04:02:02+00:00",
+  "fonte:San Marino RTV": "2026-12-05T04:27:53+00:00",
+  "fonte:GiornaleSM": "2026-12-05T04:27:53+00:00",
+  "fonte:Insider": "2026-12-05T04:27:55+00:00",
+  "fonte:Libertas": "2026-12-05T04:27:56+00:00",
+  "fonte:Google News": "2026-12-05T04:27:58+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-04T09:01:35+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-05T03:01:43+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-05T04:28:04+00:00"
  },
  "pubblicati": [
   {
@@ -2281,6 +2281,7 @@
   "t:rimini ciclista travolta e trascinata nel sottopasso la corte d appello conferma la condanna per il conducente del furgone": "2026-11-28",
   "t:rimini coltello alla gola della fidanzata divieto di avvicinamento per un 20enne": "2026-11-21",
   "t:rimini consigliere comunale gioenzo renzi basta vent anni di abbandono completare il recupero dell ex convento degli agostiniani per realizzare alloggi universitari nel centro storico": "2026-12-02",
+  "t:rimini dal 5 dicembre torna ginnastica in festa winter": "2026-12-05",
   "t:rimini dedica una targa al beato alberto marvelli a 80 anni dalla morte": "2026-12-04",
   "t:rimini e cattolica l oncologo lorenzo gianni riceve il riconoscimento umberto veronesi al laudato medico 2026": "2026-12-02",
   "t:rimini federica piersimoni presenta ciao rimini alla biblioteca gambalunga": "2026-11-30",
@@ -3241,6 +3242,7 @@
   "t:verso l europa lunedi al via il consiglio per la ratifica dell accordo di associazione": "2026-11-22",
   "t:verstappen vince il pazzo gp di las vegas 4 kimi antonelli disastro ferrari": "2026-11-22",
   "t:verucchio al via paesaggi da cinema domenica la prima proiezione con loving vincent": "2026-11-27",
+  "t:verucchio dal 5 dicembre il cartellone viva il natale": "2026-12-05",
   "t:verucchio giornata internazionale dell infanzia e dell adolescenza municipio e centro civico illuminati": "2026-11-21",
   "t:verucchio paesaggi da cinema dal 29 novembre quattro film e una mostra tra cinema arte e territorio": "2026-11-29",
   "t:verucchio studenti spagnoli accolti in municipio per erasmus": "2026-11-20",
@@ -3708,6 +3710,7 @@
   "u:https://giornalesm.com/rimini-ciclista-inseguito-da-tre-cani-liberi-sulla-ciclabile-del-marecchia-presentato-un-esposto/": "2026-11-21",
   "u:https://giornalesm.com/rimini-ciclista-travolta-e-trascinata-nel-sottopasso-la-corte-dappello-conferma-la-condanna-per-il-conducente-del-furgone/": "2026-11-28",
   "u:https://giornalesm.com/rimini-consigliere-comunale-gioenzo-renzi-basta-ventanni-di-abbandono-completare-il-recupero-dellex-convento-degli-agostiniani-per-realizzare-alloggi-universitari-nel-centro-sto/": "2026-12-02",
+  "u:https://giornalesm.com/rimini-dal-5-dicembre-torna-ginnastica-in-festa-winter/": "2026-12-05",
   "u:https://giornalesm.com/rimini-e-cattolica-loncologo-lorenzo-gianni-riceve-il-riconoscimento-umberto-veronesi-al-laudato-medico-2026/": "2026-12-02",
   "u:https://giornalesm.com/rimini-fondazione-carim-destina-270mila-euro-al-terzo-settore/": "2026-11-30",
   "u:https://giornalesm.com/rimini-frattura-il-naso-a-un-agente-a-miramare-arrestato/": "2026-11-22",
@@ -4039,6 +4042,7 @@
   "u:https://giornalesm.com/usl-pensione-sociale-per-disabilita-non-precluda-percepimento-assegno-familiare-a-san-marino/": "2026-12-01",
   "u:https://giornalesm.com/valdagno-auto-pirata-travolge-una-donna-incinta-e-la-figlia-di-un-anno-gravissima-la-madre-caccia-al-conducente/": "2026-12-04",
   "u:https://giornalesm.com/valdragone-si-ribalta-il-rimorchio-di-un-autoarticolato-alluscita-del-consorzio-capa-carico-di-granoturco-e-farina-di-soia-sulla-carreggiata-nessun-ferito-san-marino/": "2026-12-03",
+  "u:https://giornalesm.com/verucchio-dal-5-dicembre-il-cartellone-viva-il-natale/": "2026-12-05",
   "u:https://giornalesm.com/verucchio-giornata-internazionale-dellinfanzia-e-delladolescenza-municipio-e-centro-civico-illuminati/": "2026-11-21",
   "u:https://giornalesm.com/verucchio-paesaggi-da-cinema-dal-29-novembre-quattro-film-e-una-mostra-tra-cinema-arte-e-territorio/": "2026-11-29",
   "u:https://giornalesm.com/verucchio-studenti-spagnoli-accolti-in-municipio-per-erasmus/": "2026-11-20",
