@@ -1,14 +1,14 @@
 {
  "inizializzata": true,
  "ultimo": {
-  "arengo": "2026-12-06T01:03:09+00:00",
-  "fonte:San Marino RTV": "2026-12-06T21:01:40+00:00",
-  "fonte:GiornaleSM": "2026-12-06T21:01:40+00:00",
-  "fonte:Insider": "2026-12-06T21:01:42+00:00",
-  "fonte:Libertas": "2026-12-06T21:01:43+00:00",
-  "fonte:Google News": "2026-12-06T21:02:02+00:00",
-  "fonte:Consiglio Grande e Generale": "2026-12-06T01:03:09+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-06T21:02:05+00:00"
+  "arengo": "2026-12-06T22:01:27+00:00",
+  "fonte:San Marino RTV": "2026-12-06T22:01:13+00:00",
+  "fonte:GiornaleSM": "2026-12-06T22:01:13+00:00",
+  "fonte:Insider": "2026-12-06T22:01:14+00:00",
+  "fonte:Libertas": "2026-12-06T22:01:16+00:00",
+  "fonte:Google News": "2026-12-06T22:01:17+00:00",
+  "fonte:Consiglio Grande e Generale": "2026-12-06T22:01:27+00:00",
+  "fonte:Ordinanze Affari Interni": "2026-12-06T22:01:23+00:00"
  },
  "pubblicati": [
   {
@@ -1404,6 +1404,7 @@
   "t:l estonia chiude tutti i valichi terrestri con la russia per motivi di sicurezza nazionale": "2026-12-01",
   "t:l igiene che il cliente non vede ma percepisce il metodo alfa clean entra nelle imprese": "2026-11-25",
   "t:l illusione dei numeri il bologna muove la classifica ma dimentica come si osa di giuseppe tassi dal serenissima sera": "2026-12-01",
+  "t:l intelligenza artificiale e l albero di natale di don luca bernardi": "2026-12-06",
   "t:l iran avrebbe usato starlink nella guerra contro gli stati uniti musk su tutte le furie": "2026-11-30",
   "t:l odore acre del cuore": "2026-11-24",
   "t:l opera anima e corpo collocata nella sala mammografia dell ospedale": "2026-11-27",
@@ -2496,6 +2497,7 @@
   "t:san marino attiva mente traccia il bilancio e lancia la campagna 2027": "2026-11-30",
   "t:san marino attivamente 25 novembre donne con disabilita e lavoro i diritti non possono piu attendere": "2026-11-23",
   "t:san marino aviosuperficie torraccia dibattito a domagnano 24 novembre": "2026-11-22",
+  "t:san marino bancarotta e truffa aggravata allo stato per oltre 300mila euro due condanne": "2026-12-06",
   "t:san marino bandi per ex centrale del latte e bar a ca rigo": "2026-11-29",
   "t:san marino baseball arriva lo spagnolo marc rodriguez": "2026-11-20",
   "t:san marino baseball arriva manuel zazza nuovo rinforzo dal nettuno": "2026-11-21",
@@ -5826,6 +5828,7 @@
   "u:https://www.libertas.sm/lassenza-ha-un-nome-il-podcast-che-racconta-tre-donne-scomparse/": "2026-11-24",
   "u:https://www.libertas.sm/lassociazione-san-marino-cina-a-shanghai-per-il-70-anniversario-dellorganizzazione-di-amicizia/": "2026-11-20",
   "u:https://www.libertas.sm/lavoro-migrazioni-e-dignita-universita-e-sindacati-insieme-per-i-diritti-delle-donne/": "2026-11-22",
+  "u:https://www.libertas.sm/lintelligenza-artificiale-e-lalbero-di-natale-di-don-luca-bernardi/": "2026-12-06",
   "u:https://www.libertas.sm/luce-e-gas-il-30-novembre-scade-il-termine-per-passare-alla-tariffa-fissa-la-tabella-esplicativa-di-csdl-e-sportello-consumatori/": "2026-11-28",
   "u:https://www.libertas.sm/marlu-apre-un-secondo-store-a-budapest-nuovo-punto-vendita-ad-arena-mall/": "2026-11-30",
   "u:https://www.libertas.sm/melissa-michelotti-debutta-nella-maratona-di-firenze-3h2022-al-traguardo/": "2026-12-01",
@@ -5886,6 +5889,7 @@
   "u:https://www.libertas.sm/san-marino-alla-conferenza-ministeriale-del-consiglio-deuropa-sullistruzione-lonfernini-a-podgorica/": "2026-12-04",
   "u:https://www.libertas.sm/san-marino-approva-la-legge-contro-violenze-e-molestie-nei-luoghi-di-lavoro/": "2026-11-26",
   "u:https://www.libertas.sm/san-marino-approva-la-legge-contro-violenze-e-molestie-sul-lavoro/": "2026-11-26",
+  "u:https://www.libertas.sm/san-marino-bancarotta-e-truffa-aggravata-allo-stato-per-oltre-300mila-euro-due-condanne/": "2026-12-06",
   "u:https://www.libertas.sm/san-marino-commercio-veicoli-legge-separazione-ex-tiro-a-volo-resoconto-integrale-del-consiglio-grande-e-generale-di-giovedi-26-novembre-pomeriggio-askanews/": "2026-11-27",
   "u:https://www.libertas.sm/san-marino-conclusa-lindagine-sui-fabbisogni-delle-imprese-i-dati-guideranno-la-formazione-professionale/": "2026-12-01",
   "u:https://www.libertas.sm/san-marino-consiglio-grande-e-generale-di-lunedi-30-novembre-2026-sera-resoconto-integrale-askanews/": "2026-12-01",
