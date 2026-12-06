@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-06T01:03:09+00:00",
-  "fonte:San Marino RTV": "2026-12-06T16:01:22+00:00",
-  "fonte:GiornaleSM": "2026-12-06T16:01:22+00:00",
-  "fonte:Insider": "2026-12-06T16:01:24+00:00",
-  "fonte:Libertas": "2026-12-06T16:01:25+00:00",
-  "fonte:Google News": "2026-12-06T16:01:26+00:00",
+  "fonte:San Marino RTV": "2026-12-06T17:01:17+00:00",
+  "fonte:GiornaleSM": "2026-12-06T17:01:17+00:00",
+  "fonte:Insider": "2026-12-06T17:01:19+00:00",
+  "fonte:Libertas": "2026-12-06T17:01:21+00:00",
+  "fonte:Google News": "2026-12-06T17:01:22+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-06T01:03:09+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-06T16:01:39+00:00"
  },
@@ -64,6 +64,34 @@
      "nome_fonte_config": "San Marino RTV",
      "parola": "nazionale ad acquaviva",
      "etichette": "Calcio Samm. Una doppietta di Yesica Menin e una rete di Elisa Terenzi valgono il primo storico successo della Nazionale sammarinese."
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "data": "2026-12-06T17:02:14+00:00",
+   "articoli": [
+    {
+     "titolo": "Natale delle Meraviglie, domenica da 'sold out'",
+     "url": "https://www.sanmarinortv.sm/news/attualita-c4/natale-delle-meraviglie-domenica-da-sold-out-a299506",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "baldasserona",
+     "etichette": "Attualità Parcheggi pieni, tantissimi pulman, contrade del Centro storico affollate di visitatori"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "data": "2026-12-06T17:02:14+00:00",
+   "articoli": [
+    {
+     "titolo": "Folgore, prima mini-fuga della stagione: frenano Virtus e Tre Fiori, la Juvenes/Dogana riparte",
+     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/folgore-prima-mini-fuga-della-stagione-frenano-virtus-e-tre-fiori-la-juvenes-dogana-riparte-a299508",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "virtus",
+     "etichette": "Calcio Samm. "
     }
    ]
   }
@@ -867,6 +895,7 @@
   "t:folgore lo scontro al vertice e tuo 2 0 alla virtus e 3 in classifica": "2026-11-21",
   "t:folgore pennarossa tutto in 10 minuti 1 1 ad acquaviva": "2026-11-24",
   "t:folgore prima da sola tre fiori 2 il cailungo beffa il cosmos": "2026-12-03",
+  "t:folgore prima mini fuga della stagione frenano virtus e tre fiori la juvenes dogana riparte": "2026-12-06",
   "t:folgore virtus zenoni partita sofferta vittoria di squadra": "2026-11-21",
   "t:fonte di acquaviva svelata la targa commemorativa": "2026-11-20",
   "t:forli 46enne cubano accecato dalla gelosia insegue la moglie in strada e la accoltella tre volte all addome lei e salva lui in carcere": "2026-11-24",
@@ -1183,6 +1212,7 @@
   "t:inserimento lavorativo delle persone con disabilita la csdl chiede maggiore responsabilita da parte delle aziende private": "2026-11-29",
   "t:insider delle 18 il tg di domenica 22 novembre": "2026-11-22",
   "t:insider delle 18 il tg di domenica 29 novembre": "2026-11-29",
+  "t:insider delle 18 il tg di domenica 6 dicembre": "2026-12-06",
   "t:insider delle 18 il tg di giovedi 26 novembre": "2026-11-26",
   "t:insider delle 18 il tg di giovedi 3 dicembre": "2026-12-03",
   "t:insider delle 18 il tg di lunedi 23 novembre": "2026-11-23",
@@ -1427,6 +1457,7 @@
   "t:la reggenza nelle scuole cfp dogana ca ragni e falciano": "2026-12-03",
   "t:la reggenza visita le scuole prima tappa a chiesanuova e acquaviva": "2026-11-26",
   "t:la reggiana batte l ostiamare il latina travolge il grosseto": "2026-12-01",
+  "t:la reggiana si salva al 91 ponsi acciuffa il 2 2 con la pianese": "2026-12-06",
   "t:la repubblica di san marino a expo belgrado 2027 annunciata ufficialmente la partecipazione alla presenza del segretario generale bie dimitri kerkentzes": "2026-11-20",
   "t:la repubblica di san marino porta la propria visione di turismo sostenibile agli stati generali di roma": "2026-11-20",
   "t:la rinascita dell ecomostro di acquaviva": "2026-11-21",
@@ -1561,6 +1592,7 @@
   "t:mondiale femminile l italia ci sara per la terza volta di fila 2 0 alla finlandia e qualificazione": "2026-12-06",
   "t:mondiali 2030 l apas di san marino rilancia la denuncia sui cani randagi in marocco": "2026-11-20",
   "t:mondiali di danza sportiva a san marino 736 atleti da 38 paesi": "2026-11-20",
+  "t:mondiali in vasca corta bronzi per curtis e cerasuolo e italia 7a nel medagliere": "2026-12-06",
   "t:mondiali in vasca corta cadono 6 record del mondo prima medaglia italia con il bronzo di razzetti": "2026-12-02",
   "t:mondolfo pesaro urbino arrestato 25enne albanese con oltre un chilo di cocaina": "2026-12-03",
   "t:montalbo esumazione delle tombe degli animali richieste per il ritiro delle ceneri entro il 24 novembre": "2026-11-20",
@@ -1612,6 +1644,7 @@
   "t:natale delle meraviglie 2026 2027 si accendono le luminarie nel cuore del centro storico di san marino sabato inaugura il villaggio degli elfi": "2026-11-26",
   "t:natale delle meraviglie 2026 2027 si accendono le luminarie nel cuore del centro storico sabato inaugura il villaggio degli elfi": "2026-11-26",
   "t:natale delle meraviglie al teatro titano il concerto a lume di candela il natale in un alfabeto di note": "2026-12-02",
+  "t:natale delle meraviglie domenica da sold out": "2026-12-06",
   "t:natale delle meraviglie quattro giorni di spettacoli e musica nel cuore di san marino": "2026-12-04",
   "t:natale delle meraviglie san marino si prepara al ponte dell immacolata quattro giorni di musica spettacoli e mercatini": "2026-12-03",
   "t:natale delle meraviglie spazio alla solidarieta con gli angeli della sums femminile": "2026-11-29",
@@ -4375,6 +4408,7 @@
   "u:https://insider.sm/insider-delle-18-2026-12-03/": "2026-12-03",
   "u:https://insider.sm/insider-delle-18-2026-12-04/": "2026-12-04",
   "u:https://insider.sm/insider-delle-18-2026-12-05/": "2026-12-05",
+  "u:https://insider.sm/insider-delle-18-2026-12-06/": "2026-12-06",
   "u:https://insider.sm/intelligenza-artificiale-e-lavoro-a-san-marino-la-cdls-chiede-un-tavolo-con-istituzioni-e-parti-sociali/": "2026-11-20",
   "u:https://insider.sm/investimenti-da-50-milioni-e-rendimenti-fino-al-10-al-mese-coinvolti-anche-risparmiatori-riminesi/": "2026-11-30",
   "u:https://insider.sm/israele-eisenkot-trova-lintesa-con-bennett-per-il-nuovo-governo/": "2026-12-02",
@@ -5959,6 +5993,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/morto-raffaele-della-valle-a-il-colibri-su-rtv-racconto-il-caso-tortora-a299411": "2026-12-04",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/myrta-confidential-di-maio-e-casini-tra-politica-e-vita-privata-a298826": "2026-11-21",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/myrta-confidential-di-maio-e-casini-tra-politica-e-vita-privata-stasera-su-san-marino-rtv-a298826": "2026-11-21",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/natale-delle-meraviglie-domenica-da-sold-out-a299506": "2026-12-06",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/natale-delle-meraviglie-spazio-alla-solidarieta-con-gli-angeli-della-sums-femminile-a299158": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/no-alla-pena-di-morte-san-marino-ribadisce-l-impegno-tra-gli-applausi-a299294": "2026-12-01",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/nuova-sessione-di-casting-per-il-dreaming-san-marino-song-contest-a298841": "2026-11-21",
@@ -6490,6 +6525,7 @@
   "u:https://www.sanmarinortv.sm/sport/altri-sport-c19/i-piu-grandi-combattenti-italiani-della-storia-a298988": "2026-11-25",
   "u:https://www.sanmarinortv.sm/sport/altri-sport-c19/italia-da-leggenda-poker-in-coppa-davis-musetti-piega-la-spagna-di-alcaraz-a299205": "2026-11-30",
   "u:https://www.sanmarinortv.sm/sport/altri-sport-c19/la-spagna-sconfigge-la-gran-bretagna-ed-e-in-finale-di-coppa-davis-a299146": "2026-11-28",
+  "u:https://www.sanmarinortv.sm/sport/altri-sport-c19/mondiali-in-vasca-corta-bronzi-per-curtis-e-cerasuolo-e-italia-7a-nel-medagliere-a299509": "2026-12-06",
   "u:https://www.sanmarinortv.sm/sport/altri-sport-c19/mondiali-in-vasca-corta-cadono-6-record-del-mondo-prima-medaglia-italia-con-il-bronzo-di-razzetti-a299329": "2026-12-02",
   "u:https://www.sanmarinortv.sm/sport/altri-sport-c19/pescare-show-2027-ecco-le-novita-confermate-le-premiazioni-del-trofeo-repubblica-di-san-marino-a299118": "2026-11-27",
   "u:https://www.sanmarinortv.sm/sport/altri-sport-c19/prima-vittoria-in-carriera-per-lara-colturi-nello-slalom-di-grugl-e-in-testa-alla-classifica-di-coppa-del-mondo-a298858": "2026-11-21",
@@ -6540,6 +6576,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/l-atalanta-u23-sbaglia-un-rigore-l-ostiamare-tiene-lo-0-0-a298853": "2026-11-21",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/la-pianese-acciuffa-il-2-2-col-pescara-al-910-a299154": "2026-11-28",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/la-reggiana-batte-l-ostiamare-il-latina-travolge-il-grosseto-a299289": "2026-12-01",
+  "u:https://www.sanmarinortv.sm/sport/calcio-c14/la-reggiana-si-salva-al-910-ponsi-acciuffa-il-2-2-con-la-pianese-a299505": "2026-12-06",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/la-samb-ritrova-il-sorriso-in-casa-della-vis-1-0-e-pesaro-ancora-ultima-a299231": "2026-11-30",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/lo-spezia-rimonta-il-pineto-grazie-a-2-autoreti-2-1-a299181": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/mondiale-femminile-l-italia-ci-sara-per-la-terza-volta-di-fila-2-0-alla-finlandia-e-qualificazione-a299498": "2026-12-06",
@@ -6585,6 +6622,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/faetano-elia-che-emozione-i-quattro-goal-questa-vittoria-puo-essere-la-svolta-a299160": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/finlandia-san-marino-7-2-storica-doppietta-di-nanni-a298555": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/folgore-prima-da-sola-tre-fiori-20-il-cailungo-beffa-il-cosmos-a299363": "2026-12-03",
+  "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/folgore-prima-mini-fuga-della-stagione-frenano-virtus-e-tre-fiori-la-juvenes-dogana-riparte-a299508": "2026-12-06",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-i-risultati-della-12-giornata-a299420": "2026-12-04",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-i-risulti-della-decima-giornata-a298700": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-il-tre-penne-beffa-la-virtus-allo-scadere-a299116": "2026-11-27",
