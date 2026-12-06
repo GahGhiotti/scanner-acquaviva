@@ -2,29 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-06T01:03:09+00:00",
-  "fonte:San Marino RTV": "2026-12-06T14:01:28+00:00",
-  "fonte:GiornaleSM": "2026-12-06T14:01:28+00:00",
-  "fonte:Insider": "2026-12-06T14:01:30+00:00",
-  "fonte:Libertas": "2026-12-06T14:01:31+00:00",
-  "fonte:Google News": "2026-12-06T14:01:33+00:00",
+  "fonte:San Marino RTV": "2026-12-06T15:01:20+00:00",
+  "fonte:GiornaleSM": "2026-12-06T15:01:20+00:00",
+  "fonte:Insider": "2026-12-06T15:01:22+00:00",
+  "fonte:Libertas": "2026-12-06T15:01:23+00:00",
+  "fonte:Google News": "2026-12-06T15:01:25+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-06T01:03:09+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-06T13:02:03+00:00"
  },
  "pubblicati": [
-  {
-   "id": 65,
-   "data": "2026-12-03T15:02:00+00:00",
-   "articoli": [
-    {
-     "titolo": "Torna il Sogno di Elly, una giornata di sport per il futuro pattinodromo di San Marino",
-     "url": "https://insider.sm/torna-il-sogno-di-elly-una-giornata-di-sport-per-il-futuro-pattinodromo-di-san-marino/",
-     "fonte": "Insider",
-     "nome_fonte_config": "Insider",
-     "parola": "solidarieta ad acquaviva",
-     "etichette": "Attualità In evidenza San Marino Sport e solidarietà nel ricordo di Elly Mattiuzzo. Domenica 6 dicembre, alle 16.30, la palestra della scuola elementare di Acquaviva ospiterà la quinta edizione de Il… L'articolo Torna il Sogno di Elly, una giornata di sport per il futuro pattinodromo di San Marino proviene da Insider.sm . Sport e s"
-    }
-   ]
-  },
   {
    "id": 66,
    "data": "2026-12-05T08:02:19+00:00",
