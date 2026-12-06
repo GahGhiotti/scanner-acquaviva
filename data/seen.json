@@ -2,29 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-06T01:03:09+00:00",
-  "fonte:San Marino RTV": "2026-12-06T08:01:12+00:00",
-  "fonte:GiornaleSM": "2026-12-06T08:01:12+00:00",
-  "fonte:Insider": "2026-12-06T08:01:14+00:00",
-  "fonte:Libertas": "2026-12-06T08:01:14+00:00",
-  "fonte:Google News": "2026-12-06T08:01:15+00:00",
+  "fonte:San Marino RTV": "2026-12-06T09:01:22+00:00",
+  "fonte:GiornaleSM": "2026-12-06T09:01:23+00:00",
+  "fonte:Insider": "2026-12-06T09:01:26+00:00",
+  "fonte:Libertas": "2026-12-06T09:01:27+00:00",
+  "fonte:Google News": "2026-12-06T09:01:29+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-06T01:03:09+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-06T08:01:18+00:00"
  },
  "pubblicati": [
-  {
-   "id": 62,
-   "data": "2026-12-03T08:02:28+00:00",
-   "articoli": [
-    {
-     "titolo": "Virtus e Tre Penne non si fanno male, il Cailungo sorprende il Cosmos",
-     "url": "https://insider.sm/virtus-e-tre-penne-non-si-fanno-male-il-cailungo-sorprende-il-cosmos/",
-     "fonte": "Insider",
-     "nome_fonte_config": "Insider",
-     "parola": "virtus",
-     "etichette": "In evidenza San Marino Sport La Folgore mantiene il primato solitario al termine dell’undicesima giornata del campionato sammarinese. Il big match di Acquaviva tra Virtus e Tre Penne termina 0-0, mentre… L'articolo Virtus e Tre Penne non si fanno male, il Cailungo sorprende il Cosmos proviene da Insider.sm . La Folgore mantiene"
-    }
-   ]
-  },
   {
    "id": 63,
    "data": "2026-12-03T13:02:18+00:00",
@@ -2652,6 +2638,7 @@
   "t:san marino i capifamiglia e pro san marino presentano sette referendum al collegio dei garanti": "2026-12-01",
   "t:san marino i capifamiglia ieri e stata iniettata la prima dose della condanna a morte della democrazia": "2026-11-26",
   "t:san marino i capifamiglia referendum fissate le udienze davanti al collegio garante": "2026-11-21",
+  "t:san marino i capitani reggenti in visita alle scuole del titano la giornata raccontata in foto": "2026-12-06",
   "t:san marino i partner della federcalcio allo stadium prima della sfida con la bielorussia": "2026-12-02",
   "t:san marino i sindacati chiedono piu diritti per le badanti si ratifichi al piu presto la convenzione oil 189": "2026-11-24",
   "t:san marino icee nessun rinvio della riforma prosegue il percorso previsto dalla legge": "2026-12-02",
@@ -3943,6 +3930,7 @@
   "u:https://giornalesm.com/san-marino-i-capifamiglia-1848-2026-leuropa-ha-nuovamente-bisogno-della-primavera-dei-popoli/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-i-capifamiglia-ieri-e-stata-iniettata-la-prima-dose-della-condanna-a-morte-della-democrazia/": "2026-11-26",
   "u:https://giornalesm.com/san-marino-i-capifamiglia-referendum-fissate-le-udienze-davanti-al-collegio-garante/": "2026-11-21",
+  "u:https://giornalesm.com/san-marino-i-capitani-reggenti-in-visita-alle-scuole-del-titano-la-giornata-raccontata-in-foto/": "2026-12-06",
   "u:https://giornalesm.com/san-marino-icee-nessun-rinvio-della-riforma-prosegue-il-percorso-previsto-dalla-legge/": "2026-12-02",
   "u:https://giornalesm.com/san-marino-il-14-dicembre-conferenza-sui-piccoli-stati-al-kursaal-con-il-prof-de-vergottini/": "2026-12-06",
   "u:https://giornalesm.com/san-marino-il-26-novembre-si-accende-il-natale-delle-meraviglie/": "2026-11-24",
