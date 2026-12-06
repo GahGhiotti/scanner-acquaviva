@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-06T01:03:09+00:00",
-  "fonte:San Marino RTV": "2026-12-06T05:01:32+00:00",
-  "fonte:GiornaleSM": "2026-12-06T05:01:32+00:00",
-  "fonte:Insider": "2026-12-06T05:01:37+00:00",
-  "fonte:Libertas": "2026-12-06T05:01:38+00:00",
-  "fonte:Google News": "2026-12-06T05:01:39+00:00",
+  "fonte:San Marino RTV": "2026-12-06T06:01:41+00:00",
+  "fonte:GiornaleSM": "2026-12-06T06:01:42+00:00",
+  "fonte:Insider": "2026-12-06T06:01:45+00:00",
+  "fonte:Libertas": "2026-12-06T06:01:46+00:00",
+  "fonte:Google News": "2026-12-06T06:01:47+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-06T01:03:09+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-06T02:01:54+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-06T06:01:59+00:00"
  },
  "pubblicati": [
   {
@@ -122,18 +122,23 @@
      "etichette": "Calcio Samm. Ad Acquaviva battuta Gibilterra 3-0 nella seconda amichevole della sua storia. Doppietta per Yesica Menin, a segno anche Elisa Terenzi"
     }
    ]
-  }
- ],
- "in_attesa": [
+  },
   {
-   "titolo": "Calcio Femminile: San Marino scrive la storia, Gibilterra ko 3-0",
-   "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/calcio-femminile-san-marino-scrive-la-storia-gibilterra-ko-3-0-a299489",
-   "fonte": "San Marino RTV",
-   "nome_fonte_config": "San Marino RTV",
-   "parola": "nazionale ad acquaviva",
-   "etichette": "Calcio Samm. Una doppietta di Yesica Menin e una rete di Elisa Terenzi valgono il primo storico successo della Nazionale sammarinese."
+   "id": 69,
+   "data": "2026-12-06T06:02:02+00:00",
+   "articoli": [
+    {
+     "titolo": "Calcio Femminile: San Marino scrive la storia, Gibilterra ko 3-0",
+     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/calcio-femminile-san-marino-scrive-la-storia-gibilterra-ko-3-0-a299489",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "nazionale ad acquaviva",
+     "etichette": "Calcio Samm. Una doppietta di Yesica Menin e una rete di Elisa Terenzi valgono il primo storico successo della Nazionale sammarinese."
+    }
+   ]
   }
  ],
+ "in_attesa": [],
  "visti": {
   "t:1 2 3 scena il teatro per famiglie prosegue con sapore di sale l odissea di una sardina": "2026-12-04",
   "t:1 trofeo internazionale montecerreto san marino capitale internazionale della raffa": "2026-11-22",
@@ -2598,6 +2603,7 @@
   "t:san marino ex tiro a volo di murata addio all abbandono via libera al nuovo parco pubblico con aree verdi sport all aperto e giochi inclusivi dal serenissima sera": "2026-12-01",
   "t:san marino ex tiro a volo di murata parte l iter della legge popolare": "2026-11-27",
   "t:san marino fabbisogni delle imprese incrocio tra domanda e offerta di lavoro c e tempo fino al 30 novembre": "2026-11-30",
+  "t:san marino famiglie in difficolta assistenza domiciliare e vittime delle truffe oltre 800mila euro per il sociale": "2026-12-06",
   "t:san marino fattura elettronica interna obbligatoria dal 1 gennaio 2027": "2026-11-28",
   "t:san marino fatturazione elettronica obbligatoria dal 2027 via libera del consiglio": "2026-11-28",
   "t:san marino fc domagnano amati soddisfatto per la vittoria in rimonta avevamo l urgenza di fare punti": "2026-11-30",
@@ -2728,6 +2734,7 @@
   "t:san marino la segreteria agli affari interni nessun rinvio della riforma icee": "2026-12-02",
   "t:san marino la segreteria al territorio rilancia la cultura della prevenzione": "2026-11-20",
   "t:san marino la solidarieta della colletta alimentare e le sentenze su banca cis e giustizia l intervento di maria adele selva in consiglio grande e generale": "2026-11-23",
+  "t:san marino la vignetta del giorno": "2026-12-06",
   "t:san marino la vignetta del giorno dal serenissima sera": "2026-11-23",
   "t:san marino la vignetta del giorno i puntini di superciacci": "2026-12-04",
   "t:san marino la virtus batte il fiorentino nel primo posticipo del day10 decisivo beccari nel finale": "2026-11-20",
@@ -2751,6 +2758,7 @@
   "t:san marino lutto nel sindacato sammarinese e scomparso gian carlo felici il ricordo della cdls e della segretaria generale milena frulli": "2026-12-03",
   "t:san marino malattie oncologiche piu diritti sul lavoro dal serenissima sera": "2026-12-03",
   "t:san marino marco podeschi il caro bollette il caro consenso e quella insopportabile abitudine degli editorialisti di ragionare di enrico lazzari": "2026-11-30",
+  "t:san marino massimo bonini incaricato dal governo per scovare talenti per le olimpiadi del 2028": "2026-12-06",
   "t:san marino matteo zeppa rete sulla vicenda banca cis il colpo di stato era vero ed e stato certificato in tribunale sul caso casali non ci sto a usare le persone come arma per fare battaglia politica": "2026-11-24",
   "t:san marino matthias martelli porta in scena il san francesco di dario fo e franca rame": "2026-11-30",
   "t:san marino mercoledi 25 novembre la trappola di venere torna a domagnano": "2026-11-23",
@@ -2901,6 +2909,7 @@
   "t:san marino tre donne e tre libri per raccontare come ricominciare a dogana la serata rinascere": "2026-11-26",
   "t:san marino tre open day alla scuola superiore dal prossimo anno debutta il liceo delle scienze umane": "2026-11-20",
   "t:san marino trionfa alle regionali di beach bocce montecerreto vola al trofeo coni": "2026-11-20",
+  "t:san marino tumore al pancreas in italia il nuovo farmaco diventa gratuito anche l iss lo garantira ai propri assistiti": "2026-12-06",
   "t:san marino tutela dei minori usgi in repubblica casi ancora irrisolti": "2026-11-26",
   "t:san marino tutto quello che e successo sul titano oggi l elenco di tutti gli articoli pubblicati in una sola pagina": "2026-11-21",
   "t:san marino udienza 60 anniversario sacrificio industriale sammarinese photogallery": "2026-11-20",
@@ -2917,6 +2926,7 @@
   "t:san marino usl approvato il pdl contro violenze e molestie sul lavoro": "2026-11-26",
   "t:san marino usl i bambini sono i fiori piu belli domenica 22 vi aspettiamo in galleria carisp": "2026-11-22",
   "t:san marino venerdi 4 dicembre al centro sociale di fiorentino la presentazione di sei e uno racconti di emanuele ponziano": "2026-12-04",
+  "t:san marino vermilion vestige il filo rosso presentato alla reggenza il catalogo della mostra contro la violenza di genere 20 opere e storie vere": "2026-12-06",
   "t:san marino verso l unione europea il confronto prosegue ad acquaviva": "2026-11-20",
   "t:san marino verso la ratifica dell accordo di associazione con l ue": "2026-11-23",
   "t:san marino vertenza frontalieri sulla doppia tassazione delle pensioni l afis valuta il ricorso in sede europea": "2026-12-04",
@@ -3811,6 +3821,7 @@
   "u:https://giornalesm.com/rimini-via-delle-piante-chiusa-per-lavori-dal-23-novembre/": "2026-11-23",
   "u:https://giornalesm.com/roma-donna-trovata-morta-a-prima-porta-diffuse-le-foto-dei-calzini-per-identificarla/": "2026-11-30",
   "u:https://giornalesm.com/romagna-troppa-aggressivita-in-campo-e-polemiche-sui-social-sospesi-i-campionati-amatoriali-di-basket-tra-forli-cesena-e-ravenna/": "2026-11-26",
+  "u:https://giornalesm.com/saan-mariono-massimo-bonini-incaricato-dal-governo-per-scovare-talenti-per-le-olimpiadi-del-2028/": "2026-12-06",
   "u:https://giornalesm.com/sabato-21-novembre-rimini-accende-il-sogno-del-natale-100-chilometri-di-luci-dalla-citta-al-mare/": "2026-11-20",
   "u:https://giornalesm.com/san-clemente-sabato-28-novembre-torna-benvenuto-nuovoevo/": "2026-11-25",
   "u:https://giornalesm.com/san-clemente-svelata-letichetta-dellolio-comunale-disegnata-a-scuola/": "2026-11-28",
@@ -3880,6 +3891,7 @@
   "u:https://giornalesm.com/san-marino-ex-tiro-a-volo-di-murata-addio-allabbandono-via-libera-al-nuovo-parco-pubblico-con-aree-verdi-sport-allaperto-e-giochi-inclusivi-dal-serenissima-sera/": "2026-12-01",
   "u:https://giornalesm.com/san-marino-ex-tiro-a-volo-di-murata-parte-liter-della-legge-popolare/": "2026-11-27",
   "u:https://giornalesm.com/san-marino-fabbisogni-delle-imprese-incrocio-tra-domanda-e-offerta-di-lavoro-ce-tempo-fino-al-30-novembre/": "2026-11-30",
+  "u:https://giornalesm.com/san-marino-famiglie-in-difficolta-assistenza-domiciliare-e-vittime-delle-truffe-oltre-800mila-euro-per-il-sociale/": "2026-12-06",
   "u:https://giornalesm.com/san-marino-fattura-elettronica-interna-obbligatoria-dal-1-gennaio-2027/": "2026-11-28",
   "u:https://giornalesm.com/san-marino-fc-domagnano-amati-soddisfatto-per-la-vittoria-in-rimonta-avevamo-lurgenza-di-fare-punti/": "2026-11-30",
   "u:https://giornalesm.com/san-marino-federazione-sammarinese-tennis-alletti-sconfitta-al-primo-turno-ad-antalya/": "2026-12-02",
@@ -3940,6 +3952,7 @@
   "u:https://giornalesm.com/san-marino-la-prima-pagina-del-sera-10/": "2026-11-26",
   "u:https://giornalesm.com/san-marino-la-prima-pagina-del-sera-del-3-dicembre-2026/": "2026-12-03",
   "u:https://giornalesm.com/san-marino-la-solidarieta-della-colletta-alimentare-e-le-sentenze-su-banca-cis-e-giustizia-lintervento-di-maria-adele-selva-in-consiglio-grande-e-generale/": "2026-11-23",
+  "u:https://giornalesm.com/san-marino-la-vignetta-del-giorno-3/": "2026-12-06",
   "u:https://giornalesm.com/san-marino-la-vignetta-del-giorno-dal-serenissima-sera-12/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-lagenzia-di-informazione-finanziaria-cerca-personale/": "2026-11-28",
   "u:https://giornalesm.com/san-marino-lapprofondimento-cronaca-un-anno-e-mezzo-inflitto-a-steven-james-dagli-abusi-su-quattro-bambini-al-caso-del-lavoro-negli-asili-nido-dal-serenissima-sera/": "2026-11-23",
@@ -4035,6 +4048,7 @@
   "u:https://giornalesm.com/san-marino-telenovela-pelliccioni-motus-liberi-il-paese-ha-bisogno-di-risposte-non-di-questioni-personali-dal-serenissima-sera/": "2026-11-26",
   "u:https://giornalesm.com/san-marino-tennistavolo-juvenes-tra-luci-e-ombre-nelle-marche-la-b2-cede-al-fotofinish-con-il-tt-vita-ma-resta-terza-la-d3-travolge-montemarciano-7-0-e-vola-in-vetta/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-titoli-di-stato-pronta-una-nuova-emissione-da-50-milioni-di-euro-dal-serenissima-sera/": "2026-12-04",
+  "u:https://giornalesm.com/san-marino-tumore-al-pancreas-in-italia-il-nuovo-farmaco-diventa-gratuito-anche-liss-lo-garantira-ai-propri-assistiti/": "2026-12-06",
   "u:https://giornalesm.com/san-marino-udienza-60-anniversario-sacrificio-industriale-sammarinese-photogallery/": "2026-11-20",
   "u:https://giornalesm.com/san-marino-uds-chiede-verifiche-su-ex-reggente-e-militare-reintegrato/": "2026-11-25",
   "u:https://giornalesm.com/san-marino-un-fine-settimana-tra-fiabe-natalizie-teatro-musica-a-lume-di-candela-e-grandi-esposizioni-darte-la-guida-agli-appuntamenti-dal-4-all8-dicembre/": "2026-12-03",
@@ -4042,6 +4056,7 @@
   "u:https://giornalesm.com/san-marino-usl-approvato-il-pdl-contro-violenze-e-molestie-sul-lavoro/": "2026-11-26",
   "u:https://giornalesm.com/san-marino-usl-i-bambini-sono-i-fiori-piu-belli-domenica-22-vi-aspettiamo-in-galleria-carisp/": "2026-11-22",
   "u:https://giornalesm.com/san-marino-venerdi-4-dicembre-al-centro-sociale-di-fiorentino-la-presentazione-di-sei-e-uno-racconti-di-emanuele-ponziano/": "2026-12-04",
+  "u:https://giornalesm.com/san-marino-vermilion-vestige-il-filo-rosso-presentato-alla-reggenza-il-catalogo-della-mostra-contro-la-violenza-di-genere-20-opere-e-storie-vere/": "2026-12-06",
   "u:https://giornalesm.com/san-marino-vertenza-frontalieri-sulla-doppia-tassazione-delle-pensioni-lafis-valuta-il-ricorso-in-sede-europea/": "2026-12-04",
   "u:https://giornalesm.com/san-marino-video-incendio-serravalle/": "2026-11-29",
   "u:https://giornalesm.com/san-marino-violenza-e-molestie-sul-lavoro-csu-finalmente-la-legge-ora-strumenti-concreti-per-far-emergere-e-reprimere-il-fenomeno/": "2026-11-26",
