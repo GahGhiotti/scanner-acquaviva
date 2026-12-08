@@ -19,7 +19,7 @@ from pathlib import Path
 import yaml
 
 from . import fonti as F
-from .doppioni import priorita, stessa_notizia
+from .doppioni import forse_stessa_notizia, priorita, stessa_notizia
 from .filtro import Filtro, estratto
 from .memoria import Memoria
 from .telegram import categoria, invia, post_telegram, post_whatsapp
@@ -75,6 +75,31 @@ def e_notte(cfg: dict, ora: datetime | None = None) -> bool:
     h = ora.hour
     da, a = sn["dalle"], sn["alle"]
     return (da <= h or h < a) if da > a else (da <= h < a)
+
+
+def forse_doppione(art: F.Articolo, pubblicati: list[dict]) -> dict | None:
+    """Un post già uscito che forse parla della stessa notizia (solo per avvisare)."""
+    nuovo = f"{art.titolo} {art.etichette}"
+    for p in reversed(pubblicati):
+        for a in p["articoli"]:
+            if forse_stessa_notizia(nuovo, f"{a['titolo']} {a.get('etichette', '')}"):
+                return {**a, "data": p.get("data", "")}
+    return None
+
+
+def avviso_doppione(sospetto: dict) -> str:
+    quando = ""
+    try:
+        d = datetime.fromisoformat(sospetto["data"]).astimezone(ZoneInfo("Europe/San_Marino"))
+        quando = f", {d:%d/%m alle %H:%M}"
+    except (KeyError, ValueError):
+        pass
+    return (
+        "⚠️ Possibile doppione\n"
+        "Il prossimo post forse parla della stessa notizia già pubblicata:\n"
+        f"«{sospetto['titolo']}» ({sospetto['fonte']}{quando})\n"
+        "Se è così, su WhatsApp puoi saltarlo."
+    )
 
 
 def in_dizionario(art: F.Articolo) -> dict:
@@ -223,10 +248,15 @@ def main() -> int:
         if args.prova:
             memoria.pubblicati.append({"id": None, "data": adesso, "articoli": [in_dizionario(art)]})
             continue
+        sospetto = forse_doppione(art, memoria.pubblicati)
+        if sospetto:
+            print(f"    forse doppione di: {sospetto['titolo']} ({sospetto['fonte']})")
         try:
             mid = invia(token, canale, post_telegram(art, cfg), anteprima=art.url)
             memoria.pubblicati.append({"id": mid, "data": adesso, "articoli": [in_dizionario(art)]})
             if privato:
+                if sospetto:  # messaggio separato, così la copia per WhatsApp resta pulita
+                    invia(token, privato, avviso_doppione(sospetto), html_mode=False)
                 invia(token, privato, post_whatsapp(art, cfg), html_mode=False)
         except Exception as e:
             print(f"  ! invio non riuscito, riprovo al prossimo giro ({e})")

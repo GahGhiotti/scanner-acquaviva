@@ -49,3 +49,24 @@ def test_post_whatsapp_ha_entrambi_i_canali():
     t = post_whatsapp(Articolo("Titolo", "https://rtv/x", "San Marino RTV", True), CFG)
     assert "WhatsApp: https://whatsapp.com/channel/" in t
     assert "Telegram: https://t.me/acquavivanews" in t
+
+
+def test_forse_doppione_elly():
+    from scanner.doppioni import forse_stessa_notizia
+    a = ("Acquaviva, San Marino. Pattinaggio e raccolta fondi per Il Sogno di Elly "
+         "Prima Pagina San Marino Sport Domenica 6 dicembre ad Acquaviva si è svolta la quinta edizione de Il Sogno di "
+         "Elly, iniziativa della Federazione Sammarinese Roller Sports per realizzare un pattinodromo sul Titano.")
+    b = ("San Marino, sport e musica nel ricordo di Elly Mattiuzzo: successo per la quinta edizione del gala "
+         "Attualità In evidenza San Marino Sport, musica dal vivo e solidarietà nel ricordo di Elly Mattiuzzo. "
+         "Grande partecipazione domenica 6 dicembre ad Acquaviva per la quinta edizione de Il Sogno di")
+    assert forse_stessa_notizia(a, b)
+    # due partite diverse della Virtus: nessun avviso
+    c = "Tre Penne-Virtus, uno 0-0 che premia la Folgore Calcio Samm. Ai punti meglio i neroverdi, palo di Buonocunto"
+    d = "San Marino. Calcio, Domagnano – Virtus 1-5 Sport La Virtus dilaga a Domagnano con la doppietta di Rossi"
+    assert not forse_stessa_notizia(c, d)
+
+
+def test_avviso_doppione_testo():
+    from scanner.__main__ import avviso_doppione
+    t = avviso_doppione({"titolo": "Il Sogno di Elly", "fonte": "GiornaleSM", "data": "2026-12-08T09:01:00+00:00"})
+    assert t.startswith("⚠️ Possibile doppione") and "«Il Sogno di Elly» (GiornaleSM, 08/12 alle 10:01)" in t

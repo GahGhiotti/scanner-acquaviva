@@ -39,3 +39,23 @@ def priorita(nome_fonte: str, cfg: dict) -> int:
     """Più basso = più importante. Le fonti non in elenco (es. Google News) vanno in fondo."""
     ordine = cfg.get("priorita_fonti") or []
     return ordine.index(nome_fonte) if nome_fonte in ordine else len(ordine)
+
+
+# Per il "forse doppione" si confrontano titolo + prime righe; queste parole
+# compaiono in troppe notizie per dire che due articoli parlano della stessa cosa.
+GENERICHE = set(
+    """
+    sport sportiva sportivo attualita evidenza prima pagina articolo sammarinese sammarinesi
+    lunedi martedi mercoledi giovedi venerdi sabato domenica
+    gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre
+    anno anni giorno giornata grande grandi parte presso dove alle ore
+    """.split()
+)
+
+
+def forse_stessa_notizia(a: str, b: str) -> bool:
+    """Criterio largo, solo per avvisare Gah: almeno 4 parole significative in comune
+    tra titolo + prime righe dei due articoli."""
+    pa = parole_significative(a) - GENERICHE
+    pb = parole_significative(b) - GENERICHE
+    return len(pa & pb) >= 4
