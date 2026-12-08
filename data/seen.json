@@ -2,29 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-08T15:39:43+00:00",
-  "fonte:San Marino RTV": "2026-12-08T19:01:24+00:00",
-  "fonte:GiornaleSM": "2026-12-08T19:01:25+00:00",
-  "fonte:Insider": "2026-12-08T19:01:27+00:00",
-  "fonte:Libertas": "2026-12-08T19:01:28+00:00",
-  "fonte:Google News": "2026-12-08T19:01:30+00:00",
+  "fonte:San Marino RTV": "2026-12-08T20:01:47+00:00",
+  "fonte:GiornaleSM": "2026-12-08T20:01:47+00:00",
+  "fonte:Insider": "2026-12-08T20:01:50+00:00",
+  "fonte:Libertas": "2026-12-08T20:01:50+00:00",
+  "fonte:Google News": "2026-12-08T20:01:52+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-08T15:39:43+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-08T19:01:31+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-08T20:01:55+00:00"
  },
  "pubblicati": [
-  {
-   "id": 68,
-   "data": "2026-12-05T19:02:22+00:00",
-   "articoli": [
-    {
-     "titolo": "Calcio: storica prima vittoria per la Nazionale femminile di San Marino",
-     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/calcio-storica-prima-vittoria-per-la-nazionale-femminile-di-san-marino-a299487",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "nazionale ad acquaviva",
-     "etichette": "Calcio Samm. Ad Acquaviva battuta Gibilterra 3-0 nella seconda amichevole della sua storia. Doppietta per Yesica Menin, a segno anche Elisa Terenzi"
-    }
-   ]
-  },
   {
    "id": 69,
    "data": "2026-12-06T06:02:02+00:00",
