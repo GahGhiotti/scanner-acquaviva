@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-07T19:01:39+00:00",
-  "fonte:San Marino RTV": "2026-12-08T10:01:18+00:00",
-  "fonte:GiornaleSM": "2026-12-08T10:01:19+00:00",
-  "fonte:Insider": "2026-12-08T10:01:20+00:00",
-  "fonte:Libertas": "2026-12-08T10:01:21+00:00",
-  "fonte:Google News": "2026-12-08T10:01:23+00:00",
+  "fonte:San Marino RTV": "2026-12-08T11:01:27+00:00",
+  "fonte:GiornaleSM": "2026-12-08T11:01:27+00:00",
+  "fonte:Insider": "2026-12-08T11:01:29+00:00",
+  "fonte:Libertas": "2026-12-08T11:01:30+00:00",
+  "fonte:Google News": "2026-12-08T11:01:32+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-07T19:01:39+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-08T10:01:29+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-08T11:01:33+00:00"
  },
  "pubblicati": [
   {
@@ -130,6 +130,20 @@
      "nome_fonte_config": "GiornaleSM",
      "parola": "raccolta fondi ad acquaviva",
      "etichette": "Prima Pagina San Marino Sport Domenica 6 dicembre ad Acquaviva si è svolta la quinta edizione de Il Sogno di Elly, iniziativa della Federazione Sammarinese Roller Sports per realizzare un pattinodromo sul Titano. Domenica 6 dicembre, presso la palestra delle scuole elementari di Acquaviva, si è tenuta la quinta edizione della ma"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "data": "2026-12-08T11:01:35+00:00",
+   "articoli": [
+    {
+     "titolo": "San Marino, sport e musica nel ricordo di Elly Mattiuzzo: successo per la quinta edizione del gala",
+     "url": "https://insider.sm/san-marino-sport-e-musica-nel-ricordo-di-elly-mattiuzzo-successo-per-la-quinta-edizione-del-gala/",
+     "fonte": "Insider",
+     "nome_fonte_config": "Insider",
+     "parola": "solidarieta ad acquaviva",
+     "etichette": "Attualità In evidenza San Marino Sport, musica dal vivo e solidarietà nel ricordo di Elly Mattiuzzo. Grande partecipazione domenica 6 dicembre ad Acquaviva per la quinta edizione de “Il Sogno di… L'articolo San Marino, sport e musica nel ricordo di Elly Mattiuzzo: successo per la quinta edizione del gala proviene da Insider.sm . Sp"
     }
    ]
   }
@@ -535,6 +549,7 @@
   "t:cani avvelenati prima udienza per cellarosi apas si costituisce parte civile": "2026-11-20",
   "t:canicross il team canicross san marino vince due titoli italiani al campionato italiano fidasc": "2026-12-01",
   "t:canicross per san marino 2 ori e 1 bronzo ai campionati del mondo": "2026-11-20",
+  "t:canicross pioggia di medaglie per san marino a milano marittima e maserada": "2026-12-08",
   "t:cantiano 15enne gioca a nascondino nella soffitta della chiesa di san nicolo e precipita per dodici metri e grave in prognosi riservata sequestrata la struttura": "2026-11-24",
   "t:capotreno ucciso alla stazione di bologna ergastolo per marin jelenic": "2026-11-26",
   "t:carburanti san marino proroga lo scudo anti rincari confermati sconti smac e agevolazioni fiscali": "2026-11-27",
@@ -788,6 +803,7 @@
   "t:da discoteca cult a casa paradiso rinasce il mito delle notti riminesi": "2026-11-27",
   "t:da easy class la bmw serie 1 m sport tecnologia senza complicazioni": "2026-12-01",
   "t:da easyclass cyber monday bmw serie1 in offerta": "2026-11-28",
+  "t:da elton john ai queen la corale san marino festeggia il natale con back to england": "2026-12-08",
   "t:da fred buscaglione a marina centro fino al chirurgo luigi silvestrini davanti al pronto soccorso ecco dove sorgeranno le nuove intitolazioni di rimini": "2026-11-30",
   "t:da fuoco al distributore in manette un uomo di 36 anni colto sul fatto a gualdicciolo": "2026-11-22",
   "t:da nuove idee nuove imprese alle partnership con i grandi gruppi industriali 25 anni di startup che crescono e attraggono investimenti e riconoscimenti": "2026-11-20",
@@ -2749,6 +2765,7 @@
   "t:san marino diritto di famiglia edilizia sociale e area ex tiro a volo a murata i tre progetti di legge in prima letturadiritto di famiglia edilizia sociale e area ex tiro a volo a murata i tre progetti di legge in prima lettura dal serenissima sera": "2026-11-30",
   "t:san marino disabilita e diritto al lavoro al centro dell udienza con la reggenza": "2026-12-03",
   "t:san marino disabilita e inclusione libera chiede di accelerare sulla riforma dell inserimento lavorativo": "2026-12-02",
+  "t:san marino dml attacca sul bilancio 2027 dove sono le risorse per le famiglie": "2026-12-08",
   "t:san marino docenti e allievi in concerto per santa cecilia": "2026-11-21",
   "t:san marino domani motus liberi e tempo di un europa dei conservatori e dei riformisti anche san marino deve cambiare": "2026-11-30",
   "t:san marino domenica ultima occasione per visitare la mostra della collettiva del villino bonelli": "2026-11-21",
@@ -2882,6 +2899,7 @@
   "t:san marino incendio in una palazzina a serravalle soccorsa una persona e due gatti stabile evacuato sul posto antincedio e pompieri di rimini": "2026-11-30",
   "t:san marino incidente a ca martino acquaviva prima della ex centrale del latte la foto": "2026-11-20",
   "t:san marino inclusione e diritto al lavoro dopo 35 anni si cambia per valorizzare le capacita di ogni persona dal serenissima sera": "2026-12-02",
+  "t:san marino inclusione lavorativa delle persone con disabilita usl sollecita il consiglio": "2026-12-08",
   "t:san marino incontro afis sui frontalieri a domagnano": "2026-12-04",
   "t:san marino incrocio tra domanda e offerta di lavoro conto alla rovescia per l indagine sui fabbisogni delle imprese fino al 30 novembre": "2026-11-30",
   "t:san marino innovation in silicon valley nuovi contatti con investitori e startup internazionali": "2026-11-20",
@@ -3085,6 +3103,7 @@
   "t:san marino si cerca una nuova sede per l ufficio del lavoro servono almeno 400 metri quadrati e 40 posti auto": "2026-11-27",
   "t:san marino simone grana a nyon per il comitato medico della uefa": "2026-11-27",
   "t:san marino sindacati chiedono ratifica convenzione oil 189": "2026-11-24",
+  "t:san marino sport e musica nel ricordo di elly mattiuzzo successo per la quinta edizione del gala": "2026-12-08",
   "t:san marino sport oltre 250 atleti al 1 trofeo internazionale montecerreto di bocce": "2026-11-22",
   "t:san marino stop agli abusi nei luoghi di lavoro sindacati e universita chiedono norme efficaci e subito dal serenissima sera": "2026-11-25",
   "t:san marino strada di maiano chiusa il 9 e 10 dicembre": "2026-12-03",
@@ -4545,6 +4564,7 @@
   "u:https://insider.sm/campionato-sammarinese-il-faetano-ferma-il-tre-penne-vincono-cailungo-e-pennarossa/": "2026-12-05",
   "u:https://insider.sm/campionato-sammarinese-la-fiorita-tre-penne-infiamma-la-corsa-al-primato/": "2026-11-28",
   "u:https://insider.sm/campionato-sammarinese-la-folgore-sfida-il-cosmos-big-match-tra-la-fiorita-e-tre-fiori/": "2026-12-04",
+  "u:https://insider.sm/canicross-pioggia-di-medaglie-per-san-marino-a-milano-marittima-e-maserada/": "2026-12-08",
   "u:https://insider.sm/capotreno-ucciso-alla-stazione-di-bologna-ergastolo-per-marin-jelenic/": "2026-11-26",
   "u:https://insider.sm/carlotta-andruccioli-d-ml-una-legittimazione-popolare-avrebbe-potuto-dare-maggiore-forza-anche-allazione-dellintera-classe-politica-sammarinese/": "2026-11-24",
   "u:https://insider.sm/caro-carburanti-san-marino-proroga-lo-sconto-di-20-centesimi-al-litro-sulla-smac/": "2026-11-27",
@@ -4591,6 +4611,7 @@
   "u:https://insider.sm/crollo-alla-borsa-di-tokyo-il-nikkei-perde-il-506-e-torna-ai-minimi-da-aprile/": "2026-11-20",
   "u:https://insider.sm/d-ml-il-paese-ha-bisogno-di-risposte-non-di-provocazioni-e-questioni-personali/": "2026-11-25",
   "u:https://insider.sm/d-ml-violare-contratti/": "2026-11-22",
+  "u:https://insider.sm/da-elton-john-ai-queen-la-corale-san-marino-festeggia-il-natale-con-back-to-england/": "2026-12-08",
   "u:https://insider.sm/de-gennaro-la-famiglia-chiede-di-pubblicare-per-intero-la-lettera/": "2026-11-27",
   "u:https://insider.sm/debutto-sulla-scena-internazionale-per-la-ritmica-sammarinese-con-anna-lambertini/": "2026-11-30",
   "u:https://insider.sm/delitto-di-garlasco-indagato-lex-comandante-del-ris-luciano-garofano/": "2026-12-06",
@@ -4874,6 +4895,7 @@
   "u:https://insider.sm/san-marino-diagnosi-precoce-e-sostegno-alle-famiglie-limpegno-delliss-nella-giornata-della-disabilita/": "2026-12-03",
   "u:https://insider.sm/san-marino-disabilita-e-diritto-al-lavoro-al-centro-delludienza-con-la-reggenza/": "2026-12-03",
   "u:https://insider.sm/san-marino-disabilita-e-inclusione-libera-chiede-di-accelerare-sulla-riforma-dellinserimento-lavorativo/": "2026-12-02",
+  "u:https://insider.sm/san-marino-dml-attacca-sul-bilancio-2027-dove-sono-le-risorse-per-le-famiglie/": "2026-12-08",
   "u:https://insider.sm/san-marino-docenti-e-allievi-in-concerto-per-santa-cecilia/": "2026-11-21",
   "u:https://insider.sm/san-marino-donazione-ad-asdos-per-la-prevenzione-del-tumore-al-seno-il-grazie-a-insieme-e-meglio/": "2026-11-27",
   "u:https://insider.sm/san-marino-donne-con-disabilita-e-lavoro-attiva-mente-i-diritti-non-possono-restare-in-attesa/": "2026-11-23",
@@ -4909,6 +4931,7 @@
   "u:https://insider.sm/san-marino-inaugurata-a-montegiardino-una-panchina-rossa-contro-la-violenza-sulle-donne/": "2026-11-28",
   "u:https://insider.sm/san-marino-inaugurata-a-palazzo-graziani-la-mostra-contro-la-violenza-sulle-donne/": "2026-11-26",
   "u:https://insider.sm/san-marino-inaugurato-il-nuovo-centro-sanitario-di-borgo-maggiore-da-lunedi-riaprono-gli-ambulatori/": "2026-11-26",
+  "u:https://insider.sm/san-marino-inclusione-lavorativa-delle-persone-con-disabilita-usl-sollecita-il-consiglio/": "2026-12-08",
   "u:https://insider.sm/san-marino-irish-de-biagi-eletto-presidente-di-osla-il-dialogo-fra-le-istituzioni-fra-le-associazioni-di-categoria-e-i-sindacati/": "2026-11-20",
   "u:https://insider.sm/san-marino-la-csdl-contro-i-tirocini-gratuiti-non-lavoreremo-gratis/": "2026-12-02",
   "u:https://insider.sm/san-marino-la-finanza-entra-in-classe-studenti-a-lezione-con-banca-centrale/": "2026-11-27",
@@ -4963,6 +4986,7 @@
   "u:https://insider.sm/san-marino-sentenza-carisp-repubblica-futura-il-teorema-delle-responsabilita-politiche-si-sta-sgretolando/": "2026-11-26",
   "u:https://insider.sm/san-marino-si-cerca-una-nuova-sede-per-lufficio-del-lavoro-servono-almeno-400-metri-quadrati-e-40-posti-auto/": "2026-11-27",
   "u:https://insider.sm/san-marino-simone-grana-a-nyon-per-il-comitato-medico-della-uefa/": "2026-11-27",
+  "u:https://insider.sm/san-marino-sport-e-musica-nel-ricordo-di-elly-mattiuzzo-successo-per-la-quinta-edizione-del-gala/": "2026-12-08",
   "u:https://insider.sm/san-marino-studenti-a-lezione-contro-bullismo-e-violenza-online-oltre-lo-schermo-oltre-il-silenzio/": "2026-11-30",
   "u:https://insider.sm/san-marino-studenti-a-lezione-contro-bullismo-e-violenza-online/": "2026-11-28",
   "u:https://insider.sm/san-marino-tariffe-sociali-2027-domande-riaperte-dal-3-al-9-dicembre/": "2026-12-02",
