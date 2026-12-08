@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-07T19:01:39+00:00",
-  "fonte:San Marino RTV": "2026-12-08T09:01:22+00:00",
-  "fonte:GiornaleSM": "2026-12-08T09:01:22+00:00",
-  "fonte:Insider": "2026-12-08T09:01:24+00:00",
-  "fonte:Libertas": "2026-12-08T09:01:25+00:00",
-  "fonte:Google News": "2026-12-08T09:01:27+00:00",
+  "fonte:San Marino RTV": "2026-12-08T10:01:18+00:00",
+  "fonte:GiornaleSM": "2026-12-08T10:01:19+00:00",
+  "fonte:Insider": "2026-12-08T10:01:20+00:00",
+  "fonte:Libertas": "2026-12-08T10:01:21+00:00",
+  "fonte:Google News": "2026-12-08T10:01:23+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-07T19:01:39+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-08T09:01:30+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-08T10:01:29+00:00"
  },
  "pubblicati": [
   {
@@ -1122,6 +1122,7 @@
   "t:gli italiani nel mondo ospitati alla camera dei deputati": "2026-11-27",
   "t:gli usa preparano nuovi dazi per 14 partner commerciali l ue chiede il rispetto del tetto del 15": "2026-11-26",
   "t:global crisis group dimissioni del segretario roberto raschi l associazione ringrazia per l impegno e la professionalita dimostrati": "2026-12-01",
+  "t:golden globe 2026": "2026-12-08",
   "t:golfo di aden nave mercantile battente bandiera di san marino sfugge a tre tentativi di abbordaggio dei pirati illesi i 21 marinai egiziani": "2026-11-24",
   "t:gp abu dhabi l ultima pole dell anno e di hadjar": "2026-12-05",
   "t:gp valencia fernandez trionfa nel giorno di marquez": "2026-11-29",
@@ -2362,6 +2363,7 @@
   "t:ravenna spaccata notturna alla bottega dell oro in via castel san pietro ladri sfondano la saracinesca in retromarcia e rubano gioielli": "2026-12-07",
   "t:ravenna traffico illecito di novecento tonnellate di cavi di rame sei indagati e sequestri per sette milioni di euro": "2026-11-26",
   "t:ravenna tre reti nel finale per espugnare il riviera delle palme": "2026-12-05",
+  "t:ravenna trent anni unesco convegno e visite l 11 dicembre": "2026-12-08",
   "t:ravenna truffa del finto carabiniere ai danni di un anziana di forlimpopoli arrestati due uomini": "2026-12-04",
   "t:ravenna uomo si getta nel canale candiano e muore davanti ai presenti": "2026-12-02",
   "t:reagisce alla rapina e viene ucciso a colpi di pistola 61enne morto a marigliano e caccia al killer": "2026-12-07",
@@ -4018,6 +4020,7 @@
   "u:https://giornalesm.com/ravenna-soggiornano-in-hotel-e-se-ne-vanno-senza-pagare-700-euro-denunciate-quattro-persone/": "2026-11-30",
   "u:https://giornalesm.com/ravenna-spaccata-notturna-alla-bottega-delloro-in-via-castel-san-pietro-ladri-sfondano-la-saracinesca-in-retromarcia-e-rubano-gioielli/": "2026-12-07",
   "u:https://giornalesm.com/ravenna-traffico-illecito-di-novecento-tonnellate-di-cavi-di-rame-sei-indagati-e-sequestri-per-sette-milioni-di-euro/": "2026-11-26",
+  "u:https://giornalesm.com/ravenna-trentanni-unesco-convegno-e-visite-l11-dicembre/": "2026-12-08",
   "u:https://giornalesm.com/ravenna-truffa-del-finto-carabiniere-ai-danni-di-unanziana-di-forlimpopoli-arrestati-due-uomini/": "2026-12-04",
   "u:https://giornalesm.com/ravenna-uomo-si-getta-nel-canale-candiano-e-muore-davanti-ai-presenti/": "2026-12-02",
   "u:https://giornalesm.com/reagisce-alla-rapina-e-viene-ucciso-a-colpi-di-pistola-61enne-morto-a-marigliano-e-caccia-al-killer/": "2026-12-07",
@@ -6880,6 +6883,7 @@
   "u:https://www.sanmarinortv.sm/radio/music-news-c25/fiori-a299083": "2026-11-28",
   "u:https://www.sanmarinortv.sm/radio/music-news-c25/giornata-mondiale-contro-l-aids-a299262": "2026-12-01",
   "u:https://www.sanmarinortv.sm/radio/music-news-c25/giornata-mondiale-del-suolo-a299260": "2026-12-05",
+  "u:https://www.sanmarinortv.sm/radio/music-news-c25/golden-globe-2026-a299568": "2026-12-08",
   "u:https://www.sanmarinortv.sm/radio/music-news-c25/il-boss-a-berlino-est-il-documentario-a298943": "2026-11-25",
   "u:https://www.sanmarinortv.sm/radio/music-news-c25/il-nuovo-colore-pantone-2027-a299318": "2026-12-02",
   "u:https://www.sanmarinortv.sm/radio/music-news-c25/la-rivoluzione-dei-contenitori-a298894": "2026-11-24",
