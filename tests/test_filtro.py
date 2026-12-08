@@ -282,3 +282,16 @@ def test_categorie_altri_sport():
     assert categoria(b, cfg)[1] == "Sport · Ciclismo"
     c = Articolo("Virtus-Tre Fiori 2-1", "https://x", "Insider", True)
     assert categoria(c, cfg)[1] == "Sport · Calcio"
+
+
+def test_sport_preciso_dal_testo():
+    from scanner.fonti import Articolo
+    from scanner.telegram import categoria_post
+    cfg = yaml.safe_load((Path(__file__).parent.parent / "config" / "config.yaml").read_text(encoding="utf-8"))
+    a = Articolo("San Marino, sport e musica nel ricordo di Elly Mattiuzzo: successo per la quinta edizione del gala",
+                 "https://insider.sm/x", "Insider", True,
+                 etichette="Attualità San Marino Sport, musica dal vivo e solidarietà nel ricordo di Elly Mattiuzzo.",
+                 corpo="Esibizioni di pattinaggio artistico della Federazione Sammarinese Roller Sports.")
+    assert categoria_post(a, cfg)[1] == "Sport · Pattinaggio"
+    a.corpo = ""
+    assert categoria_post(a, cfg)[1] == "Sport"

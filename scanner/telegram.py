@@ -25,6 +25,18 @@ def categoria(art: Articolo, cfg: dict) -> tuple[str, str]:
     return d["emoji"], d["nome"]
 
 
+def categoria_post(art: Articolo, cfg: dict) -> tuple[str, str]:
+    """Categoria del post: se titolo e prime righe dicono solo "Sport",
+    cerca nel testo dell'articolo quale sport (calcio, pattinaggio, ...)."""
+    emoji, nome = categoria(art, cfg)
+    if nome == "Sport" and art.corpo:
+        testo = normalizza(art.corpo)
+        for c in cfg.get("categorie") or []:
+            if c["nome"].startswith("Sport ·") and any(normalizza(p) in testo for p in (c.get("parole") or [])):
+                return c["emoji"], c["nome"]
+    return emoji, nome
+
+
 def post_telegram(art: Articolo, cfg: dict, altri: list[Articolo] | None = None) -> str:
     """Post per il canale Telegram (HTML). Il footer rimanda a WhatsApp.
 
@@ -32,7 +44,7 @@ def post_telegram(art: Articolo, cfg: dict, altri: list[Articolo] | None = None)
     """
     c, g = cfg["canale"], cfg["giunta"]
     e = html.escape
-    emoji, nome = categoria(art, cfg)
+    emoji, nome = categoria_post(art, cfg)
     anche = ""
     if altri:
         link = " · ".join(f"<a href=\"{e(a.url, quote=True)}\">{e(a.fonte)}</a>" for a in altri)
@@ -55,7 +67,7 @@ def post_whatsapp(art: Articolo, cfg: dict) -> str:
     """Stesso post in testo semplice per WhatsApp. Il footer ha i link di entrambi i canali,
     così chi riceve il post inoltrato può iscriversi a quello che preferisce."""
     c, g = cfg["canale"], cfg["giunta"]
-    emoji, nome = categoria(art, cfg)
+    emoji, nome = categoria_post(art, cfg)
     return (
         f"{emoji} {nome.upper()}\n"
         f"*{art.titolo}*\n"

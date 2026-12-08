@@ -79,13 +79,14 @@ def e_notte(cfg: dict, ora: datetime | None = None) -> bool:
 
 def in_dizionario(art: F.Articolo) -> dict:
     return {"titolo": art.titolo, "url": art.url, "fonte": art.fonte,
-            "nome_fonte_config": art.nome_fonte_config, "parola": art.parola, "etichette": art.etichette}
+            "nome_fonte_config": art.nome_fonte_config, "parola": art.parola, "etichette": art.etichette,
+            "corpo": art.corpo}
 
 
 def da_dizionario(d: dict) -> F.Articolo:
     return F.Articolo(d["titolo"], d["url"], d["fonte"], True,
                       parola=d.get("parola", ""), nome_fonte_config=d.get("nome_fonte_config", ""),
-                      etichette=d.get("etichette", ""))
+                      etichette=d.get("etichette", ""), corpo=d.get("corpo", ""))
 
 
 def test_messaggio(cfg: dict) -> int:
@@ -162,7 +163,9 @@ def main() -> int:
         parola = filtro.controlla(testo, art.sammarinese, sportivo, testa, art.titolo)
         if not parola and art.testo_completo:
             time.sleep(0.5)
-            testo = f"{art.titolo}\n{art.testo_completo()}"
+            completo = art.testo_completo()
+            art.corpo = completo[:1500]
+            testo = f"{art.titolo}\n{completo}"
             parola = filtro.controlla(testo, art.sammarinese, sportivo, testa, art.titolo)
         memoria.segna(art.url, art.titolo)
         if parola:

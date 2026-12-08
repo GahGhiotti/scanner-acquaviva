@@ -40,6 +40,8 @@ class Articolo:
     nome_fonte_config: str = ""
     # Categorie del feed (es. "Sport", "Calcio") e inizio della descrizione: servono a scegliere la categoria del post.
     etichette: str = ""
+    # Inizio del testo dell'articolo, se è stato letto: serve a precisare lo sport.
+    corpo: str = ""
 
 
 def scarica(url: str) -> requests.Response:
