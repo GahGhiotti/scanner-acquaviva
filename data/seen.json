@@ -1,14 +1,14 @@
 {
  "inizializzata": true,
  "ultimo": {
-  "arengo": "2026-12-07T19:01:39+00:00",
-  "fonte:San Marino RTV": "2026-12-08T15:01:22+00:00",
-  "fonte:GiornaleSM": "2026-12-08T15:01:22+00:00",
-  "fonte:Insider": "2026-12-08T15:01:25+00:00",
-  "fonte:Libertas": "2026-12-08T15:01:26+00:00",
-  "fonte:Google News": "2026-12-08T15:01:28+00:00",
-  "fonte:Consiglio Grande e Generale": "2026-12-07T19:01:39+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-08T15:01:37+00:00"
+  "arengo": "2026-12-08T15:39:43+00:00",
+  "fonte:San Marino RTV": "2026-12-08T15:39:31+00:00",
+  "fonte:GiornaleSM": "2026-12-08T15:39:32+00:00",
+  "fonte:Insider": "2026-12-08T15:39:34+00:00",
+  "fonte:Libertas": "2026-12-08T15:39:35+00:00",
+  "fonte:Google News": "2026-12-08T15:39:37+00:00",
+  "fonte:Consiglio Grande e Generale": "2026-12-08T15:39:43+00:00",
+  "fonte:Ordinanze Affari Interni": "2026-12-08T15:39:38+00:00"
  },
  "pubblicati": [
   {
@@ -863,6 +863,7 @@
   "t:diritto alla casa rete prepara un progetto di legge": "2026-11-20",
   "t:diritto allo studio riaperti i termini per le domande": "2026-12-03",
   "t:diritto allo studio san marino riapre i termini per presentare le domande": "2026-12-03",
+  "t:disabilita e lavoro il pdl che nessuno discute mai": "2026-12-08",
   "t:disabilita e lavoro la riforma arriva in consiglio": "2026-11-21",
   "t:disabilita la csd onu in udienza al centro progetto di vita e inclusione lavorativa": "2026-12-03",
   "t:disabilita la ministra locatelli non e un costo ma un investimento": "2026-12-03",
@@ -4665,6 +4666,7 @@
   "u:https://insider.sm/diritti-umani-canti-servono-garanzie-concrete/": "2026-12-02",
   "u:https://insider.sm/diritto-allo-studio-riaperti-i-termini-per-le-domande/": "2026-12-03",
   "u:https://insider.sm/diritto-allo-studio-san-marino-riapre-i-termini-per-presentare-le-domande/": "2026-12-03",
+  "u:https://insider.sm/disabilita-e-lavoro-il-pdl-che-nessuno-discute-mai/": "2026-12-08",
   "u:https://insider.sm/disabilita-e-lavoro-la-riforma-arriva-in-consiglio/": "2026-11-21",
   "u:https://insider.sm/dogana-una-serata-per-riflettere-sulle-scelte-di-vita/": "2026-12-04",
   "u:https://insider.sm/due-cani-liberi-sulla-ciclabile-aggrediscono-un-61enne-nei-guai-le-proprietarie/": "2026-11-24",
