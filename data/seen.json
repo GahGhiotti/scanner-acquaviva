@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-08T15:39:43+00:00",
-  "fonte:San Marino RTV": "2026-12-09T05:01:18+00:00",
-  "fonte:GiornaleSM": "2026-12-09T05:01:18+00:00",
-  "fonte:Insider": "2026-12-09T05:01:20+00:00",
-  "fonte:Libertas": "2026-12-09T05:01:21+00:00",
-  "fonte:Google News": "2026-12-09T05:01:23+00:00",
+  "fonte:San Marino RTV": "2026-12-09T06:01:21+00:00",
+  "fonte:GiornaleSM": "2026-12-09T06:01:21+00:00",
+  "fonte:Insider": "2026-12-09T06:01:25+00:00",
+  "fonte:Libertas": "2026-12-09T06:01:26+00:00",
+  "fonte:Google News": "2026-12-09T06:01:28+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-08T15:39:43+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-09T05:01:26+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-09T06:01:30+00:00"
  },
  "pubblicati": [
   {
@@ -1834,6 +1834,7 @@
   "t:novita smac dal primo gennaio convegno a domagnano per gli operatori economici focus su app san marino pay": "2026-11-27",
   "t:nt capital sg finanza semplice cos e un etf": "2026-12-01",
   "t:nt capital sg finanza semplice cos e un fondo comune d investimento": "2026-11-24",
+  "t:nt capital sg finanza semplice volatilita perche il valore sale e scende": "2026-12-09",
   "t:nt holding punta sulla crescita nasce un advisory board con quattro esperti": "2026-11-20",
   "t:numisfero a verona poste san marino c e con un annullo speciale": "2026-12-07",
   "t:nuoto giacomo casadei a pechino per i mondiali in vasca corta": "2026-11-27",
@@ -3339,6 +3340,7 @@
   "t:sottostazione elettrica a gualdicciolo la giunta fa quadrato con i cittadini": "2026-11-20",
   "t:soufiane belward dal pennarossa al rimini": "2026-12-04",
   "t:sp tre fiori contro ss virtus risultati in diretta testa a testa e formazioni": "2026-11-21",
+  "t:sp tre penne contro ss virtus risultati in diretta testa a testa e formazioni": "2026-12-09",
   "t:spagna a caccia della settima davis alcaraz sono pronto ad aiutare la squadra sinner speriamo torni ancora piu forte": "2026-11-25",
   "t:spagna al voto affluenza al 45 54 alle 14 oltre cinque punti in piu rispetto al 2023": "2026-11-29",
   "t:spagna al voto affluenza record alle 18 ha votato il 68 13 15 punti in piu rispetto al 2023": "2026-11-29",
@@ -4028,6 +4030,7 @@
   "u:https://giornalesm.com/negozi-uffici-e-condomini-il-passepartout-fa-la-manutenzione-che-le-grandi-imprese-non-fanno-piu/": "2026-12-07",
   "u:https://giornalesm.com/nt-capital-sg-%c2%b7-finanza-semplice-cose-un-etf/": "2026-12-01",
   "u:https://giornalesm.com/nt-capital-sg-%c2%b7-finanza-semplice-cose-un-fondo-comune-dinvestimento/": "2026-11-24",
+  "u:https://giornalesm.com/nt-capital-sg-%c2%b7-finanza-semplice-volatilita-perche-il-valore-sale-e-scende/": "2026-12-09",
   "u:https://giornalesm.com/nuova-campagna-di-reclutamento-nella-polizia-di-stato-1-000-posti-riservati-ai-laureati-triennali-con-sede-assegnata-prima-del-corso/": "2026-12-01",
   "u:https://giornalesm.com/nuova-rubrica-tutta-la-cronaca-di-oggi-in-un-solo-articolo-guarda-cosa-e-successo/": "2026-11-21",
   "u:https://giornalesm.com/nuovo-arrivo-bmw-x3-20d-xdrive-m-sport-da-easyclass/": "2026-11-26",
@@ -5301,6 +5304,7 @@
   "u:https://news.google.com/rss/articles/CBMif0FVX3lxTE1IZEVueVdsQlJ4VHFGUTdPYlk2YWZVQ1VWR0F0cDlCbG0wZFpJc2RiMVdhMFJ4dUdzYWtHRXAzNkUtV3hBX0R1dXpWbHdORjJnS3hGRlRsSTU1ME9QYXE0UVZFQXlKNU94RXo2ZlpNQ0d5SFN5WG1WNkpaNTNqZmM?oc=5": "2026-11-25",
   "u:https://news.google.com/rss/articles/CBMif0FVX3lxTE5HbzllVHpaakQyWFRpMXJoSFJ6a1IzLWZOMDlIbnh0UVpJTjkzdVBIWk1EUG9XbzhVdU9rSjM0Y3pqUlhpby1fWDNXQUxZUF9aVWtEdkhER29NZXd3Q3JVeEEySEtQYlhvYm5NQjFJWkxRTkx2bTZkZ0hvVl8tV2c?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMif0FVX3lxTE5ySHRYYXJuX2hnUWhQLVp4TGRQTHZSU3d2SWlwbXp3REV1cXdpUUJsdDZXUEVLejE1U056OGJPbEZBMFJod1R2TG1acmhjRlRUY3JlelJLUVBudFhBamR4dlBHRFZVRE9jLTFDVG5SVy1iNndrTzNMWnk3aXB2a0k?oc=5": "2026-11-20",
+  "u:https://news.google.com/rss/articles/CBMif0FVX3lxTE9EZTB3WXFLWVVYSUdJdFdhbmhfVDVqb2I2emRZTlFuTVlZVS1tdGVCN256UDlla2RGZEJRRFRycWx6SnlLR2JTd2Y4S2d2RGhsT3c2X3dGX0pOeC1kY2VubnJxZnpJaWdNTHdlT1pjUnFTb19jVHNQdE5YcmRwT3c?oc=5": "2026-12-09",
   "u:https://news.google.com/rss/articles/CBMif0FVX3lxTE9FUDZ0TUQ4NFlyMHZOQ05mZ0RheUFhZFVYYUV3YjBjX1FEVl9iQVBFbmtpNzBfUzhuM1NvVE42VTU3Ulh1UzhCY1F1cTZyNzV3Y3FGSGtrUGQ5c2x0djVHVWRsa3NWMkpsakdCMHo0MlhjeWdSQ3ZlLUJpRVp2b1E?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMifkFVX3lxTE1uS2M2RFc2ekotcnpXd0FORWE4Zi1xM2RPbFZCX1ZaOUkteTUtRGloanFLcTRDN3dGMUwwQVh5a01rdnpRNnJWWWFuUkxXS1h4UndwcWZzMmlaM25QZjRnWnU1TG8zdXBsOUdLSzBvUkVZTWdadmw0UEdsbWtOUQ?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMifkFVX3lxTE5YMVVBVnpveDZNM2NGcXdpdlE4VjFVZ2Q3eHcxX3drMTBHLXQ1d3hzbEQ3blN2cDk0TGVOeFFwTnFWVmM4eThhUUJjQl9WSVJDT1VDampUQi1aSWNyUUhCRHJOMkRER2l2amdIZ3dwak96U3hkcnVBdDZVdUZUZw?oc=5": "2026-11-29",
