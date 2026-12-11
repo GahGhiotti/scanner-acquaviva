@@ -9,6 +9,7 @@ Uso:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import os
 import sys
 import time
@@ -22,7 +23,7 @@ from . import fonti as F
 from .doppioni import forse_stessa_notizia, priorita, stessa_notizia
 from .filtro import Filtro, estratto
 from .memoria import Memoria
-from .telegram import categoria, invia, post_telegram, post_whatsapp
+from .telegram import categoria, chiama, invia, post_telegram, post_whatsapp
 
 RADICE = Path(__file__).resolve().parent.parent
 
@@ -96,8 +97,46 @@ def avviso_da_valutare(d: dict) -> str:
         f"«{d['titolo']}» — {d['fonte']}\n"
         f"{d.get('estratto', '')}\n"
         f"{d['url']}\n"
-        "Il castello è citato solo di passaggio. Se vale la pena, condividila tu."
+        "Il castello è citato solo di passaggio. Vuoi pubblicarla?"
     )
+
+
+def adesso_iso() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def leggi_pulsanti(token: str, privato: str, memoria: Memoria, notte: bool) -> list[F.Articolo]:
+    """Legge i pulsanti Pubblica/Scarta premuti da Gah e aggiorna i suoi messaggi.
+
+    Restituisce gli articoli da pubblicare. Il bot non è sempre acceso: i pulsanti
+    vengono letti al giro successivo (al massimo un'ora dopo).
+    """
+    approvati = []
+    aggiornamenti = chiama(token, "getUpdates", {
+        "offset": memoria.ultimo_update + 1, "timeout": 0, "allowed_updates": ["callback_query"],
+    }) or []
+    for u in aggiornamenti:
+        memoria.ultimo_update = max(memoria.ultimo_update, u.get("update_id", 0))
+        q = u.get("callback_query")
+        if not q or str(q.get("from", {}).get("id")) != str(privato):
+            continue
+        azione, _, chiave = (q.get("data") or "").partition(":")
+        d = memoria.valutare_pendenti.pop(chiave, None)
+        chiama(token, "answerCallbackQuery", {"callback_query_id": q["id"]})
+        if not d:
+            continue
+        if azione == "pub":
+            approvati.append(da_dizionario(d))
+            esito = "✅ Sarà pubblicata al mattino" if notte else "✅ Pubblicata sul canale"
+        else:
+            esito = "❌ Scartata"
+        print(f"  pulsante: {esito} — {d['titolo']}")
+        chiama(token, "editMessageText", {
+            "chat_id": privato, "message_id": d.get("msg_id"),
+            "text": f"{esito}\n«{d['titolo']}» — {d['fonte']}\n{d['url']}",
+            "link_preview_options": {"is_disabled": True},
+        })
+    return approvati
 
 
 def forse_doppione(art: F.Articolo, pubblicati: list[dict]) -> dict | None:
@@ -234,11 +273,19 @@ def main() -> int:
     elif not args.prova:
         for d in memoria.valutare_in_attesa + da_valutare:
             if privato:
+                chiave = hashlib.md5(d["url"].encode()).hexdigest()[:12]
                 try:
-                    invia(token, privato, avviso_da_valutare(d), html_mode=False)
+                    mid = invia(token, privato, avviso_da_valutare(d), html_mode=False,
+                                pulsanti=[("✅ Pubblica", f"pub:{chiave}"), ("❌ Scarta", f"no:{chiave}")])
+                    memoria.valutare_pendenti[chiave] = {**d, "msg_id": mid, "inviato": adesso_iso()}
                 except Exception as e:
                     print(f"  ! avviso 'da valutare' non inviato ({e})")
         memoria.valutare_in_attesa = []
+
+    # Pulsanti premuti da Gah sugli avvisi "da valutare" (dal giro precedente a ora).
+    if not args.prova and privato:
+        for art in leggi_pulsanti(token, privato, memoria, e_notte(cfg)):
+            da_pubblicare.append((art, "pubblicata da Gah"))
 
     if e_notte(cfg) and not args.prova:
         for art, _ in da_pubblicare:

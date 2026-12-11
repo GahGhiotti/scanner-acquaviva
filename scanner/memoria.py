@@ -37,6 +37,10 @@ class Memoria:
         self.in_attesa: list[dict] = dati.get("in_attesa", [])
         # Notizie "da valutare" trovate di notte: si mandano a Gah al mattino.
         self.valutare_in_attesa: list[dict] = dati.get("valutare_in_attesa", [])
+        # Notizie "da valutare" già mandate a Gah, in attesa che prema Pubblica/Scarta.
+        self.valutare_pendenti: dict[str, dict] = dati.get("valutare_pendenti", {})
+        # Ultimo aggiornamento letto dal bot (pulsanti premuti).
+        self.ultimo_update: int = dati.get("ultimo_update", 0)
 
     def gia_visto(self, url: str, titolo: str) -> bool:
         return any(k in self.visti for k in chiavi(url, titolo))
@@ -65,12 +69,16 @@ class Memoria:
         self.percorso.parent.mkdir(parents=True, exist_ok=True)
         da = (datetime.now(timezone.utc) - timedelta(days=GIORNI_DOPPIONI)).isoformat()
         self.pubblicati = [p for p in self.pubblicati if p.get("data", "") >= da]
+        sette = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
+        self.valutare_pendenti = {k: v for k, v in self.valutare_pendenti.items() if v.get("inviato", "") >= sette}
         dati = {
             "inizializzata": self.inizializzata,
             "ultimo": self.ultimo,
             "pubblicati": self.pubblicati,
             "in_attesa": self.in_attesa,
             "valutare_in_attesa": self.valutare_in_attesa,
+            "valutare_pendenti": self.valutare_pendenti,
+            "ultimo_update": self.ultimo_update,
             "visti": dict(sorted(self.visti.items())),
         }
         self.percorso.write_text(json.dumps(dati, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

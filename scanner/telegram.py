@@ -84,9 +84,15 @@ def post_whatsapp(art: Articolo, cfg: dict) -> str:
 
 
 def invia(token: str, chat_id: str, testo: str, anteprima: str | None = None, html_mode: bool = True,
-          modifica_id: int | None = None) -> int | None:
-    """Invia un messaggio (o modifica quello con id "modifica_id"). Restituisce l'id del messaggio."""
+          modifica_id: int | None = None, pulsanti: list[tuple[str, str]] | None = None) -> int | None:
+    """Invia un messaggio (o modifica quello con id "modifica_id"). Restituisce l'id del messaggio.
+
+    "pulsanti" = [(testo, dato), ...]: pulsanti sotto il messaggio; premendoli Telegram
+    registra il "dato", che lo scanner legge al giro successivo.
+    """
     dati = {"chat_id": chat_id, "text": testo}
+    if pulsanti:
+        dati["reply_markup"] = {"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in pulsanti]]}
     metodo = "sendMessage"
     if modifica_id:
         dati["message_id"] = modifica_id
@@ -108,3 +114,13 @@ def invia(token: str, chat_id: str, testo: str, anteprima: str | None = None, ht
         risultato = r.json().get("result")
         return risultato.get("message_id") if isinstance(risultato, dict) else modifica_id
     raise RuntimeError("Telegram: troppi tentativi")
+
+
+def chiama(token: str, metodo: str, dati: dict) -> dict | list | None:
+    """Chiamata generica all'API dei bot; gli errori non fermano lo scanner."""
+    try:
+        r = requests.post(f"https://api.telegram.org/bot{token}/{metodo}", json=dati, timeout=30)
+        return r.json().get("result") if r.ok else None
+    except Exception as e:
+        print(f"  ! Telegram {metodo}: {e}")
+        return None
