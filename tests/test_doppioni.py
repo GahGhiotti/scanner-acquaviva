@@ -70,3 +70,33 @@ def test_avviso_doppione_testo():
     from scanner.__main__ import avviso_doppione
     t = avviso_doppione({"titolo": "Il Sogno di Elly", "fonte": "GiornaleSM", "data": "2026-12-08T09:01:00+00:00"})
     assert t.startswith("⚠️ Possibile doppione") and "«Il Sogno di Elly» (GiornaleSM, 08/12 alle 10:01)" in t
+
+
+def test_citazione_di_passaggio():
+    import yaml as _y
+    from scanner.__main__ import citato_di_passaggio
+    from scanner.filtro import Filtro
+    f = Filtro(_y.safe_load((Path(__file__).parent.parent / "config" / "keywords.yaml").read_text(encoding="utf-8")))
+    titolo = "San Marino. Il Congresso di Stato vara un pacchetto di provvedimenti"
+    corpo = ("Sicurezza intelligente, riforma della giustizia, nuove nomine. Scuola, opere pubbliche, sport e territorio: "
+             "approvata una convenzione con M&B S.r.l. per interventi edilizi a Gualdicciolo. Altri dieci provvedimenti.")
+    a = Articolo(titolo, "https://g/x", "GiornaleSM", True, nome_fonte_config="GiornaleSM")
+    assert citato_di_passaggio(a, f"{titolo}\n{corpo}", titolo, False, f)
+    # nel titolo: si pubblica
+    t2 = "Gualdicciolo, al via i lavori della nuova piazza"
+    assert not citato_di_passaggio(a, f"{t2}\n{corpo}", t2, False, f)
+    # citato due volte: si pubblica
+    corpo2 = corpo + " I lavori a Gualdicciolo inizieranno a marzo."
+    assert not citato_di_passaggio(a, f"{titolo}\n{corpo2}", titolo, False, f)
+    # "Castello di Acquaviva" conta una volta sola, non due
+    assert f.citazioni("nel Castello di Acquaviva") == 1
+    # atti ufficiali: mai da valutare
+    o = Articolo("Ordinanza n.5-2026", "https://i/o", "Ordinanze", True, nome_fonte_config="Ordinanze Affari Interni")
+    assert not citato_di_passaggio(o, "chiusura strada a Gualdicciolo", "Ordinanza n.5-2026", False, f)
+
+
+def test_avviso_da_valutare():
+    from scanner.__main__ import avviso_da_valutare
+    t = avviso_da_valutare({"titolo": "Il Congresso vara", "fonte": "GiornaleSM", "url": "https://g/x",
+                            "estratto": "…interventi edilizi a gualdicciolo…"})
+    assert t.startswith("📍 Da valutare") and "https://g/x" in t

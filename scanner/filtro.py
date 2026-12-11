@@ -73,6 +73,12 @@ class Filtro:
         return None
 
 
+    def citazioni(self, testo: str) -> int:
+        """Quante volte l'articolo cita il castello (località, vie, nomi)."""
+        t = self._togli_esclusioni(normalizza(testo))
+        parole = self.forti + self.acquaviva + self.deboli + self.deboli_acquaviva
+        return _conta_in(t, [p for p in parole if p not in self.squadre_di_casa])
+
     def _togli_esclusioni(self, t: str) -> str:
         for frase in self.esclusioni:
             while frase in t:
@@ -113,6 +119,17 @@ class Filtro:
                 if parola in h and parola not in self.squadre_di_casa and (sammarinese or contesto):
                     return parola.strip()
         return None
+
+
+def _conta_in(t: str, parole: list[str]) -> int:
+    """Quante volte compaiono le parole (le frasi più lunghe prima, senza contare
+    due volte "castello di acquaviva" e "acquaviva")."""
+    n = 0
+    for p in sorted(set(parole), key=len, reverse=True):
+        while p in t:
+            n += 1
+            t = t.replace(p, " ", 1)
+    return n
 
 
 def estratto(testo: str, parola: str, larghezza: int = 70) -> str:

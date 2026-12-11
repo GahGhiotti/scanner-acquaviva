@@ -77,6 +77,29 @@ def e_notte(cfg: dict, ora: datetime | None = None) -> bool:
     return (da <= h or h < a) if da > a else (da <= h < a)
 
 
+# Fonti in cui ogni citazione conta (atti ufficiali): mai "da valutare".
+FONTI_UFFICIALI = ("Ordinanze Affari Interni", "Consiglio Grande e Generale")
+
+
+def citato_di_passaggio(art: F.Articolo, testo: str, testa: str, sportivo: bool, filtro: Filtro) -> bool:
+    """True se il castello è citato una volta sola e non nel titolo/prime righe."""
+    if sportivo or art.nome_fonte_config in FONTI_UFFICIALI:
+        return False  # lo sport ha già le sue regole sul titolo; gli atti ufficiali contano sempre
+    if filtro.controlla(testa, art.sammarinese):
+        return False
+    return filtro.citazioni(testo) < 2
+
+
+def avviso_da_valutare(d: dict) -> str:
+    return (
+        "📍 Da valutare (non pubblicata sul canale)\n"
+        f"«{d['titolo']}» — {d['fonte']}\n"
+        f"{d.get('estratto', '')}\n"
+        f"{d['url']}\n"
+        "Il castello è citato solo di passaggio. Se vale la pena, condividila tu."
+    )
+
+
 def forse_doppione(art: F.Articolo, pubblicati: list[dict]) -> dict | None:
     """Un post già uscito che forse parla della stessa notizia (solo per avvisare)."""
     nuovo = f"{art.titolo} {art.etichette}"
@@ -170,6 +193,7 @@ def main() -> int:
     limite_eta = datetime.now(timezone.utc) - timedelta(days=cfg.get("eta_massima_giorni", 3))
 
     t0 = time.monotonic()
+    da_valutare: list[dict] = []
     da_pubblicare: list[tuple[F.Articolo, str]] = []
     visti_ora: set[str] = set()
     for art in articoli:
@@ -195,10 +219,26 @@ def main() -> int:
         memoria.segna(art.url, art.titolo)
         if parola:
             art.parola = parola
+            if citato_di_passaggio(art, testo, testa, sportivo, filtro):
+                print(f"  [da valutare] {art.fonte}: {art.titolo}")
+                da_valutare.append({**in_dizionario(art), "estratto": estratto(testo, parola)})
+                continue
             da_pubblicare.append((art, f"{parola}: {estratto(testo, parola)}"))
 
     print(f"Controllo degli articoli finito in {time.monotonic() - t0:.0f} s")
     da_pubblicare.sort(key=lambda x: x[0].data or datetime.min.replace(tzinfo=timezone.utc))
+
+    # Citazioni di passaggio: non vanno sul canale, Gah le riceve in privato.
+    if e_notte(cfg) and not args.prova:
+        memoria.valutare_in_attesa.extend(da_valutare)
+    elif not args.prova:
+        for d in memoria.valutare_in_attesa + da_valutare:
+            if privato:
+                try:
+                    invia(token, privato, avviso_da_valutare(d), html_mode=False)
+                except Exception as e:
+                    print(f"  ! avviso 'da valutare' non inviato ({e})")
+        memoria.valutare_in_attesa = []
 
     if e_notte(cfg) and not args.prova:
         for art, _ in da_pubblicare:

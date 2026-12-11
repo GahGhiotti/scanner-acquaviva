@@ -35,6 +35,8 @@ class Memoria:
         self.pubblicati: list[dict] = dati.get("pubblicati", [])
         # Notizie trovate di notte (o oltre il limite per giro), da pubblicare al prossimo giro utile.
         self.in_attesa: list[dict] = dati.get("in_attesa", [])
+        # Notizie "da valutare" trovate di notte: si mandano a Gah al mattino.
+        self.valutare_in_attesa: list[dict] = dati.get("valutare_in_attesa", [])
 
     def gia_visto(self, url: str, titolo: str) -> bool:
         return any(k in self.visti for k in chiavi(url, titolo))
@@ -68,6 +70,7 @@ class Memoria:
             "ultimo": self.ultimo,
             "pubblicati": self.pubblicati,
             "in_attesa": self.in_attesa,
+            "valutare_in_attesa": self.valutare_in_attesa,
             "visti": dict(sorted(self.visti.items())),
         }
         self.percorso.write_text(json.dumps(dati, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
