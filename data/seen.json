@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-11T06:01:28+00:00",
-  "fonte:San Marino RTV": "2026-12-11T19:01:38+00:00",
-  "fonte:GiornaleSM": "2026-12-11T19:01:38+00:00",
-  "fonte:Insider": "2026-12-11T19:01:40+00:00",
-  "fonte:Libertas": "2026-12-11T19:01:40+00:00",
-  "fonte:Google News": "2026-12-11T19:01:42+00:00",
+  "fonte:San Marino RTV": "2026-12-11T20:01:17+00:00",
+  "fonte:GiornaleSM": "2026-12-11T20:01:17+00:00",
+  "fonte:Insider": "2026-12-11T20:01:19+00:00",
+  "fonte:Libertas": "2026-12-11T20:01:20+00:00",
+  "fonte:Google News": "2026-12-11T20:01:22+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-11T06:01:28+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-11T19:02:03+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-11T20:01:25+00:00"
  },
  "pubblicati": [
   {
@@ -3307,6 +3307,7 @@
   "t:san marino la prima pagina de la serenissima": "2026-11-21",
   "t:san marino la prima pagina del sera": "2026-11-26",
   "t:san marino la prima pagina del sera del 3 dicembre 2026": "2026-12-03",
+  "t:san marino la prima pagina del serenissima sera 11 12 2026": "2026-12-11",
   "t:san marino la ratifica dell accordo con l ue arriva in aula in futuro ci ricorderemo di questo giorno": "2026-11-23",
   "t:san marino la riforma della gendarmeria arriva in consiglio": "2026-12-06",
   "t:san marino la riforma dello sport in prima lettura in consiglio": "2026-11-21",
@@ -4923,6 +4924,7 @@
   "u:https://giornalesm.com/san-marino-la-prima-pagina-de-lultima-edizione-del-sera/": "2026-11-27",
   "u:https://giornalesm.com/san-marino-la-prima-pagina-del-sera-10/": "2026-11-26",
   "u:https://giornalesm.com/san-marino-la-prima-pagina-del-sera-del-3-dicembre-2026/": "2026-12-03",
+  "u:https://giornalesm.com/san-marino-la-prima-pagina-del-serenissima-sera-11-12-2026/": "2026-12-11",
   "u:https://giornalesm.com/san-marino-la-solidarieta-della-colletta-alimentare-e-le-sentenze-su-banca-cis-e-giustizia-lintervento-di-maria-adele-selva-in-consiglio-grande-e-generale/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-la-vignetta-del-giorno-3/": "2026-12-06",
   "u:https://giornalesm.com/san-marino-la-vignetta-del-giorno-dal-serenissima-sera-12/": "2026-11-23",
