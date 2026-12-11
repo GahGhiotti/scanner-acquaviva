@@ -97,7 +97,8 @@ def avviso_da_valutare(d: dict) -> str:
         f"«{d['titolo']}» — {d['fonte']}\n"
         f"{d.get('estratto', '')}\n"
         f"{d['url']}\n"
-        "Il castello è citato solo di passaggio. Vuoi pubblicarla?"
+        f"Il castello è citato solo di passaggio, nello specifico la parola «{d.get('parola', '').title()}». "
+        "Vuoi pubblicarla?"
     )
 
 

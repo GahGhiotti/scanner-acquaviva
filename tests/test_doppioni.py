@@ -98,5 +98,6 @@ def test_citazione_di_passaggio():
 def test_avviso_da_valutare():
     from scanner.__main__ import avviso_da_valutare
     t = avviso_da_valutare({"titolo": "Il Congresso vara", "fonte": "GiornaleSM", "url": "https://g/x",
-                            "estratto": "…interventi edilizi a gualdicciolo…"})
+                            "estratto": "…interventi edilizi a gualdicciolo…", "parola": "baldasserona"})
     assert t.startswith("📍 Da valutare") and "https://g/x" in t
+    assert "nello specifico la parola «Baldasserona». Vuoi pubblicarla?" in t
