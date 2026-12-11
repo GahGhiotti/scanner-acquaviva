@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-10T09:02:22+00:00",
-  "fonte:San Marino RTV": "2026-12-11T00:01:21+00:00",
-  "fonte:GiornaleSM": "2026-12-11T00:01:21+00:00",
-  "fonte:Insider": "2026-12-11T00:01:23+00:00",
-  "fonte:Libertas": "2026-12-11T00:01:24+00:00",
-  "fonte:Google News": "2026-12-11T00:01:25+00:00",
+  "fonte:San Marino RTV": "2026-12-11T02:01:21+00:00",
+  "fonte:GiornaleSM": "2026-12-11T02:01:22+00:00",
+  "fonte:Insider": "2026-12-11T02:02:07+00:00",
+  "fonte:Libertas": "2026-12-11T02:02:08+00:00",
+  "fonte:Google News": "2026-12-11T02:02:10+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-10T09:02:22+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-10T23:03:03+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-11T02:02:11+00:00"
  },
  "pubblicati": [
   {
@@ -345,6 +345,7 @@
   "t:apple prepara un intelligenza artificiale capace di usare il computer al posto dell utente": "2026-11-22",
   "t:approvata la legge contro la violenza e le molestie sul lavoro": "2026-11-26",
   "t:approvata risoluzione della russia all onu contro il nazismo espediente usato per giustificare l invasione dell ucrania san marino vota no con andorra monaco stati uniti e ue": "2026-11-20",
+  "t:aprilia rivola fernandez alla ducati si fara per il titolo anche la honda pero spero in una sfida tra case italiane": "2026-12-11",
   "t:aprire un impresa a san marino costa 20 000 euro in 4 mesi": "2026-11-21",
   "t:aprire una srl a san marino costa 25 500 euro di capitale": "2026-11-21",
   "t:aprire una srl a san marino costa quanto un utilitaria nel resto d europa quanto una cena fuori": "2026-11-20",
@@ -7814,6 +7815,7 @@
   "u:https://www.sanmarinortv.sm/sport/comunicati-sport-c22/una-panchina-rossa-a-montegiardino-il-cammino-del-rispetto-continua-a299139": "2026-11-28",
   "u:https://www.sanmarinortv.sm/sport/comunicati-sport-c22/una-serata-con-i-campionissimi-delle-bocce-a298962": "2026-11-24",
   "u:https://www.sanmarinortv.sm/sport/comunicati-sport-c22/w15-di-antalya-silvia-alletti-si-ferma-ad-un-passo-dal-main-draw-a299587": "2026-12-08",
+  "u:https://www.sanmarinortv.sm/sport/motori-c17/aprilia-rivola-fernandez-alla-ducati-si-fara-per-il-titolo-anche-la-honda-pero-spero-in-una-sfida-tra-case-italiane-a299695": "2026-12-11",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/bezzecchi-in-pole-a-valencia-marc-marquez-beffato-all-ultimo-giro-a299140": "2026-11-28",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/colpo-di-scena-a-portimao-marquez-cade-e-rinvia-l-appuntamento-con-il-titolo-prima-sprint-stagionale-per-bezzecchi-a298844": "2026-11-21",
   "u:https://www.sanmarinortv.sm/sport/motori-c17/f1-las-vegas-russell-il-piu-veloce-delle-fp2-80-antonelli-a298802": "2026-11-20",
