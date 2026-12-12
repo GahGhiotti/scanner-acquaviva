@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-12T02:01:43+00:00",
-  "fonte:San Marino RTV": "2026-12-12T20:01:14+00:00",
-  "fonte:GiornaleSM": "2026-12-12T20:01:14+00:00",
-  "fonte:Insider": "2026-12-12T20:01:16+00:00",
-  "fonte:Libertas": "2026-12-12T20:01:17+00:00",
-  "fonte:Google News": "2026-12-12T20:01:19+00:00",
+  "fonte:San Marino RTV": "2026-12-12T21:01:16+00:00",
+  "fonte:GiornaleSM": "2026-12-12T21:01:16+00:00",
+  "fonte:Insider": "2026-12-12T21:01:17+00:00",
+  "fonte:Libertas": "2026-12-12T21:01:18+00:00",
+  "fonte:Google News": "2026-12-12T21:01:20+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-12T02:01:43+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-12T20:01:20+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-12T21:01:32+00:00"
  },
  "pubblicati": [
   {
@@ -1116,6 +1116,7 @@
   "t:federica brignone si ritira la gamba mi fa troppo male": "2026-11-25",
   "t:federico piovaccari bello tornare in champions ringrazio la virtus il san marino calcio un trampolino della mia carriera": "2026-11-20",
   "t:femminile c e l inter ad acquaviva per l ultima del 2021": "2026-11-21",
+  "t:fermta a rimini auto con targa sammariense arrestato un giovane per resistenza a pubblico ufficiale": "2026-12-12",
   "t:ferrara intossicati da monossido in casa 3 morti": "2026-12-09",
   "t:festa del calcio annunciati nuovi impianti a serravalle e acquaviva": "2026-11-24",
   "t:festa del castello di acquaviva": "2026-11-24",
@@ -1457,6 +1458,7 @@
   "t:il punto della settimana in borsa wall street rimbalza di joseph gasperoni jtrader": "2026-12-04",
   "t:il punto della settimana in borsa wall street rimbalza e l europa di jopseeh gasperoni jtrader": "2026-11-27",
   "t:il rimini chiude il girone d andata vincendo 4 1 contro il valsanterno": "2026-12-12",
+  "t:il rimini chiude il girone d andata vincendo 4 2 contro il valsanterno": "2026-12-12",
   "t:il rito in un opera desertica franco cilena": "2026-11-20",
   "t:il ritorno di immagine ranfo": "2026-12-11",
   "t:il sacchificio industriale sammarinese celebra 60 anni di attivita": "2026-11-21",
@@ -7076,6 +7078,7 @@
   "u:https://www.libertas.sm/eros-bologna-allassemblea-generale-anoc-a-hong-kong/": "2026-12-11",
   "u:https://www.libertas.sm/ex-beccari-a-murata-la-bonifica-e-costata-oltre-un-milione/": "2026-12-01",
   "u:https://www.libertas.sm/fallimento-della-cop31-di-ranfo/": "2026-11-22",
+  "u:https://www.libertas.sm/fermta-a-rimini-auto-con-targa-sammariense-arrestato-un-giovane-per-resistenza-a-pubblico-ufficiale/": "2026-12-12",
   "u:https://www.libertas.sm/fotocronaca-dei-reggenti-nelle-scuole-murata-e-montegiardino-foto-mw/": "2026-12-01",
   "u:https://www.libertas.sm/frontalieri-e-pensioni-partecipazione-allincontro-a-f-i-s-a-domagnano-al-centro-la-doppia-tassazione/": "2026-12-04",
   "u:https://www.libertas.sm/fsgc-e-gendarmeria-di-san-marino-al-forum-uefa-sulla-sicurezza-a-malta/": "2026-12-04",
@@ -8126,6 +8129,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/il-latina-non-si-ferma-piu-perugia-ko-1-0-a299499": "2026-12-06",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/il-latina-vince-1-0-a-vado-in-una-partita-con-poche-emozioni-a298859": "2026-11-21",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/il-rimini-chiude-il-girone-d-andata-vincendo-4-1-contro-il-valsanterno-a299772": "2026-12-12",
+  "u:https://www.sanmarinortv.sm/sport/calcio-c14/il-rimini-chiude-il-girone-d-andata-vincendo-4-2-contro-il-valsanterno-a299772": "2026-12-12",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/il-tropical-coriano-pareggia-a-pistoia-0-0-a299614": "2026-12-09",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/il-tropical-coriano-pareggia-pistoia-0-0-nel-recupero-a299614": "2026-12-09",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/juventus-e-milan-in-campo-stasera-per-il-50-turno-di-europa-league-a299030": "2026-11-26",
