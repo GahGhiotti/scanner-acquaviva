@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-12T02:01:43+00:00",
-  "fonte:San Marino RTV": "2026-12-12T09:01:28+00:00",
-  "fonte:GiornaleSM": "2026-12-12T09:01:28+00:00",
-  "fonte:Insider": "2026-12-12T09:01:31+00:00",
-  "fonte:Libertas": "2026-12-12T09:01:32+00:00",
-  "fonte:Google News": "2026-12-12T09:01:33+00:00",
+  "fonte:San Marino RTV": "2026-12-12T10:01:16+00:00",
+  "fonte:GiornaleSM": "2026-12-12T10:01:16+00:00",
+  "fonte:Insider": "2026-12-12T10:01:17+00:00",
+  "fonte:Libertas": "2026-12-12T10:01:18+00:00",
+  "fonte:Google News": "2026-12-12T10:01:19+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-12T02:01:43+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-12T09:01:36+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-12T10:01:20+00:00"
  },
  "pubblicati": [
   {
@@ -379,6 +379,7 @@
   "t:ase cc a san marino quasi un occupato su otto lavora per la salute e il benessere delle persone": "2026-12-02",
   "t:aslem torna la campagna di raccolta fondi in occasione del natale": "2026-12-01",
   "t:assalto al bancomat gualdicciolo filiale carisp chiusa tutto il giorno": "2026-11-26",
+  "t:assalto alla gioielleria pesaresi di viserbella ladri messi in fuga da una vicina foto": "2026-12-12",
   "t:assegnati i mondiali femminili 2031 e 2035": "2026-11-24",
   "t:assemblea anis le imprese chiedono competitivita le infrastrutture e le riforme sono una condizione necessaria per lo sviluppo delle imprese": "2026-12-01",
   "t:assemblea anis le imprese chiedono infrastrutture riforme e costi energetici competitivi": "2026-12-01",
@@ -1738,6 +1739,7 @@
   "t:la folgore non sbaglia e aspetta il big match ok cosmos e murata": "2026-11-28",
   "t:la fortitudo bologna continua a vincere forli cade a sassari": "2026-11-30",
   "t:la giunta di acquaviva non e amica di nessun partito": "2026-11-24",
+  "t:la juvenes dogana batte 3 1 la san marino academy e sale all ottavo posto": "2026-12-12",
   "t:la juvenes dogana batte l academy 3 1 e sale all ottavo posto": "2026-12-12",
   "t:la juvenes dogana lotta ma il murata passa a domagnano": "2026-11-29",
   "t:la leggenda di azzurrina diventa un film su prime video grazie all intelligenza artificiale": "2026-11-30",
@@ -7725,6 +7727,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/adescava-ragazzini-sui-social-procura-di-rimini-chiede-9-anni-di-reclusione-per-26enne-a299339": "2026-12-02",
   "u:https://www.sanmarinortv.sm/news/italia-c7/amarcort-al-via-a-rimini-oltre-200-cortometraggi-in-gara-premio-a-luigi-serafini-a298907": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/italia-c7/arresto-per-spaccio-a-riccione-sequestrati-oltre-230-grammi-di-droga-a299382": "2026-12-03",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/assalto-alla-gioielleria-pesaresi-di-viserbella-ladri-messi-in-fuga-da-una-vicina-foto-a299740": "2026-12-12",
   "u:https://www.sanmarinortv.sm/news/italia-c7/bologna-capotreno-ucciso-ergastolo-per-marin-jelenic-a299084": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/italia-c7/carcere-di-bologna-tre-agenti-feriti-il-sappe-attacca-il-governo-la-misura-e-colma-a299299": "2026-12-01",
   "u:https://www.sanmarinortv.sm/news/italia-c7/carceri-al-collasso-in-emilia-romagna-nove-istituti-su-dieci-sovraffollati-a299604": "2026-12-09",
@@ -8092,6 +8095,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/la-fiorita-tre-fiori-selva-prova-di-maturita-girolomoni-loro-bravi-a-sfruttare-le-occasioni-a299517": "2026-12-06",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/la-fiorita-vince-la-battaglia-col-tre-fiori-e-lo-aggancia-a299513": "2026-12-06",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/la-folgore-non-sbaglia-e-aspetta-il-big-match-ok-cosmos-e-murata-a299157": "2026-11-28",
+  "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/la-juvenes-dogana-batte-3-1-la-san-marino-academy-e-sale-all-ottavo-posto-a299739": "2026-12-12",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/la-virtus-si-prende-la-vetta-momentanea-successi-importanti-per-cosmos-e-fiorentino-a298849": "2026-11-21",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/lazzari-pagata-ogni-disattenzione-giacopetti-mi-trovo-molto-bene-con-nanni-aiuta-tanto-a298560": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/lorenzo-capicchioni-finlandia-squadra-che-ci-ha-messo-piu-in-difficolta-nelle-rotazioni-proveremo-a-prenderli-alti-a298524": "2026-11-20",
