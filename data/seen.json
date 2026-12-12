@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-12T02:01:43+00:00",
-  "fonte:San Marino RTV": "2026-12-12T04:01:27+00:00",
-  "fonte:GiornaleSM": "2026-12-12T04:01:27+00:00",
-  "fonte:Insider": "2026-12-12T04:01:29+00:00",
-  "fonte:Libertas": "2026-12-12T04:01:30+00:00",
-  "fonte:Google News": "2026-12-12T04:01:31+00:00",
+  "fonte:San Marino RTV": "2026-12-12T05:01:28+00:00",
+  "fonte:GiornaleSM": "2026-12-12T05:01:28+00:00",
+  "fonte:Insider": "2026-12-12T05:01:32+00:00",
+  "fonte:Libertas": "2026-12-12T05:01:33+00:00",
+  "fonte:Google News": "2026-12-12T05:01:36+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-12T02:01:43+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-12T04:02:09+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-12T05:01:42+00:00"
  },
  "pubblicati": [
   {
@@ -4025,6 +4025,7 @@
   "t:valico di chiunzi monte cerreto monte candelitto e santa maria dei monti": "2026-11-20",
   "t:valsamoggia armeno di 40 anni arrestato per furto di 59 bottiglie di superalcolici pregiati": "2026-12-09",
   "t:variazione di data per la supercoppa tra virtus e tre fiori si giochera martedi 26 agosto": "2026-12-03",
+  "t:vaticano gianni toffali attacca leone xiv sulle convivenze strappo definitivo con la dottrina": "2026-12-12",
   "t:vaticano l abete del pollino divide per littizzetto meglio uno finto": "2026-12-03",
   "t:vaticano toffali critica il ridimensionamento della figura di maria": "2026-12-10",
   "t:vendere casa per arrivare a fine mese il caro vita colpisce sempre piu anziani a san marino": "2026-11-20",
@@ -5146,6 +5147,7 @@
   "u:https://giornalesm.com/valdagno-auto-pirata-travolge-una-donna-incinta-e-la-figlia-di-un-anno-gravissima-la-madre-caccia-al-conducente/": "2026-12-04",
   "u:https://giornalesm.com/valdragone-si-ribalta-il-rimorchio-di-un-autoarticolato-alluscita-del-consorzio-capa-carico-di-granoturco-e-farina-di-soia-sulla-carreggiata-nessun-ferito-san-marino/": "2026-12-03",
   "u:https://giornalesm.com/valsamoggia-armeno-di-40-anni-arrestato-per-furto-di-59-bottiglie-di-superalcolici-pregiati/": "2026-12-09",
+  "u:https://giornalesm.com/vaticano-gianni-toffali-attacca-leone-xiv-sulle-convivenze-strappo-definitivo-con-la-dottrina/": "2026-12-12",
   "u:https://giornalesm.com/vaticano-toffali-critica-il-ridimensionamento-della-figura-di-maria/": "2026-12-10",
   "u:https://giornalesm.com/verso-il-natale-tra-tradizioni-e-canti-popolari-appuntamento-domenica-13-dicembre-alle-16-a-canonica-di-santarcangelo-con-luva-grisa/": "2026-12-07",
   "u:https://giornalesm.com/verucchio-alla-pinacoteca-arriva-larte-di-nan-lawson-dall8-dicembre-al-14-febbraio-in-mostra-i-paesaggi-da-cinema/": "2026-12-07",
