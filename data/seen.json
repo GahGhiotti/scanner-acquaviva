@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-12T22:27:48+00:00",
-  "fonte:San Marino RTV": "2026-12-13T14:01:14+00:00",
-  "fonte:GiornaleSM": "2026-12-13T14:01:14+00:00",
-  "fonte:Insider": "2026-12-13T14:01:17+00:00",
-  "fonte:Libertas": "2026-12-13T14:01:18+00:00",
-  "fonte:Google News": "2026-12-13T14:01:19+00:00",
+  "fonte:San Marino RTV": "2026-12-13T15:01:21+00:00",
+  "fonte:GiornaleSM": "2026-12-13T15:01:22+00:00",
+  "fonte:Insider": "2026-12-13T15:01:24+00:00",
+  "fonte:Libertas": "2026-12-13T15:01:25+00:00",
+  "fonte:Google News": "2026-12-13T15:01:27+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-12T22:27:48+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-13T13:01:20+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-13T15:01:32+00:00"
  },
  "pubblicati": [
   {
@@ -560,6 +560,7 @@
   "t:campionato vincono tre fiori virtus e tre penne": "2026-11-21",
   "t:campionato virtus domagnano in diretta su rtv": "2026-12-09",
   "t:campionato virtus e tre fiori sempre al comando": "2026-11-20",
+  "t:cane finisce in un dirupo a novafeltria salvato dai vigili del fuoco": "2026-12-13",
   "t:cani avvelenati prima udienza per cellarosi apas si costituisce parte civile": "2026-11-20",
   "t:canicross il team canicross san marino vince due titoli italiani al campionato italiano fidasc": "2026-12-01",
   "t:canicross per san marino 2 ori e 1 bronzo ai campionati del mondo": "2026-11-20",
@@ -956,6 +957,7 @@
   "t:doppia tassazione pensioni afis sollecita intesa tra italia e san marino e studia un azione in sede europea": "2026-12-04",
   "t:dreaming san marino song contest gia candidati oltre 500 artisti da 42 paesi": "2026-11-20",
   "t:dreaming san marino song contest oltre 500 artisti da 42 paesi per l edizione 2026 2027": "2026-11-20",
+  "t:due anni e mezzo di governo risultati concreti ora certificati anche dall estero": "2026-12-13",
   "t:due arresti e otto denunce per reati predatori operazione straordinaria dei carabinieri di cesenatico": "2026-11-27",
   "t:due auto avvolte dalle fiamme in via lunga a forli": "2026-12-09",
   "t:due cani liberi sulla ciclabile aggrediscono un 61enne nei guai le proprietarie": "2026-11-24",
@@ -5289,6 +5291,7 @@
   "u:https://insider.sm/120mila-euro-per-la-festa-di-kimi-antonelli-rf-attacca/": "2026-12-08",
   "u:https://insider.sm/141948-2/": "2026-11-25",
   "u:https://insider.sm/142281-2/": "2026-11-27",
+  "u:https://insider.sm/145817-2/": "2026-12-13",
   "u:https://insider.sm/166-chilometri-a-piedi-nasce-la-via-dei-cinque-santi/": "2026-12-04",
   "u:https://insider.sm/25-donne-al-centro-dascolto-in-dieci-mesi-a-san-marino/": "2026-11-25",
   "u:https://insider.sm/46-si-e-nessun-no-san-marino-ratifica-laccordo-con-lue/": "2026-11-25",
@@ -7549,6 +7552,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/dalla-ricorrenza-ai-diritti-la-csd-onu-in-udienza-dagli-eccellentissimi-capitani-reggenti-a299400": "2026-12-03",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/dalla-tradizione-al-futuro-la-s-u-m-s-accompagna-i-giovani-sammarinesi-in-visita-al-padiglione-nazionale-della-repubblica-di-san-mariino-alla-61-biennale-d-arte-di-venezia-a298851": "2026-11-21",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/di-cosa-parlera-il-rettore-dell-universita-di-san-marino-durante-la-cerimonia-di-inaugurazione-dell-anno-accademico-a298906": "2026-11-23",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/due-anni-e-mezzo-di-governo-risultati-concreti-ora-certificati-anche-dall-estero-a299784": "2026-12-13",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/dungeon-world-the-show-venerdi-4-dicembre-all-auditorium-little-tony-il-gioco-di-ruolo-diventa-teatro-e-a-decidere-e-il-pubblico-a299210": "2026-11-30",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/e-tempo-di-un-europa-dei-conservatori-e-dei-riformisti-anche-san-marino-deve-cambiare-a299256": "2026-11-30",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/ecoarea-il-riuso-diventa-cultura-tra-moda-vinili-e-nuove-economie-a299593": "2026-12-09",
