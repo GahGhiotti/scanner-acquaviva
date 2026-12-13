@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-12T22:27:48+00:00",
-  "fonte:San Marino RTV": "2026-12-13T11:01:16+00:00",
-  "fonte:GiornaleSM": "2026-12-13T11:01:17+00:00",
-  "fonte:Insider": "2026-12-13T11:01:19+00:00",
-  "fonte:Libertas": "2026-12-13T11:01:20+00:00",
-  "fonte:Google News": "2026-12-13T11:01:21+00:00",
+  "fonte:San Marino RTV": "2026-12-13T12:01:14+00:00",
+  "fonte:GiornaleSM": "2026-12-13T12:01:14+00:00",
+  "fonte:Insider": "2026-12-13T12:01:16+00:00",
+  "fonte:Libertas": "2026-12-13T12:01:18+00:00",
+  "fonte:Google News": "2026-12-13T12:01:19+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-12T22:27:48+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-13T10:04:14+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-13T12:01:20+00:00"
  },
  "pubblicati": [
   {
@@ -410,6 +410,7 @@
   "t:banche sammarinesi passaporto europeo entro cinque sette anni gatti nuovi capitali per accelerare i tempi": "2026-11-26",
   "t:bando per la locazione dell immobile di ca rigo numerose le richieste pervenute avviso ancora aperto fino al 9 dicembre": "2026-11-27",
   "t:barbagianni disorientato salvato dalla polizia stradale sull a14 tra pesaro e cattolica": "2026-12-10",
+  "t:basket il titano rimonta ma si arrende alla capolista modena dopo un supplementare": "2026-12-13",
   "t:basket in carrozzina rimini sfida parma domenica alla carim un match di alto livello": "2026-11-27",
   "t:basket la pallacanestro titano cede al lugo decisivo l allungo nell ultimo quarto": "2026-11-29",
   "t:basket mathias cadiman approda ai titans ufficiale l ingaggio": "2026-12-11",
@@ -1209,6 +1210,7 @@
   "t:generazione libera lancia generamente": "2026-11-20",
   "t:generazione libera lancia generamente incontri aperti alla cittadinanza": "2026-11-20",
   "t:gerard depardieu e michel houellebecq indagine a parigi per stupro di gruppo": "2026-11-21",
+  "t:germania buttiglione il vero problema e l identita non l economia": "2026-12-13",
   "t:germania svolta storica l afd conquista la guida della sassonia anhalt": "2026-12-09",
   "t:gestione illecita dei rifiuti nel forlivese raffica di verifiche dei carabinieri forestali a novembre accertate diverse irregolarita ambientali": "2026-12-02",
   "t:gian gavino chessa scomparso nel riminese l ultima foto vicino a una stalla il caso torna a chi l ha visto": "2026-12-10",
@@ -5345,6 +5347,7 @@
   "u:https://insider.sm/banca-di-san-marino-gli-investitori-bulgari-scrivono-alla-commissione-dinchiesta-danni-per-150-milioni/": "2026-12-11",
   "u:https://insider.sm/banche-in-europa-servono-cinque-sette-anni/": "2026-11-26",
   "u:https://insider.sm/banche-sammarinesi-passaporto-europeo-entro-cinque-sette-anni-gatti-nuovi-capitali-per-accelerare-i-tempi/": "2026-11-26",
+  "u:https://insider.sm/basket-il-titano-rimonta-ma-si-arrende-alla-capolista-modena-dopo-un-supplementare/": "2026-12-13",
   "u:https://insider.sm/basket-la-pallacanestro-titano-cede-al-lugo-decisivo-lallungo-nellultimo-quarto/": "2026-11-29",
   "u:https://insider.sm/basket-mathias-cadiman-approda-ai-titans-ufficiale-lingaggio/": "2026-12-11",
   "u:https://insider.sm/basket-rimini-si-arrende-a-pistoia-la-dole-cade-76-70-in-trasferta/": "2026-12-06",
@@ -5499,6 +5502,7 @@
   "u:https://insider.sm/galliani-indagato-per-il-passaggio-di-caprari-al-monza/": "2026-12-08",
   "u:https://insider.sm/gendarmeria-scatta-la-riforma-organico-a-119-unita-stretta-sui-cybercriminali-e-centrale-operativa-interforze/": "2026-12-13",
   "u:https://insider.sm/gerard-depardieu-e-michel-houellebecq-indagine-a-parigi-per-stupro-di-gruppo/": "2026-11-21",
+  "u:https://insider.sm/germania-buttiglione-il-vero-problema-e-lidentita-non-leconomia/": "2026-12-13",
   "u:https://insider.sm/germania-svolta-storica-lafd-conquista-la-guida-della-sassonia-anhalt/": "2026-12-09",
   "u:https://insider.sm/gian-gavino-chessa-scomparso-nel-riminese-lultima-foto-vicino-a-una-stalla-il-caso-torna-a-chi-lha-visto/": "2026-12-10",
   "u:https://insider.sm/gian-matteo-zeppa-rete-questo-accordo-rappresenta-unopportunita-per-tutti/": "2026-11-24",
