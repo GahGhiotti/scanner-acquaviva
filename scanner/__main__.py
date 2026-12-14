@@ -23,7 +23,7 @@ from . import fonti as F
 from .doppioni import forse_stessa_notizia, priorita, stessa_notizia
 from .filtro import Filtro, estratto
 from .memoria import Memoria
-from .telegram import categoria, chiama, invia, post_telegram, post_whatsapp
+from .telegram import ULTIMO_ERRORE, categoria, chiama, invia, post_telegram, post_whatsapp
 
 RADICE = Path(__file__).resolve().parent.parent
 
@@ -115,7 +115,20 @@ def leggi_pulsanti(token: str, privato: str, memoria: Memoria, notte: bool) -> l
     approvati = []
     aggiornamenti = chiama(token, "getUpdates", {
         "offset": memoria.ultimo_update + 1, "timeout": 0, "allowed_updates": ["callback_query"],
-    }) or []
+    })
+    if aggiornamenti is None and "webhook" in ULTIMO_ERRORE.get("getUpdates", "").lower():
+        # Un webhook attivo impedisce getUpdates: lo togliamo e riproviamo.
+        chiama(token, "deleteWebhook", {"drop_pending_updates": False})
+        aggiornamenti = chiama(token, "getUpdates", {
+            "offset": memoria.ultimo_update + 1, "timeout": 0, "allowed_updates": ["callback_query"],
+        })
+    memoria.diagnostica["pulsanti"] = {
+        "quando": adesso_iso(),
+        "aggiornamenti": None if aggiornamenti is None else len(aggiornamenti),
+        "tipi": sorted({k for u in (aggiornamenti or []) for k in u if k != "update_id"}),
+        "errore": ULTIMO_ERRORE.get("getUpdates", ""),
+    }
+    aggiornamenti = aggiornamenti or []
     for u in aggiornamenti:
         memoria.ultimo_update = max(memoria.ultimo_update, u.get("update_id", 0))
         q = u.get("callback_query")

@@ -41,6 +41,8 @@ class Memoria:
         self.valutare_pendenti: dict[str, dict] = dati.get("valutare_pendenti", {})
         # Ultimo aggiornamento letto dal bot (pulsanti premuti).
         self.ultimo_update: int = dati.get("ultimo_update", 0)
+        # Informazioni tecniche sull'ultimo giro (per capire eventuali problemi).
+        self.diagnostica: dict = dati.get("diagnostica", {})
 
     def gia_visto(self, url: str, titolo: str) -> bool:
         return any(k in self.visti for k in chiavi(url, titolo))
@@ -79,6 +81,7 @@ class Memoria:
             "valutare_in_attesa": self.valutare_in_attesa,
             "valutare_pendenti": self.valutare_pendenti,
             "ultimo_update": self.ultimo_update,
+            "diagnostica": self.diagnostica,
             "visti": dict(sorted(self.visti.items())),
         }
         self.percorso.write_text(json.dumps(dati, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

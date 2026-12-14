@@ -116,11 +116,20 @@ def invia(token: str, chat_id: str, testo: str, anteprima: str | None = None, ht
     raise RuntimeError("Telegram: troppi tentativi")
 
 
+ULTIMO_ERRORE: dict = {}
+
+
 def chiama(token: str, metodo: str, dati: dict) -> dict | list | None:
-    """Chiamata generica all'API dei bot; gli errori non fermano lo scanner."""
+    """Chiamata generica all'API dei bot; gli errori non fermano lo scanner,
+    ma l'ultimo viene ricordato (ULTIMO_ERRORE) per la diagnostica."""
     try:
         r = requests.post(f"https://api.telegram.org/bot{token}/{metodo}", json=dati, timeout=30)
-        return r.json().get("result") if r.ok else None
+        if r.ok:
+            return r.json().get("result")
+        ULTIMO_ERRORE[metodo] = f"{r.status_code}: {r.text[:300]}"
+        print(f"  ! Telegram {metodo}: {ULTIMO_ERRORE[metodo]}")
+        return None
     except Exception as e:
+        ULTIMO_ERRORE[metodo] = str(e)[:300]
         print(f"  ! Telegram {metodo}: {e}")
         return None
