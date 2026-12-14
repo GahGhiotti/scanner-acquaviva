@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-14T15:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-14T19:01:21+00:00",
-  "fonte:GiornaleSM": "2026-12-14T19:01:21+00:00",
-  "fonte:Insider": "2026-12-14T19:01:23+00:00",
-  "fonte:Libertas": "2026-12-14T19:01:24+00:00",
-  "fonte:Google News": "2026-12-14T19:01:26+00:00",
+  "fonte:San Marino RTV": "2026-12-14T20:03:15+00:00",
+  "fonte:GiornaleSM": "2026-12-14T20:03:15+00:00",
+  "fonte:Insider": "2026-12-14T20:03:17+00:00",
+  "fonte:Libertas": "2026-12-14T20:03:18+00:00",
+  "fonte:Google News": "2026-12-14T20:03:19+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-14T15:01:55+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-14T19:01:27+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-14T20:03:22+00:00"
  },
  "pubblicati": [
   {
@@ -22,6 +22,21 @@
      "nome_fonte_config": "San Marino RTV",
      "parola": "virtus",
      "etichette": "Calcio Samm. ",
+     "corpo": ""
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "data": "2026-12-14T20:03:46+00:00",
+   "articoli": [
+    {
+     "titolo": "San Marino. Il consigliere Selva, Libera, replica a Santi di Rete sull’accordo sul gas con l’Azerbaigian spiegando l’assenza di stoccaggi, punta sul fotovoltaico AASS contro i rincari e difende l’aumento delle tariffe rifiuti per coprire il deficit da 3,5 milioni in vista della tariffazione puntuale entro il 2027",
+     "url": "https://giornalesm.com/san-marino-il-consigliere-selva-libera-replica-a-santi-di-rete-sullaccordo-sul-gas-con-lazerbaigian-spiegando-lassenza-di-stoccaggi-punta-sul-fotovoltaico-aass-contro-i-rincari-e-difende-l/",
+     "fonte": "GiornaleSM",
+     "nome_fonte_config": "GiornaleSM",
+     "parola": "acquaviva",
+     "etichette": "Politica San Marino Da Askanews, l’intervento del consigliere Vladimiro Selva (Libera) in Comma Comunicazioni del Consiglio Grande e Generale del 14.12.2026 Vladimiro Selva (Libera): Intervenendo subito dopo il consigliere Emanuele Santi, colgo anche l’occasione per fornire alcune precisazioni rispetto alle questioni c",
      "corpo": ""
     }
    ]
@@ -58,7 +73,7 @@
  "ultimo_update": 0,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-14T19:01:36+00:00",
+   "quando": "2026-12-14T20:03:46+00:00",
    "webhook": "",
    "in_coda": 0,
    "tipi_permessi": [
@@ -3457,8 +3472,12 @@
   "t:san marino il congresso di stato solidarieta sviluppo e promozione del paese sono responsabilita complementari": "2026-12-07",
   "t:san marino il congresso di stato vara un pacchetto di provvedimenti dalla sicurezza intelligente alla riforma della giustizia": "2026-12-11",
   "t:san marino il consigliere gian nicola berti ar difende il ritorno economico e d immagine garantito dal pilota antonelli minimizza le polemiche sulle foto di wolff ad abu dhabi e attacca duramente il segretario belluzzi sui ritardi per l emergenza loculi e il forno crematorio": "2026-12-14",
+  "t:san marino il consigliere iro belluzzi libera in comma comunicazioni richiama il segretario agli interni sul ruolo della politica rispetto alla dirigenza pubblica invoca una spending review contro gli sprechi in sanita e nelle consulenze e difende l accordo sul gas con l azerbaigian": "2026-12-14",
   "t:san marino il consigliere menicucci rf in comma comunicazioni attacca la deriva social dei segretari di stato tra reel sui cantieri foto alle onorificenze davanti ai bagni commenti bloccati sulle pagine istituzionali e assenza di interventi reali contro caro affitti e calo del potere d acquisto": "2026-12-14",
+  "t:san marino il consigliere mina pdcs in comma comunicazione chiede tutele strutturali contro il caro bollette per le famiglie proponendo fasce graduali per le tariffe sociali un bonus invernale rateizzazioni senza interessi e incentivi per l efficienza energetica delle abitazioni": "2026-12-14",
   "t:san marino il consigliere rossi psd in comma comunicazioni difende i risultati della politica estera ambasciatore palestina l accordo ue e il rating chiede tutela per il pilota antonelli e invita wolff sul titano per la consegna dell onorificenza ed il panda antonelli": "2026-12-14",
+  "t:san marino il consigliere santi in comma comunicazioni attacca l accordo sul gas con la socar di fronte all allarme bollette raddoppiate denuncia l emergenza carovita affitti e denatalita e contesta la narrazione ottimistica della maggioranza tra scandali bancari caso bulgaro e spesa pubblica": "2026-12-14",
+  "t:san marino il consigliere selva libera replica a santi di rete sull accordo sul gas con l azerbaigian spiegando l assenza di stoccaggi punta sul fotovoltaico aass contro i rincari e difende l aumento delle tariffe rifiuti per coprire il deficit da 3 5 milioni in vista della tariffazione puntuale entro il 2027": "2026-12-14",
   "t:san marino il consigliere troina motus in comma comunicazioni attacca il governo sull assenza di piani per carisp e nuovo ospedale denuncia lo stop all assistenza per i parti a rischio e annuncia interpellanze sulle onorificenze vendute online": "2026-12-14",
   "t:san marino il consiglio grande e generale tornera a riunirsi oggi europa bilancio e caso abusi sui minori sul tavolo dei sessanta dal serenissima sera": "2026-11-23",
   "t:san marino il consiglio vara la vendita di un immobile iss a gualdicciolo": "2026-11-22",
@@ -3474,9 +3493,11 @@
   "t:san marino il pdcs rivendica la propria identita cristiana non intendiamo rinunciarvi": "2026-12-10",
   "t:san marino il premio de sanctis per la pace a tahani abbas e andrea riccardi": "2026-11-27",
   "t:san marino il rallylegend potrebbe dire addio al titano e i sammarinesi si spaccano tra giubilo e rabbia resteranno solo le processioni con i lumini dal serenissima sera": "2026-12-03",
+  "t:san marino il segretario di stato andrea belluzzi in comma comunicazioni valorizza la promozione del rating per ridurre i costi del debito chiede il potenziamento della struttura statistica per rendere il paese piu leggibile e invita a investire nella crescita interna per reggere la crisi dell automotive tedesco ed europeo": "2026-12-14",
   "t:san marino il segretario di stato belluzzi in comma comunicazioni replica al cons gn berti sull emergenza cimiteriale costruiti i nuovi loculi ossari per avviare il piano delle stumulazioni e critica l immobilismo degli uffici amministrativi": "2026-12-14",
   "t:san marino il segretario di stato ciacci in comma comunicazioni difende l accordo ue il rating e i cantieri sbloccati tra aviosuperficie di torraccia cinema turismo e scala malagola": "2026-12-14",
   "t:san marino il segretario di stato fabbri replica via social alle polemiche su abu dhabi siamo un piccolo stato non dobbiamo esserlo anche nelle ambizioni": "2026-12-11",
+  "t:san marino il segretario di stato gatti in comma commissioni rivendica le promozioni delle agenzie di rating difende il calcolo del debito pubblico secondo i criteri fmi e annuncia emendamenti al bilancio su casa ed energia": "2026-12-14",
   "t:san marino il segretario di stato lonfernini accusa l opposizione di demagogia rivendica la tenuta economica certificata da fmi e agenzie di rating rispetto alla crisi tedesca e difende la svolta storica dell accordo ue del 19 ottobre": "2026-12-14",
   "t:san marino il segretario di stato luca beccari all assemblea della cpi all aia difesa dell indipendenza della corte e contributo da 20mila euro per le vittime": "2026-12-02",
   "t:san marino il sogno della virtus acquaviva si chiama conference league": "2026-11-20",
@@ -3536,6 +3557,7 @@
   "t:san marino l usl chiede l assegno familiare anche per chi ha figli con pensione di disabilita": "2026-12-01",
   "t:san marino la brigata mai 1 gioia riceve a parigi il premio europeo fair play 2026": "2026-12-04",
   "t:san marino la commissione onu per i diritti delle persone con disabilita ricevuta dai capitani reggenti al centro progetto di vita lavoro e sostegno ai caregiver": "2026-12-03",
+  "t:san marino la consigliera cesarini libera in comma comunicazioni valorizza la promozione delle agenzie di rating sollecita l integrazione finanziaria europea e i pagamenti digitali rateizzati per i commercianti rilancia la prevenzione sanitaria sulla longevita e replica a menicucci sulla comunicazione social": "2026-12-14",
   "t:san marino la convenzione onu sui diritti delle persone con disabilita tradotta in dialetto sammarinese": "2026-12-12",
   "t:san marino la csdl contro i tirocini gratuiti non lavoreremo gratis": "2026-12-02",
   "t:san marino la dott ssa laura gobbi confermata alla guida della funzione pubblica fino al 2029": "2026-12-04",
@@ -5275,8 +5297,12 @@
   "u:https://giornalesm.com/san-marino-il-congresso-di-stato-solidarieta-sviluppo-e-promozione-del-paese-sono-responsabilita-complementari/": "2026-12-07",
   "u:https://giornalesm.com/san-marino-il-congresso-di-stato-vara-un-pacchetto-di-provvedimenti-dalla-sicurezza-intelligente-alla-riforma-della-giustizia/": "2026-12-11",
   "u:https://giornalesm.com/san-marino-il-consigliere-gian-nicola-berti-ar-difende-il-ritorno-economico-e-dimmagine-garantito-dal-pilota-antonelli-minimizza-le-polemiche-sulle-foto-di-wolff-ad-abu-dhabi-e-attacca-duramente/": "2026-12-14",
+  "u:https://giornalesm.com/san-marino-il-consigliere-iro-belluzzi-libera-in-comma-comunicazioni-richiama-il-segretario-agli-interni-sul-ruolo-della-politica-rispetto-alla-dirigenza-pubblica-invoca-una-spending-review-cont/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-il-consigliere-menicucci-in-comma-comunicazioni-attacca-la-deriva-social-dei-segretari-di-stato-tra-reel-sui-cantieri-foto-alle-onorificenze-davanti-ai-bagni-commenti-bloccati-sulle-pa/": "2026-12-14",
+  "u:https://giornalesm.com/san-marino-il-consigliere-mina-pdcs-in-comma-comunicazione-chiede-tutele-strutturali-contro-il-caro-bollette-per-le-famiglie-proponendo-fasce-graduali-per-le-tariffe-sociali-un-bonus-invernale/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-il-consigliere-rossi-psd-in-comma-comunicazioni-difende-i-risultati-della-politica-estera-laccordo-ue-e-il-rating-chiede-tutela-per-il-pilota-antonelli-e-invita-wolff-sul-titano-pe/": "2026-12-14",
+  "u:https://giornalesm.com/san-marino-il-consigliere-santi-in-comma-comunicazioni-attacca-laccordo-sul-gas-con-la-socar-di-fronte-allallarme-bollette-raddoppiate-denuncia-lemergenza-carovita-affitti-e-denatalita-e-co/": "2026-12-14",
+  "u:https://giornalesm.com/san-marino-il-consigliere-selva-libera-replica-a-santi-di-rete-sullaccordo-sul-gas-con-lazerbaigian-spiegando-lassenza-di-stoccaggi-punta-sul-fotovoltaico-aass-contro-i-rincari-e-difende-l/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-il-consigliere-troina-motus-in-comma-comunicazioni-attacca-il-governo-sullassenza-di-piani-per-carisp-e-nuovo-ospedale-denuncia-lo-stop-allassistenza-per-i-parti-a-rischio-e-annun/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-il-consiglio-grande-e-generale-tornera-a-riunirsi-oggi-europa-bilancio-e-caso-abusi-sui-minori-sul-tavolo-dei-sessanta-dal-serenissima-sera/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-il-futuro-dellenergia-e-il-superamento-delle-ideologie-carnevale-maffe-da-forza-alla-proposta-di-d-ml/": "2026-12-04",
@@ -5287,9 +5313,11 @@
   "u:https://giornalesm.com/san-marino-il-natale-delle-meraviglie-torna-il-12-e-13-dicembre/": "2026-12-11",
   "u:https://giornalesm.com/san-marino-il-pdcs-celebra-la-ratifica-dellaccordo-con-lunione-europea/": "2026-11-25",
   "u:https://giornalesm.com/san-marino-il-rallylegend-potrebbe-dire-addio-al-titano-e-i-sammarinesi-si-spaccano-tra-giubilo-e-rabbia-resteranno-solo-le-processioni-con-i-lumini-dal-serenissima-sera/": "2026-12-03",
+  "u:https://giornalesm.com/san-marino-il-segretario-di-stato-andrea-belluzzi-in-comma-comunicazioni-valorizza-la-promozione-del-rating-per-ridurre-i-costi-del-debito-chiede-il-potenziamento-della-struttura-statistica-per-re/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-il-segretario-di-stato-belluzzi-in-comma-comunicazioni-replica-al-cons-gn-berti-sullemergenza-cimiteriale-costruiti-i-nuovi-loculi-ossari-per-avviare-il-piano-delle-stumulazioni-e-cr/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-il-segretario-di-stato-ciacci-in-comma-comunicazioni-difende-laccordo-ue-il-rating-e-i-cantieri-sbloccati-tra-aviosuperficie-di-torraccia-cinema-turismo-e-scala-malagola/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-il-segretario-di-stato-fabbri-replica-via-social-alle-polemiche-su-abu-dhabi-siamo-un-piccolo-stato-non-dobbiamo-esserlo-anche-nelle-ambizioni/": "2026-12-11",
+  "u:https://giornalesm.com/san-marino-il-segretario-di-stato-gatti-in-comma-commissioni-rivendica-le-promozioni-delle-agenzie-di-rating-difende-il-calcolo-del-debito-pubblico-secondo-i-criteri-fmi-e-annuncia-emendamenti-al/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-il-segretario-di-stato-lonfernini-accusa-lopposizione-di-demagogia-rivendica-la-tenuta-economica-certificata-da-fmi-e-agenzie-di-rating-rispetto-alla-crisi-tedesca-e-difende-la-svolta-s/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-il-segretario-di-stato-luca-beccari-allassemblea-della-cpi-allaia-difesa-dellindipendenza-della-corte-e-contributo-da-20mila-euro-per-le-vittime/": "2026-12-02",
   "u:https://giornalesm.com/san-marino-il-soprano-eleonora-buratto-porta-sul-titano-il-terzo-butterfly-gala-concerto-benefico-il-28-dicembre-al-kursaal-per-i-bambini-farfalla/": "2026-12-02",
@@ -5311,6 +5339,7 @@
   "u:https://giornalesm.com/san-marino-iss-contributi-previdenziali-per-ex-collaboratori-e-borsisti-domande-entro-il-31-dicembre/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-la-brigata-mai-1-gioia-riceve-a-parigi-il-premio-europeo-fair-play-2026/": "2026-12-04",
   "u:https://giornalesm.com/san-marino-la-commissione-onu-per-i-diritti-delle-persone-con-disabilita-ricevuta-dai-capitani-reggenti-al-centro-progetto-di-vita-lavoro-e-sostegno-ai-caregiver/": "2026-12-03",
+  "u:https://giornalesm.com/san-marino-la-consigliera-cesarini-libera-in-comma-comunicazioni-valorizza-la-promozione-delle-agenzie-di-rating-sollecita-lintegrazione-finanziaria-europea-e-i-pagamenti-digitali-rateizzati-p/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-la-dott-ssa-laura-gobbi-confermata-alla-guida-della-funzione-pubblica-fino-al-2029/": "2026-12-04",
   "u:https://giornalesm.com/san-marino-la-fiorita-mularoni-vogliamo-reagire-e-dimostrare-il-nostro-valore/": "2026-12-11",
   "u:https://giornalesm.com/san-marino-la-fiorita-simone-errico-in-questo-campionato-non-ci-sono-partite-abbordabili-con-il-pennarossa-serviranno-voglia-e-cattiveria/": "2026-12-01",
