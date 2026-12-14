@@ -122,8 +122,12 @@ def leggi_pulsanti(token: str, privato: str, memoria: Memoria, notte: bool) -> l
         aggiornamenti = chiama(token, "getUpdates", {
             "offset": memoria.ultimo_update + 1, "timeout": 0, "allowed_updates": ["callback_query"],
         })
+    info = chiama(token, "getWebhookInfo", {}) or {}
     memoria.diagnostica["pulsanti"] = {
         "quando": adesso_iso(),
+        "webhook": info.get("url", ""),
+        "in_coda": info.get("pending_update_count"),
+        "tipi_permessi": info.get("allowed_updates"),
         "aggiornamenti": None if aggiornamenti is None else len(aggiornamenti),
         "tipi": sorted({k for u in (aggiornamenti or []) for k in u if k != "update_id"}),
         "errore": ULTIMO_ERRORE.get("getUpdates", ""),
