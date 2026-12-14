@@ -113,8 +113,10 @@ def leggi_pulsanti(token: str, privato: str, memoria: Memoria, notte: bool) -> l
     vengono letti al giro successivo (al massimo un'ora dopo).
     """
     approvati = []
+    # Attesa di 20 secondi: se un altro programma sta leggendo lo stesso bot nello stesso
+    # momento, Telegram risponde "Conflict" e lo sappiamo (diagnostica).
     aggiornamenti = chiama(token, "getUpdates", {
-        "offset": memoria.ultimo_update + 1, "timeout": 0, "allowed_updates": ["callback_query"],
+        "offset": memoria.ultimo_update + 1, "timeout": 20, "allowed_updates": ["callback_query"],
     })
     if aggiornamenti is None and "webhook" in ULTIMO_ERRORE.get("getUpdates", "").lower():
         # Un webhook attivo impedisce getUpdates: lo togliamo e riproviamo.

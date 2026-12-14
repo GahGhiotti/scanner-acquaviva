@@ -123,7 +123,8 @@ def chiama(token: str, metodo: str, dati: dict) -> dict | list | None:
     """Chiamata generica all'API dei bot; gli errori non fermano lo scanner,
     ma l'ultimo viene ricordato (ULTIMO_ERRORE) per la diagnostica."""
     try:
-        r = requests.post(f"https://api.telegram.org/bot{token}/{metodo}", json=dati, timeout=30)
+        r = requests.post(f"https://api.telegram.org/bot{token}/{metodo}", json=dati,
+                          timeout=30 + int(dati.get("timeout", 0) or 0))
         if r.ok:
             return r.json().get("result")
         ULTIMO_ERRORE[metodo] = f"{r.status_code}: {r.text[:300]}"
