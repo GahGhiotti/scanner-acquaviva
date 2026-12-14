@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-14T15:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-14T22:01:20+00:00",
-  "fonte:GiornaleSM": "2026-12-14T22:01:20+00:00",
-  "fonte:Insider": "2026-12-14T22:01:22+00:00",
-  "fonte:Libertas": "2026-12-14T22:01:23+00:00",
-  "fonte:Google News": "2026-12-14T22:01:24+00:00",
+  "fonte:San Marino RTV": "2026-12-14T23:01:20+00:00",
+  "fonte:GiornaleSM": "2026-12-14T23:01:20+00:00",
+  "fonte:Insider": "2026-12-14T23:01:22+00:00",
+  "fonte:Libertas": "2026-12-14T23:01:23+00:00",
+  "fonte:Google News": "2026-12-14T23:01:25+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-14T15:01:55+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-14T22:01:26+00:00"
  },
@@ -42,7 +42,17 @@
    ]
   }
  ],
- "in_attesa": [],
+ "in_attesa": [
+  {
+   "titolo": "Palazzo Begni: consegnata ad Alberto Antolini l'onorificenza di Sant'Agata",
+   "url": "https://www.sanmarinortv.sm/news/politica-c2/palazzo-begni-consegnata-ad-alberto-antolini-l-onorificenza-di-sant-agata-a299827",
+   "fonte": "San Marino RTV",
+   "nome_fonte_config": "San Marino RTV",
+   "parola": "gualdicciolo",
+   "etichette": "Politica Imprenditore e patron del San Marino Baseball; a consegnargli l'onorificenza di Sant'Agata, nel grado di commendatore, i segretari di stato agli Esteri, Lavoro e Cultura Luca Beccari, Alessandro Bevitori e Teodoro Lonfernini.",
+   "corpo": "La vita di Alberto Antolini è da anni anni è legata da un doppio filo a San Marino : da un lato l'imprenditore, amministratore delegato del gruppo Ocrim collegato alla Repubblica attraverso lo stabilimento SACMS di Gualdicciolo ; dall'altro la figura sportiva , patron del San Marino Baseball . A consegnargli l'Onorificenza di Sant'Agata , nel grado di Commendatore, i Segretari di Stato agli Esteri, Lavoro e Cultura Luca Beccari, Alessandro Bevitori e Teodoro Lonfernini. \"Io arrivo  qua negli anni 2000 - ci racconta Antolini - la mia famiglia mi manda qua e diciamo che da una piccola realtà  artigianale, perché era un'attività collegata alla carpenteria, siamo riusciti a creare un'attività che  è ampliata, portasse anche alta tecnologia ed alta professionalità all'interno.  Oggi lo stabilimento di San Marino rappresenta comunque una parte di fornitura verso quello che  è il mercato mondiale dell'attività principale di famiglia che è il packaging e la macinazione . Lo sport è un collegamento parallelo, io arrivo da di lì e lo sport è la mia vita, diciamo che abbiamo  messo insieme quello che era il business di famiglia con quello che era il piacevole ritorno, ritrovo  del territorio\". Nel servizio l'intervista ad Alberto Antolini (Amministratore delegato Ocrim)"
+  }
+ ],
  "valutare_in_attesa": [],
  "valutare_pendenti": {
   "179b23ad35fd": {
@@ -56,32 +66,22 @@
    "estratto": "…eggi al completo auto dirottate nelle aree di sosta a fonte dell ovo e baldasserona e le vie del centro storico animate da turisti e famiglie e stato un…",
    "msg_id": 72,
    "inviato": "2026-12-11T18:01:35+00:00"
-  },
-  "af37994c6c1e": {
-   "titolo": "Palazzo Begni: consegnata ad Alberto Antolini l'onorificenza di Sant'Agata",
-   "url": "https://www.sanmarinortv.sm/news/politica-c2/palazzo-begni-consegnata-ad-alberto-antolini-l-onorificenza-di-sant-agata-a299827",
-   "fonte": "San Marino RTV",
-   "nome_fonte_config": "San Marino RTV",
-   "parola": "gualdicciolo",
-   "etichette": "Politica Imprenditore e patron del San Marino Baseball; a consegnargli l'onorificenza di Sant'Agata, nel grado di commendatore, i segretari di stato agli Esteri, Lavoro e Cultura Luca Beccari, Alessandro Bevitori e Teodoro Lonfernini.",
-   "corpo": "La vita di Alberto Antolini è da anni anni è legata da un doppio filo a San Marino : da un lato l'imprenditore, amministratore delegato del gruppo Ocrim collegato alla Repubblica attraverso lo stabilimento SACMS di Gualdicciolo ; dall'altro la figura sportiva , patron del San Marino Baseball . A consegnargli l'Onorificenza di Sant'Agata , nel grado di Commendatore, i Segretari di Stato agli Esteri, Lavoro e Cultura Luca Beccari, Alessandro Bevitori e Teodoro Lonfernini. \"Io arrivo  qua negli anni 2000 - ci racconta Antolini - la mia famiglia mi manda qua e diciamo che da una piccola realtà  artigianale, perché era un'attività collegata alla carpenteria, siamo riusciti a creare un'attività che  è ampliata, portasse anche alta tecnologia ed alta professionalità all'interno.  Oggi lo stabilimento di San Marino rappresenta comunque una parte di fornitura verso quello che  è il mercato mondiale dell'attività principale di famiglia che è il packaging e la macinazione . Lo sport è un collegamento parallelo, io arrivo da di lì e lo sport è la mia vita, diciamo che abbiamo  messo insieme quello che era il business di famiglia con quello che era il piacevole ritorno, ritrovo  del territorio\". Nel servizio l'intervista ad Alberto Antolini (Amministratore delegato Ocrim)",
-   "estratto": "…po ocrim collegato alla repubblica attraverso lo stabilimento sacms di gualdicciolo dall altro la figura sportiva patron del san marino baseball a conse…",
-   "msg_id": 74,
-   "inviato": "2026-12-14T13:01:43+00:00"
   }
  },
- "ultimo_update": 0,
+ "ultimo_update": 46534502,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-14T22:02:10+00:00",
+   "quando": "2026-12-14T23:02:25+00:00",
    "webhook": "",
-   "in_coda": 0,
+   "in_coda": 1,
    "tipi_permessi": [
     "message",
     "callback_query"
    ],
-   "aggiornamenti": 0,
-   "tipi": [],
+   "aggiornamenti": 1,
+   "tipi": [
+    "callback_query"
+   ],
    "messaggi": [],
    "errore": ""
   }
