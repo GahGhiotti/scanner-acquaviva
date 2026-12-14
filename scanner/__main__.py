@@ -116,13 +116,13 @@ def leggi_pulsanti(token: str, privato: str, memoria: Memoria, notte: bool) -> l
     # Attesa di 20 secondi: se un altro programma sta leggendo lo stesso bot nello stesso
     # momento, Telegram risponde "Conflict" e lo sappiamo (diagnostica).
     aggiornamenti = chiama(token, "getUpdates", {
-        "offset": memoria.ultimo_update + 1, "timeout": 20, "allowed_updates": ["callback_query"],
+        "offset": memoria.ultimo_update + 1, "timeout": 20, "allowed_updates": ["message", "callback_query"],
     })
     if aggiornamenti is None and "webhook" in ULTIMO_ERRORE.get("getUpdates", "").lower():
         # Un webhook attivo impedisce getUpdates: lo togliamo e riproviamo.
         chiama(token, "deleteWebhook", {"drop_pending_updates": False})
         aggiornamenti = chiama(token, "getUpdates", {
-            "offset": memoria.ultimo_update + 1, "timeout": 0, "allowed_updates": ["callback_query"],
+            "offset": memoria.ultimo_update + 1, "timeout": 0, "allowed_updates": ["message", "callback_query"],
         })
     info = chiama(token, "getWebhookInfo", {}) or {}
     memoria.diagnostica["pulsanti"] = {
@@ -132,6 +132,7 @@ def leggi_pulsanti(token: str, privato: str, memoria: Memoria, notte: bool) -> l
         "tipi_permessi": info.get("allowed_updates"),
         "aggiornamenti": None if aggiornamenti is None else len(aggiornamenti),
         "tipi": sorted({k for u in (aggiornamenti or []) for k in u if k != "update_id"}),
+        "messaggi": [((u.get("message") or {}).get("text") or "")[:40] for u in (aggiornamenti or []) if "message" in u][:5],
         "errore": ULTIMO_ERRORE.get("getUpdates", ""),
     }
     aggiornamenti = aggiornamenti or []
