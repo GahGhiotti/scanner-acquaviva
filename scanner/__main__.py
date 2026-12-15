@@ -83,12 +83,10 @@ FONTI_UFFICIALI = ("Ordinanze Affari Interni", "Consiglio Grande e Generale")
 
 
 def citato_di_passaggio(art: F.Articolo, testo: str, testa: str, sportivo: bool, filtro: Filtro) -> bool:
-    """True se il castello è citato una volta sola e non nel titolo/prime righe."""
+    """True se il castello non è nel titolo/prime righe: allora decide Gah con i pulsanti."""
     if sportivo or art.nome_fonte_config in FONTI_UFFICIALI:
         return False  # lo sport ha già le sue regole sul titolo; gli atti ufficiali contano sempre
-    if filtro.controlla(testa, art.sammarinese):
-        return False
-    return filtro.citazioni(testo) < 2
+    return not filtro.controlla(testa, art.sammarinese)
 
 
 def avviso_da_valutare(d: dict) -> str:
@@ -97,7 +95,7 @@ def avviso_da_valutare(d: dict) -> str:
         f"«{d['titolo']}» — {d['fonte']}\n"
         f"{d.get('estratto', '')}\n"
         f"{d['url']}\n"
-        f"Il castello è citato solo di passaggio, nello specifico la parola «{d.get('parola', '').title()}». "
+        f"Il castello non è nel titolo né nelle prime righe; citato {d.get('volte', 1)} volta/e, parola «{d.get('parola', '').title()}». "
         "Vuoi pubblicarla?"
     )
 
@@ -281,7 +279,7 @@ def main() -> int:
             art.parola = parola
             if citato_di_passaggio(art, testo, testa, sportivo, filtro):
                 print(f"  [da valutare] {art.fonte}: {art.titolo}")
-                da_valutare.append({**in_dizionario(art), "estratto": estratto(testo, parola)})
+                da_valutare.append({**in_dizionario(art), "estratto": estratto(testo, parola), "volte": filtro.citazioni(testo)})
                 continue
             da_pubblicare.append((art, f"{parola}: {estratto(testo, parola)}"))
 

@@ -85,9 +85,9 @@ def test_citazione_di_passaggio():
     # nel titolo: si pubblica
     t2 = "Gualdicciolo, al via i lavori della nuova piazza"
     assert not citato_di_passaggio(a, f"{t2}\n{corpo}", t2, False, f)
-    # citato due volte: si pubblica
+    # citato due volte ma non nel titolo: decide Gah
     corpo2 = corpo + " I lavori a Gualdicciolo inizieranno a marzo."
-    assert not citato_di_passaggio(a, f"{titolo}\n{corpo2}", titolo, False, f)
+    assert citato_di_passaggio(a, f"{titolo}\n{corpo2}", titolo, False, f)
     # "Castello di Acquaviva" conta una volta sola, non due
     assert f.citazioni("nel Castello di Acquaviva") == 1
     # atti ufficiali: mai da valutare
@@ -100,4 +100,4 @@ def test_avviso_da_valutare():
     t = avviso_da_valutare({"titolo": "Il Congresso vara", "fonte": "GiornaleSM", "url": "https://g/x",
                             "estratto": "…interventi edilizi a gualdicciolo…", "parola": "baldasserona"})
     assert t.startswith("📍 Da valutare") and "https://g/x" in t
-    assert "nello specifico la parola «Baldasserona». Vuoi pubblicarla?" in t
+    assert "parola «Baldasserona». Vuoi pubblicarla?" in t
