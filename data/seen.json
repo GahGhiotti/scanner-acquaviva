@@ -1,14 +1,14 @@
 {
  "inizializzata": true,
  "ultimo": {
-  "arengo": "2026-12-14T15:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-15T11:01:04+00:00",
-  "fonte:GiornaleSM": "2026-12-15T11:01:04+00:00",
-  "fonte:Insider": "2026-12-15T11:01:06+00:00",
-  "fonte:Libertas": "2026-12-15T11:01:07+00:00",
-  "fonte:Google News": "2026-12-15T11:01:08+00:00",
-  "fonte:Consiglio Grande e Generale": "2026-12-14T15:01:55+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-15T11:01:18+00:00"
+  "arengo": "2026-12-15T12:01:26+00:00",
+  "fonte:San Marino RTV": "2026-12-15T12:01:05+00:00",
+  "fonte:GiornaleSM": "2026-12-15T12:01:05+00:00",
+  "fonte:Insider": "2026-12-15T12:01:08+00:00",
+  "fonte:Libertas": "2026-12-15T12:01:09+00:00",
+  "fonte:Google News": "2026-12-15T12:01:10+00:00",
+  "fonte:Consiglio Grande e Generale": "2026-12-15T12:01:26+00:00",
+  "fonte:Ordinanze Affari Interni": "2026-12-15T12:01:14+00:00"
  },
  "pubblicati": [
   {
@@ -104,17 +104,17 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-15T11:01:38+00:00",
+   "quando": "2026-12-15T12:01:52+00:00",
    "webhook": "",
    "in_coda": 0,
    "tipi_permessi": [
     "message",
     "callback_query"
    ],
-   "aggiornamenti": null,
+   "aggiornamenti": 0,
    "tipi": [],
    "messaggi": [],
-   "errore": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   "errore": ""
   }
  },
  "visti": {
@@ -857,6 +857,7 @@
   "t:consiglio grande e generale arriva in aula la ratifica dell accordo con l ue sei giornate di lavori dal 23 novembre": "2026-11-20",
   "t:consiglio grande e generale convocata la sessione dal 14 al 23 dicembre in agenda bilancio e riforme": "2026-12-04",
   "t:consiglio grande e generale maratona di fine anno otto giornate tra bilancio giustizia e riforme": "2026-12-04",
+  "t:consiglio grande e generale riflettori sul bilancio alla prova della tagliola delle 25 ore": "2026-12-15",
   "t:consiglio grande e generale scontro sul servizio minori lite furibonda tra zeppa e lonfernini la reggenza sospende i lavori poi i due si scusano": "2026-11-28",
   "t:consiglio grande e generale sette giorni di lavori al centro la ratifica degli accordi con l ue e il bilancio 2027": "2026-11-20",
   "t:consiglio grande e genrale seduta di lunedi 14 dicembre mattino resoconto integrale askanews": "2026-12-15",
@@ -956,6 +957,7 @@
   "t:cronaca santarcangelo tenta di rubare uno scooter arrestato 18enne": "2026-11-23",
   "t:cross dell adriatico quattro ori e due argenti per la san marino athletics academy": "2026-12-15",
   "t:csdl boom di societa immobiliari e residenze atipiche non e una coincidenza": "2026-12-14",
+  "t:csdl entrate nette della monofase in picchiata occorre invertire la tendenza": "2026-12-15",
   "t:cuccioli in tv": "2026-11-26",
   "t:cucina italiana una serata per celebrare territori e filiere d eccellenza": "2026-11-22",
   "t:cultura aeronautica rimini lezione speciale per 160 studenti": "2026-11-23",
@@ -2276,6 +2278,7 @@
   "t:new york battaglia legale sulla tassa per le seconde case di lusso": "2026-12-04",
   "t:nido del falco il governo cambia strategia per farlo rinascere": "2026-11-20",
   "t:no alla pena di morte san marino ribadisce l impegno tra gli applausi": "2026-12-01",
+  "t:noi quando arte e finanza si incontrano": "2026-12-15",
   "t:noi vi diremo ve lo avevamo detto": "2026-11-25",
   "t:noleggio auto verso la modifica delle regole": "2026-11-26",
   "t:non assumiamo giovani donne la denuncia dell usl": "2026-12-06",
@@ -3761,6 +3764,7 @@
   "t:san marino nuova emissione di titoli del debito pubblico sammarinese da 50 milioni di euro": "2026-12-14",
   "t:san marino nuova sorveglianza bambini 0 2 anni da gennaio 2027": "2026-11-23",
   "t:san marino nuove funzioni per il fascicolo sanitario elettronico referti digitali e analisi del sangue prenotabili online": "2026-12-07",
+  "t:san marino nuovi corsi per diventare comandanti e ufficiali di yacht commerciali": "2026-12-15",
   "t:san marino nuovi titoli di stato per 50 milioni rendimento al 2 50": "2026-12-07",
   "t:san marino nuovo regolamento iss per le assunzioni e il personale": "2026-12-04",
   "t:san marino oggi la commissione sanita sul tavolo l ex cinema turismo e i diritti delle persone con disabilita": "2026-12-11",
@@ -4424,6 +4428,7 @@
   "t:un goal al cuore": "2026-11-20",
   "t:un imprenditore italiano di 61 anni e rimasto ferito in un incidente sul lavoro con un muletto in un area commerciale a funo di argelato": "2026-12-10",
   "t:un insegna si accende a falciano arriva frollo": "2026-12-10",
+  "t:un nuovo spazio culturale aperto al pubblico per l universita di san marino giovedi ospitera la presentazione di un libro": "2026-12-15",
   "t:un nuovo tassello per la diplomazia parlamentare del titano di michele muratori": "2026-12-15",
   "t:un opera antica aperta alla citta nuova": "2026-11-25",
   "t:un ponte musicale tra cielo e terra sabato 21 novembre a san marino le ninne nanne barocche del duo cor barocco": "2026-11-21",
@@ -6429,6 +6434,7 @@
   "u:https://insider.sm/san-marino-nella-terna-per-la-cedu-il-giudice-delludienza-preliminare-del-caso-open-arms/": "2026-12-04",
   "u:https://insider.sm/san-marino-neve-cerca-casa-dopo-lintervento-alle-orecchie/": "2026-11-23",
   "u:https://insider.sm/san-marino-nuove-funzioni-per-il-fascicolo-sanitario-elettronico-referti-digitali-e-analisi-del-sangue-prenotabili-online/": "2026-12-07",
+  "u:https://insider.sm/san-marino-nuovi-corsi-per-diventare-comandanti-e-ufficiali-di-yacht-commerciali/": "2026-12-15",
   "u:https://insider.sm/san-marino-nuovi-titoli-di-stato-per-50-milioni-rendimento-al-250/": "2026-12-07",
   "u:https://insider.sm/san-marino-oggi-la-commissione-sanita-sul-tavolo-lex-cinema-turismo-e-i-diritti-delle-persone-con-disabilita/": "2026-12-11",
   "u:https://insider.sm/san-marino-oltre-40-studenti-alla-biennale-di-venezia-grazie-alla-sums/": "2026-11-21",
@@ -8156,6 +8162,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/cristian-brocchi-sfida-stefano-corti-nella-quinta-puntata-di-sfida-impossibile-a-san-marino-a299650": "2026-12-10",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/cristian-e-roberto-gatti-alla-huangshan-marathon-a299671": "2026-12-10",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/csdl-boom-di-societa-immobiliari-e-residenze-atipiche-non-e-una-coincidenza-a299823": "2026-12-14",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/csdl-entrate-nette-della-monofase-in-picchiata-occorre-invertire-la-tendenza-a299875": "2026-12-15",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/d-ml-i-soldi-pubblici-sono-di-tutti-le-responsabilita-di-chi-governa-a299378": "2026-12-03",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/da-attivamente-un-appello-a-tutta-la-comunita-a299206": "2026-11-30",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/da-nuove-idee-nuove-imprese-alle-partnership-con-i-grandi-gruppi-industriali-25-anni-di-startup-che-crescono-e-attraggono-investimenti-e-riconoscimenti-a298762": "2026-11-20",
@@ -8342,6 +8349,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/tutela-legale-per-una-lite-di-partito-lo-stato-paga-alle-vittime-di-violenza-risponde-che-non-ci-sono-soldi-a298948": "2026-11-24",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/umbria-e-san-marino-green-fest-l-unione-fa-le-idee-a298961": "2026-11-24",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/un-insegna-si-accende-a-falciano-arriva-frollo-a299646": "2026-12-10",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/un-nuovo-spazio-culturale-aperto-al-pubblico-per-l-universita-di-san-marino-giovedi-ospitera-la-presentazione-di-un-libro-a299878": "2026-12-15",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/una-panchina-rossa-al-parco-le-stradelle-montegiardino-dice-no-alla-violenza-sulle-donne-con-le-parole-dei-suoi-bambini-a298997": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/unione-sammarinese-l-identita-di-san-marino-sta-correndo-seri-rischi-a299729": "2026-12-11",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/usgi-comunicazione-e-tutela-dei-minori-a299042": "2026-11-26",
@@ -8444,6 +8452,7 @@
   "u:https://www.sanmarinortv.sm/news/cultura-c6/musica-ed-emozione-l-istituto-musicale-sammarinese-inaugura-l-anno-accademico-per-santa-cecilia-a298904": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/nella-gioia-e-nel-dolore-ferzan-ozpetek-torna-al-cinema-a299809": "2026-12-14",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/nella-nuova-casa-di-marlu-si-parla-di-empowerment-femminile-a299762": "2026-12-12",
+  "u:https://www.sanmarinortv.sm/news/cultura-c6/noi-quando-arte-e-finanza-si-incontrano-a299866": "2026-12-15",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/otto-tappe-da-rimini-a-la-verna-c-e-anche-san-marino-nel-nuovo-sentiero-a299442": "2026-12-04",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/palazzo-pubblico-presentati-i-calendari-2027-di-bac-e-bsi-a299629": "2026-12-09",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/parlare-di-guerra-vuol-dire-parlare-di-pace-presentato-alla-reggenza-libro-sulla-linea-gotica-a298639": "2026-11-20",
@@ -8676,6 +8685,7 @@
   "u:https://www.sanmarinortv.sm/news/politica-c2/cinema-turismo-progetto-rivisto-e-lavori-da-inizio-2028-a299730": "2026-12-11",
   "u:https://www.sanmarinortv.sm/news/politica-c2/consiglio-grande-e-generale-arriva-in-aula-la-ratifica-dell-accordo-con-l-ue-sei-giornate-di-lavori-dal-23-novembre-a298695": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/politica-c2/consiglio-grande-e-generale-maratona-di-fine-anno-otto-giornate-tra-bilancio-giustizia-e-riforme-a299443": "2026-12-04",
+  "u:https://www.sanmarinortv.sm/news/politica-c2/consiglio-grande-e-generale-riflettori-sul-bilancio-alla-prova-della-tagliola-delle-25-ore-a299873": "2026-12-15",
   "u:https://www.sanmarinortv.sm/news/politica-c2/consulta-socio-sanitaria-al-centro-libera-professione-dei-medici-iss-e-prestazioni-intramurarie-a298366": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/politica-c2/cop31-di-antalya-bevitori-piu-autosufficienza-energetica-con-fotovoltaico-e-tutela-del-territorio-a298671": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/politica-c2/corte-penale-dell-aja-beccari-difendiamola-no-alla-legge-del-piu-forte-a299337": "2026-12-02",
