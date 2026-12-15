@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-15T12:01:26+00:00",
-  "fonte:San Marino RTV": "2026-12-15T19:01:04+00:00",
-  "fonte:GiornaleSM": "2026-12-15T19:01:04+00:00",
-  "fonte:Insider": "2026-12-15T19:01:07+00:00",
-  "fonte:Libertas": "2026-12-15T19:01:08+00:00",
-  "fonte:Google News": "2026-12-15T19:01:09+00:00",
+  "fonte:San Marino RTV": "2026-12-15T20:04:05+00:00",
+  "fonte:GiornaleSM": "2026-12-15T20:04:05+00:00",
+  "fonte:Insider": "2026-12-15T20:04:09+00:00",
+  "fonte:Libertas": "2026-12-15T20:04:09+00:00",
+  "fonte:Google News": "2026-12-15T20:04:11+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-15T12:01:26+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-15T19:01:15+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-15T20:04:15+00:00"
  },
  "pubblicati": [
   {
@@ -89,7 +89,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-15T19:01:47+00:00",
+   "quando": "2026-12-15T20:04:43+00:00",
    "webhook": "",
    "in_coda": 0,
    "tipi_permessi": [
@@ -3274,6 +3274,7 @@
   "t:san marino 25 novembre dal congresso di stato all ordine degli avvocati un fronte trasversale contro la violenza sulle donne dal serenissima sera": "2026-11-27",
   "t:san marino 25 novembre i capitani reggenti ricevono l authority pari opportunita donne non siete sole dal serenissima sera": "2026-11-27",
   "t:san marino 25 novembre tre torri illuminate di arancione": "2026-11-25",
+  "t:san marino 5 milioni in piu per casa e bollette sulla finanziaria scatta la tagliola delle 25 ore": "2026-12-15",
   "t:san marino 6 8 milioni per l ex cinema turismo cantiere al via nel 2028": "2026-12-11",
   "t:san marino a expo specializzato belgrado 2027 ufficiale la partecipazione": "2026-11-23",
   "t:san marino a roma con il presepe vivente di montegiardino": "2026-12-12",
@@ -3742,6 +3743,7 @@
   "t:san marino la juvenes dogana si ferma davanti al tre fiori ma con grande onore": "2026-11-21",
   "t:san marino la lettera delle operatrici della ludoteca di acquaviva": "2026-11-20",
   "t:san marino la ludoteca di acquaviva presenta bandiere in gioco in occasione della sesta edizione di un monte di libri": "2026-11-21",
+  "t:san marino la maggioranza propone cinque milioni contro il caro vita tre per la casa e due per le bollette": "2026-12-15",
   "t:san marino la prima pagina de l ultima edizione del sera": "2026-11-27",
   "t:san marino la prima pagina de la serenissima": "2026-11-21",
   "t:san marino la prima pagina del sera": "2026-11-26",
@@ -3915,6 +3917,7 @@
   "t:san marino repubblica futura attacca il governo si vivacchia fra allegre trasferte": "2026-12-08",
   "t:san marino repubblica futura incalza il governo sulla trasferta ad abu dhabi quanto e costata": "2026-12-10",
   "t:san marino responsabilizzare i ragazzi fin da giovani iss e associazione sammarinese farmacisti in cattedra per spiegare il corretto uso degli antibiotici": "2026-11-20",
+  "t:san marino rete annuncia 22 emendamenti alla finanziaria e chiede lo stop alle residenze atipiche": "2026-12-15",
   "t:san marino rete attacca sul bilancio la spesa continua a salire": "2026-12-11",
   "t:san marino rettore pascucci le violenze e molestie sono anche una violazione della salute e sicurezza sul lavoro": "2026-11-30",
   "t:san marino revoca l emergenza idrica tornano alla normalita le forniture d acqua": "2026-11-20",
@@ -3940,6 +3943,7 @@
   "t:san marino scade martedi 15 dicembre 2026 il termine per compilare la drp e ottenere la tariffa sociale aass senza il documento le domande saranno respinte": "2026-12-15",
   "t:san marino scambio di libri natalizio a cailungo": "2026-11-25",
   "t:san marino scandalo delle onorificenze vendute on line per 400euro": "2026-12-15",
+  "t:san marino scatta la tagliola sulla finanziaria 25 ore per discutere gli emendamenti repubblica futura taglia le proposte da 80 a 30 il disavanzo scende a 17 7 milioni": "2026-12-15",
   "t:san marino sceglie di diventare grande ma senza perdere se stessa di michele muratori": "2026-12-01",
   "t:san marino scherzo di radio deejay alla spingarda hanno prenotato tutto il locale per una festa a kimi antonelli": "2026-12-09",
   "t:san marino sciarra inaugura l anno accademico all universita": "2026-11-24",
@@ -6426,6 +6430,7 @@
   "u:https://insider.sm/san-marino-120mila-euro-per-la-festa-di-kimi-antonelli-rf-attacca-il-governo-dei-fanfaroni/": "2026-12-07",
   "u:https://insider.sm/san-marino-178-candidati-al-test-per-la-cittadinanza/": "2026-11-23",
   "u:https://insider.sm/san-marino-22-nuovi-diplomati-al-master-in-medicina-geriatrica/": "2026-12-15",
+  "u:https://insider.sm/san-marino-5-milioni-in-piu-per-casa-e-bollette-sulla-finanziaria-scatta-la-tagliola-delle-25-ore/": "2026-12-15",
   "u:https://insider.sm/san-marino-68-milioni-per-lex-cinema-turismo-cantiere-al-via-nel-2028/": "2026-12-11",
   "u:https://insider.sm/san-marino-a-santa-mustiola-torna-christmas-music-con-la-banda-militare/": "2026-12-14",
   "u:https://insider.sm/san-marino-academy-a-brescia-per-tornare-a-fare-punti/": "2026-11-21",
@@ -6538,6 +6543,7 @@
   "u:https://insider.sm/san-marino-la-convenzione-onu-sui-diritti-delle-persone-con-disabilita-tradotta-in-dialetto-sammarinese/": "2026-12-12",
   "u:https://insider.sm/san-marino-la-csdl-contro-i-tirocini-gratuiti-non-lavoreremo-gratis/": "2026-12-02",
   "u:https://insider.sm/san-marino-la-finanza-entra-in-classe-studenti-a-lezione-con-banca-centrale/": "2026-11-27",
+  "u:https://insider.sm/san-marino-la-maggioranza-propone-cinque-milioni-contro-il-caro-vita-tre-per-la-casa-e-due-per-le-bollette/": "2026-12-15",
   "u:https://insider.sm/san-marino-la-ratifica-dellaccordo-con-lue-arriva-in-aula-in-futuro-ci-ricorderemo-di-questo-giorno/": "2026-11-23",
   "u:https://insider.sm/san-marino-la-riforma-della-gendarmeria-arriva-in-consiglio/": "2026-12-06",
   "u:https://insider.sm/san-marino-la-riforma-dello-sport-in-prima-lettura-in-consiglio/": "2026-11-21",
@@ -6593,6 +6599,7 @@
   "u:https://insider.sm/san-marino-ratificato-laccordo-con-lue-csdl-ora-occorre-lavorare-per-trarne-i-benefici/": "2026-11-26",
   "u:https://insider.sm/san-marino-repubblica-futura-attacca-il-governo-si-vivacchia-fra-allegre-trasferte/": "2026-12-08",
   "u:https://insider.sm/san-marino-repubblica-futura-incalza-il-governo-sulla-trasferta-ad-abu-dhabi-quanto-e-costata/": "2026-12-10",
+  "u:https://insider.sm/san-marino-rete-annuncia-22-emendamenti-alla-finanziaria-e-chiede-lo-stop-alle-residenze-atipiche/": "2026-12-15",
   "u:https://insider.sm/san-marino-rete-attacca-sul-bilancio-la-spesa-continua-a-salire/": "2026-12-11",
   "u:https://insider.sm/san-marino-riapre-strada-quinta-gualdaria-traffico-a-senso-unico-alternato/": "2026-12-03",
   "u:https://insider.sm/san-marino-rinnovi-contrattuali-e-aumenti-salariali-il-punto-della-federazione-servizi-e-commercio-usl/": "2026-12-13",
@@ -6602,6 +6609,7 @@
   "u:https://insider.sm/san-marino-riunisce-i-giuristi-europei-sul-futuro-dei-piccoli-stati/": "2026-12-14",
   "u:https://insider.sm/san-marino-roberta-vinci-protagonista-di-sfida-impossibile-su-italia-1/": "2026-11-26",
   "u:https://insider.sm/san-marino-salute-e-benessere-valgono-484-milioni-di-euro-il-settore-conta-3mila-occupati/": "2026-12-14",
+  "u:https://insider.sm/san-marino-scatta-la-tagliola-sulla-finanziaria-25-ore-per-discutere-gli-emendamenti-repubblica-futura-taglia-le-proposte-da-80-a-30-il-disavanzo-scende-a-177-milioni/": "2026-12-15",
   "u:https://insider.sm/san-marino-sceglie-di-diventare-grande-ma-senza-perdere-se-stessa-di-michele-muratori/": "2026-12-01",
   "u:https://insider.sm/san-marino-scontro-sugli-straordinari-aaslp-i-sindacati-inaccettabili-interpretazioni-contrattuali/": "2026-12-13",
   "u:https://insider.sm/san-marino-scuola-media-su-cinque-giorni-e-coabitazione-tra-i-decreti-da-ratificare/": "2026-12-05",
