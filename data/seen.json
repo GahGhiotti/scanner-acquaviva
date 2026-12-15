@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-15T12:01:26+00:00",
-  "fonte:San Marino RTV": "2026-12-15T21:01:06+00:00",
-  "fonte:GiornaleSM": "2026-12-15T21:01:06+00:00",
-  "fonte:Insider": "2026-12-15T21:01:11+00:00",
-  "fonte:Libertas": "2026-12-15T21:01:12+00:00",
-  "fonte:Google News": "2026-12-15T21:01:13+00:00",
+  "fonte:San Marino RTV": "2026-12-15T22:00:59+00:00",
+  "fonte:GiornaleSM": "2026-12-15T22:00:59+00:00",
+  "fonte:Insider": "2026-12-15T22:01:01+00:00",
+  "fonte:Libertas": "2026-12-15T22:01:03+00:00",
+  "fonte:Google News": "2026-12-15T22:01:04+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-15T12:01:26+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-15T21:01:22+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-15T22:01:09+00:00"
  },
  "pubblicati": [
   {
@@ -101,7 +101,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-15T21:02:10+00:00",
+   "quando": "2026-12-15T22:01:31+00:00",
    "webhook": "",
    "in_coda": 0,
    "tipi_permessi": [
@@ -2189,6 +2189,7 @@
   "t:michele rinaldi lancia la virtus giochiamocela vietato avere rimpianti": "2026-11-23",
   "t:mihaela anghel confermata alla presidenza del kiwanis club san marino continuita nuovi legami e progetti di solidarieta": "2026-11-20",
   "t:milano sedicenne accoltellato in via dezza da chiarire il movente": "2026-12-10",
+  "t:mina pdcs difendere la sanita pubblica e sostenere le famiglie contro il caro bollette senza compromettere la stabilita dei conti": "2026-12-15",
   "t:minacce di morte alla sindaca di san clemente dopo il caso kimi antonelli cecchini si rivolge agli avvocati": "2026-12-15",
   "t:minori michela pelliccioni quando i genitori non sono in grado se ne occupino i nonni": "2026-12-06",
   "t:mirafiori la fiom accusa stellantis di disinvestire in italia": "2026-12-08",
@@ -4121,6 +4122,7 @@
   "t:savignano si svela il nuovo capitolo del granaio della memoria 6 7 11 dicembre 2026 cinema teatro moderno": "2026-12-06",
   "t:savoretti rf festeggiamenti per kimi antonelli serve maggiore sobrieta nell utilizzo delle risorse pubbliche": "2026-12-14",
   "t:savoretti rf il lavoro per una donna e autonomia liberta personale e soprattutto dignita": "2026-11-26",
+  "t:savoretti rf una finanziaria senza progettualita politica il governo non da risposte alla perdita del potere d acquisto delle famiglie": "2026-12-15",
   "t:sax sassofono e saxofoni impareggiabile saxophone": "2026-12-05",
   "t:scalpellini e restauratori della pietra un open day al laboratorio di gualdicciolo per scoprire il corso di formazione": "2026-11-23",
   "t:scheda virtus dilettanti campionato sanmarinese san marino": "2026-11-20",
@@ -6346,6 +6348,7 @@
   "u:https://insider.sm/meloni-ad-atreju-dare-un-palco-a-chi-ha-idee-diverse-dalle-proprie-2/": "2026-12-07",
   "u:https://insider.sm/meno-paura-e-piu-manutenzione-la-sicurezza-informatica-di-san-marino-si-gioca-sulle-cose-noiose/": "2026-11-23",
   "u:https://insider.sm/milano-sedicenne-accoltellato-in-via-dezza-da-chiarire-il-movente/": "2026-12-10",
+  "u:https://insider.sm/mina-pdcs-difendere-la-sanita-pubblica-e-sostenere-le-famiglie-contro-il-caro-bollette-senza-compromettere-la-stabilita-dei-conti/": "2026-12-15",
   "u:https://insider.sm/minacce-di-morte-alla-sindaca-di-san-clemente-dopo-il-caso-kimi-antonelli-cecchini-si-rivolge-agli-avvocati/": "2026-12-15",
   "u:https://insider.sm/mirafiori-la-fiom-accusa-stellantis-di-disinvestire-in-italia/": "2026-12-08",
   "u:https://insider.sm/mirko-dolcini-d-ml-vi-e-mancato-il-coraggio-morale-e-politico-di-sottoporre-questa-scelta-al-giudizio-dei-cittadini-sammarinesi/": "2026-11-24",
@@ -6687,6 +6690,7 @@
   "u:https://insider.sm/sara-conti-rf-dobbiamo-essere-capaci-di-aprirci-allesterno-senza-paura/": "2026-11-24",
   "u:https://insider.sm/savoretti-rf-festeggiamenti-per-kimi-antonelli-serve-maggiore-sobrieta-nellutilizzo-delle-risorse-pubbliche/": "2026-12-14",
   "u:https://insider.sm/savoretti-rf-il-lavoro-per-una-donna-e-autonomia-liberta-personale-e-soprattutto-dignita/": "2026-11-26",
+  "u:https://insider.sm/savoretti-rf-una-finanziaria-senza-progettualita-politica-il-governo-non-da-risposte-alla-perdita-del-potere-dacquisto-delle-famiglie/": "2026-12-15",
   "u:https://insider.sm/schumer-resta-alla-guida-dei-democratici-al-senato-usa/": "2026-12-02",
   "u:https://insider.sm/sciopero-generale-cortei-in-tutta-italia-landini-siamo-ampiamente-piu-di-un-milione-nelle-oltre-cento-piazze/": "2026-11-20",
   "u:https://insider.sm/sciopero-generale-lavoratori-e-studenti-in-piazza-la-cgil-chiede-di-cambiare-la-manovra/": "2026-11-20",
