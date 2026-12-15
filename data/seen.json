@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-14T15:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-15T05:01:16+00:00",
-  "fonte:GiornaleSM": "2026-12-15T05:01:16+00:00",
-  "fonte:Insider": "2026-12-15T05:01:18+00:00",
-  "fonte:Libertas": "2026-12-15T05:01:19+00:00",
-  "fonte:Google News": "2026-12-15T05:01:21+00:00",
+  "fonte:San Marino RTV": "2026-12-15T06:01:14+00:00",
+  "fonte:GiornaleSM": "2026-12-15T06:01:14+00:00",
+  "fonte:Insider": "2026-12-15T06:01:15+00:00",
+  "fonte:Libertas": "2026-12-15T06:01:16+00:00",
+  "fonte:Google News": "2026-12-15T06:01:17+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-14T15:01:55+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-15T05:01:22+00:00"
  },
@@ -40,19 +40,24 @@
      "corpo": ""
     }
    ]
-  }
- ],
- "in_attesa": [
+  },
   {
-   "titolo": "Palazzo Begni: consegnata ad Alberto Antolini l'onorificenza di Sant'Agata",
-   "url": "https://www.sanmarinortv.sm/news/politica-c2/palazzo-begni-consegnata-ad-alberto-antolini-l-onorificenza-di-sant-agata-a299827",
-   "fonte": "San Marino RTV",
-   "nome_fonte_config": "San Marino RTV",
-   "parola": "gualdicciolo",
-   "etichette": "Politica Imprenditore e patron del San Marino Baseball; a consegnargli l'onorificenza di Sant'Agata, nel grado di commendatore, i segretari di stato agli Esteri, Lavoro e Cultura Luca Beccari, Alessandro Bevitori e Teodoro Lonfernini.",
-   "corpo": "La vita di Alberto Antolini è da anni anni è legata da un doppio filo a San Marino : da un lato l'imprenditore, amministratore delegato del gruppo Ocrim collegato alla Repubblica attraverso lo stabilimento SACMS di Gualdicciolo ; dall'altro la figura sportiva , patron del San Marino Baseball . A consegnargli l'Onorificenza di Sant'Agata , nel grado di Commendatore, i Segretari di Stato agli Esteri, Lavoro e Cultura Luca Beccari, Alessandro Bevitori e Teodoro Lonfernini. \"Io arrivo  qua negli anni 2000 - ci racconta Antolini - la mia famiglia mi manda qua e diciamo che da una piccola realtà  artigianale, perché era un'attività collegata alla carpenteria, siamo riusciti a creare un'attività che  è ampliata, portasse anche alta tecnologia ed alta professionalità all'interno.  Oggi lo stabilimento di San Marino rappresenta comunque una parte di fornitura verso quello che  è il mercato mondiale dell'attività principale di famiglia che è il packaging e la macinazione . Lo sport è un collegamento parallelo, io arrivo da di lì e lo sport è la mia vita, diciamo che abbiamo  messo insieme quello che era il business di famiglia con quello che era il piacevole ritorno, ritrovo  del territorio\". Nel servizio l'intervista ad Alberto Antolini (Amministratore delegato Ocrim)"
+   "id": 82,
+   "data": "2026-12-15T06:02:24+00:00",
+   "articoli": [
+    {
+     "titolo": "Palazzo Begni: consegnata ad Alberto Antolini l'onorificenza di Sant'Agata",
+     "url": "https://www.sanmarinortv.sm/news/politica-c2/palazzo-begni-consegnata-ad-alberto-antolini-l-onorificenza-di-sant-agata-a299827",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "gualdicciolo",
+     "etichette": "Politica Imprenditore e patron del San Marino Baseball; a consegnargli l'onorificenza di Sant'Agata, nel grado di commendatore, i segretari di stato agli Esteri, Lavoro e Cultura Luca Beccari, Alessandro Bevitori e Teodoro Lonfernini.",
+     "corpo": "La vita di Alberto Antolini è da anni anni è legata da un doppio filo a San Marino : da un lato l'imprenditore, amministratore delegato del gruppo Ocrim collegato alla Repubblica attraverso lo stabilimento SACMS di Gualdicciolo ; dall'altro la figura sportiva , patron del San Marino Baseball . A consegnargli l'Onorificenza di Sant'Agata , nel grado di Commendatore, i Segretari di Stato agli Esteri, Lavoro e Cultura Luca Beccari, Alessandro Bevitori e Teodoro Lonfernini. \"Io arrivo  qua negli anni 2000 - ci racconta Antolini - la mia famiglia mi manda qua e diciamo che da una piccola realtà  artigianale, perché era un'attività collegata alla carpenteria, siamo riusciti a creare un'attività che  è ampliata, portasse anche alta tecnologia ed alta professionalità all'interno.  Oggi lo stabilimento di San Marino rappresenta comunque una parte di fornitura verso quello che  è il mercato mondiale dell'attività principale di famiglia che è il packaging e la macinazione . Lo sport è un collegamento parallelo, io arrivo da di lì e lo sport è la mia vita, diciamo che abbiamo  messo insieme quello che era il business di famiglia con quello che era il piacevole ritorno, ritrovo  del territorio\". Nel servizio l'intervista ad Alberto Antolini (Amministratore delegato Ocrim)"
+    }
+   ]
   }
  ],
+ "in_attesa": [],
  "valutare_in_attesa": [],
  "valutare_pendenti": {
   "179b23ad35fd": {
@@ -71,7 +76,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-15T05:01:44+00:00",
+   "quando": "2026-12-15T06:02:24+00:00",
    "webhook": "",
    "in_coda": 0,
    "tipi_permessi": [
@@ -2208,6 +2213,7 @@
   "t:nordio apre al dialogo con i magistrati stiamo superando i dissidi sugli arretrati propone la rateizzazione": "2026-11-29",
   "t:nordio il sovraffollamento carcerario paradossalmente limita i suicidi e bufera": "2026-12-03",
   "t:novita smac dal primo gennaio convegno a domagnano per gli operatori economici focus su app san marino pay": "2026-11-27",
+  "t:nt capital sg finanza semplice che cosa sono gli investimenti esg sostenibilita e valore": "2026-12-15",
   "t:nt capital sg finanza semplice cos e un etf": "2026-12-01",
   "t:nt capital sg finanza semplice cos e un fondo comune d investimento": "2026-11-24",
   "t:nt capital sg finanza semplice volatilita perche il valore sale e scende": "2026-12-09",
@@ -4940,6 +4946,7 @@
   "u:https://giornalesm.com/nebbia-fitta-su-tutta-la-romagna-con-ridotta-visibilita-sulle-arterie-stradali/": "2026-12-11",
   "u:https://giornalesm.com/negozi-uffici-e-condomini-il-passepartout-fa-la-manutenzione-che-le-grandi-imprese-non-fanno-piu/": "2026-12-07",
   "u:https://giornalesm.com/nel-bolognese-i-carabinieri-hanno-gestito-circa-quaranta-richieste-di-intervento-al-112-in-soli-due-giorni-per-sedare-accesi-diverbi-tra-cittadini/": "2026-12-10",
+  "u:https://giornalesm.com/nt-capital-sg-%c2%b7-finanza-semplice-che-cosa-sono-gli-investimenti-esg-sostenibilita-e-valore/": "2026-12-15",
   "u:https://giornalesm.com/nt-capital-sg-%c2%b7-finanza-semplice-cose-un-etf/": "2026-12-01",
   "u:https://giornalesm.com/nt-capital-sg-%c2%b7-finanza-semplice-cose-un-fondo-comune-dinvestimento/": "2026-11-24",
   "u:https://giornalesm.com/nt-capital-sg-%c2%b7-finanza-semplice-volatilita-perche-il-valore-sale-e-scende/": "2026-12-09",
