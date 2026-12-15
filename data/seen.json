@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-14T15:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-15T04:01:17+00:00",
-  "fonte:GiornaleSM": "2026-12-15T04:01:17+00:00",
-  "fonte:Insider": "2026-12-15T04:01:19+00:00",
-  "fonte:Libertas": "2026-12-15T04:01:21+00:00",
-  "fonte:Google News": "2026-12-15T04:01:22+00:00",
+  "fonte:San Marino RTV": "2026-12-15T05:01:16+00:00",
+  "fonte:GiornaleSM": "2026-12-15T05:01:16+00:00",
+  "fonte:Insider": "2026-12-15T05:01:18+00:00",
+  "fonte:Libertas": "2026-12-15T05:01:19+00:00",
+  "fonte:Google News": "2026-12-15T05:01:21+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-14T15:01:55+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-15T04:01:24+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-15T05:01:22+00:00"
  },
  "pubblicati": [
   {
@@ -71,7 +71,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-15T04:01:45+00:00",
+   "quando": "2026-12-15T05:01:44+00:00",
    "webhook": "",
    "in_coda": 0,
    "tipi_permessi": [
@@ -1301,6 +1301,7 @@
   "t:gian matteo zeppa rete questo accordo rappresenta un opportunita per tutti": "2026-11-24",
   "t:gianni de gennaro trovato morto in maremma la procura indaga per istigazione al suicidio": "2026-11-22",
   "t:gianni infantino e un momento storico per il calcio sammarinese": "2026-12-04",
+  "t:gianni toffali denuncia le minacce di morte sui social contro il consigliere regionale stefano valdegamberi per la sua partecipazione al forum brics europa a mosca criticando l intolleranza del fronte filo ucraino e difendendo il dialogo con la russia": "2026-12-15",
   "t:gianni toffali sulla banda bassotti di bruxelles": "2026-12-08",
   "t:ginnastica artistica debutto internazionale per anna lambertini nella gympiesgymnova cup": "2026-11-30",
   "t:ginnastica ritmica a bergamo il secondo posto nell ultima di campionato e retrocessione in serie c nei play out": "2026-12-07",
@@ -3780,6 +3781,7 @@
   "t:san marino salute e benessere valgono 484 milioni di euro il settore conta 3mila occupati": "2026-12-14",
   "t:san marino san marino il consigliere zonzini ironizza sull ottimismo del governo critica i 100 mila euro per l after party di antonelli e chiede trasparenza sui progetti strategici mentre il segretario bevitori apre al confronto sui dossier acqua ed energia e chiarisce la polizza assicurativa sul gas con tetto a 100 euro al megawattora": "2026-12-14",
   "t:san marino sapore di sale l odissea di una sardina martedi 8 dicembre alle ore 16 30 al teatro concordia": "2026-12-04",
+  "t:san marino scade martedi 15 dicembre 2026 il termine per compilare la drp e ottenere la tariffa sociale aass senza il documento le domande saranno respinte": "2026-12-15",
   "t:san marino scambio di libri natalizio a cailungo": "2026-11-25",
   "t:san marino sceglie di diventare grande ma senza perdere se stessa di michele muratori": "2026-12-01",
   "t:san marino scherzo di radio deejay alla spingarda hanno prenotato tutto il locale per una festa a kimi antonelli": "2026-12-09",
@@ -4796,6 +4798,7 @@
   "u:https://giornalesm.com/geko-gold-tra-le-100-eccellenze-italiane-a-montecitorio-sale-sul-podio-la-societa-sammarinese-e-la-fonderia-di-cerasolo/": "2026-12-04",
   "u:https://giornalesm.com/gen-sm-aprire-una-srl-a-san-marino-costa-quanto-unutilitaria-nel-resto-deuropa-quanto-una-cena-fuori/": "2026-11-20",
   "u:https://giornalesm.com/gestione-illecita-dei-rifiuti-nel-forlivese-raffica-di-verifiche-dei-carabinieri-forestali-a-novembre-accertate-diverse-irregolarita-ambientali/": "2026-12-02",
+  "u:https://giornalesm.com/gianni-toffali-denuncia-le-minacce-di-morte-sui-social-contro-il-consigliere-regionale-stefano-valdegamberi-per-la-sua-partecipazione-al-forum-brics-europa-a-mosca-criticando-lintolleranza-del-fron/": "2026-12-15",
   "u:https://giornalesm.com/gianni-toffali-sulla-banda-bassotti-di-bruxelles/": "2026-12-08",
   "u:https://giornalesm.com/giornale-san-marino-oltre-due-milioni-e-mezzo-di-visualizzazioni-83-000-in-media-al-giorno-su-facebook-giornalesm-si-conferma-punto-di-riferimento-tra-san-marino-romagna-e-alte-marche/": "2026-11-29",
   "u:https://giornalesm.com/giornalesm-prima-mattina-alle-900-i-venti-fatti-del-giorno-da-san-marino-italia-ed-esteri/": "2026-11-30",
@@ -5488,6 +5491,7 @@
   "u:https://giornalesm.com/san-marino-san-marino-il-consigliere-zonzini-ironizza-sullottimismo-del-governo-critica-i-100-mila-euro-per-lafter-party-di-antonelli-e-chiede-trasparenza-sui-progetti-strategici-mentre-il-seg/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-san-marino-morganti-in-comma-comunicazioni-chiede-vigilanza-sul-sistema-bancario-dopo-il-caso-bulgaro-e-rigoroso-controllo-della-spesa/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-sapore-di-sale-lodissea-di-una-sardina-martedi-8-dicembre-alle-ore-1630-al-teatro-concordia/": "2026-12-04",
+  "u:https://giornalesm.com/san-marino-scade-martedi-15-dicembre-2026-il-termine-per-compilare-la-drp-e-ottenere-la-tariffa-sociale-aass-senza-il-documento-le-domande-saranno-respinte/": "2026-12-15",
   "u:https://giornalesm.com/san-marino-scambio-di-libri-natalizio-a-cailungo/": "2026-11-25",
   "u:https://giornalesm.com/san-marino-scherzo-di-radio-deejay-alla-spingarda-hanno-prenotato-tutto-il-locale-per-una-festa-a-kimi-antonelli/": "2026-12-09",
   "u:https://giornalesm.com/san-marino-sciarra-inaugura-lanno-accademico-alluniversita/": "2026-11-24",
