@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-15T12:01:26+00:00",
-  "fonte:San Marino RTV": "2026-12-16T01:01:01+00:00",
-  "fonte:GiornaleSM": "2026-12-16T01:01:01+00:00",
-  "fonte:Insider": "2026-12-16T01:01:02+00:00",
-  "fonte:Libertas": "2026-12-16T01:01:03+00:00",
-  "fonte:Google News": "2026-12-16T01:01:05+00:00",
+  "fonte:San Marino RTV": "2026-12-16T02:01:10+00:00",
+  "fonte:GiornaleSM": "2026-12-16T02:01:10+00:00",
+  "fonte:Insider": "2026-12-16T02:01:16+00:00",
+  "fonte:Libertas": "2026-12-16T02:01:16+00:00",
+  "fonte:Google News": "2026-12-16T02:01:18+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-15T12:01:26+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-16T01:01:09+00:00"
  },
@@ -57,7 +57,17 @@
    ]
   }
  ],
- "in_attesa": [],
+ "in_attesa": [
+  {
+   "titolo": "San Marino, Day 14: il Pennarossa di prende il big-match col Murata, la Virtus sale in zona playoff",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmNhYlJST1ZCZEt3a241Sy12MWNyNUswb2RBd0xndDk5dEI2MFY5RTVCdnI3UkJyOWU4QVU0ZDNheDhuS2xlTXhRZjBJQzc1d2xvcms4Q2V1UzVjYUUxYjhmODBFRzVUbUIwOVd1d05yM1JZamxtVUtzY3JVY3JSb1pmblNkZWpmcDBWYmY2dkpYeTVRVE5CcGNhYjZSaTdzTXZuSjYtNjg3cmNVRjJQU1VucnRkenF0Z21tMTNTZXpYY21nYVAyQXRn?oc=5",
+   "fonte": "Calcio a 5 Anteprima",
+   "nome_fonte_config": "Google News",
+   "parola": "virtus",
+   "etichette": " ",
+   "corpo": ""
+  }
+ ],
  "valutare_in_attesa": [
   {
    "titolo": "Cecchetti (PSD): Conti pubblici in sicurezza, ora puntiamo sullo sviluppo economico. La maggioranza indica sei priorità per il 2027",
@@ -101,7 +111,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-16T01:01:30+00:00",
+   "quando": "2026-12-16T02:02:25+00:00",
    "webhook": "",
    "in_coda": 0,
    "tipi_permessi": [
@@ -3511,6 +3521,7 @@
   "t:san marino dal consiglio via libera ai nuovi naturalizzati i nuovi cognomi raccontano una societa che cambia": "2026-11-25",
   "t:san marino dal paradiso fiscale alla trasparenza il video di starting finance supera le 46mila visualizzazioni": "2026-12-06",
   "t:san marino dalla nostra scuola di marino cecchetti": "2026-12-07",
+  "t:san marino day 14 il pennarossa di prende il big match col murata la virtus sale in zona playoff": "2026-12-16",
   "t:san marino debutta a palazzo pubblico il premio de sanctis per la pace": "2026-11-22",
   "t:san marino debutta alla cosac come osservatore": "2026-12-07",
   "t:san marino decreto icee al centro dello scontro politico rete ritira gli emendamenti per evitare la decadenza ma avverte il governo": "2026-12-09",
@@ -7281,6 +7292,7 @@
   "u:https://news.google.com/rss/articles/CBMiygFBVV95cUxNVXFNLWlpbl9EaDhnNHpDeUVzM3VTNlRLWENvZXNKRHpONUpXVjhlMnJhLXl2MVhpbG9FZ3p6MVZMbHM1VzJnX3lzcnc0ZHhTOW5wV3VzU2pvWmJSTlpNQzk5WjJnZkNveG1KX0lNalVwZmtrcmgtNjV3Ri1ET09ZRktnaG5RQ080VVVMQlIyV0JXbmRFWVlPY2J3ajkxRXRsMXE5ZkNNWDNrZXZYSHItajB1S09KWGRaLUFyeXhFQTJMS3lvVFpNcXpn?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMiygFBVV95cUxONFM3U0dUNDNuZlh6SjlIWGJsUnF3UGlYTGFDZkdEMHJSbXNzMXNfUVozMF9zT1puQnJuWFpUNG5lMVVuc2h1b0ZNV09CXzAwR2VfQjhwTmhUNnBiQTQtb1hsZjgwaTJsU1g2RGtpR3M1clR0czd6ZExLV3h0Y09UaUxDNEhoQjE1QVJRSFJtRl9uaUZFMERBQUwtSjJTNFN1eVdveHFFSWpfdlRtR3paTU1CaTdzN1lMS0RaOFN2OUkzdkVFYWluMVp3?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMiygFBVV95cUxPNzEtV2RBWWZFWWVkaVFtcTNfTGJqemFHcU9iVnhIYUdBRk1qbUtpM3VKMHBMV1J6eUVtZHJkVUhnbnhzSjFoU1REQ1dBcjlLV2RGZ0VZdzhnZHBiWmlzZHg4QXNuTl9jci1Gblo2YXo3RDQxWUV4LXEydk9TOGZXRWlsTklhS2FwNVdORFdtalBiOHVlWWJEQWdDUnZadFBEaWVyaGJ6UkhFUlRIU252d0RXUzBFc1REd2pqVURoanZoWXI4Ymc5ZDl3?oc=5": "2026-11-21",
+  "u:https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmNhYlJST1ZCZEt3a241Sy12MWNyNUswb2RBd0xndDk5dEI2MFY5RTVCdnI3UkJyOWU4QVU0ZDNheDhuS2xlTXhRZjBJQzc1d2xvcms4Q2V1UzVjYUUxYjhmODBFRzVUbUIwOVd1d05yM1JZamxtVUtzY3JVY3JSb1pmblNkZWpmcDBWYmY2dkpYeTVRVE5CcGNhYjZSaTdzTXZuSjYtNjg3cmNVRjJQU1VucnRkenF0Z21tMTNTZXpYY21nYVAyQXRn?oc=5": "2026-12-16",
   "u:https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFlNNXQ4UWxyZDFMUnJzQWRKampFV1NjSi13YkVEcXNlWUxSa3BLR1Ewc241MUdlemR3a2Z4MTllVlpLS2xxQXFpYnd4WGhCc0JMMXh1QkJGcGxxcXNnOHloLTRsRFdhTUNtamY5blppNUJGVUFMM3BkV0NJZFNLVzhOQjNmR2JYa3NCMFAwTmd0cjZKNjdTeDdReTV2b3EybDR2d0M0Y19MVkV4TkNtWkgxUW83eWtxb3dUejFzSmhOMkxodUx2a0dB?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMiywFBVV95cUxNNUxQTENUOVNPXzJ3YzJYZzVmbS11N2s4LW5ob3lkbjJRMHdnNl9LdlcwTFVoRlZ5Rkkza3U4bVd6MHNPZWdmV1RYVlQ3bDM3UktqM1ZscnJrTi00dkdyTC00Y0RTRnRsbDl2NTZZdG9sNDI2aHlBQlZsVkU1NUxDcktpUFVlYXJaenlXd2lldEJZVlZjYzE2YWM5emY4cXFIVjdnLTlmN0NpVFo0VnpMVUkyNWh2NkNPcm1iRksyY1Y0Y2xEWkloQkRkYw?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMiywFBVV95cUxPRkpyNXJkNHV3OEI3TkZWQjdBUzI1TmIzSXlnenEtSnV3ZWxIWW80eV8xQVdTbnVjTC1oZmJnVFo1ZUd1R0ctWFU0bnF1QlY2NExhdDhjQzBYdTU5SUJEQTJXTlVHVTdwdTJ5d3N4U3BzbnM0TTR6S1lIeEY1ZVNlMGoxNEU0Mlg3MkxtMGRiaUtWY0xCV1VVbU5FN1VDX0taN3JDbmVUYm5HT3ZuVy0tcEhhLW8ybHBtQWR0UTlUMFJUQXdpRjFOeHAxTQ?oc=5": "2026-11-20",
