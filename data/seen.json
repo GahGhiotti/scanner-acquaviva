@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-15T12:01:26+00:00",
-  "fonte:San Marino RTV": "2026-12-16T05:01:24+00:00",
-  "fonte:GiornaleSM": "2026-12-16T05:01:24+00:00",
-  "fonte:Insider": "2026-12-16T05:01:26+00:00",
-  "fonte:Libertas": "2026-12-16T05:01:28+00:00",
-  "fonte:Google News": "2026-12-16T05:01:30+00:00",
+  "fonte:San Marino RTV": "2026-12-16T06:01:14+00:00",
+  "fonte:GiornaleSM": "2026-12-16T06:01:15+00:00",
+  "fonte:Insider": "2026-12-16T06:01:17+00:00",
+  "fonte:Libertas": "2026-12-16T06:01:18+00:00",
+  "fonte:Google News": "2026-12-16T06:01:19+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-15T12:01:26+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-16T04:01:14+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-16T06:01:41+00:00"
  },
  "pubblicati": [
   {
@@ -55,32 +55,25 @@
      "corpo": ""
     }
    ]
-  }
- ],
- "in_attesa": [
+  },
   {
-   "titolo": "San Marino, Day 14: il Pennarossa di prende il big-match col Murata, la Virtus sale in zona playoff",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmNhYlJST1ZCZEt3a241Sy12MWNyNUswb2RBd0xndDk5dEI2MFY5RTVCdnI3UkJyOWU4QVU0ZDNheDhuS2xlTXhRZjBJQzc1d2xvcms4Q2V1UzVjYUUxYjhmODBFRzVUbUIwOVd1d05yM1JZamxtVUtzY3JVY3JSb1pmblNkZWpmcDBWYmY2dkpYeTVRVE5CcGNhYjZSaTdzTXZuSjYtNjg3cmNVRjJQU1VucnRkenF0Z21tMTNTZXpYY21nYVAyQXRn?oc=5",
-   "fonte": "Calcio a 5 Anteprima",
-   "nome_fonte_config": "Google News",
-   "parola": "virtus",
-   "etichette": " ",
-   "corpo": ""
+   "id": 84,
+   "data": "2026-12-16T06:02:04+00:00",
+   "articoli": [
+    {
+     "titolo": "San Marino, Day 14: il Pennarossa di prende il big-match col Murata, la Virtus sale in zona playoff",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmNhYlJST1ZCZEt3a241Sy12MWNyNUswb2RBd0xndDk5dEI2MFY5RTVCdnI3UkJyOWU4QVU0ZDNheDhuS2xlTXhRZjBJQzc1d2xvcms4Q2V1UzVjYUUxYjhmODBFRzVUbUIwOVd1d05yM1JZamxtVUtzY3JVY3JSb1pmblNkZWpmcDBWYmY2dkpYeTVRVE5CcGNhYjZSaTdzTXZuSjYtNjg3cmNVRjJQU1VucnRkenF0Z21tMTNTZXpYY21nYVAyQXRn?oc=5",
+     "fonte": "Calcio a 5 Anteprima",
+     "nome_fonte_config": "Google News",
+     "parola": "virtus",
+     "etichette": " ",
+     "corpo": ""
+    }
+   ]
   }
  ],
- "valutare_in_attesa": [
-  {
-   "titolo": "Cecchetti (PSD): Conti pubblici in sicurezza, ora puntiamo sullo sviluppo economico. La maggioranza indica sei priorità per il 2027",
-   "url": "https://insider.sm/cecchetti-psd-conti-pubblici-in-sicurezza-ora-puntiamo-sullo-sviluppo-economico-la-maggioranza-indica-sei-priorita-per-il-2027/",
-   "fonte": "Insider",
-   "nome_fonte_config": "Insider",
-   "parola": "baldasserona",
-   "etichette": "Attualità In diretta dal consiglio - Gli interventi Politica San Marino L’intervento di Silvia Cecchetti (PSD) nel corso del comma 7, dedicato alla legge di bilancio 2027, della seduta pomeridiana del Consiglio Grande e Generale del 15… L'articolo Cecchetti (PSD): Conti pubblici in sicurezza, ora puntiamo sullo sviluppo economico. La maggioranza indica sei priorità per ",
-   "corpo": "",
-   "estratto": "…rastrutture connesse pertanto con il completamento dei parcheggi della baldasserona il governo e impegnato a progettare e successivamente a programmare…",
-   "volte": 1
-  }
- ],
+ "in_attesa": [],
+ "valutare_in_attesa": [],
  "valutare_pendenti": {
   "179b23ad35fd": {
    "titolo": "Turismo: dopo un ponte dell'immacolata dal record, si guarda al Natale",
@@ -106,12 +99,25 @@
    "volte": 1,
    "msg_id": 79,
    "inviato": "2026-12-15T10:02:15+00:00"
+  },
+  "c3b69ae4e14c": {
+   "titolo": "Cecchetti (PSD): Conti pubblici in sicurezza, ora puntiamo sullo sviluppo economico. La maggioranza indica sei priorità per il 2027",
+   "url": "https://insider.sm/cecchetti-psd-conti-pubblici-in-sicurezza-ora-puntiamo-sullo-sviluppo-economico-la-maggioranza-indica-sei-priorita-per-il-2027/",
+   "fonte": "Insider",
+   "nome_fonte_config": "Insider",
+   "parola": "baldasserona",
+   "etichette": "Attualità In diretta dal consiglio - Gli interventi Politica San Marino L’intervento di Silvia Cecchetti (PSD) nel corso del comma 7, dedicato alla legge di bilancio 2027, della seduta pomeridiana del Consiglio Grande e Generale del 15… L'articolo Cecchetti (PSD): Conti pubblici in sicurezza, ora puntiamo sullo sviluppo economico. La maggioranza indica sei priorità per ",
+   "corpo": "",
+   "estratto": "…rastrutture connesse pertanto con il completamento dei parcheggi della baldasserona il governo e impegnato a progettare e successivamente a programmare…",
+   "volte": 1,
+   "msg_id": 80,
+   "inviato": "2026-12-16T06:01:43+00:00"
   }
  },
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-16T05:02:36+00:00",
+   "quando": "2026-12-16T06:02:04+00:00",
    "webhook": "",
    "in_coda": 0,
    "tipi_permessi": [
@@ -2037,6 +2043,7 @@
   "t:la repubblica di san marino porta la propria visione di turismo sostenibile agli stati generali di roma": "2026-11-20",
   "t:la rinascita dell ecomostro di acquaviva": "2026-11-21",
   "t:la rivoluzione dei contenitori": "2026-11-24",
+  "t:la saccenza non e una cultura di governo dal poveretto a kimi antonelli ai maestrini di san marino di enrico lazzari": "2026-12-16",
   "t:la samb ritrova il sorriso in casa della vis 1 0 e pesaro ancora ultima": "2026-11-30",
   "t:la sambenedettese vince 3 0 in casa del gubbio": "2026-12-13",
   "t:la san marino academy cerca il riscatto contro la juvenes dogana": "2026-12-10",
@@ -4402,6 +4409,7 @@
   "t:tifo pulito la brigata mai 1 gioia conquista il premio europeo per il fair play": "2026-12-04",
   "t:tifoserie violente quant e cambiato il fenomeno negli anni": "2026-12-02",
   "t:tim san marino smartphone di ultima generazione fibra wifi fino a 2 5 giga offerte 5g e intrattenimento per ogni esigenza": "2026-12-04",
+  "t:tinteggiature con il passepartout la casa cambia faccia senza stress": "2026-12-16",
   "t:tintoretto alberghi perche conviene rinnovare le pareti in bassa stagione": "2026-11-25",
   "t:tintoretto vernici antincendio proteggere capannoni e attivita in regola": "2026-11-23",
   "t:tiro con la balestra 2024 e il castello di montecerreto il vincitore del campionato sammarinese a squadre fotogallery": "2026-11-25",
@@ -5108,6 +5116,7 @@
   "u:https://giornalesm.com/la-polizia-di-stato-di-rimini-trae-in-arresto-un-soggetto-nigeriano-peril-furto-di-una-borsa/": "2026-11-23",
   "u:https://giornalesm.com/la-prima-pagina-de-serenissima-sera-san-marino/": "2026-11-25",
   "u:https://giornalesm.com/la-prima-pagina-del-sera-gratis-dalle-ore-17-nei-punti-ritiro/": "2026-12-14",
+  "u:https://giornalesm.com/la-saccenza-non-e-una-cultura-di-governo-dal-poveretto-a-kimi-antonelli-ai-maestrini-di-san-marino-di-enrico-lazzari/": "2026-12-16",
   "u:https://giornalesm.com/la-san-marino-del-futuro-capitolo-2-i-mestieri-che-cambieranno-entro-il-2030-di-michael-felici/": "2026-11-27",
   "u:https://giornalesm.com/la-san-marino-del-futuro-capitolo-3-la-voce-di-tuo-figlio-al-telefono-ma-non-e-lui-di-michael-felici/": "2026-12-03",
   "u:https://giornalesm.com/la-san-marino-del-futuro-capitolo-4-il-2027-in-dieci-previsioni-di-michael-felici/": "2026-12-11",
@@ -5886,6 +5895,7 @@
   "u:https://giornalesm.com/terra-e-miele-la-veggia-e-lorto-sottozero-i-tre-gusti-nati-a-san-marino-che-conquisteranno-il-pubblico-internazionale-di-sigep-world/": "2026-12-15",
   "u:https://giornalesm.com/terza-sessione-del-test-di-cittadinanza-a-san-marino-il-21-novembre-157-candidati-presenti-su-178-iscritti-il-19-dicembre-i-giuramenti-di-143-aventi-diritto-a-palazzo-pubblico/": "2026-11-24",
   "u:https://giornalesm.com/tim-san-marino-smartphone-di-ultima-generazione-fibra-wifi-fino-a-25-giga-offerte-5g-e-intrattenimento-per-ogni-esigenza/": "2026-12-04",
+  "u:https://giornalesm.com/tinteggiature-con-il-passepartout-la-casa-cambia-faccia-senza-stress/": "2026-12-16",
   "u:https://giornalesm.com/tintoretto-%c2%b7-alberghi-perche-conviene-rinnovare-le-pareti-in-bassa-stagione-3/": "2026-11-25",
   "u:https://giornalesm.com/tintoretto-%c2%b7-vernici-antincendio-proteggere-capannoni-e-attivita-in-regola-5/": "2026-11-23",
   "u:https://giornalesm.com/torna-la-lotteria-di-natale-di-banca-di-san-marino-in-palio-5-000-euro-e-un-sostegno-per-i-giovani/": "2026-12-14",
