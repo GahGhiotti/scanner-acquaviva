@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-15T12:01:26+00:00",
-  "fonte:San Marino RTV": "2026-12-16T07:01:19+00:00",
-  "fonte:GiornaleSM": "2026-12-16T07:01:20+00:00",
-  "fonte:Insider": "2026-12-16T07:01:23+00:00",
-  "fonte:Libertas": "2026-12-16T07:01:24+00:00",
-  "fonte:Google News": "2026-12-16T07:01:25+00:00",
+  "fonte:San Marino RTV": "2026-12-16T08:00:57+00:00",
+  "fonte:GiornaleSM": "2026-12-16T08:00:57+00:00",
+  "fonte:Insider": "2026-12-16T08:00:59+00:00",
+  "fonte:Libertas": "2026-12-16T08:01:00+00:00",
+  "fonte:Google News": "2026-12-16T08:01:01+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-15T12:01:26+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-16T07:01:34+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-16T08:01:10+00:00"
  },
  "pubblicati": [
   {
@@ -126,7 +126,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-16T07:02:02+00:00",
+   "quando": "2026-12-16T08:01:34+00:00",
    "webhook": "",
    "in_coda": 0,
    "tipi_permessi": [
@@ -1939,6 +1939,7 @@
   "t:kimi antonelli morrone lega attacca la sindaca di san clemente chieda scusa al campione": "2026-12-14",
   "t:kimi antonelli polemiche per il video ad atreju e il saluto a giorgia meloni": "2026-12-13",
   "t:kimi antonelli ricevuto dalla reggenza conferita l onorificenza di sant agata": "2026-11-20",
+  "t:kimi antonelli sabato la festa tra imola e san marino minacce alla sindaca dopo il caso atreju": "2026-12-16",
   "t:kimi antonelli trionfa in qatar decima vittoria stagionale": "2026-11-29",
   "t:kimi antonelli un saluto non e una tessera di partito futuro nazionale rimini critica l attacco della sindaca di san clemente e rilancia sul mancato invito a roberto vannacci": "2026-12-14",
   "t:kimi antonelli una giornata di festa tra imola e san marino per celebrare il titolo mondiale": "2026-12-09",
@@ -3322,6 +3323,7 @@
   "t:san marino 120mila euro per celebrare il campione del mondo kimi antonelli": "2026-12-07",
   "t:san marino 120mila euro per la festa di kimi antonelli rf attacca il governo dei fanfaroni": "2026-12-07",
   "t:san marino 178 candidati al test per la cittadinanza": "2026-11-23",
+  "t:san marino 2 milioni per tenere il gas sotto un euro al metro cubo fino a marzo repubblica futura ne chiede 5 rete incalza sull azerbaigian": "2026-12-16",
   "t:san marino 22 nuovi diplomati al master in medicina geriatrica": "2026-12-15",
   "t:san marino 22 nuovi diplomati al master in medicina geriatrica giancarlo ghironzi": "2026-12-14",
   "t:san marino 25 novembre dal congresso di stato all ordine degli avvocati un fronte trasversale contro la violenza sulle donne dal serenissima sera": "2026-11-27",
@@ -3701,6 +3703,7 @@
   "t:san marino il consiglio vara la vendita di un immobile iss a gualdicciolo": "2026-11-22",
   "t:san marino il consolato usa di firenze ad acquaviva il 9 giugno per il rinnovo passaporti": "2026-11-21",
   "t:san marino il futuro dell energia e il superamento delle ideologie carnevale maffe da forza alla proposta di d ml": "2026-12-04",
+  "t:san marino il governo porta a 4 milioni i fondi per comprare immobili scontro sull ex conceria rete attacca un favore alla banca": "2026-12-16",
   "t:san marino il master in geriatria si chiude con una lezione sul dialogo tra medico e paziente": "2026-12-08",
   "t:san marino il natale delle meraviglie apre nel weekend": "2026-11-27",
   "t:san marino il natale delle meraviglie dal 5 all 8 dicembre": "2026-12-04",
@@ -6342,6 +6345,7 @@
   "u:https://insider.sm/kimi-antonelli-domani-motus-liberi-lo-difende-dopo-il-caso-atreju-i-suoi-successi-non-hanno-colore-politico/": "2026-12-14",
   "u:https://insider.sm/kimi-antonelli-morrone-lega-attacca-la-sindaca-di-san-clemente-chieda-scusa-al-campione/": "2026-12-14",
   "u:https://insider.sm/kimi-antonelli-polemiche-per-il-video-ad-atreju-e-il-saluto-a-giorgia-meloni/": "2026-12-13",
+  "u:https://insider.sm/kimi-antonelli-sabato-la-festa-tra-imola-e-san-marino-minacce-alla-sindaca-dopo-il-caso-atreju/": "2026-12-16",
   "u:https://insider.sm/kimi-antonelli-una-giornata-di-festa-tra-imola-e-san-marino-per-celebrare-il-titolo-mondiale/": "2026-12-09",
   "u:https://insider.sm/la-cia-avrebbe-condiviso-informazioni-riservate-sullia-cinese-con-le-aziende-usa/": "2026-12-10",
   "u:https://insider.sm/la-conta-dei-silenzi-ed-i-perche-del-25-novembre-di-michele-muratori/": "2026-11-24",
@@ -6508,6 +6512,7 @@
   "u:https://insider.sm/san-marino-120mila-euro-per-celebrare-il-campione-del-mondo-kimi-antonelli/": "2026-12-07",
   "u:https://insider.sm/san-marino-120mila-euro-per-la-festa-di-kimi-antonelli-rf-attacca-il-governo-dei-fanfaroni/": "2026-12-07",
   "u:https://insider.sm/san-marino-178-candidati-al-test-per-la-cittadinanza/": "2026-11-23",
+  "u:https://insider.sm/san-marino-2-milioni-per-tenere-il-gas-sotto-un-euro-al-metro-cubo-fino-a-marzo-repubblica-futura-ne-chiede-5-rete-incalza-sullazerbaigian/": "2026-12-16",
   "u:https://insider.sm/san-marino-22-nuovi-diplomati-al-master-in-medicina-geriatrica/": "2026-12-15",
   "u:https://insider.sm/san-marino-5-milioni-in-piu-per-casa-e-bollette-sulla-finanziaria-scatta-la-tagliola-delle-25-ore/": "2026-12-15",
   "u:https://insider.sm/san-marino-68-milioni-per-lex-cinema-turismo-cantiere-al-via-nel-2028/": "2026-12-11",
@@ -6603,6 +6608,7 @@
   "u:https://insider.sm/san-marino-il-centro-storico-si-tinge-di-rosso-torna-la-corsa-dei-babbi-natale/": "2026-12-07",
   "u:https://insider.sm/san-marino-il-comites-ricevuto-in-ambasciata-per-i-saluti-di-fine-mandato/": "2026-12-09",
   "u:https://insider.sm/san-marino-il-congresso-di-stato-la-liberta-delle-donne-e-la-misura-della-nostra-democrazia/": "2026-11-25",
+  "u:https://insider.sm/san-marino-il-governo-porta-a-4-milioni-i-fondi-per-comprare-immobili-scontro-sullex-conceria-rete-attacca-un-favore-alla-banca/": "2026-12-16",
   "u:https://insider.sm/san-marino-il-master-in-geriatria-si-chiude-con-una-lezione-sul-dialogo-tra-medico-e-paziente/": "2026-12-08",
   "u:https://insider.sm/san-marino-il-pdcs-rivendica-la-propria-identita-cristiana-non-intendiamo-rinunciarvi/": "2026-12-10",
   "u:https://insider.sm/san-marino-il-premio-de-sanctis-per-la-pace-a-tahani-abbas-e-andrea-riccardi/": "2026-11-27",
