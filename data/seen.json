@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-16T09:01:23+00:00",
-  "fonte:San Marino RTV": "2026-12-16T19:02:52+00:00",
-  "fonte:GiornaleSM": "2026-12-16T19:02:52+00:00",
-  "fonte:Insider": "2026-12-16T19:02:54+00:00",
-  "fonte:Libertas": "2026-12-16T19:02:55+00:00",
-  "fonte:Google News": "2026-12-16T19:02:57+00:00",
+  "fonte:San Marino RTV": "2026-12-16T20:00:56+00:00",
+  "fonte:GiornaleSM": "2026-12-16T20:00:57+00:00",
+  "fonte:Insider": "2026-12-16T20:00:58+00:00",
+  "fonte:Libertas": "2026-12-16T20:00:59+00:00",
+  "fonte:Google News": "2026-12-16T20:01:00+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-16T09:01:23+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-16T19:02:58+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-16T20:01:09+00:00"
  },
  "pubblicati": [
   {
@@ -94,6 +94,21 @@
      "corpo": "SAN MARINO – RETE esprime contrarietà alla legge di bilancio e annuncia il deposito di 22 emendamenti, contestando le scelte della maggioranza e la mancanza di interventi concreti sulle principali emergenze del Paese, a partire dal caro casa e dall’impoverimento delle famiglie. Secondo il movimento, come riportato da L’informazione di San Marino , il miglioramento delle entrate pubbliche non si traduce in benefici tangibili per cittadini e lavoratori, mentre continuano ad aumentare le spese correnti e i costi delle consulenze. Nel mirino anche il bilancio dell’Iss, passato da 85 a 110 milioni di euro in tre anni. Emanuele Santi ha definito la manovra “vuota”, criticando la rappresentazione positiva dei conti pubblici proposta dal governo. “Ci troviamo di fronte a una narrazione secondo cui va tutto bene, ma se chiediamo ai cittadini come stanno oggi rispetto a qualche anno fa ci viene rappresentata una situazione molto diversa”, ha osservato. Santi ha contestato anche il nuovo regolamento consiliare, che introduce la cosiddetta tagliola dopo 25 ore di discussione. Secondo RETE, il tempo a disposizione rischia di essere assorbito in larga parte dalle proposte della maggioranza, limitando la possibilità per l’opposizione di illustrare le proprie. “Dobbiamo chiederci se siamo ancora in democrazia e se viene garantito all’opposizione almeno il diritto di tribuna”, ha dichiarato. Sul fronte abitativo, Giovanni Zonzini ha illustrato alcune delle proposte contenute negli emendamenti"
     }
    ]
+  },
+  {
+   "id": 86,
+   "data": "2026-12-16T20:01:33+00:00",
+   "articoli": [
+    {
+     "titolo": "Gualdicciolo, auto contro un muretto: sfiorato un contatore del gas - FOTO",
+     "url": "https://www.sanmarinortv.sm/news/cronaca-c3/gualdicciolo-auto-contro-un-muretto-sfiorato-un-contatore-del-gas-foto-a299962",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "gualdicciolo",
+     "etichette": "Cronaca La vettura ha urtato un muretto e una recinzione, finendo a pochi centimetri dal tubo del metano. Intervento dei tecnici dell'AASS e rilievi della Polizia Civile",
+     "corpo": ""
+    }
+   ]
   }
  ],
  "in_attesa": [],
@@ -167,7 +182,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-16T19:03:29+00:00",
+   "quando": "2026-12-16T20:01:33+00:00",
    "webhook": "",
    "in_coda": 0,
    "tipi_permessi": [
@@ -260,6 +275,7 @@
   "t:abusi sui minori la relazione ancora in fondo ma ci prendiamo in giro": "2026-11-21",
   "t:abusi sui minori nuova condanna ma in consiglio la relazione resta in coda basta rinvii servono fatti": "2026-11-21",
   "t:ac libertas virtus acquaviva risultati in diretta e h2h": "2026-11-26",
+  "t:ac virtus acquaviva san marino academy 17 02 2024 campionato sammarinese match sheet": "2026-12-16",
   "t:acceso scontro tra zeppa e lonfernini la reggenza sospende la seduta": "2026-11-27",
   "t:accesso centro giovani equilibri di bilancio e pug morciano di tutti servono soluzioni immediate": "2026-12-06",
   "t:acciacchi da pensionati di ranfo": "2026-11-20",
@@ -451,6 +467,7 @@
   "t:antenna gualdicciolo la giunta torna a chiedere la sospensione immediata dei lavori": "2026-11-20",
   "t:antenna telefonia mobile lettere aperta del gruppo di cittadini di gualdicciolo per verificare una nuova collocazione": "2026-11-20",
   "t:antenna telefonica a gualdicciolo giunta a breve un altro incontro con le segreterie": "2026-11-20",
+  "t:anteprima finale coppa delle regioni 2025 aragon dolnoslaski": "2026-12-16",
   "t:anthropic rallenta lo sviluppo dell intelligenza artificiale priorita alla sicurezza": "2026-12-01",
   "t:anticipi 11 giornata la folgore vola in testa ora tocca a virtus e tre penne": "2026-12-02",
   "t:anticipi quarta giornata virtus batte tre fiori e torna in vetta pari libertas faetano": "2026-11-21",
@@ -624,6 +641,7 @@
   "t:bilancio repubblica futura presenta 77 emendamenti casa imprese e riduzione del debito tra le priorita": "2026-12-15",
   "t:bilancio repubblica futura ribadisce le proprie proposte": "2026-12-15",
   "t:bilancio rf cala 78 emendamenti e attacca il governo spesa fuori controllo": "2026-12-14",
+  "t:bilancio scontro sui fondi alla sanita e all agricoltura via libera alla riduzione strutturale dell imposta di registro sulle compravendite immobiliari": "2026-12-16",
   "t:bilancio ue meloni a von der leyen accordo solo se tutela gli interessi italiani": "2026-12-04",
   "t:bilancio ue meloni difende il diritto di veto non accetteremo di pagare di piu per ricevere di meno": "2026-12-11",
   "t:bilancio ue trattativa fino a notte a bruxelles meloni chiede garanzie su agricoltura e coesione": "2026-11-27",
@@ -1606,6 +1624,7 @@
   "t:gruppo di cittadini di gualdicciolo per tutela salute e ambiente acqua nera nel torrente san marino": "2026-11-22",
   "t:gruppo di cittadini di gualdicciolo una petizione firmata da circa 400 cittadini per la difesa della salute e dell ambiente": "2026-11-20",
   "t:gta 6 e gia un fenomeno mondiale vendite da capogiro e milioni di giocatori a vice city": "2026-11-20",
+  "t:gualdicciolo auto contro un muretto sfiorato un contatore del gas foto": "2026-12-16",
   "t:gualdicciolo cittadini in difesa di salute e ambiente 400 firme per spostare la cartiera ciacci": "2026-11-20",
   "t:gualdicciolo fermato nella notte un 28enne in possesso di marijuana e hascisc": "2026-11-20",
   "t:gualdicciolo filiale carisp chiusa per l intera giornata dopo l assalto al bancomat": "2026-12-15",
@@ -6279,6 +6298,7 @@
   "u:https://insider.sm/bilancio-e-bagarre-sul-kartodromo-in-consiglio-parte-il-conto-alla-rovescia-delle-25-ore/": "2026-12-16",
   "u:https://insider.sm/bilancio-la-politica-scalda-i-motori-dove-sono-le-risorse-per-le-famiglie-la-maggioranza-conti-piu-solidi/": "2026-12-13",
   "u:https://insider.sm/bilancio-repubblica-futura-presenta-77-emendamenti-casa-imprese-e-riduzione-del-debito-tra-le-priorita/": "2026-12-15",
+  "u:https://insider.sm/bilancio-scontro-sui-fondi-alla-sanita-e-allagricoltura-via-libera-alla-riduzione-strutturale-dellimposta-di-registro-sulle-compravendite-immobiliari/": "2026-12-16",
   "u:https://insider.sm/bilancio-ue-meloni-a-von-der-leyen-accordo-solo-se-tutela-gli-interessi-italiani/": "2026-12-04",
   "u:https://insider.sm/bilancio-ue-meloni-difende-il-diritto-di-veto-non-accetteremo-di-pagare-di-piu-per-ricevere-di-meno/": "2026-12-11",
   "u:https://insider.sm/bilancio-ue-trattativa-fino-a-notte-a-bruxelles-meloni-chiede-garanzie-su-agricoltura-e-coesione/": "2026-11-27",
@@ -7305,6 +7325,7 @@
   "u:https://news.google.com/rss/articles/CBMikgFBVV95cUxOUXlJWWwwSE9tMXRQVTdlc2pCYXcyQXpLckdDMTk4cEFBTFdaSlNQb2NMcFN5X04zcGRfSTFIZ2FYM3JMNmJmTGQ2TTFLNm9rNlluT2hfZVpza3dxN0lCd0lFZG9YcE5XZ0R5NWlUZmctMjVkZUR4RlpNUzZYdktyOWdwdGdBa3FnQnRGa181ZV9zQQ?oc=5": "2026-11-24",
   "u:https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmxVY1F2S2tfeVFPMC15WU5INmhvcWxtOWN2U01Xa0JXSTJKSUplVlhmWUNFNmdqTzZiMzNHSFN4bXNMUGRCUnFiMmMtZ3Zta25kN29mZnJka3lGa2ZLbDRXUVVPdzVnZkptR1VwckktQUlpWlZ3NDdJVjJ4OTFFMmgtakdpZFcxRFAyTEw4NjN5Zw?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMikwFBVV95cUxNQi1ldWRqSEMyUC1UcTFqRUwzeTZmMUxWdFhFTmxqYlI0emluZVgtd2dVZzd5YjBoZXBvbjE0VkV1aHlVSGVVWW9OS0liQXNtZlZuTE1TX0dlVTY1akZLYVE1bUZhVzh3N2JzNXNoMk1idFhpbFJpbk5jemZ3Q3dQVzNFVHFwOTNNSWRMQ25wcmJic1U?oc=5": "2026-12-12",
+  "u:https://news.google.com/rss/articles/CBMikwFBVV95cUxNbzktQlo3T2cycTZzQ1FaYXdVSmdiSUhCQ0lWRGsyeTV6OEtlUWhGdHBIVkxzQVROazRaOU9nbm9HZ1lDMVEtSVh4VXZpWkk5cjdtNU9uby1EQktKeTZETlRwdlp5U09kaGtGQ25LVkhPcGxmMmhrNGI3N1VZOXEwd2RBVlktY1p2NGxlNm5LZzJHVlU?oc=5": "2026-12-16",
   "u:https://news.google.com/rss/articles/CBMikwJBVV95cUxPSldGWlc3bDdWNmNjdV9uR1o4YmlhQ3lTeW00UTRSdTRBVi04OUI1Yl9qTGVnZDdPOVJRM21neDBQSWRiZDVaR19LMzVaTmcxcF91VzV0X3NZa0pnU3pSalNpUVRtZFoya1NaekJONmZ4RlpQdE1ZSU1QY2g0RV9yem9ZNWlWd0FTbGwyWlNpS2k3RUhnd195X3luamJ5elU4bE9lM281bnRSZ2VnSUFUNE5kdVhITi1KUWxHM0NNUTFGRzktTFA1N2luRlhzWk9lWHlicDhpZmJ2WjhrRzhVRDZoWko4eEdPUUcwaXlEOVg4Tk5XVnB5U29xV2MtbnlYQlA4VDZoQWhEZEpPNmNyOXF2WQ?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMikwJBVV95cUxPSmtVbVVaX3BkNDJjLTdyZkJQZUNObVFMRlRWU0FPSDJ6T003WjhGNDFCaTBiQXBteWRiQXRrMkZUWFhkcl9IWUlyb0xfWlZUZXlGX3d3YlRDeE5NaE15cWFwX191LXJIR1VyYWYwWE4wVTc3SFh0OGJTc1dBN0RpYWJqMUYxNFNIOXRxVXZPYjB6QjB3UkE1Z3NRM3Y3VmF6ZjZ4bUk1cWhZRUhmb3dsU3ktaWtWOEZqMUpHUzJPMWtVZWRIaDNOQnJRWmNtalhvdkl4NUVtaWFId3hxVFhqYkZ1dFBZX0JJVU56Vkp4RjhkdS1CNmxvRENxQkhCWEp5YjB5c0tMQ0o5Rm1QYUY0dUpOSQ?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMilAFBVV95cUxNQjlnLXJRME9vMHFRS0R0RVlPZ3I2a2VBeWpabW5mNmtxYnpoQUwtSVM5RUhaMGhvQXk3Yk5BcTF2MmNGSnRqZlhmNnZsRTFuSUJkcjJTQlExTjFVWGlrNjZjVnkwdGNqN1NUQy1jRHNnLUhkdG1iMzVIOWFsR0tTWmlGa2xqRkp6d2tkc0ZxRmdndXkt?oc=5": "2026-11-21",
@@ -7608,6 +7629,7 @@
   "u:https://news.google.com/rss/articles/CBMizwFBVV95cUxOX0NSbFJaUlVLeEFMT2RDLXh4NTlLc2hMQ1pFMDZQaXhIREhBQ3dXNzBvY1ZBWm1iQl9nM3NYcy01akY1TXNtSlpXUWM4TVBCQnRqRy1aMkJIUlBwSENvNC01aFpHNDZoN3d0ZWpGeEd4R1M4T245WWxQdlVOYUprYjRQTFNzZ1lLVGxCNHRpUl90WGZCX2tZTXJDaXZsWTI2X1dQbkNyQllqU3puMlE5ci10anpDN2NwYkx2MnNtelVGc2dhRG43Nk5ZSVh3MkU?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMizwFBVV95cUxOaTRrWGxjTkVtZ2ZxUHByUWk3ZlNNM2tCVHcwQ0JDU0J6OU1OZGFwUWZLelZsMGl4ZmIzUnBJOVhWc3QzWEtJYVlOYnVrWHR0ajdnT3ZKOXMwWVlnRW90ZnVZTTlfeGxQNFd3LTFjRGdFSWh1RXpsYnl1dmQzWkN6OHpGM3REc2V2T3pmcy0wUDRSSWcxZmJER1pTVjg1QXlIWC1IM1kwa2N0UDRIMUZ4ZExyYmdxcXY2aE10M1lyNlFkQWFuLXRJT2M0QTZFNVE?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMizwFBVV95cUxPOXhwbnExOU43Rjhtb0xMTjQwQVRFTG5tOVJFNVM0NUJJRVBoeUhfVngtLWNxdndhanpnb3BULS1zR2h1dHR4cGdWeHpDWVF1N1dWUGk0WnpfeWxqbzJ5NVBBZzRzajVYZndES19CejlidWlFdHR1OFRwcTNRS3U1eUVNbzJXb2h1cHFjT2Z3MmE4NUtVT3huSGNJbjBpdkwyM0ZfYzdhMHlIVGcwc1MwMVhEZUExSVY5bi1Ha0JsZHFXZFRTOU9FUUFsYlpHTGs?oc=5": "2026-11-20",
+  "u:https://news.google.com/rss/articles/CBMizwFBVV95cUxPcU1EdDdZcGVSaUtaRG5OTHpwbS1PS0ZNOEYySGh1VGp2bTVNOFNZRWRZNG1DbUxpczZ1X3NtbWRkTWRkVUpsRjNUcTN6SGp1VmdwMHM4MExHYktjdHBVZi1hX25KRENUbzl6U1o4dFpwZ1k1TEFfamNDaUp0QVpLNEx4SXUzcUZQVlpTNjRwS214V2NGQ0FacV9EaDhua0FZdEFWcGdyTTRneDlVeVpHUUMwc3h5N3JkUnBGZkxvcnBnS2psOXJnN3ZsbkduUTg?oc=5": "2026-12-16",
   "u:https://news.google.com/rss/articles/CBMizwFBVV95cUxQcWFYa1p2S0FxVVlMSVgzbGZ3MDZiV1hXRGZ6dDFJOG1saTNlZWVya0tFREJlYjVPWVlLVjBxOUR4dUtWdzhjams1M2hvaHhxUFI2R2JQellQQnhMa0ZIdThNZGk5OXF0cC1QaGlaTlZpZGMyR3FkVGg1UXpfUGhGUzlla3l1UzF3bFNkY1VPd1BId041UGc1TlcwLXNmY3NYOWR2c21Bc053Vm5iNDh6X1BYZUdIVVN5SFhCQ1Z3akppU2xRUlhVUkZDRmdLSUU?oc=5": "2026-11-22",
   "u:https://www.consigliograndeegenerale.sm/on-line/home/lavori-consiliari/consultazione-archivi/scheda17190133.html": "2026-11-20",
   "u:https://www.consigliograndeegenerale.sm/on-line/home/lavori-consiliari/consultazione-archivi/scheda17190135.html": "2026-11-20",
@@ -8911,6 +8933,7 @@
   "u:https://www.sanmarinortv.sm/news/cronaca-c3/furti-in-abitazione-a-san-marino-fermati-due-uomini-nel-bolognese-a299697": "2026-12-11",
   "u:https://www.sanmarinortv.sm/news/cronaca-c3/furto-e-truffa-ai-danni-dei-correntisti-ex-direttore-di-filiale-bsm-chiede-il-patteggiamento-a298398": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/cronaca-c3/grandine-in-autostrada-maxitamponamento-a-cesena-a297960": "2026-11-20",
+  "u:https://www.sanmarinortv.sm/news/cronaca-c3/gualdicciolo-auto-contro-un-muretto-sfiorato-un-contatore-del-gas-foto-a299962": "2026-12-16",
   "u:https://www.sanmarinortv.sm/news/cronaca-c3/gualdicciolo-tenta-di-appiccare-incendio-in-distributore-di-benzina-arrestato-un-36enne-a298087": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/cronaca-c3/incendio-in-abitazione-a-san-mauro-mare-muore-un-uomo-di-83-anni-in-salvo-il-figlio-a298229": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/cronaca-c3/incidente-a-ca-rigo-25enne-intrappolata-tra-le-lamiere-liberata-dai-soccorritori-video-a298175": "2026-11-20",
