@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-17T05:01:52+00:00",
-  "fonte:San Marino RTV": "2026-12-17T19:03:21+00:00",
-  "fonte:GiornaleSM": "2026-12-17T19:03:21+00:00",
-  "fonte:Insider": "2026-12-17T19:03:23+00:00",
-  "fonte:Libertas": "2026-12-17T19:03:24+00:00",
-  "fonte:Google News": "2026-12-17T19:03:25+00:00",
+  "fonte:San Marino RTV": "2026-12-17T19:07:16+00:00",
+  "fonte:GiornaleSM": "2026-12-17T19:07:16+00:00",
+  "fonte:Insider": "2026-12-17T19:07:18+00:00",
+  "fonte:Libertas": "2026-12-17T19:07:19+00:00",
+  "fonte:Google News": "2026-12-17T19:07:21+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-17T05:01:52+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-17T18:01:08+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-17T19:07:22+00:00"
  },
  "pubblicati": [
   {
@@ -182,7 +182,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-17T19:04:28+00:00",
+   "quando": "2026-12-17T19:07:26+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -190,7 +190,7 @@
    "aggiornamenti": null,
    "tipi": [],
    "messaggi": [],
-   "errore": "401: {\"ok\":false,\"error_code\":401,\"description\":\"Unauthorized\"}"
+   "errore": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
  },
  "visti": {
@@ -359,6 +359,7 @@
   "t:acquaviva auto ribaltata conducente portata all ospedale di stato": "2026-11-21",
   "t:acquaviva bici contro auto ciclista 79enne finisce in ospedale": "2026-11-21",
   "t:acquaviva contro michelotti": "2026-11-25",
+  "t:acquaviva delle fonti a soli 11 anni alisia atzeni conquista la finale nazionale del tour music fest 2026": "2026-12-17",
   "t:acquaviva dona 1 000 euro alla fondazione centro anch io": "2026-11-21",
   "t:acquaviva episodio di nudismo in un locale pubblico": "2026-11-21",
   "t:acquaviva fermato con la cocaina in auto denunciato un uomo residente in italia": "2026-11-20",
@@ -375,6 +376,7 @@
   "t:acquaviva san marino pattinaggio e raccolta fondi per il sogno di elly": "2026-12-08",
   "t:acquaviva san marino perdita su conduttura che arriva da ridracoli": "2026-11-20",
   "t:acquaviva san marino tombola dell epifania": "2026-11-21",
+  "t:acquaviva scontro auto moto centauro in ospedale": "2026-12-17",
   "t:acquaviva semprini viabilita cimitero e ciclabile gualdicciolo tra gli obiettivi 2024": "2026-11-20",
   "t:acquaviva stadium il 20 ottobre si gioca tre fiori folgore": "2026-11-20",
   "t:acque nere nel torrente san marino i cittadini di gualdicciolo chiedono interventi e verifiche": "2026-11-23",
@@ -3176,6 +3178,7 @@
   "t:quattro stagioni a rischio chiusura c e mercato ma ci serve aiuto": "2026-11-21",
   "t:questa sera la finale di coppa titano tra virtus e tre fiori le sensazioni di prandelli e sabato": "2026-11-25",
   "t:questo natale scegli la solidarieta con aslem san marino": "2026-11-25",
+  "t:raccolta differenziata acquaviva il prossimo castello ad avere il porta a porta": "2026-12-17",
   "t:radici comuni terza reunion delle famiglie nanni pedini e giovagnoli": "2026-11-29",
   "t:radici ed ali ecco le eredita eterne per progettare il futuro della nostra cultura comunitaria": "2026-12-13",
   "t:rally del brunello la scuderia san marino fa incetta di podi e conquista la classifica a squadre": "2026-12-04",
@@ -4611,6 +4614,7 @@
   "t:sperindio ci siamo fatti tre goal da soli bravi a rimontare guida nella ripresa caliamo sempre": "2026-11-29",
   "t:sperindio col pennarossa saremo senza portiere rossi nella ripresa la squadra ha fatto uno switch mentale": "2026-11-21",
   "t:spesa sanitaria esplosa a 110milioni confronto caldo in commissione": "2026-12-14",
+  "t:spese veterinarie deducibili fino a 1 000 euro il consiglio dice no pelliccioni e come rimandare sempre una palla in avanti": "2026-12-17",
   "t:spese veterinarie deducibili la proposta dell apas": "2026-12-14",
   "t:sport arriva la riforma 68 articoli in consiglio": "2026-11-22",
   "t:sport e diplomazia tra san marino e cina due atleti biancazzurri protagonisti alla maratona di huangshan unico paese occidentale in gara": "2026-12-10",
@@ -7272,6 +7276,7 @@
   "u:https://insider.sm/spagna-domenica-le-elezioni-anticipate-sanchez-alla-prova-delle-urne/": "2026-11-26",
   "u:https://insider.sm/spagna-feijoo-dopo-la-vittoria-del-pp-punta-a-un-governo-stabile/": "2026-12-02",
   "u:https://insider.sm/spagna-vincono-i-popolari-di-feijoo-maggioranza-assoluta-con-vox/": "2026-11-30",
+  "u:https://insider.sm/spese-veterinarie-deducibili-fino-a-1-000-euro-il-consiglio-dice-no-pelliccioni-e-come-rimandare-sempre-una-palla-in-avanti/": "2026-12-17",
   "u:https://insider.sm/spese-veterinarie-deducibili-la-proposta-dellapas/": "2026-12-14",
   "u:https://insider.sm/sport-arriva-la-riforma-68-articoli-in-consiglio/": "2026-11-22",
   "u:https://insider.sm/sport-il-movimento-paralimpico-entrera-nel-cons-altri-60mila-euro-per-gli-sport-speciali/": "2026-12-12",
@@ -7435,6 +7440,7 @@
   "u:https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZDN2UmRERWlSdE80OWduQjFVZjNGWXJnb2xlbWxRanJxU2h1LXZoYmhyeFhTWXNsODZLb3ZMVjVpRXJ2aU9yU01OaXZkbXFkTWJDcXQ2WU0zbTRpc0ctNzd2ODc5MFZpVlE4RTV5aVQtRU5LMTQ1LVRhNUpuTnNXbUU4TG0yTUFkVmVmSk1IRjFuSnZEcnFISlpjRzFmaHl1bkhMNG1lU2lfeEdQeVBET3NsQ0FzQXpwUERsLW03YVlhSjVVR3laTmkwNGlnMDdPNGlnMFBxb1k?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTktIc0JPMWpUV2dEZzJUcWg5OENaY1JYVzJMbFlUcDVubzgwdllCWFlmSTZSU3hiM1R3cE5TeXhVVWVhUXE5c1FFazVEUTAxdldBaWxFZHN6eEktSnlrUkRCbVlrTFk1N0dxYkFLX2hHUkU1VF9mQUpmaGRibzNQZHJiSFR6Y1B2VVBtYnpBUlQ0Ry1aVDQ0bW5nYjJ4VnJYWlRXQzNsNmZMTFF4czA4THNOaWJ3Qk5SaWlpelJTVnd2YUNOcEg0RzZZaUF4TEdOb0QyTVIzQnc?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOVk2YlVPWEtuR2NnQlhZVGw5alotV3JtSVBHcHNPeXBXMmpMNVVLSFZRZ09mSC12NUU1UnRsalFVMlY3MFlCOGRHYTlNRkRNZEpPdE5rTmw3UHpmaW51YS10NEYzUG5oMFVjcFFOS2FkN3RCd2VWTGczRWJITGNaYWd0WU80MTRQU2dMVFh2RmZWOTBMeF9QNTdLc1FvN3VSMnozazktbXZfVXBRVFIyai1LRXNnZFJKaWc1VDJRa3YzQW4wVEd6TjhiY194R3ZnNmZuSFlTNXM?oc=5": "2026-11-24",
+  "u:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNmg2TjZPa0haZnpiMXNoZXVPa1dlSGJHeXN5V3pOWktWZ1Q4MnZmdW9yTFVVZEtJQWJ0QjNSTEFvMDFrZlR5eWlHWnJGeEJjSjByMlllUy1uY0w3NXRFZ1l1SlpTVWVUR2hxZjl3OEJVNjlPQTFCWS1JSUhjR0hQLTdweENmQXRZY1BFZTlTa0tSSkpwY2x2Z2kzaTA2MlhBcG5ESnJHUGVld01SMzBMR2FLcEpudUcyeEFuQzg4d2pWdXZpd3BTbXZ2T1plZWt2cEVjOEktNjkwdw?oc=5": "2026-12-17",
   "u:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ09mVVdteHdjanpOeWJRQ3pMd0ViN2J2X2FLbV9fVFJPSmd6RTNBYm5kcDJDdThRb1lSd1NwQXlMeG5NWWFTQjd2WFFORUFIUUZkRlU0N3VSZ0NKZnNra2VMdUdIT25ITG5RVk1XQmp3R1FJUDBqbjhlQno1aG52UmtXYlJkX3FTN2JKd2xhSG14dndYQWZ1Tk5LLUEwak5YVTFhOUFoWXB2TE5kSHRUcGlUalYwZWo5dXRRRXRlTU42QmJjVUFNTUo5VkVrNU5GbDdvaXA5ZVA5UQ?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMi2gFBVV95cUxORlpOR0VBT1dwNFFpZGNzMUtPdVRmdC1rUDA4M0JYRUROMzM2SFVyMXJBbFJsZFB1MTlvTjR6RHV4WDhtQzIyMDVBRFBmdG02TDd2b1J0LXh4QkdGSElhOG5CMU1tekNRY1BrZy1hNzdNbDNMb0h3Q2lodERZZFdWdVFlYUtyR1NIMElLWG10UHRDT2ZqU1U3a0dSTGV4SXlnMGlxUk1LTWRvYlVmSDlJR2dYMEZ5NUJTY3N6SXVETDZjOUpoMEN2TTdmTFotRUFvMUY4RndoYk16UQ?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTlRHbENHMUdHWmR2X3RGVkxDU091NVQ3MDdkblpObC1pNGFicXdKUXA1ZU0zc2hLTnpINWJ1eC1fNGxxSWpvOTFDMjBqZUlPdEw5R3FNRGs2UlFvd3E2a1JkVlJnTy1nbnBpSFMtZmZkRzY3RjJmWk10SWxnR1RTYW1Bck1LSzZwdF8zNW03U1FFSTdLbk1CdVNNMFo1dTJLUi0yMkJGVkpTdXM5MXhraDN1TnRPWkl5WTd2VVpDS3pQQ2t0U2ZHd2tkQ1F5d1ZteUZ6cWFkVGE1dw?oc=5": "2026-11-20",
@@ -7616,6 +7622,7 @@
   "u:https://news.google.com/rss/articles/CBMingFBVV95cUxNQ1pqNWFJZFp6V3k3bS1jT3ZZbHA1UVcxcGM4UUQxbDhGWGxHWXpWWXB2S0ZVV0hrMUF2NGdVVm13eDZfTmVORUVNZ0ZaSXVMSjVKTnIySElWWDhXTUxRLVgzRUUzbExNYWlsV1FhRmt5ZXBqYmg0S0ZfeEJ3R0tiX3dvWE9kZm5lUkh6eGlvS0NTazhwV2dZREw5RTgwQQ?oc=5": "2026-11-25",
   "u:https://news.google.com/rss/articles/CBMingFBVV95cUxNQU9QRWRRZU9KZDhGeWFyeERkN0NMX3FhTFJWS2pxbEwwYUJJaVJMdE9sREhtajBXWS1JaUFlN1NBQ3lueWJ2c2M4aDRwOVZRNU95X0NnZ0pILUVrNkhZRXRlai1fVlRvMTJka2k5QnZYUjJpbEVBUENSQ3I2X0x5Y1F2dTVxRXAzek5EZXhBYlM2SmtPX2dwVlZnT0lxZw?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMingFBVV95cUxNSHpqUklTVlBfOXRlRGR3bHk4Ykg2dHJocDhYdmNGUy1GUWtBaTU2RVJOTnZKNkVmNGJrY1ljcmR3aTB4TUJ1YWtuT2hwYkFXTmNhV3FMSjhGaHJaU2pGa2hGWUMwMHFES2JIeWdyalRQOUREV0RTMDluYVNQYlRpT2tLVHJtQjd5bDN3eG44Wks2aWZIYWlwZ05meVhTQQ?oc=5": "2026-11-20",
+  "u:https://news.google.com/rss/articles/CBMingFBVV95cUxOMVNGRFF1emVaWWZ6TGo3M2ZsZG9EakY4Y0ZpT3VhQTU4TjlfcXhEbmlRTEdqVWs2a0lPZS11UlF3ZlBWUXF6SmpYdmNHbTdHQ2JUbUVLcXltTExyMXdGakhsa2dVeDl5bTlVZjROdWFwVzc5RjNuVVNvUlM4am1GT0dMZXRaZFAyNk1pTmpmQVdYWmV2ZkU2cm5rLTgxUQ?oc=5": "2026-12-17",
   "u:https://news.google.com/rss/articles/CBMingFBVV95cUxObXlBZEJRSkF3LUJWdlNOV0pBRk9wY1BKUUpjczVMUEdFY0dPYnlQR1B6d2NCMnk2UER5cl9fXzM2ZWtvSGtkLThlX0ZobUNSMXo4bmJ1OWFmWGI0NTJjV1ZYWUlOS0NmaGhacjNKcHA3TXpNSGI0SFRTTER6VGlEdDQwcnhrNkFJYmIycFlRMmk1ZGhjM1NpTTVaaGNkUQ?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMingFBVV95cUxPMjhHQmpXa0VvRjJpWXJlcmpxMDlqQnJxNWpvOTJrdEQtWjBRZ3M4cnBjekJKX2RMeXZCV1V4SjVjeElCcXlLd2hpckNYNGNPYnVMWUZUdTJsOVB0MTJnUXdZdF9aekIzSXB0U01qaktleDRacGpoZUZQbkg5bnVyTzdBSXZ5MHpFdUg3MDlNVkNENXo1WEVkSnFUMFJJZw?oc=5": "2026-12-03",
   "u:https://news.google.com/rss/articles/CBMingFBVV95cUxPQUZWejlwTkdEdG41YUtONS05bUNMb1lMcnZZTmI2MUZjZXFycnBIMERVNThlbW41cThPcW56dUdzeEVzYXhNeV9NV3lqeENmamlMNV8tT2dSNzc3VFFTWk5DS2xtMFJWUkNZMXgtUUo3aDB0cFVIVWxJZlN6aVhydGFWM0xCX3BmZVVJcnRUdHBySXBNd1RxMnMySFFVQQ?oc=5": "2026-11-22",
@@ -7791,6 +7798,7 @@
   "u:https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2tOWEJRYUFPN1QxOEhoUExDamxST3daVFBFQkVQRjdQcDlPcnJLZXVwekpVbVpVeXRqWWpDNDJFQzd1bXhmYnRNNzZvX3lXSTZIeTVOWnNyUXB0QnVmOThGOVdyZUtMbXUzcF9UUFczVkJVdmpXX3lWdGpoNS1fS2NidDdZdHRVMnV2LUdUSEtEN3NfNmQ1QjQ2bWdvZjdOX0RLeG9pbk9Ic3pGckpaSzJjVzZjbjFMNFBCc0NB?oc=5": "2026-12-05",
   "u:https://news.google.com/rss/articles/CBMivgFBVV95cUxPNVFvbnRSMFdNWUdEUTR1ZjNBN1JpMDlMRXhkNG9SajRNZUVyOGROdTB1bVA0UGN1aWlHMlFjQTh5c2xLNmQtaUtUVjkwQ25xUnpqZXFvSXFPTWhrWW84dTNsaWluZTJVaGtVaEJrYVdSajkyRUotR2JLNXpBSVRmSWtvb1RBNHZpSlpxX2g5Z0NVLXpoMHc5Qll3M3pobkg4eGNnWE5iNjNLNFIxa015TG9LX0Ffck1ldnVZWjVR?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMivgFBVV95cUxPYU9KZEt6Q243Z3pLUzN1cUIzbWI1ZnZLMXZfc2V0RnNHN1hXVWhZY0pCS2lONUlod1NfSTZIOEp1Q19WTjA3dm42MEhGcV94dHYzbEZJQjVXdHhFb1Y4QTNQaXlrMXl0Tm83aWpXLW0xVEJDME5LZW5jY1NCUFE4TmVhTHlvNFROWDVhTE9ITFF2TFJDaXJlZ0pqR3k5aWZ6Qk40ZWQ5QTVfS1A5WEZsRUlyaXZkZUNrRG85cE9B?oc=5": "2026-11-20",
+  "u:https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnlRRW4zNUNzZHp1R1F5OGpyWl96NTNqcWUyRXJ5VS1qc2V1SlRMZzRINU1Da3NYX3ZTZHh0cDF5dkkxQUtNdTAwR2VtU3hHZlVYNEJHZjA5dEEzaTZHc2YyXzdUU1o4MWJWVlg1eHRKTTZhM1ZpZzB5b0lfZzA0WkxaSlBmNmhvekl5Rk9fQVdEZUFCUmUyRUJzdVdZSXNNdGE2c18yT3prME9Cc09tQU5nd2l4cjhEdGo3YzhR?oc=5": "2026-12-17",
   "u:https://news.google.com/rss/articles/CBMivgFBVV95cUxQNkhPMmthbXBJY3dSazJlcGJDXzhSNjJuSmRuY1J4NlM3d3ZSWXJoaGtUQzhwU2xlSEFJY18xT1lfaGl3QTV4RS1tODVVeXlJaTJZNXZlMnVhUjVJenZpTzhQazlOR1NKdlZVR09fd0N3ZGthTTc5MEFKOGNmSmE3cWFVVHU4X2RrM3FiOUxoUzBIQzI5RFR0T3NNcExzbHE5VHJTR2JGZm9CT2I4Nkhid3FBMGVqWkFacENrN0R3?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMivgFBVV95cUxQZVdZRGYyNzRYbmgtYW14X1REb1ZFMm9ERm9EYTZFVGRfSTZxNlhRd2pDR3VhaWZFWDVpVk9xc1NBUWRmVUlTeFpxeVZjV0NtTlNnYVFQM3pLUDBvQTlzcVJNZTBOOXd5Y1drSzlyX3ViRi12QWZpakdFRlZZMWJldGdYMXNORFBoYk1YVmM4NXJpbkszNk1ycGFzMVN0MHhYLWZjMHJDbzJoamZ2QnFySk1RSmhaRUI3X0pNa3Z3?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMivgFBVV95cUxQdnBkTXoweGJKSm5wOFEwMnFRdzR0dlRrYTVWWWI3RFV6cnRyYUNxa1FTVTZNVTFDXzd1d2c2OWg2b2lfWVYyUzBUSm9ndVNNWnN6XzlBd2RDVW9vUy1GTUFBcnJfUE1oeDYzUVU0ajl5TDN2NFk0U2ZWVWh4dTY0UFMwMjM1blB3NWN1emxVVGU1OHZVMVFVMUxrZDJUWW9zcjlwRmhwWW0ydDNsc3dzaU1sYVVfWkp4Vks0cFV3?oc=5": "2026-11-20",
