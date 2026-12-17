@@ -2,30 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-17T05:01:52+00:00",
-  "fonte:San Marino RTV": "2026-12-17T20:01:23+00:00",
-  "fonte:GiornaleSM": "2026-12-17T20:01:23+00:00",
-  "fonte:Insider": "2026-12-17T20:01:25+00:00",
-  "fonte:Libertas": "2026-12-17T20:01:26+00:00",
-  "fonte:Google News": "2026-12-17T20:01:27+00:00",
+  "fonte:San Marino RTV": "2026-12-17T21:00:59+00:00",
+  "fonte:GiornaleSM": "2026-12-17T21:00:59+00:00",
+  "fonte:Insider": "2026-12-17T21:01:02+00:00",
+  "fonte:Libertas": "2026-12-17T21:01:03+00:00",
+  "fonte:Google News": "2026-12-17T21:01:04+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-17T05:01:52+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-17T20:01:29+00:00"
  },
  "pubblicati": [
-  {
-   "id": 81,
-   "data": "2026-12-14T20:03:46+00:00",
-   "articoli": [
-    {
-     "titolo": "San Marino. Il consigliere Selva, Libera, replica a Santi di Rete sull’accordo sul gas con l’Azerbaigian spiegando l’assenza di stoccaggi, punta sul fotovoltaico AASS contro i rincari e difende l’aumento delle tariffe rifiuti per coprire il deficit da 3,5 milioni in vista della tariffazione puntuale entro il 2027",
-     "url": "https://giornalesm.com/san-marino-il-consigliere-selva-libera-replica-a-santi-di-rete-sullaccordo-sul-gas-con-lazerbaigian-spiegando-lassenza-di-stoccaggi-punta-sul-fotovoltaico-aass-contro-i-rincari-e-difende-l/",
-     "fonte": "GiornaleSM",
-     "nome_fonte_config": "GiornaleSM",
-     "parola": "acquaviva",
-     "etichette": "Politica San Marino Da Askanews, l’intervento del consigliere Vladimiro Selva (Libera) in Comma Comunicazioni del Consiglio Grande e Generale del 14.12.2026 Vladimiro Selva (Libera): Intervenendo subito dopo il consigliere Emanuele Santi, colgo anche l’occasione per fornire alcune precisazioni rispetto alle questioni c",
-     "corpo": ""
-    }
-   ]
-  },
   {
    "id": 82,
    "data": "2026-12-15T06:02:24+00:00",
@@ -182,7 +167,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-17T20:01:34+00:00",
+   "quando": "2026-12-17T21:01:53+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
