@@ -1,14 +1,14 @@
 {
  "inizializzata": true,
  "ultimo": {
-  "arengo": "2026-12-16T09:01:23+00:00",
-  "fonte:San Marino RTV": "2026-12-17T04:00:56+00:00",
-  "fonte:GiornaleSM": "2026-12-17T04:00:56+00:00",
-  "fonte:Insider": "2026-12-17T04:00:57+00:00",
-  "fonte:Libertas": "2026-12-17T04:00:59+00:00",
-  "fonte:Google News": "2026-12-17T04:01:00+00:00",
-  "fonte:Consiglio Grande e Generale": "2026-12-16T09:01:23+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-17T04:01:03+00:00"
+  "arengo": "2026-12-17T05:01:52+00:00",
+  "fonte:San Marino RTV": "2026-12-17T05:01:25+00:00",
+  "fonte:GiornaleSM": "2026-12-17T05:01:25+00:00",
+  "fonte:Insider": "2026-12-17T05:01:40+00:00",
+  "fonte:Libertas": "2026-12-17T05:01:42+00:00",
+  "fonte:Google News": "2026-12-17T05:01:43+00:00",
+  "fonte:Consiglio Grande e Generale": "2026-12-17T05:01:52+00:00",
+  "fonte:Ordinanze Affari Interni": "2026-12-17T05:01:47+00:00"
  },
  "pubblicati": [
   {
@@ -182,7 +182,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-17T04:01:07+00:00",
+   "quando": "2026-12-17T05:01:57+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -2438,6 +2438,7 @@
   "t:musica ed emozione l istituto musicale sammarinese inaugura l anno accademico per santa cecilia": "2026-11-23",
   "t:myrta confidential di maio e casini tra politica e vita privata": "2026-11-21",
   "t:myrta confidential di maio e casini tra politica e vita privata stasera su san marino rtv": "2026-11-21",
+  "t:n 52 cuore vita magazine dicembre 2025 dell ass cuore vita san marino l intervista al dott claudio vagnini direttore generale iss": "2026-12-17",
   "t:n 52 cuore vita magazine dicembre 2025 dell ass cuore vita san marino pagina 3 saluto del presidente dr sanzio castelli": "2026-12-10",
   "t:nanni fa doppietta un emozione ancora da realizzare record di selva e un obiettivo": "2026-11-20",
   "t:nasce giornalesm prima mattina ogni giorno alle 9 00 venti notizie su titano italia e mondo": "2026-11-29",
@@ -5413,6 +5414,7 @@
   "u:https://giornalesm.com/morciano-sconfinamenti-ospita-davide-arlotti-storie-dal-mondo-attraverso-la-fotografia-2/": "2026-11-25",
   "u:https://giornalesm.com/morte-di-madre-e-figlia-a-pietracatella-labitazione-bonificata-dalligiene-pubblica-prima-dellarrivo-della-squadra-mobile-portati-via-due-sacchi/": "2026-12-02",
   "u:https://giornalesm.com/motus-il-paese-ha-bisogno-di-risposte-non-di-provocazioni-e-questioni-personali-san-marino/": "2026-11-25",
+  "u:https://giornalesm.com/n-52-cuore-vita-magazine-dicembre-2025-dellass-cuore-vita-san-marino-lintervista-al-dott-claudio-vagnini-direttore-generale-iss/": "2026-12-17",
   "u:https://giornalesm.com/nasce-giornalesm-prima-mattina-ogni-giorno-alle-900-venti-notizie-su-titano-italia-e-mondo/": "2026-11-29",
   "u:https://giornalesm.com/nasce-il-liceo-delle-scienze-umane-e-si-completa-il-triennio-tecnico-tecnologico-tutte-le-novita-agli-open-day-della-scuola-superiore-di-san-marino/": "2026-11-20",
   "u:https://giornalesm.com/natale-2026-catalogo-dei-prodotti-delle-monache-delladorazione-perpetua-di-pietrarubbia-e-san-marino/": "2026-11-23",
