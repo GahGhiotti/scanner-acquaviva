@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-17T05:01:52+00:00",
-  "fonte:San Marino RTV": "2026-12-17T05:01:25+00:00",
-  "fonte:GiornaleSM": "2026-12-17T05:01:25+00:00",
-  "fonte:Insider": "2026-12-17T05:01:40+00:00",
-  "fonte:Libertas": "2026-12-17T05:01:42+00:00",
-  "fonte:Google News": "2026-12-17T05:01:43+00:00",
+  "fonte:San Marino RTV": "2026-12-17T06:01:00+00:00",
+  "fonte:GiornaleSM": "2026-12-17T06:01:00+00:00",
+  "fonte:Insider": "2026-12-17T06:01:03+00:00",
+  "fonte:Libertas": "2026-12-17T06:01:04+00:00",
+  "fonte:Google News": "2026-12-17T06:01:05+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-17T05:01:52+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-17T05:01:47+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-17T06:01:09+00:00"
  },
  "pubblicati": [
   {
@@ -182,7 +182,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-17T05:01:57+00:00",
+   "quando": "2026-12-17T06:01:14+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -3489,6 +3489,7 @@
   "t:san marino 40 anni di attivita subacquee tra successi ricordi e sfide future": "2026-12-16",
   "t:san marino 5 milioni in piu per casa e bollette sulla finanziaria scatta la tagliola delle 25 ore": "2026-12-15",
   "t:san marino 6 8 milioni per l ex cinema turismo cantiere al via nel 2028": "2026-12-11",
+  "t:san marino a botta calda spunti per leggere il messaggio per la pace del 2027 di don gabriele mangiarotti": "2026-12-17",
   "t:san marino a expo specializzato belgrado 2027 ufficiale la partecipazione": "2026-11-23",
   "t:san marino a roma con il presepe vivente di montegiardino": "2026-12-12",
   "t:san marino a santa mustiola torna christmas music con la banda militare": "2026-12-14",
@@ -4760,6 +4761,7 @@
   "t:un nuovo tassello per la diplomazia parlamentare del titano di michele muratori": "2026-12-15",
   "t:un opera antica aperta alla citta nuova": "2026-11-25",
   "t:un opera di aldo volpini entra a far parte del patrimonio artistico della societa unione mutuo soccorso grazie alla donazione degli eredi famiglia selva volpini": "2026-12-16",
+  "t:un po di san marino trionfa a seattle il cortometraggio into the howling dark vince il primo premio all halo fest 2026": "2026-12-17",
   "t:un ponte musicale tra cielo e terra sabato 21 novembre a san marino le ninne nanne barocche del duo cor barocco": "2026-11-21",
   "t:un premio per la pace nasce a palazzo pubblico": "2026-11-22",
   "t:una luce per l ucraina il progetto solidale di raccolta fondi per le popolazioni colpite dalla guerra": "2026-12-02",
@@ -5691,6 +5693,7 @@
   "u:https://giornalesm.com/san-marino-25-novembre-i-capitani-reggenti-ricevono-lauthority-pari-opportunita-donne-non-siete-sole-dal-serenissima-sera/": "2026-11-27",
   "u:https://giornalesm.com/san-marino-25-novembre-tre-torri-illuminate-di-arancione/": "2026-11-25",
   "u:https://giornalesm.com/san-marino-40-anni-di-attivita-subacquee-tra-successi-ricordi-e-sfide-future/": "2026-12-16",
+  "u:https://giornalesm.com/san-marino-a-botta-calda-spunti-per-leggere-il-messaggio-per-la-pace-del-2027-di-don-gabriele-mangiarotti/": "2026-12-17",
   "u:https://giornalesm.com/san-marino-a-teatro-con-il-dialetto-sammarinese-venerdi-11-e-sabato-12-dicembre-debutta-a-rube-poch-us-va-in-galera/": "2026-12-09",
   "u:https://giornalesm.com/san-marino-academy-femminile-il-moncalieri-per-chiudere-al-meglio-il-2026-daple-concentrazione-e-fiducia/": "2026-12-11",
   "u:https://giornalesm.com/san-marino-academy-giovanili-a-dogana-quattro-squadre-in-cerca-di-riscatto-le-u17-battono-il-river-in-trasferta/": "2026-12-03",
@@ -6171,6 +6174,7 @@
   "u:https://giornalesm.com/un-fine-settimana-da-incorniciare-per-i-pongisti-della-juvenes-dogana-san-marino/": "2026-12-14",
   "u:https://giornalesm.com/un-imprenditore-italiano-di-61-anni-e-rimasto-ferito-in-un-incidente-sul-lavoro-con-un-muletto-in-unarea-commerciale-a-funo-di-argelato/": "2026-12-10",
   "u:https://giornalesm.com/un-nuovo-spazio-culturale-aperto-al-pubblico-per-luniversita-di-san-marino-giovedi-17-dicembre-ospitera-la-presentazione-di-un-libro/": "2026-12-15",
+  "u:https://giornalesm.com/un-po-di-san-marino-trionfa-a-seattle-il-cortometraggio-into-the-howling-dark-vince-il-primo-premio-allhalo-fest-2026/": "2026-12-17",
   "u:https://giornalesm.com/un-ponte-musicale-tra-cielo-e-terra-sabato-21-novembre-a-san-marino-le-ninne-nanne-barocche-del-duo-cor-barocco/": "2026-11-21",
   "u:https://giornalesm.com/una-pizza-insieme-per-i-bambini-del-piedibus-di-cesenatico/": "2026-12-08",
   "u:https://giornalesm.com/under-12-cosmos-travolgente-e-campione-autunnale-di-san-marino/": "2026-12-15",
