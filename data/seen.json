@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-16T09:01:23+00:00",
-  "fonte:San Marino RTV": "2026-12-17T02:01:27+00:00",
-  "fonte:GiornaleSM": "2026-12-17T02:01:27+00:00",
-  "fonte:Insider": "2026-12-17T02:01:30+00:00",
-  "fonte:Libertas": "2026-12-17T02:01:31+00:00",
-  "fonte:Google News": "2026-12-17T02:01:57+00:00",
+  "fonte:San Marino RTV": "2026-12-17T03:01:33+00:00",
+  "fonte:GiornaleSM": "2026-12-17T03:01:33+00:00",
+  "fonte:Insider": "2026-12-17T03:01:39+00:00",
+  "fonte:Libertas": "2026-12-17T03:01:40+00:00",
+  "fonte:Google News": "2026-12-17T03:01:41+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-16T09:01:23+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-17T02:01:59+00:00"
  },
@@ -182,7 +182,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-17T02:02:03+00:00",
+   "quando": "2026-12-17T03:02:29+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -1775,6 +1775,7 @@
   "t:il saluto del campione del mondo di formula 1 a giorgia meloni divide i tifosi una pagina dedicata al pilota annuncia la chiusura": "2026-12-14",
   "t:il sammarinese gabriel tesini nel mondiale sportbike 2027 con aprilia": "2026-12-07",
   "t:il san marino baseball ingaggia l interbase con passaporto spagnolo edison valerio per la stagione 2027 reduce da dodici anni nella division de honor": "2026-12-13",
+  "t:il san marino calcio annuncia l arrivo di giampaolo donati": "2026-12-17",
   "t:il san marino rinuncia al campo di acquaviva": "2026-11-20",
   "t:il segretario beccari incontra volodymyr zelensky": "2026-11-20",
   "t:il segretario di federazione servizi e commercio di usl ceccoli traccia il bilancio dei rinnovi contrattuali e indica gli obiettivi per il 2027": "2026-12-13",
@@ -7530,6 +7531,7 @@
   "u:https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGVlLWtPUlNKYVBEcHhpUHFBbUxwXy1PZkFwNnVYaTU3ekxRUlNUMS1PblhONWlIMDc0NC1GXzRveDYyTkhEN0lmN2FiaWlFTzlFaEN3aXkzS2FjR2RTSWlvNnN3cDlkZ251VmhCeUViZWxyR0w3SW1ZbXZvaUNHaGNGeF9pZFVIQlZxM3lZdlNMbGxBUC01TlFxZkt5aWFDOU5yYjRBOFNHaWdxdTkzVGJwV3ZNR1g3eVVV?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLVVNa3ZvajRvV1ZZbWVOd2ZreXBRUVpZaVNRVENjRUd0Nm5rTkVtSVpIcmoxRS11cWV2dFZ0ZGZXaXJ3czFZTFBmRXkxM3Y5cFFUdzlaRnczXzM5OWdvMnFMemdzYTZnVlczYmkxdXhDekhmVzAyUlVTRl9jWktCTk5xTjdDcHgxdDRjWlYxQkhRd1JKQVN3VzQycmt1M2ZzQlJDcEZBR3JwVzRjdS1yZ1YtSHhFM2NMUTBj?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYTBMbmVMRXpMdlRtUlNXT251LURHdnB2dTZCRDZFLXowVmFHb2JDU2RBMXVneUd1S0RZcHd2Y3l0RlpnN3F5VE93OEVSV05HVmdYY3lmaDc1ci16M1VnS3lCbUtpdkg4eXNfekpyME16dzQ4V1ZxUVVkblp3cEhtb1AwVmtPc3lPaUQ3eDMwaVJ2eDg1OXNteExWMWFKV0s4R2NWcThWeEFBN2pqSjlSSTJiOW1MaTRURkZv?oc=5": "2026-11-20",
+  "u:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS0NtMkV6Q1FackNqOWpYcU1SaVV1YXo2UFRabEJJd3hnNFdIdEE4TFAtYl83c3Y5Q1ExZW9lQzJBcld4eU1aSWY4UE9jWlVsVTZlYlJVOXVpU0xUTDJ6cEhOcThBWmNCRXhQOG1Ja1kzOW5ySzl3Y1B5a2psclZKNl81WEVrVGg5OFlWeUJFd2NZd3RyU3lpdmR0QmZuYkRzdTFlVVVnb21jX1V5NUdOakNJdVk1SURtazc4?oc=5": "2026-12-17",
   "u:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbE5HYm1FR2FtNG9qdG9qTlVvRHljZUVUOTFHOHBBWjdjTmd0ZGlfV0I5aGVoNFRLQ0NYZzR3X3pzbTJ6UTl1ZjNGeDA3Nk1BajRTWExKTnpvazliakJTNHZoMGpSQ1d4dHA2Ql9Lcl9SRE5aaW5DdklIVlNKQ2NLV1hLaW96bk9RYVFmVFMwMW1nV1J0Y3NzQWdSZjh6Zmx6VDVuZjJfVHdJcE4tTWcyNElwek1kcVpISk9B?oc=5": "2026-11-24",
   "u:https://news.google.com/rss/articles/CBMivAFBVV95cUxNTnpkc1RlX3NRYVYxUXR1OTlfSDMzVDZFaW8tVWo4T29lRmh1T29NZmlkUzVPakVZbnl4Z3Y0d3hOUDN0a0pjaDhkTm43Z091RkNScXZKeVVBeXBvU19oWjg0U3NXODYycHYweDJoWXJIejEtdU0yQmZNTmFwV0pZM1MybHM2ckM1NDJaZEs0X3BNb2VWVEdsQUx3eEpaSnZyakFwU1FXdGlTdTZpOUJoY2tKZG1udHotZkMtZA?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMivAFBVV95cUxNdTd6akRNQU5iOXBuMkRXMDRoakZCYVlUUzlTNzVvdXpiRThFdERhR0JrckszdGduN0habU1wcUEyai1lR3dpVXdHRHZXbC1Fa3lsaGh0dWdGdU9DUDRsakkzWFNYVTBCTHpWcF9hcGtxR3A3dmRfMlp6c3UtdmhOQXBLMDNqb1Bjb3o5c2dBdmJkTUYyRnQ0ZDdXdkxpbmY3LU43MEptMmpqY3ZyZ1Z0RG5neUVlUFR4emVfeQ?oc=5": "2026-12-08",
