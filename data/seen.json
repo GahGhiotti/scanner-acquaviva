@@ -1,14 +1,14 @@
 {
  "inizializzata": true,
  "ultimo": {
-  "arengo": "2026-12-18T02:01:13+00:00",
-  "fonte:San Marino RTV": "2026-12-18T22:00:54+00:00",
-  "fonte:GiornaleSM": "2026-12-18T22:00:54+00:00",
-  "fonte:Insider": "2026-12-18T22:00:55+00:00",
-  "fonte:Libertas": "2026-12-18T22:00:56+00:00",
-  "fonte:Google News": "2026-12-18T22:00:57+00:00",
-  "fonte:Consiglio Grande e Generale": "2026-12-18T02:01:13+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-18T22:01:01+00:00"
+  "arengo": "2026-12-18T23:01:57+00:00",
+  "fonte:San Marino RTV": "2026-12-18T23:01:10+00:00",
+  "fonte:GiornaleSM": "2026-12-18T23:01:10+00:00",
+  "fonte:Insider": "2026-12-18T23:01:12+00:00",
+  "fonte:Libertas": "2026-12-18T23:01:13+00:00",
+  "fonte:Google News": "2026-12-18T23:01:14+00:00",
+  "fonte:Consiglio Grande e Generale": "2026-12-18T23:01:57+00:00",
+  "fonte:Ordinanze Affari Interni": "2026-12-18T23:01:52+00:00"
  },
  "pubblicati": [
   {
@@ -153,7 +153,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-18T22:01:05+00:00",
+   "quando": "2026-12-18T23:02:02+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -3055,6 +3055,7 @@
   "t:partita pazza ad acquaviva il faetano supera 3 1 la san marino academy": "2026-11-21",
   "t:partito democratico cristiano sammarinese essere cristiani sempre": "2026-12-10",
   "t:pascucci violenze e molestie sul lavoro sono anche una violazione della salute e della sicurezza": "2026-12-02",
+  "t:passaporti usa il consolato di firenze arriva a san marino assistenza diretta ad acquaviva": "2026-12-18",
   "t:passaporto europeo fabbri nt capital sg occasione straordinaria per noi": "2026-11-20",
   "t:passeggiata del ponte a parco di monte cerreto": "2026-11-22",
   "t:pastorelli il gol e di pieri con loro devi chiuderla errico partita difficile ho aiutato ad alzare il baricentro": "2026-11-29",
@@ -7892,6 +7893,7 @@
   "u:https://news.google.com/rss/articles/CBMirwFBVV95cUxPSjIxdk1JekI0UWF1bGZvUWR2Nm9mTlhnZmdncGowMWN5MmVQMmdjSWtVZmthb2tWSXotcGdqczBycHVIR3lIT2VWLXVvTkxBalNHZGVmS1k3ZnZQQzBXT1dFNWRUUFRRTTRuR2Jfa2F1U1NKWmVTcXlETHpsRlpJNkZuanRwQ09qOVZpTXAzcDRwSTQ1b2Y4QklfcGNQMnBiZ25NQlc0VFpwaEQ0M1pB?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMirwFBVV95cUxPUUhPdkp0eG9rM1FlZktZLTZfUXR1WWxfNmgtQ3lmNGxLZmctVXlyT2tRRW5rZnRCWXp4X2pFY0dqWTlGRFU4dC1Xbmc1VTh0eGdFdVlWSDI1U3ZLV1VOT216Tk9sR3hNcVVYUUlNbVBMbk92Y1ZkWUk2QmpGZXh3dnZyY2t5aVJpT1RibFdrNm5Db2I4MlVqSW5UR0hPaF9GNlFoV2ZZQnAydV82Unpv?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMirwFBVV95cUxPUl9CU1k2T0ZGbEkzN3ZETTdKVlJWWHVuMDEtaUFRN2hiU0lMZ2hCcWUxM3M2YzM3S1luS1dwem1Sbm9nWTRKXzJDYnRrSFBnMUtnNlFLUnpLakNyT1JxZlozRHh6bXhxTFBXYWNWMG9BdWNOU0RuQzN6THA1N3c1T3NGT2NpNnB3WXR2MFNRUm5oZEpEdGVXYnQ2Mk1COVZEMkRFb0tEMXV5Y2p1RE93?oc=5": "2026-12-09",
+  "u:https://news.google.com/rss/articles/CBMirwFBVV95cUxQNF84U3ZCU0ZCOVN3ZGZ5VVFFOGRySFNSMmNyTjVMdVNtZm55YnhmeFIzeE82RXhFczUxWGx0UXNGLUNjX1ZsUDlNOHU1TnVwdlhGOG5tOENVbTZ6NklBWjQ0dFl4Y1Y5MUlBSlBDV0Y1MU5NeXJEZW9qTHo0NGJ5N1UwM0YwVXR2dktHXzR1aW95SXRxTGZvWVRpcWdjUUJFZV92MVdYTTg4UW54aEhR?oc=5": "2026-12-18",
   "u:https://news.google.com/rss/articles/CBMirwFBVV95cUxQY3MxY2NaUkhvSFZaakNpVTFKNUU1WHZ5ZWRiZ0dnUUVlZnFGaU54aGVVR05fWDA5eEpsaVZobUg5QWZyODFHeEdGbTlhMkNjQml6TnYxWG9ieWdlZHN2ZDYzRHJpa0lzU0tuVXVqa0gyd3EwQXFxek5NYjlFNTJWZUZrVThlNEE0MlJjS2FsNkNma0hJUnBETF9TRHFOcnNkZzJhbE9VWENySkFPcW9R?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnlWR0Q0Zko0YWpvVDhmdG90R3hTT1FjRW9Wc2NXeTJNWHptcGZIVUpkWFBMamZBVmc3R0JsVGItS2ljVTFSTzVyTFF6a2t5MkRoLTZhelFNbVVuQVk5SnM0aHR0MTNyMkxWNE9oYkE4TXV4UENnVlRvYy1iVjE0emNHbmExM1RVX0pBU09ITndVemZtR2FKQk5PMm5HS1ctY1RGWWhUaGtFRG01TDB3?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMisAFBVV95cUxOaU15aDV6cEtBM1BZY0lUSGlCZDlZTTEzZzFUNmU1VTBhM0xTMlpWN2Y0Y2VhM1RTbm1pWTRjLVl0UWkyUmNQZ3BFSDlBWmpIeS1pSWtLLXA3ZkN3aXJ6a2E1aHhVLUI2SlFseFZNdXJKNTVBT3NVNUx4dWRlMXBVLVhQYjdTVjIyQVEtWkFibnlnOFg0Sk9PRWpFV3VNaWx6N3lzUUZtYWtLOHQ2ZzlwUw?oc=5": "2026-11-24",
