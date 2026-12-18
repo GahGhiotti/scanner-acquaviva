@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-18T02:01:13+00:00",
-  "fonte:San Marino RTV": "2026-12-18T09:49:58+00:00",
-  "fonte:GiornaleSM": "2026-12-18T09:49:58+00:00",
-  "fonte:Insider": "2026-12-18T09:49:59+00:00",
-  "fonte:Libertas": "2026-12-18T09:50:01+00:00",
-  "fonte:Google News": "2026-12-18T09:50:02+00:00",
+  "fonte:San Marino RTV": "2026-12-18T10:00:55+00:00",
+  "fonte:GiornaleSM": "2026-12-18T10:00:55+00:00",
+  "fonte:Insider": "2026-12-18T10:00:56+00:00",
+  "fonte:Libertas": "2026-12-18T10:00:57+00:00",
+  "fonte:Google News": "2026-12-18T10:00:59+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-18T02:01:13+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-18T09:01:48+00:00"
  },
@@ -137,7 +137,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-18T09:50:54+00:00",
+   "quando": "2026-12-18T10:01:46+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -2489,6 +2489,7 @@
   "t:natale delle meraviglie al teatro titano il concerto a lume di candela il natale in un alfabeto di note": "2026-12-02",
   "t:natale delle meraviglie domenica da sold out": "2026-12-06",
   "t:natale delle meraviglie grande affluenza per le prime due giornate del ponte dell immacolata la festa prosegue oggi e domani con musica spettacoli e animazioni": "2026-12-07",
+  "t:natale delle meraviglie il 19 e 20 dicembre il centro storico si veste di magia": "2026-12-18",
   "t:natale delle meraviglie pienone a san marino per il ponte dell immacolata pedini amati i risultati ci stanno dando ragione": "2026-12-10",
   "t:natale delle meraviglie pienone sul titano": "2026-12-10",
   "t:natale delle meraviglie ponte dell immacolata da record la soddisfazione di pedini amati": "2026-12-10",
@@ -9088,6 +9089,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/nasce-il-gelato-del-titano-i-gelatieri-del-territorio-protagonisti-di-un-nuovo-progetto-per-sigep-2027-a299722": "2026-12-11",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/natale-delle-meraviglie-2026-2027-si-accendono-le-luminarie-nel-cuore-del-centro-storico-sabato-inaugura-il-villaggio-degli-elfi-a299082": "2026-11-26",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/natale-delle-meraviglie-grande-affluenza-per-le-prime-due-giornate-del-ponte-dell-immacolata-la-festa-prosegue-oggi-e-domani-con-musica-spettacoli-e-animazioni-a299549": "2026-12-07",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/natale-delle-meraviglie-il-19-e-20-dicembre-il-centro-storico-si-veste-di-magia-a300011": "2026-12-18",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/natale-delle-meraviglie-spazio-alla-solidarieta-mercatini-e-iniziative-benefiche-nel-centro-storico-di-san-marino-a299211": "2026-11-30",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/natale-delle-meraviglie-un-successo-straordinario-frutto-dell-impegno-della-segreteria-di-stato-e-dell-ufficio-del-turismo-a299649": "2026-12-10",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/natale-la-solidarieta-si-trasforma-in-speranza-torna-la-campagna-di-raccolta-fondi-di-aslem-a299000": "2026-11-25",
