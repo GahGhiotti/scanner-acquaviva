@@ -2,30 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-18T02:01:13+00:00",
-  "fonte:San Marino RTV": "2026-12-18T08:01:03+00:00",
-  "fonte:GiornaleSM": "2026-12-18T08:01:07+00:00",
-  "fonte:Insider": "2026-12-18T08:01:09+00:00",
-  "fonte:Libertas": "2026-12-18T08:01:10+00:00",
-  "fonte:Google News": "2026-12-18T08:01:12+00:00",
+  "fonte:San Marino RTV": "2026-12-18T09:01:38+00:00",
+  "fonte:GiornaleSM": "2026-12-18T09:01:39+00:00",
+  "fonte:Insider": "2026-12-18T09:01:40+00:00",
+  "fonte:Libertas": "2026-12-18T09:01:41+00:00",
+  "fonte:Google News": "2026-12-18T09:01:42+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-18T02:01:13+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-18T07:01:23+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-18T09:01:48+00:00"
  },
  "pubblicati": [
-  {
-   "id": 83,
-   "data": "2026-12-15T09:01:40+00:00",
-   "articoli": [
-    {
-     "titolo": "San Marino. La foto del giorno (Baldasserona)",
-     "url": "https://giornalesm.com/san-marino-la-foto-del-giorno-baldasserona/",
-     "fonte": "GiornaleSM",
-     "nome_fonte_config": "GiornaleSM",
-     "parola": "baldasserona",
-     "etichette": "Highlights Prima Pagina San Marino ",
-     "corpo": ""
-    }
-   ]
-  },
   {
    "id": 84,
    "data": "2026-12-16T06:02:04+00:00",
@@ -152,7 +137,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-18T08:02:21+00:00",
+   "quando": "2026-12-18T09:01:54+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -4760,6 +4745,7 @@
   "t:titoli di stato 50 milioni al 2 50 per un anno": "2026-12-04",
   "t:titoli di stato da 50 milioni san marino paga il 2 50": "2026-12-07",
   "t:tlc zafferani il palo dell antenna di gualdicciolo sara abbassato di sei metri": "2026-11-21",
+  "t:tnotice la raccomandata elettronica di poste san marino": "2026-12-18",
   "t:toccaceli decide il big match al 58 virtus in zona play off": "2026-12-16",
   "t:tombole di casole nel 2026 montepremi fino a 2 000 euro per serata": "2026-12-04",
   "t:torna a riunirsi la commissione finanze riflettori sulla cartolarizzazione": "2026-12-03",
@@ -7323,6 +7309,7 @@
   "u:https://insider.sm/titano-rimonta-da-18-punti-ma-modena-vince-allovertime/": "2026-12-13",
   "u:https://insider.sm/titoli-di-stato-50-milioni-al-250-per-un-anno/": "2026-12-04",
   "u:https://insider.sm/titoli-di-stato-da-50-milioni-san-marino-paga-il-250/": "2026-12-07",
+  "u:https://insider.sm/tnotice-la-raccomandata-elettronica-di-poste-san-marino/": "2026-12-18",
   "u:https://insider.sm/toccaceli-decide-il-big-match-al-58-virtus-in-zona-play-off/": "2026-12-16",
   "u:https://insider.sm/torna-a-riunirsi-la-commissione-finanze-riflettori-sulla-cartolarizzazione/": "2026-12-03",
   "u:https://insider.sm/torna-il-sogno-di-elly-una-giornata-di-sport-per-il-futuro-pattinodromo-di-san-marino/": "2026-12-03",
