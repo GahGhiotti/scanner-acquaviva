@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-18T02:01:13+00:00",
-  "fonte:San Marino RTV": "2026-12-18T21:00:56+00:00",
-  "fonte:GiornaleSM": "2026-12-18T21:00:56+00:00",
-  "fonte:Insider": "2026-12-18T21:00:57+00:00",
-  "fonte:Libertas": "2026-12-18T21:00:58+00:00",
-  "fonte:Google News": "2026-12-18T21:00:59+00:00",
+  "fonte:San Marino RTV": "2026-12-18T22:00:54+00:00",
+  "fonte:GiornaleSM": "2026-12-18T22:00:54+00:00",
+  "fonte:Insider": "2026-12-18T22:00:55+00:00",
+  "fonte:Libertas": "2026-12-18T22:00:56+00:00",
+  "fonte:Google News": "2026-12-18T22:00:57+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-18T02:01:13+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-18T21:01:04+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-18T22:01:01+00:00"
  },
  "pubblicati": [
   {
@@ -84,6 +84,15 @@
    "parola": "virtus",
    "etichette": "Attualità In evidenza San Marino Sport Ultimo fine settimana di campionato del 2026 per le squadre sammarinesi. Tra sabato 19 e domenica 20 dicembre si giocheranno le otto partite della quattordicesima giornata,… L'articolo Campionato sammarinese, ultimo turno del 2026: la Folgore difende il primato, la Virtus prova ad accorciare provien",
    "corpo": ""
+  },
+  {
+   "titolo": "San Marino, Virtus e Murata in campo per la Supercoppa il 17 gennaio alla Futsal Arena di Serravalle",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeENzLWNwRlM4UzBZY3cwSVBZLWhGOEIwSEhrckdQWEdXSVM5YWFySnp2TEt4RFdIZ051RWJaNkNCdnVSa290dkRzRElZNWVUVHJ5eTJLMG5oMC1WLXdtNE1JSjNBdVlqVGU3SkVmSWI2QVd5LWpmUW1Hbno5VkpzQVdIaC1uVGozWUtMLWlKaDluTDNoTkltM2Z3bVZWUldsS2J0M3dqUkZZQmxxZEc3NmRoSmJWbnE2OEZ3Z2hGbXBBbzhkb2pvTGx1T05RUQ?oc=5",
+   "fonte": "Calcio a 5 Anteprima",
+   "nome_fonte_config": "Google News",
+   "parola": "virtus",
+   "etichette": " ",
+   "corpo": ""
   }
  ],
  "valutare_in_attesa": [],
@@ -144,7 +153,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-18T21:01:05+00:00",
+   "quando": "2026-12-18T22:01:05+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -4494,6 +4503,7 @@
   "t:san marino violenza sulle donne uds denuncia due casi chiediamo alle istituzioni verifiche immediate": "2026-11-25",
   "t:san marino violenze e molestie sul lavoro usl il sindacato ha uno strumento in piu per difendere le vittime": "2026-11-26",
   "t:san marino virtus acquaviva cena di natale e riconoscimenti": "2026-11-21",
+  "t:san marino virtus e murata in campo per la supercoppa il 17 gennaio alla futsal arena di serravalle": "2026-12-18",
   "t:san marino visita della reggenza alle scuole di chiesanuova e acquaviva photo gallery": "2026-11-26",
   "t:san marino visite fuori territorio e rimborsi sanitari l iss pubblica una guida per gli assistiti": "2026-12-16",
   "t:san martini molto contenta sia dell esperienza che del risultato ai giochi giovanili": "2026-11-20",
@@ -8047,6 +8057,7 @@
   "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxObU1wQ1pVTEpnTDN1NXdCck1aYkdzazRFUFNVSXFYOXU3UXZfQ0dvdWdQWXpKX3ZlYVoyVXV6bFFXOTFlMFAway11X05ZX0Ytc3R2SWk3RTRWUzN1cUYySlVCZUpWbHBlelhKUG9leU52SktUVDBaUjFRSmM4dVRpeFluRkN4RE9uc0xzVFYtVGEyX2ZYZmpUT0RoTjRfTjVRUTBRZ2tQQlUwbmVSSWJ0VGwxMHdPLWJXbW9jXzBSaTR4Zmt0aEpkUnRlTjZtUQ?oc=5": "2026-11-23",
   "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxObmh1YW56TGM2akIzQmlkcjhTUmNQeFVJZzByR3ZjX1J2aGlodERVaWk0YVpTQTJ1VEdCY1FHZVZ2VTBkbDQ1Uno5Qk8tMjcteHozc25rc0hXRlpMUnhyODkxTHhWUFBLa0llaHNoSS1mRVNwS00tQ2gwX2VfMVlHLVJQS200SGhJSWozWEtfdmIwQjZyeFFlQWdjM3hRa3VIR0tWdzluMVNOTTYyYTJZZ3FrTmhKRnNnVnpjeUVZbU5nMFFicjF5eVlJSGpNUQ?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxPV3BVT1ctY2JNYlp5MTFyLVFReFZXTEUzc1JLWHZJT2RMUzZjYnhWdjRfTmJTOFFLNU81ektrXzc3LUc4Tm84YjJSS29HUDFzSU9ibV9KanVpSVY0aHpXMnJjS2laUDJOSlVXN0dTUjdSYWJpQnZOWHBjV3dPTHFNeHlSSTJwX1dVLW9QM2sxbnk2UldlZWxoNkw3czBKTkdidlhmZk4wTnhscGNpVW9YT01WclVWQkx5SjdVM0pQX2ZDTDJ0QmpZN0hBSmw0UQ?oc=5": "2026-11-22",
+  "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxPeENzLWNwRlM4UzBZY3cwSVBZLWhGOEIwSEhrckdQWEdXSVM5YWFySnp2TEt4RFdIZ051RWJaNkNCdnVSa290dkRzRElZNWVUVHJ5eTJLMG5oMC1WLXdtNE1JSjNBdVlqVGU3SkVmSWI2QVd5LWpmUW1Hbno5VkpzQVdIaC1uVGozWUtMLWlKaDluTDNoTkltM2Z3bVZWUldsS2J0M3dqUkZZQmxxZEc3NmRoSmJWbnE2OEZ3Z2hGbXBBbzhkb2pvTGx1T05RUQ?oc=5": "2026-12-18",
   "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxQMmRSUTVRWF9xNEptTW9RbWVDX0hPaERsQkJVMlVxQjg3dmt5Z3hVd3FwZVFDTENQMi1LVUtBcmJNV0kydlNPSlh4bEtlY0E0cGFmazJ2X2o4UjhIcWQ4VVJYWHlNRzBfRU1hZ0tUWVVkLVNJdGRmTEFxejQzU3VlQmZaYkxGa0d4UmhtMnRiOHhoelpSVERqUFViYnRPU2FMMTc0V25GMTczUkpSQjFIdmpwdmZ3UEdoeFBQTnhaZms1dC1KRVI2XzBYRWE2dw?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxQRlJxRFRSN0MzLTdycTdodmhjX25HSHFTS3p0ZXRZVTM0R0F3ZFdPUHB4dzNIR0dVN3FQdC1FRGFwcW12empwcmRsZkFoaE02MFkxYmNSbVB0a2FCQWxmRUl2emg4VExHZy1tTUN6dWQ1dlhSQWEzQzNVcU9TMGp0OS1EbUdJTXFzUEoyTWlCLXpQaDE3M25yX2hZZ1dBaV9JSjhKX29pbmF3cWhLQ0pjX0VsV3dhWVlFdkswZFpnaXhkZkZuVlc0cUJzQWFadw?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMizwFBVV95cUxNU3ZmZTNJQVYyZ2Y3SnZXN1Zqdms3NDh6Wk1TYmFBTHpYc1J4cUdncnZoSk9YVGdiRDJxdWpjR2RHbTEzakpSU29MUi1HMUJiOG5XTnBiVmtNYVJXMUhIU0N1b05SMk9nU1FzSlJwRXFld0lSX1FGZHdYOUpDUm9sMUpaUW1ySTVNcTdoTG9qamd0V3pTT2wtamtLbnBGTk9oWldlUjRqa3pHS3hEdENRRFMzVWJYZ3NjOTlYWng3OGwxandLaUp6Y2ozSjAzejQ?oc=5": "2026-11-21",
