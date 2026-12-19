@@ -2,30 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-18T23:01:57+00:00",
-  "fonte:San Marino RTV": "2026-12-19T09:00:58+00:00",
-  "fonte:GiornaleSM": "2026-12-19T09:00:58+00:00",
-  "fonte:Insider": "2026-12-19T09:00:59+00:00",
-  "fonte:Libertas": "2026-12-19T09:01:01+00:00",
-  "fonte:Google News": "2026-12-19T09:01:02+00:00",
+  "fonte:San Marino RTV": "2026-12-19T10:00:57+00:00",
+  "fonte:GiornaleSM": "2026-12-19T10:00:57+00:00",
+  "fonte:Insider": "2026-12-19T10:00:58+00:00",
+  "fonte:Libertas": "2026-12-19T10:00:59+00:00",
+  "fonte:Google News": "2026-12-19T10:01:00+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-18T23:01:57+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-19T09:01:23+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-19T10:01:05+00:00"
  },
  "pubblicati": [
-  {
-   "id": 85,
-   "data": "2026-12-16T09:01:58+00:00",
-   "articoli": [
-    {
-     "titolo": "RETE boccia la finanziaria: 22 emendamenti su casa, famiglie e lavoro",
-     "url": "https://www.libertas.sm/rete-boccia-la-finanziaria-22-emendamenti-su-casa-famiglie-e-lavoro/",
-     "fonte": "Libertas",
-     "nome_fonte_config": "Libertas",
-     "parola": "acquaviva",
-     "etichette": "AA Slide homepage Politica San Marino a gennaio Acquaviva assegni fam assegni familiari caro affitti che introduce la tagliola dopo 25 ore di discussione e che cohousing contestando anche il possibile acquisto dell'ex conceria di Acquaviva da destinare a comunità abitative. RETE si è detta disponibile al confronto sugli emendamenti Conto Mazzini criticando anche il ricorso al cohousing come risposta all'emergenza abitativa. “Un dipendente che guadagna 1.900 euro non può permettersi un appartamento con affitto da mille euro al mese” criticando la narrazione della maggioranza sul miglioramento dei conti pubblici. Contestato anche il nuovo regolamento consiliare dal caro casa all'impoverimento delle famiglie. Il movimento contesta l'aumento della spesa corrente e delle consulenze di un progetto di legge organico sulla casa. Tra gli emendamenti figurano inoltre l'aumento di due punti percentuali dello sconto Smac sui beni di prima necessità è stato osservato. Zonzini ha ribadito che la coabitazione deve essere una scelta e non una necessità Emanuele Santi emergenza abitativa finanziaria San Marino Gigi Macina Giovanni Zonzini Iss Legge di Bilancio maggiori possibilità per le banche di affittare gli immobili di proprietà e nuove agevolazioni per l'imprenditoria giovanile. Annunciato anche il deposito misure a tutela di pensionati e lavoratori e un sostegno di 40 euro per ogni familiare a carico modulato in base al reddito. Gigi Macina ha chiesto maggiore impegno nel recupero dei crediti verso i grandi debitori residenze atipiche rete rischia di limitare gli spazi di intervento dell'opposizione. Giovanni Zonzini ha illustrato le proposte sull'emergenza abitativa sconto Smac secondo RETE sottolineando come il bilancio dell'Iss sia passato da 85 a 110 milioni di euro in tre anni. Emanuele Santi ha definito la manovra “vuota” tra cui la sospensione delle residenze atipiche ed elettive SAN MARINO – RETE esprime contrarietà alla legge di bilancio e annuncia il deposito di 22 emendamenti, contestando le scelte L'articolo RETE boccia la finanziaria: 22 emendamenti su casa, famiglie e lavoro proviene da libertas .",
-     "corpo": "SAN MARINO – RETE esprime contrarietà alla legge di bilancio e annuncia il deposito di 22 emendamenti, contestando le scelte della maggioranza e la mancanza di interventi concreti sulle principali emergenze del Paese, a partire dal caro casa e dall’impoverimento delle famiglie. Secondo il movimento, come riportato da L’informazione di San Marino , il miglioramento delle entrate pubbliche non si traduce in benefici tangibili per cittadini e lavoratori, mentre continuano ad aumentare le spese correnti e i costi delle consulenze. Nel mirino anche il bilancio dell’Iss, passato da 85 a 110 milioni di euro in tre anni. Emanuele Santi ha definito la manovra “vuota”, criticando la rappresentazione positiva dei conti pubblici proposta dal governo. “Ci troviamo di fronte a una narrazione secondo cui va tutto bene, ma se chiediamo ai cittadini come stanno oggi rispetto a qualche anno fa ci viene rappresentata una situazione molto diversa”, ha osservato. Santi ha contestato anche il nuovo regolamento consiliare, che introduce la cosiddetta tagliola dopo 25 ore di discussione. Secondo RETE, il tempo a disposizione rischia di essere assorbito in larga parte dalle proposte della maggioranza, limitando la possibilità per l’opposizione di illustrare le proprie. “Dobbiamo chiederci se siamo ancora in democrazia e se viene garantito all’opposizione almeno il diritto di tribuna”, ha dichiarato. Sul fronte abitativo, Giovanni Zonzini ha illustrato alcune delle proposte contenute negli emendamenti"
-    }
-   ]
-  },
   {
    "id": 86,
    "data": "2026-12-16T20:01:33+00:00",
@@ -101,7 +86,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-19T09:01:27+00:00",
+   "quando": "2026-12-19T10:01:13+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -929,6 +914,7 @@
   "t:confine di gualdicciolo in stato di degrado la lettera di denuncia di un residente": "2026-11-25",
   "t:conflitto in ucraina russia apprezza disponibilita di meloni a partecipare ai negoziati": "2026-12-01",
   "t:congresso del consiglio d europa aperte le candidature per l edizione 2027 di rejuvenating politics": "2026-11-23",
+  "t:cons e marlu accordo pluriennale per sostenere lo sport sammarinese": "2026-12-19",
   "t:consegnati i proventi di tuttavia 2026 e trasferiti i fondi raccolti attraverso il progetto sotto lo stesso sole": "2026-12-15",
   "t:consegnato a papa leone xiv il docufilm sulla visita a san marino": "2026-12-16",
   "t:consegnato alla caritas il ricavato del calendario vocazioni di checco guidi": "2026-12-15",
@@ -3151,6 +3137,7 @@
   "t:professioni tecniche spinelli il dialogo con il territorio migliora le leggi e costruisce il futuro delle comunita": "2026-12-10",
   "t:professoressa di rimini ruba 150 euro in hotel durante la gita a pompei confermato il licenziamento": "2026-11-20",
   "t:professori e allievi sullo stesso palco": "2026-11-21",
+  "t:progetto acqua viva aass replica al green festival le decisioni non possono essere condizionate da pressioni esterne": "2026-12-19",
   "t:proprietari di case in affitto per tutte le manutenzioni c e walter fabbri": "2026-11-30",
   "t:prorogati a fine 2027 i permessi di soggiorno per i profughi ucraini": "2026-11-20",
   "t:prosegue l allerta smog in tutta la pianura romagnola fino a mercoledi 16 dicembre": "2026-12-14",
@@ -3252,6 +3239,7 @@
   "t:referendum presentati ai garanti pro san marino restituire la parola al popolo su temi che incideranno sul futuro": "2026-12-02",
   "t:referendum sull accordo ue i promotori ricevuti dai capitani reggenti chiesto di tutelare il voto dei cittadini": "2026-11-20",
   "t:referti firmati digitalmente e analisi prenotabili online": "2026-12-07",
+  "t:regali dell ultimo minuto francobolli e monete di san marino": "2026-12-19",
   "t:regali di natale ecco le tendenze a san marino e in italia": "2026-12-13",
   "t:reggenza alle scuole medie e superiori al centro il valore dell inclusione e il futuro": "2026-11-28",
   "t:reggenza in visita alle scuole da montegiardino a murata valorizzazione del territorio arte e musica": "2026-11-30",
@@ -4478,6 +4466,7 @@
   "t:sanita liste d attesa l emilia romagna approva il piano 2026 2028 presa in carico diretta e preliste confermate": "2026-12-15",
   "t:sanita pubblica corteo a roma per chiedere piu assunzioni e aumenti": "2026-12-06",
   "t:sanita sammarinese i dati spesa in crescita e prestazioni sempre piu numerose": "2026-12-18",
+  "t:sanita sammarinese spesa a 131 milioni e aumentano le prestazioni": "2026-12-19",
   "t:sanita sammarinese varato il nuovo regolamento per il personale all istituto per la sicurezza sociale": "2026-12-04",
   "t:sanitari in piazza a roma vogliamo risorse aggiuntive in manovra": "2026-12-05",
   "t:sanremo 2027 svelati i 25 big in gara tornano i jalisse sul palco anche salmo e annalisa": "2026-12-12",
@@ -7102,6 +7091,7 @@
   "u:https://insider.sm/rating-libera-rivendica-i-risultati-del-governo-ora-serve-fare-di-piu-sul-carovita/": "2026-12-13",
   "u:https://insider.sm/rating-san-marino-promossa-da-due-agenzie-su-tre/": "2026-12-13",
   "u:https://insider.sm/referti-firmati-digitalmente-e-analisi-prenotabili-online/": "2026-12-07",
+  "u:https://insider.sm/regali-dellultimo-minuto-francobolli-e-monete-di-san-marino/": "2026-12-19",
   "u:https://insider.sm/renzi-rf-due-milioni-non-basteranno-contro-il-caro-bollette-il-governo-tuteli-il-ceto-medio-sulla-casa-una-delega-in-bianco-senza-proposte-concrete/": "2026-12-17",
   "u:https://insider.sm/renzi-rf-oltre-500-dipendenti-pubblici-in-piu-in-sei-anni-nonostante-laumento-delle-entrate-il-bilancio-resta-in-disavanzo/": "2026-12-15",
   "u:https://insider.sm/renzi-rf-prima-che-venga-compiuto-il-passaggio-relativo-allapplicazione-provvisoria-dellaccordo-vogliamo-avere-a-disposizione-un-progetto-preciso/": "2026-11-25",
@@ -8604,6 +8594,7 @@
   "u:https://www.libertas.sm/commercialisti-al-via-la-ventesima-edizione-del-corso-per-lesame-di-stato/": "2026-11-20",
   "u:https://www.libertas.sm/commissione-consiliare-iv-seduta-di-venerdi-11-dicembre-2026-resoconto-integrale-askanews/": "2026-12-14",
   "u:https://www.libertas.sm/comunita-abitative-a-san-marino-raccolta-di-manifestazioni-di-interesse-dal-1-gennaio/": "2026-12-11",
+  "u:https://www.libertas.sm/cons-e-marlu-accordo-pluriennale-per-sostenere-lo-sport-sammarinese/": "2026-12-19",
   "u:https://www.libertas.sm/consegnato-a-papa-leone-xiv-il-docufilm-sulla-visita-a-san-marino/": "2026-12-16",
   "u:https://www.libertas.sm/conseguenze-della-fine-dellemergenza-idrica-di-ranfo/": "2026-11-20",
   "u:https://www.libertas.sm/consiglio-carovita-caro-casa-sentenza-cedu-e-accordo-ue-il-resoconto-integrale-askanews/": "2026-11-23",
@@ -8848,6 +8839,7 @@
   "u:https://www.libertas.sm/san-marino-un-richiamo-storico-di-marino-cecchetti/": "2026-12-01",
   "u:https://www.libertas.sm/san-marino-una-mostra-di-riccardo-zani-faetanini-per-i-50-anni-de-la-repubblica/": "2026-11-20",
   "u:https://www.libertas.sm/sanita-liss-pubblica-le-faq-su-prestazioni-esterne-e-rimborsi/": "2026-12-16",
+  "u:https://www.libertas.sm/sanita-sammarinese-spesa-a-131-milioni-e-aumentano-le-prestazioni/": "2026-12-19",
   "u:https://www.libertas.sm/santa-barbara-la-reggenza-celebra-la-ricorrenza-della-protettrice-degli-artiglieri-e-vigili-del-fuoco-foto-mw/": "2026-12-04",
   "u:https://www.libertas.sm/santa-maria-dei-servi-lassociazione-emma-rossi-segnala-il-degrado-del-complesso-monumentale/": "2026-11-20",
   "u:https://www.libertas.sm/satira-la-vignetta-di-ranfo/": "2026-12-08",
@@ -9004,6 +8996,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/premio-laurentum-2026-alle-eccellenze-italiane-riconoscimento-al-segretario-di-stato-pedini-amati-a299912": "2026-12-16",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/presentato-alla-reggenza-il-volume-storia-della-guardia-del-consiglio-di-verter-casali-a299976": "2026-12-17",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/prevenzione-del-diabete-open-day-nella-giornata-mondiale-a298583": "2026-11-20",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/progetto-acqua-viva-aass-replica-al-green-festival-le-decisioni-non-possono-essere-condizionate-da-pressioni-esterne-a300048": "2026-12-19",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/radici-comuni-terza-reunion-delle-famiglie-nanni-pedini-e-giovagnoli-a299177": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/regali-di-natale-ecco-le-tendenze-a-san-marino-e-in-italia-a299759": "2026-12-13",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/reggenza-alle-scuole-medie-e-superiori-al-centro-il-valore-dell-inclusione-e-il-futuro-a299156": "2026-11-28",
