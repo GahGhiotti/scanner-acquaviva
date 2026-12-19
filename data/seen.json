@@ -2,39 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-18T23:01:57+00:00",
-  "fonte:San Marino RTV": "2026-12-19T05:00:58+00:00",
-  "fonte:GiornaleSM": "2026-12-19T05:00:58+00:00",
-  "fonte:Insider": "2026-12-19T05:01:00+00:00",
-  "fonte:Libertas": "2026-12-19T05:01:01+00:00",
-  "fonte:Google News": "2026-12-19T05:01:02+00:00",
+  "fonte:San Marino RTV": "2026-12-19T06:00:59+00:00",
+  "fonte:GiornaleSM": "2026-12-19T06:00:59+00:00",
+  "fonte:Insider": "2026-12-19T06:01:00+00:00",
+  "fonte:Libertas": "2026-12-19T06:01:03+00:00",
+  "fonte:Google News": "2026-12-19T06:01:05+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-18T23:01:57+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-19T04:01:10+00:00"
  },
  "pubblicati": [
-  {
-   "id": 84,
-   "data": "2026-12-16T06:02:04+00:00",
-   "articoli": [
-    {
-     "titolo": "Toccaceli decide il big match al 58’, Virtus in zona play-off",
-     "url": "https://insider.sm/toccaceli-decide-il-big-match-al-58-virtus-in-zona-play-off/",
-     "fonte": "Insider",
-     "nome_fonte_config": "Insider",
-     "parola": "virtus",
-     "etichette": "Attualità In evidenza San Marino Sport Samuel Toccaceli firma al 58’ il gol che vale il 4-3 del Pennarossa sul Murata. Al Multieventi di Serravalle i biancorossi volano sul 3-0 con Celli,… L'articolo Toccaceli decide il big match al 58’, Virtus in zona play-off proviene da Insider.sm . Samuel Toccaceli firma al 58’ il gol che vale il 4-3",
-     "corpo": ""
-    },
-    {
-     "titolo": "San Marino, Day 14: il Pennarossa di prende il big-match col Murata, la Virtus sale in zona playoff",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmNhYlJST1ZCZEt3a241Sy12MWNyNUswb2RBd0xndDk5dEI2MFY5RTVCdnI3UkJyOWU4QVU0ZDNheDhuS2xlTXhRZjBJQzc1d2xvcms4Q2V1UzVjYUUxYjhmODBFRzVUbUIwOVd1d05yM1JZamxtVUtzY3JVY3JSb1pmblNkZWpmcDBWYmY2dkpYeTVRVE5CcGNhYjZSaTdzTXZuSjYtNjg3cmNVRjJQU1VucnRkenF0Z21tMTNTZXpYY21nYVAyQXRn?oc=5",
-     "fonte": "Calcio a 5 Anteprima",
-     "nome_fonte_config": "Google News",
-     "parola": "virtus",
-     "etichette": " ",
-     "corpo": ""
-    }
-   ]
-  },
   {
    "id": 85,
    "data": "2026-12-16T09:01:58+00:00",
@@ -66,35 +42,7 @@
    ]
   }
  ],
- "in_attesa": [
-  {
-   "titolo": "Futsal Arena, esordio il 17 gennaio con la Supercoppa tra Murata e Virtus",
-   "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-arena-esordio-il-17-gennaio-con-la-supercoppa-tra-murata-e-virtus-a300046",
-   "fonte": "San Marino RTV",
-   "nome_fonte_config": "San Marino RTV",
-   "parola": "virtus",
-   "etichette": "Calcio Samm. ",
-   "corpo": ""
-  },
-  {
-   "titolo": "Campionato sammarinese, ultimo turno del 2026: la Folgore difende il primato, la Virtus prova ad accorciare",
-   "url": "https://insider.sm/campionato-sammarinese-ultimo-turno-del-2026-la-folgore-difende-il-primato-la-virtus-prova-ad-accorciare/",
-   "fonte": "Insider",
-   "nome_fonte_config": "Insider",
-   "parola": "virtus",
-   "etichette": "Attualità In evidenza San Marino Sport Ultimo fine settimana di campionato del 2026 per le squadre sammarinesi. Tra sabato 19 e domenica 20 dicembre si giocheranno le otto partite della quattordicesima giornata,… L'articolo Campionato sammarinese, ultimo turno del 2026: la Folgore difende il primato, la Virtus prova ad accorciare provien",
-   "corpo": ""
-  },
-  {
-   "titolo": "San Marino, Virtus e Murata in campo per la Supercoppa il 17 gennaio alla Futsal Arena di Serravalle",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeENzLWNwRlM4UzBZY3cwSVBZLWhGOEIwSEhrckdQWEdXSVM5YWFySnp2TEt4RFdIZ051RWJaNkNCdnVSa290dkRzRElZNWVUVHJ5eTJLMG5oMC1WLXdtNE1JSjNBdVlqVGU3SkVmSWI2QVd5LWpmUW1Hbno5VkpzQVdIaC1uVGozWUtMLWlKaDluTDNoTkltM2Z3bVZWUldsS2J0M3dqUkZZQmxxZEc3NmRoSmJWbnE2OEZ3Z2hGbXBBbzhkb2pvTGx1T05RUQ?oc=5",
-   "fonte": "Calcio a 5 Anteprima",
-   "nome_fonte_config": "Google News",
-   "parola": "virtus",
-   "etichette": " ",
-   "corpo": ""
-  }
- ],
+ "in_attesa": [],
  "valutare_in_attesa": [],
  "valutare_pendenti": {
   "69ae82232d4a": {
@@ -153,7 +101,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-19T05:01:51+00:00",
+   "quando": "2026-12-19T06:01:54+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -736,7 +684,6 @@
   "t:campionato sammarinese pari tra virtus e tre penne il cailungo supera il cosmos in rimonta": "2026-12-03",
   "t:campionato sammarinese spicca il derby tre fiori fiorentino": "2026-12-11",
   "t:campionato sammarinese tre penne in vetta da solo vincono anche cailungo e academy": "2026-11-22",
-  "t:campionato sammarinese ultimo turno del 2026 la folgore difende il primato la virtus prova ad accorciare": "2026-12-18",
   "t:campionato san marino il domagnano chiude il 2026 con una sconfitta per 1 3 contro la folgore": "2026-12-15",
   "t:campionato san marino juvenes dogana contro la virtus per provare la reazione": "2026-11-23",
   "t:campionato san marino mister selva prepara la fiorita per il ritorno di coppa titano con la cosmos": "2026-12-08",
@@ -1488,7 +1435,6 @@
   "t:furto in un officina di rimini arrestato un trentacinquenne ex campione di kickboxing": "2026-12-14",
   "t:fusco abbiamo provato a dare il massimo anche in situazione di emergenza": "2026-11-29",
   "t:futsal alessandro vandi al corso uefa core per arbitri a clairefontaine": "2026-12-15",
-  "t:futsal arena esordio il 17 gennaio con la supercoppa tra murata e virtus": "2026-12-18",
   "t:futsal campionato sammarinese manita virtus sul cosmos": "2026-11-20",
   "t:futsal ecco le quattro semifinaliste murata tre penne virtus e pennarossa": "2026-11-29",
   "t:futsal i risultati della 12 giornata": "2026-12-04",
@@ -4506,7 +4452,6 @@
   "t:san marino violenza sulle donne uds denuncia due casi chiediamo alle istituzioni verifiche immediate": "2026-11-25",
   "t:san marino violenze e molestie sul lavoro usl il sindacato ha uno strumento in piu per difendere le vittime": "2026-11-26",
   "t:san marino virtus acquaviva cena di natale e riconoscimenti": "2026-11-21",
-  "t:san marino virtus e murata in campo per la supercoppa il 17 gennaio alla futsal arena di serravalle": "2026-12-18",
   "t:san marino visita della reggenza alle scuole di chiesanuova e acquaviva photo gallery": "2026-11-26",
   "t:san marino visite fuori territorio e rimborsi sanitari l iss pubblica una guida per gli assistiti": "2026-12-16",
   "t:san martini molto contenta sia dell esperienza che del risultato ai giochi giovanili": "2026-11-20",
@@ -6685,7 +6630,6 @@
   "u:https://insider.sm/campionato-sammarinese-la-fiorita-tre-penne-infiamma-la-corsa-al-primato/": "2026-11-28",
   "u:https://insider.sm/campionato-sammarinese-la-folgore-sfida-il-cosmos-big-match-tra-la-fiorita-e-tre-fiori/": "2026-12-04",
   "u:https://insider.sm/campionato-sammarinese-la-folgore-vince-in-rimonta-e-resta-in-vetta/": "2026-12-13",
-  "u:https://insider.sm/campionato-sammarinese-ultimo-turno-del-2026-la-folgore-difende-il-primato-la-virtus-prova-ad-accorciare/": "2026-12-18",
   "u:https://insider.sm/canicross-pioggia-di-medaglie-per-san-marino-a-milano-marittima-e-maserada/": "2026-12-08",
   "u:https://insider.sm/canicross-san-marino-domina-in-pineta-a-milano-marittima/": "2026-12-08",
   "u:https://insider.sm/caos-in-hotel-dopo-una-serata-a-base-di-alcol-calciatore-aggredito-con-una-stecca-da-biliardo-multati-quattro-dirigenti/": "2026-12-17",
@@ -8067,7 +8011,6 @@
   "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxObU1wQ1pVTEpnTDN1NXdCck1aYkdzazRFUFNVSXFYOXU3UXZfQ0dvdWdQWXpKX3ZlYVoyVXV6bFFXOTFlMFAway11X05ZX0Ytc3R2SWk3RTRWUzN1cUYySlVCZUpWbHBlelhKUG9leU52SktUVDBaUjFRSmM4dVRpeFluRkN4RE9uc0xzVFYtVGEyX2ZYZmpUT0RoTjRfTjVRUTBRZ2tQQlUwbmVSSWJ0VGwxMHdPLWJXbW9jXzBSaTR4Zmt0aEpkUnRlTjZtUQ?oc=5": "2026-11-23",
   "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxObmh1YW56TGM2akIzQmlkcjhTUmNQeFVJZzByR3ZjX1J2aGlodERVaWk0YVpTQTJ1VEdCY1FHZVZ2VTBkbDQ1Uno5Qk8tMjcteHozc25rc0hXRlpMUnhyODkxTHhWUFBLa0llaHNoSS1mRVNwS00tQ2gwX2VfMVlHLVJQS200SGhJSWozWEtfdmIwQjZyeFFlQWdjM3hRa3VIR0tWdzluMVNOTTYyYTJZZ3FrTmhKRnNnVnpjeUVZbU5nMFFicjF5eVlJSGpNUQ?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxPV3BVT1ctY2JNYlp5MTFyLVFReFZXTEUzc1JLWHZJT2RMUzZjYnhWdjRfTmJTOFFLNU81ektrXzc3LUc4Tm84YjJSS29HUDFzSU9ibV9KanVpSVY0aHpXMnJjS2laUDJOSlVXN0dTUjdSYWJpQnZOWHBjV3dPTHFNeHlSSTJwX1dVLW9QM2sxbnk2UldlZWxoNkw3czBKTkdidlhmZk4wTnhscGNpVW9YT01WclVWQkx5SjdVM0pQX2ZDTDJ0QmpZN0hBSmw0UQ?oc=5": "2026-11-22",
-  "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxPeENzLWNwRlM4UzBZY3cwSVBZLWhGOEIwSEhrckdQWEdXSVM5YWFySnp2TEt4RFdIZ051RWJaNkNCdnVSa290dkRzRElZNWVUVHJ5eTJLMG5oMC1WLXdtNE1JSjNBdVlqVGU3SkVmSWI2QVd5LWpmUW1Hbno5VkpzQVdIaC1uVGozWUtMLWlKaDluTDNoTkltM2Z3bVZWUldsS2J0M3dqUkZZQmxxZEc3NmRoSmJWbnE2OEZ3Z2hGbXBBbzhkb2pvTGx1T05RUQ?oc=5": "2026-12-18",
   "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxQMmRSUTVRWF9xNEptTW9RbWVDX0hPaERsQkJVMlVxQjg3dmt5Z3hVd3FwZVFDTENQMi1LVUtBcmJNV0kydlNPSlh4bEtlY0E0cGFmazJ2X2o4UjhIcWQ4VVJYWHlNRzBfRU1hZ0tUWVVkLVNJdGRmTEFxejQzU3VlQmZaYkxGa0d4UmhtMnRiOHhoelpSVERqUFViYnRPU2FMMTc0V25GMTczUkpSQjFIdmpwdmZ3UEdoeFBQTnhaZms1dC1KRVI2XzBYRWE2dw?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMizgFBVV95cUxQRlJxRFRSN0MzLTdycTdodmhjX25HSHFTS3p0ZXRZVTM0R0F3ZFdPUHB4dzNIR0dVN3FQdC1FRGFwcW12empwcmRsZkFoaE02MFkxYmNSbVB0a2FCQWxmRUl2emg4VExHZy1tTUN6dWQ1dlhSQWEzQzNVcU9TMGp0OS1EbUdJTXFzUEoyTWlCLXpQaDE3M25yX2hZZ1dBaV9JSjhKX29pbmF3cWhLQ0pjX0VsV3dhWVlFdkswZFpnaXhkZkZuVlc0cUJzQWFadw?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMizwFBVV95cUxNU3ZmZTNJQVYyZ2Y3SnZXN1Zqdms3NDh6Wk1TYmFBTHpYc1J4cUdncnZoSk9YVGdiRDJxdWpjR2RHbTEzakpSU29MUi1HMUJiOG5XTnBiVmtNYVJXMUhIU0N1b05SMk9nU1FzSlJwRXFld0lSX1FGZHdYOUpDUm9sMUpaUW1ySTVNcTdoTG9qamd0V3pTT2wtamtLbnBGTk9oWldlUjRqa3pHS3hEdENRRFMzVWJYZ3NjOTlYWng3OGwxandLaUp6Y2ozSjAzejQ?oc=5": "2026-11-21",
@@ -10050,7 +9993,6 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/finlandia-san-marino-7-2-storica-doppietta-di-nanni-a298555": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/folgore-prima-da-sola-tre-fiori-20-il-cailungo-beffa-il-cosmos-a299363": "2026-12-03",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/folgore-prima-mini-fuga-della-stagione-frenano-virtus-e-tre-fiori-la-juvenes-dogana-riparte-a299508": "2026-12-06",
-  "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-arena-esordio-il-17-gennaio-con-la-supercoppa-tra-murata-e-virtus-a300046": "2026-12-18",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-i-risultati-della-12-giornata-a299420": "2026-12-04",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-i-risultati-della-13-giornata-a299624": "2026-12-09",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-i-risulti-della-decima-giornata-a298700": "2026-11-20",
