@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-18T23:01:57+00:00",
-  "fonte:San Marino RTV": "2026-12-19T00:01:01+00:00",
-  "fonte:GiornaleSM": "2026-12-19T00:01:01+00:00",
-  "fonte:Insider": "2026-12-19T00:01:03+00:00",
-  "fonte:Libertas": "2026-12-19T00:01:04+00:00",
-  "fonte:Google News": "2026-12-19T00:01:06+00:00",
+  "fonte:San Marino RTV": "2026-12-19T00:40:01+00:00",
+  "fonte:GiornaleSM": "2026-12-19T00:40:01+00:00",
+  "fonte:Insider": "2026-12-19T00:40:03+00:00",
+  "fonte:Libertas": "2026-12-19T00:40:04+00:00",
+  "fonte:Google News": "2026-12-19T00:40:06+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-18T23:01:57+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-19T00:01:15+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-19T00:40:12+00:00"
  },
  "pubblicati": [
   {
@@ -153,7 +153,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-19T00:01:19+00:00",
+   "quando": "2026-12-19T00:40:16+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -4827,6 +4827,7 @@
   "t:tentato furto alla minimax di gualdicciolo": "2026-11-20",
   "t:terminati ad acquaviva i lavori di ristrutturazione della sede di fsss": "2026-11-23",
   "t:termovalorizzatore coro di no nessun impianto e senza rischi": "2026-11-22",
+  "t:termovalorizzatore i cittadini di gualdicciolo dicono no": "2026-12-19",
   "t:terra e miele la veggia e l orto sottozero i tre gusti nati a san marino che conquisteranno il pubblico internazionale di sigep world": "2026-12-15",
   "t:territorio riaperto il ponte internazionale che collega gualdicciolo a san leo": "2026-11-22",
   "t:terza sessione del test di cittadinanza a san marino il 21 novembre 157 candidati presenti su 178 iscritti il 19 dicembre i giuramenti di 143 aventi diritto a palazzo pubblico": "2026-11-24",
@@ -7714,6 +7715,7 @@
   "u:https://news.google.com/rss/articles/CBMigAJBVV95cUxNYnlkelVnVUxvaG50MElfOVVWV2N1TVBOTU5xM2pfUERYLWZNVmIwU1BCT0xNWlM3T2VkUTlKdnpWcl83UFFEa1plbExWaUIzWXFiNXFBSjZZNVdzYVMtUFhQbXU1VTJzeEtvbUtvTWluQmpNbXQ4Y19yVzN6YVhvWTlVOG13Z0EzMHJXem90Q002ck1Bb0J1bWpzSzAxRVJzcGdmbFpQaVRtd0hka1lOSmlicjBna0xlSURoOFlvMDlOTzcyMWJGNkRTX2FWalZyd2w2b1RkUHhVM29mVEVSdEl5S2FDMmJOdFNBV0I5QUt2TGYwcmpUMVlqa3FvS28y?oc=5": "2026-11-25",
   "u:https://news.google.com/rss/articles/CBMigAJBVV95cUxQbnBkNlFTYkFrTXFTZ0U0djF4WElPaTlIZ21vaEZpLTgyV2JGOHVZZWlFdDF4RkhVQ3Q4REtNelZUNkpwSi1VS0xsUEp2Zl9KbHY1aUZfbjlGa01maUNiRldNeTI5a1Jyb29zVjFmaGp4OEluTXd1bEUyYld3T29WMVBHSnBfbGllVmxTUWQ4d1hyc2I5b0lIMnR6c0hoUjdQeUwxbGNtLVVRNWpYUUJpNWtfYVVPb0ZFMFVOcjRmU0J6OGNlb3A3RExKRjFBZ095YW4yeVZXRy1TcFhWMk5hU3BudGhjeVhvOVotWDdreERZOFhmUG43clhZVllLbGww?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMiggFBVV95cUxOSWZ2ZVh3NU1WUGR4OXQyQ0RKdTE0VW9qcDQzY2toMllYUm5PekRWc3RlWnd6LWVoZ0w1WnNBV2syZGx0Y1hvU2x3NXhjZUhqTTI5eVFmLW1tN01rQWdzS0pISHk3SkJXU05YZXkzb0w3Y2dzMXEtbmNZS0NwTVhEcWtR?oc=5": "2026-11-20",
+  "u:https://news.google.com/rss/articles/CBMiggFBVV95cUxPNDljZW50ZzJZaDgwX2dmODZsbUNvMDR1SGlDOXR4amhwelpzXzZVMlZhYnpVSVNnVl9leXJiMF9PTEN2U2ktOVhoaVFMTmhYZHhBSFdnM3dVLTJxNmthdWdTZ0FfWnBpcl9aRFB1ckxibU1fVGh2a3FfOERhWVZ5TFBn?oc=5": "2026-12-19",
   "u:https://news.google.com/rss/articles/CBMiggJBVV95cUxNaElEb0FINzhqZEJpa1FSZjQ4V0EzRWduMTNlMU81WVl0cFQ0cGxybUJ6a2lTc05qVi01TUdnQUpscml5aHJrZkxhQzZaQm05anJ3OG1Vb3BjSUdWR3E3V1JGWVhRNjVBeUdvTGtKeEtTVTA1Z1Bac00zZW9pU1NwVGg2dDBRaFI3bFBEN1ZzTlZDZHpOUGRSQVdhTW5RdXZYaWxQOUFqNDZfeUZkTGhpYXo5LUpmUkRGLTNhRFFXTTdQSUs3eUNXLVZYTjFxWG9wZnhMMGZjN0NWTXEzYXlldkdvUTgyX0dwWjFENGdCbERtcEhYNm51ODhjelkwY1hnMnc?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMiggJBVV95cUxOcE9sSEFla2ZVYTdfVG9wcmswc2FodUc4MkJGZmhsWnBjc1RnNS1CRmtfUVpiV1Zlal9XN2pLRzB6Um9IbE5qSUlvUDhyRDJLTWpWb205WXdFZkxNMENkbW9uU01fbE5Hc3I0X0poNlZRS05KRnJQTDhhTmlVUUdTQjlZRDhlNnl6aTJNUFdkQkh0WnNNOXlzTkM0VzU0TU5LZ184VUtGM1NORE1HWXFrOVZwR1NueGtiQU41Z0x0NHZwMk9zdWw5enVMd1BnU0JtLWVxRWg2d2laVGF1cmhDU2M5b21VQjJ1T01oYjA4Qzc4YVlxZVIxZk1rMmo0OVY2eVE?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWVTR0pKR2RrQUwyYVREQkhtZERQSTkwa05OVDl1a2MwUm1fUWhBVzVSemhCaXhCZEkwOV9xeWJ1dXZTcVR4VTZuZ3lnUXk5djFtT2ZtZW1GUk5XUWc5WjVzRGVRRHUxaEVEbDRwNTdqRS0yUFVnQnFPdXR5bFZEajUxaw?oc=5": "2026-11-21",
