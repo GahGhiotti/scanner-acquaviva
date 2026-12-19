@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-18T23:01:57+00:00",
-  "fonte:San Marino RTV": "2026-12-19T14:01:30+00:00",
-  "fonte:GiornaleSM": "2026-12-19T14:01:31+00:00",
-  "fonte:Insider": "2026-12-19T14:01:32+00:00",
-  "fonte:Libertas": "2026-12-19T14:01:33+00:00",
-  "fonte:Google News": "2026-12-19T14:01:35+00:00",
+  "fonte:San Marino RTV": "2026-12-19T15:01:02+00:00",
+  "fonte:GiornaleSM": "2026-12-19T15:01:02+00:00",
+  "fonte:Insider": "2026-12-19T15:01:04+00:00",
+  "fonte:Libertas": "2026-12-19T15:01:05+00:00",
+  "fonte:Google News": "2026-12-19T15:01:07+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-18T23:01:57+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-19T14:01:36+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-19T15:01:12+00:00"
  },
  "pubblicati": [
   {
@@ -86,7 +86,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-19T14:01:42+00:00",
+   "quando": "2026-12-19T15:01:18+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -2522,6 +2522,7 @@
   "t:natale sostenibile i 10 consigli del wwf per feste a misura di natura": "2026-12-03",
   "t:natale tra magia e shopping a san marino outlet le attrazioni per tutta la famiglia e tre nuove aperture": "2026-12-16",
   "t:nations league san marino bielorussia in diretta su san marino rtv": "2026-11-20",
+  "t:naturalizzazioni i nuovi cittadini giurano davanti alla reggenza": "2026-12-19",
   "t:nave sammarinese attaccata dai pirati nel golfo di aden": "2026-11-24",
   "t:naylon": "2026-12-11",
   "t:nazionale femminile le 25 convocate della ct domenichetti": "2026-11-27",
@@ -9015,6 +9016,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/natale-delle-meraviglie-ponte-dell-immacolata-da-record-la-soddisfazione-di-pedini-amati-a299651": "2026-12-10",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/natale-delle-meraviglie-spazio-alla-solidarieta-con-gli-angeli-della-sums-femminile-a299158": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/natale-reggenza-nelle-scuole-di-borgo-maggiore-faetano-e-fiorentino-a299626": "2026-12-09",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/naturalizzazioni-i-nuovi-cittadini-giurano-davanti-alla-reggenza-a300057": "2026-12-19",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/no-alla-pena-di-morte-san-marino-ribadisce-l-impegno-tra-gli-applausi-a299294": "2026-12-01",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/nuova-sessione-di-casting-per-il-dreaming-san-marino-song-contest-a298841": "2026-11-21",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/nuove-idee-nuove-imprese-la-start-up-forlivese-mircro-y-vince-l-edizione-2026-a299977": "2026-12-17",
