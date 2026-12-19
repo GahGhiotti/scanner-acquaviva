@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-18T23:01:57+00:00",
-  "fonte:San Marino RTV": "2026-12-19T13:22:08+00:00",
-  "fonte:GiornaleSM": "2026-12-19T13:22:08+00:00",
-  "fonte:Insider": "2026-12-19T13:22:10+00:00",
-  "fonte:Libertas": "2026-12-19T13:22:11+00:00",
-  "fonte:Google News": "2026-12-19T13:22:12+00:00",
+  "fonte:San Marino RTV": "2026-12-19T14:01:30+00:00",
+  "fonte:GiornaleSM": "2026-12-19T14:01:31+00:00",
+  "fonte:Insider": "2026-12-19T14:01:32+00:00",
+  "fonte:Libertas": "2026-12-19T14:01:33+00:00",
+  "fonte:Google News": "2026-12-19T14:01:35+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-18T23:01:57+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-19T13:01:02+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-19T14:01:36+00:00"
  },
  "pubblicati": [
   {
@@ -86,7 +86,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-19T13:23:02+00:00",
+   "quando": "2026-12-19T14:01:42+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -4810,6 +4810,7 @@
   "t:test di cittadinanza promosso il 94 dei candidati": "2026-12-04",
   "t:test di naturalizzazione promosso il 94 dei candidati": "2026-12-04",
   "t:test naturalizzazione segr interni numeri importanti per un momento identitario e di consapevolezza": "2026-11-24",
+  "t:tetto agli interessi sui mutui la proposta e bocciata": "2026-12-19",
   "t:tifo pulito la brigata mai 1 gioia conquista il premio europeo per il fair play": "2026-12-04",
   "t:tifoserie violente quant e cambiato il fenomeno negli anni": "2026-12-02",
   "t:tim san marino smartphone di ultima generazione fibra wifi fino a 2 5 giga offerte 5g e intrattenimento per ogni esigenza": "2026-12-04",
@@ -7465,6 +7466,7 @@
   "u:https://insider.sm/tecnologia-nvidia-esportata-illegalmente-in-cina-tre-incriminati-negli-usa/": "2026-12-09",
   "u:https://insider.sm/tesla-via-libera-alla-guida-assistita-in-italia/": "2026-11-21",
   "u:https://insider.sm/test-di-cittadinanza-promosso-il-94-dei-candidati/": "2026-12-04",
+  "u:https://insider.sm/tetto-agli-interessi-sui-mutui-la-proposta-e-bocciata/": "2026-12-19",
   "u:https://insider.sm/tifo-pulito-la-brigata-mai-1-gioia-conquista-il-premio-europeo-per-il-fair-play/": "2026-12-04",
   "u:https://insider.sm/titano-avanti-al-42-pari-poi-il-crollo-a-zola-predosa/": "2026-11-22",
   "u:https://insider.sm/titano-rimonta-da-18-punti-ma-modena-vince-allovertime/": "2026-12-13",
