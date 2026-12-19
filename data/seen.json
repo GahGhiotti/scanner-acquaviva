@@ -2,32 +2,26 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-19T20:01:11+00:00",
-  "fonte:San Marino RTV": "2026-12-19T20:00:59+00:00",
-  "fonte:GiornaleSM": "2026-12-19T20:00:59+00:00",
-  "fonte:Insider": "2026-12-19T20:01:01+00:00",
-  "fonte:Libertas": "2026-12-19T20:01:02+00:00",
-  "fonte:Google News": "2026-12-19T20:01:04+00:00",
+  "fonte:San Marino RTV": "2026-12-19T21:01:25+00:00",
+  "fonte:GiornaleSM": "2026-12-19T21:01:25+00:00",
+  "fonte:Insider": "2026-12-19T21:01:26+00:00",
+  "fonte:Libertas": "2026-12-19T21:01:27+00:00",
+  "fonte:Google News": "2026-12-19T21:01:28+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-19T20:01:11+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-19T20:01:06+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-19T21:01:30+00:00"
  },
- "pubblicati": [
+ "pubblicati": [],
+ "in_attesa": [
   {
-   "id": 86,
-   "data": "2026-12-16T20:01:33+00:00",
-   "articoli": [
-    {
-     "titolo": "Gualdicciolo, auto contro un muretto: sfiorato un contatore del gas - FOTO",
-     "url": "https://www.sanmarinortv.sm/news/cronaca-c3/gualdicciolo-auto-contro-un-muretto-sfiorato-un-contatore-del-gas-foto-a299962",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "gualdicciolo",
-     "etichette": "Cronaca La vettura ha urtato un muretto e una recinzione, finendo a pochi centimetri dal tubo del metano. Intervento dei tecnici dell'AASS e rilievi della Polizia Civile",
-     "corpo": ""
-    }
-   ]
+   "titolo": "Supercoppa sammarinese di futsal, Virtus e Murata si sfidano il 17 gennaio",
+   "url": "https://insider.sm/supercoppa-sammarinese-di-futsal-virtus-e-murata-si-sfidano-il-17-gennaio/",
+   "fonte": "Insider",
+   "nome_fonte_config": "Insider",
+   "parola": "virtus",
+   "etichette": "San Marino Sport Si giocherà domenica 17 gennaio 2027, alle 20.30, la Supercoppa sammarinese di futsal 2026-2027. A contendersi il trofeo saranno Murata e Virtus, che si affronteranno nella… L'articolo Supercoppa sammarinese di futsal, Virtus e Murata si sfidano il 17 gennaio proviene da Insider.sm . Si giocherà dom",
+   "corpo": ""
   }
  ],
- "in_attesa": [],
  "valutare_in_attesa": [],
  "valutare_pendenti": {
   "69ae82232d4a": {
@@ -86,7 +80,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-19T20:01:15+00:00",
+   "quando": "2026-12-19T21:01:34+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -4752,6 +4746,7 @@
   "t:superciacci comunita abitative adottato l avviso esplorativo per la raccolta di manifestazioni di interesse": "2026-12-11",
   "t:superciacci continuano i lavori a palazzo begni photogallery": "2026-12-02",
   "t:superciacci superstrada via tre attraversamenti pedonali a san marino scopri dove": "2026-12-10",
+  "t:supercoppa sammarinese di futsal virtus e murata si sfidano il 17 gennaio": "2026-12-19",
   "t:superstrada via tre attraversamenti pedonali interventi a fiorina serravalle e dogana": "2026-12-11",
   "t:svelati gli avversari di tre fiori la fiorita e virtus in champions e conference league": "2026-11-20",
   "t:sventato attacco al bancomat della carisp di murata": "2026-12-05",
@@ -7487,6 +7482,7 @@
   "u:https://insider.sm/strage-di-erba-spuntano-due-impronte-mai-finite-nella-relazione-del-ris/": "2026-12-17",
   "u:https://insider.sm/straordinari-senza-aumenti-sindacati-contro-laaslp/": "2026-12-13",
   "u:https://insider.sm/stretto-di-hormuz-otto-petroliere-colpite-in-24-ore/": "2026-12-19",
+  "u:https://insider.sm/supercoppa-sammarinese-di-futsal-virtus-e-murata-si-sfidano-il-17-gennaio/": "2026-12-19",
   "u:https://insider.sm/superstrada-via-tre-attraversamenti-pedonali-interventi-a-fiorina-serravalle-e-dogana/": "2026-12-11",
   "u:https://insider.sm/taekwondo-alessandro-giovagnoli-vola-alla-finale-europea-di-sarajevo/": "2026-11-30",
   "u:https://insider.sm/taekwondo-giovagnoli-si-infortuna-in-semifinale-alla-finale-europea/": "2026-12-08",
