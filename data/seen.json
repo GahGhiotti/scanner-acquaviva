@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-19T20:01:11+00:00",
-  "fonte:San Marino RTV": "2026-12-20T04:00:56+00:00",
-  "fonte:GiornaleSM": "2026-12-20T04:00:56+00:00",
-  "fonte:Insider": "2026-12-20T04:00:57+00:00",
-  "fonte:Libertas": "2026-12-20T04:00:58+00:00",
-  "fonte:Google News": "2026-12-20T04:00:59+00:00",
+  "fonte:San Marino RTV": "2026-12-20T05:00:57+00:00",
+  "fonte:GiornaleSM": "2026-12-20T05:00:57+00:00",
+  "fonte:Insider": "2026-12-20T05:00:59+00:00",
+  "fonte:Libertas": "2026-12-20T05:01:00+00:00",
+  "fonte:Google News": "2026-12-20T05:01:01+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-19T20:01:11+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-20T04:01:02+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-20T05:01:03+00:00"
  },
  "pubblicati": [],
  "in_attesa": [
@@ -98,7 +98,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-20T04:01:06+00:00",
+   "quando": "2026-12-20T05:01:06+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -385,6 +385,7 @@
   "t:anis al governo tariffe energetiche competitive e accelerare gli investimenti nelle infrastrutture": "2026-11-20",
   "t:anis parola chiave competitivita": "2026-11-28",
   "t:annata filatelica di san marino tutto il 2026 in un box da collezione": "2026-12-11",
+  "t:antenna a gualdicciolo i cittadini chiedono un altra posizione non nel centro del paese": "2026-12-20",
   "t:antenna a gualdicciolo il comitato salute non la vuole": "2026-11-22",
   "t:antenna gualdicciolo gasperoni mdsi servira anche l italia zafferani rassicura e parla di nuovi operatori": "2026-12-10",
   "t:antenna gualdicciolo il no di giunta e cittadini": "2026-11-20",
@@ -7917,6 +7918,7 @@
   "u:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV091WGNrZDZ4a0ljTlVKS01sRTJfWlpCMV9JRUpjNEdHZUFNeHhNRDJNVlNIMURwbEpCQzQwNVhhdzd6c0V3eG9TcnNvOGtWNFpYbTZlTThyci1qclFVMGNEWDBhS3NodFhJbXJiajA0d0VROFNhYkYtQm96Q3piUEJGR3ZNVGxaSTRQdEk2c0RDdThpY1VnY2JXYW9pd1E4bUNvdTBLZ20?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTVIZ0ZyYng4TzhJMzFmM1VQM1dMU3hkUWpueUpZZ0lMUjd3Z0Rodm9FendOQ1JXZVBmX2ZUSHVFR3BOdlFFZ3h0SU1rSF8zU3B6SkxVVnBHVGZxdkozQ01BWWxnX3cyMGVQeUg2QXdfbHlXRS1mQk5naUc0WnFZclRQQ0tpT3pYOVRHelNIdThGdG9Kc2lUbllmSnUzaUdHR3F5SGNjMUY?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa3lhdk55T2g1Nm5HYVlkc2JkQ1VlbjREbTVjN3hhVTd4dFR2TEtCazB2cHBHM3lCZVZBT3ZvbEhQRjN2NzJsemY3Vy1MXzU5cDdPWW1YMVVTSGYwaXRpZUkzRWVzcFBBcXhlSS1MRGItYzdtOWZBWmxjUXpNa1NlV0dqYldMdUJJMjRQd2N4dElhV0RQTnMxMG1hVDZQMWlsSWxxVXJPMXo?oc=5": "2026-12-15",
+  "u:https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbnh6Q1FZLS1JdGtrUTlGVTl1QzZfZm5qQ3FENXlxUVNidDZEU1B5T2lfNnllTEhMWXl1LVhuTHBDZnRVRkxzRG84ZVY3ZldsTlQzTG1LSWpDRE1KOHJscm1oTVdZN3ExeWFZdHcyMjU0TUpWSGpnbElNOWg5MmNhRXQzTEl0TW9icUJuM0stUEs4SDEzMUhyU056aVFrRENpVUtCNTZJLVBXQQ?oc=5": "2026-12-20",
   "u:https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYlBJaEZhYXE2WlozVWJ4WmFfbHVCTjZ6YXJWSkxPMG0zUlZOWmp5UE9pZnVOeEdkck8zZlFDeExJVjg4NmhTay1uU0RTdUVkdTB4UUxEWjZEa2NBXzZIVTZMeVgtdzdpY21rUFdyN1Q2Y3k4N0s1UzN4ZERZcFBYd296ME1kR3VOdGxyUENqSzRCcW5iTEtQQlI4R3c1Z0xsdUhYSU9oY0lOZw?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDJyMDlBUTJXRWRrSVo4VVluOXZ4Z2Q1cHpoRkNMXzdlZzVmbUxRdWZ5Y1Z4Z1RJQzVtdFFhMTZwUkVtQVJMNmJCUlRJOTg2Mi1vSFptLVdvVlJ6VU1oQ09kUXc4NnlqRkJoTUdIOWF0X2RUODZ4dVhvcUFYamc4VklBTGE5Q0t0ZTBJWURUbWVhLU1wdlk2dzhhekhKcHRSdTk1STZNTlA3QQ?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVNlQXZwUFQ3Wld0NFFEMmJITUVrRGEzYk9ZMDdLRjgtc1B3c3hCVjVmeE1CTGFBb2VTZjk3RnNQVkZNUmlUeGhmTGFLS3RjM3dHZ3Y0dUlnYnRUSXVtYzBzYVdmQVB0aFV2UGpQR005NnRvNUZibS1fUkh5RGdNeF9kME1nbk5VVnFJUnc4TEVFQTFyNUFLdTlackRCM3ZiY1JXVWppQkdoZw?oc=5": "2026-11-22",
