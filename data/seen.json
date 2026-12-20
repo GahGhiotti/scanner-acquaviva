@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-20T16:01:20+00:00",
-  "fonte:San Marino RTV": "2026-12-20T18:34:37+00:00",
-  "fonte:GiornaleSM": "2026-12-20T18:34:37+00:00",
-  "fonte:Insider": "2026-12-20T18:34:38+00:00",
-  "fonte:Libertas": "2026-12-20T18:34:39+00:00",
-  "fonte:Google News": "2026-12-20T18:34:40+00:00",
+  "fonte:San Marino RTV": "2026-12-20T19:01:27+00:00",
+  "fonte:GiornaleSM": "2026-12-20T19:01:27+00:00",
+  "fonte:Insider": "2026-12-20T19:01:29+00:00",
+  "fonte:Libertas": "2026-12-20T19:01:30+00:00",
+  "fonte:Google News": "2026-12-20T19:01:32+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-20T16:01:20+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-20T17:01:16+00:00"
  },
@@ -70,7 +70,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-20T18:35:33+00:00",
+   "quando": "2026-12-20T19:02:21+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -2082,6 +2082,7 @@
   "t:kimi antonelli da giorgia meloni lunedi l incontro a palazzo chigi": "2026-12-19",
   "t:kimi antonelli de pascale alla festa di imola e una pagina straordinaria della storia dello sport": "2026-12-19",
   "t:kimi antonelli domani motus liberi lo difende dopo il caso atreju i suoi successi non hanno colore politico": "2026-12-14",
+  "t:kimi antonelli doppio sold out sul titano": "2026-12-20",
   "t:kimi antonelli e qui la festa 20 000 a imola per il campione del mondo": "2026-12-19",
   "t:kimi antonelli festa mondiale a san marino doppio sold out e diretta su sky sport f1": "2026-12-20",
   "t:kimi antonelli festeggia il titolo mondiale il 19 dicembre eventi a imola e san marino": "2026-12-09",
@@ -7081,6 +7082,7 @@
   "u:https://insider.sm/kimi-antonelli-da-giorgia-meloni-lunedi-lincontro-a-palazzo-chigi/": "2026-12-19",
   "u:https://insider.sm/kimi-antonelli-de-pascale-alla-festa-di-imola-e-una-pagina-straordinaria-della-storia-dello-sport/": "2026-12-19",
   "u:https://insider.sm/kimi-antonelli-domani-motus-liberi-lo-difende-dopo-il-caso-atreju-i-suoi-successi-non-hanno-colore-politico/": "2026-12-14",
+  "u:https://insider.sm/kimi-antonelli-doppio-sold-out-sul-titano/": "2026-12-20",
   "u:https://insider.sm/kimi-antonelli-morrone-lega-attacca-la-sindaca-di-san-clemente-chieda-scusa-al-campione/": "2026-12-14",
   "u:https://insider.sm/kimi-antonelli-oggi-la-grande-festa-tra-imola-e-san-marino-doppio-sold-out-per-il-campione-del-mondo/": "2026-12-19",
   "u:https://insider.sm/kimi-antonelli-oltre-20mila-tifosi-in-delirio-a-imola-la-festa-continua-a-san-marino/": "2026-12-19",
