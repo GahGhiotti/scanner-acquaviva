@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-19T20:01:11+00:00",
-  "fonte:San Marino RTV": "2026-12-20T08:00:59+00:00",
-  "fonte:GiornaleSM": "2026-12-20T08:00:59+00:00",
-  "fonte:Insider": "2026-12-20T08:01:00+00:00",
-  "fonte:Libertas": "2026-12-20T08:01:01+00:00",
-  "fonte:Google News": "2026-12-20T08:01:03+00:00",
+  "fonte:San Marino RTV": "2026-12-20T09:01:38+00:00",
+  "fonte:GiornaleSM": "2026-12-20T09:01:39+00:00",
+  "fonte:Insider": "2026-12-20T09:01:40+00:00",
+  "fonte:Libertas": "2026-12-20T09:01:40+00:00",
+  "fonte:Google News": "2026-12-20T09:01:42+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-19T20:01:11+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-20T07:01:03+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-20T09:01:55+00:00"
  },
  "pubblicati": [],
  "in_attesa": [],
@@ -70,7 +70,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-20T08:01:58+00:00",
+   "quando": "2026-12-20T09:02:00+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -1719,6 +1719,7 @@
   "t:il giorno della reggenza il ritorno al dialogo con l italia e l esplosione della questione morale 2013 2015": "2026-12-18",
   "t:il giorno della reggenza l alba del nuovo millennio e il mondo dopo l 11 settembre": "2026-12-10",
   "t:il giorno della reggenza la grande crisi finanziaria e l inizio dello scontro con l italia": "2026-12-14",
+  "t:il giorno della reggenza la stagione del cambiamento e la reggenza tutta al femminile 2016 2017": "2026-12-20",
   "t:il giorno della reggenza tra instabilita politica riforme e globalizzazione": "2026-12-12",
   "t:il gruppo ci vi vo decoro e manutenzione compie 10 anni verucchio dice grazie": "2026-12-14",
   "t:il gruppo hera a fianco dei propri clienti per affrontare le bollette invernali": "2026-12-17",
@@ -6929,6 +6930,7 @@
   "u:https://insider.sm/il-giorno-della-reggenza-gli-anni-difficili-della-black-list-2010-2012/": "2026-12-16",
   "u:https://insider.sm/il-giorno-della-reggenza-il-ritorno-al-dialogo-con-litalia-e-lesplosione-della-questione-morale-2013-2015/": "2026-12-18",
   "u:https://insider.sm/il-giorno-della-reggenza-la-grande-crisi-finanziaria-e-linizio-dello-scontro-con-litalia/": "2026-12-14",
+  "u:https://insider.sm/il-giorno-della-reggenza-la-stagione-del-cambiamento-e-la-reggenza-tutta-al-femminile-2016-2017/": "2026-12-20",
   "u:https://insider.sm/il-giorno-della-reggenza-lalba-del-nuovo-millennio-e-il-mondo-dopo-l11-settembre/": "2026-12-10",
   "u:https://insider.sm/il-giorno-della-reggenza-tra-instabilita-politica-riforme-e-globalizzazione/": "2026-12-12",
   "u:https://insider.sm/il-libro-censurato-esce-gratis-mi-chiesero-di-togliere-il-conto-mazzini/": "2026-12-10",
