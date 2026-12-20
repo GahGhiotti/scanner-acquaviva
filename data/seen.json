@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-20T16:01:20+00:00",
-  "fonte:San Marino RTV": "2026-12-20T19:01:27+00:00",
-  "fonte:GiornaleSM": "2026-12-20T19:01:27+00:00",
-  "fonte:Insider": "2026-12-20T19:01:29+00:00",
-  "fonte:Libertas": "2026-12-20T19:01:30+00:00",
-  "fonte:Google News": "2026-12-20T19:01:32+00:00",
+  "fonte:San Marino RTV": "2026-12-20T20:01:10+00:00",
+  "fonte:GiornaleSM": "2026-12-20T20:01:10+00:00",
+  "fonte:Insider": "2026-12-20T20:01:11+00:00",
+  "fonte:Libertas": "2026-12-20T20:01:12+00:00",
+  "fonte:Google News": "2026-12-20T20:01:14+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-20T16:01:20+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-20T17:01:16+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-20T20:01:18+00:00"
  },
  "pubblicati": [],
  "in_attesa": [],
@@ -70,7 +70,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-20T19:02:21+00:00",
+   "quando": "2026-12-20T20:01:25+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -1012,6 +1012,7 @@
   "t:cosmos virtus guida la 19 giornata": "2026-11-21",
   "t:costa rica viaggio fotografico tra foreste e biodiversita a dogana": "2026-11-20",
   "t:costantini iniezione di fiducia verso la coppa fabbri troppi errori il mercato deve darci una mano": "2026-12-06",
+  "t:costantini oggi nulla da dire ai ragazzi persichilli siamo una squadra forte": "2026-12-20",
   "t:covid colpito 1 paziente su 6 in italia gorini oxford vaccinare i soggetti fragili": "2026-12-14",
   "t:covid in risalita negli usa per il ringraziamento contagi in crescita in 34 stati": "2026-11-27",
   "t:crediti deteriorati scontro in consiglio sulla vigilanza renzi siamo di fronte a un muro di gomma": "2026-12-18",
@@ -10236,6 +10237,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/cosmos-semprini-partita-molto-aperta-era-importante-muovere-la-classifica-a299769": "2026-12-12",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/cosmos-tre-fiori-e-l-ultimo-big-match-del-2026-sabato-chiave-per-tre-penne-e-la-fiorita-a300020": "2026-12-18",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/costantini-iniezione-di-fiducia-verso-la-coppa-fabbri-troppi-errori-il-mercato-deve-darci-una-mano-a299494": "2026-12-06",
+  "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/costantini-oggi-nulla-da-dire-ai-ragazzi-persichilli-siamo-una-squadra-forte-a300111": "2026-12-20",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/definiti-i-minigironi-delle-nazionali-under-17-e-19-a299687": "2026-12-10",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/dopo-oltre-due-mesi-il-pennarossa-vince-3-1-alla-libertas-a299484": "2026-12-05",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/euro-2028-dall-incognita-belgio-germania-alle-trasferte-in-oriente-il-girone-i-di-san-marino-a299564": "2026-12-07",
