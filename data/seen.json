@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-22T08:02:01+00:00",
-  "fonte:San Marino RTV": "2026-12-22T16:56:54+00:00",
-  "fonte:GiornaleSM": "2026-12-22T16:56:54+00:00",
-  "fonte:Insider": "2026-12-22T16:56:55+00:00",
-  "fonte:Libertas": "2026-12-22T16:56:56+00:00",
-  "fonte:Google News": "2026-12-22T16:56:57+00:00",
+  "fonte:San Marino RTV": "2026-12-22T17:01:00+00:00",
+  "fonte:GiornaleSM": "2026-12-22T17:01:01+00:00",
+  "fonte:Insider": "2026-12-22T17:01:02+00:00",
+  "fonte:Libertas": "2026-12-22T17:01:03+00:00",
+  "fonte:Google News": "2026-12-22T17:01:05+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-22T08:02:01+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-22T16:01:20+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-22T17:01:06+00:00"
  },
  "pubblicati": [
   {
@@ -159,7 +159,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-22T16:58:10+00:00",
+   "quando": "2026-12-22T17:01:30+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -172,9 +172,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 1
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -670,6 +668,7 @@
   "t:bilancio 2027 rallenta la crescita aumenta l inflazione": "2026-11-25",
   "t:bilancio 2027 repubblica futura un governo senza idee tra sprechi e amici potenti": "2026-12-20",
   "t:bilancio 2027 rf attacca decine di emendamenti bocciati": "2026-12-20",
+  "t:bilancio 2027 san marino approva la manovra disavanzo previsto a 17 7 milioni": "2026-12-22",
   "t:bilancio 2027 tre giorni per chiudere la manovra": "2026-12-21",
   "t:bilancio berti ar siamo persuasi che il dato consuntivo sia positivo e ci consentira ulteriormente di abbassare il debito pubblico": "2026-12-22",
   "t:bilancio bocciati tutti gli emendamenti dell opposizione deficit di democrazia": "2026-12-20",
@@ -2112,6 +2111,7 @@
   "t:insider delle 18 il tg di lunedi 7 dicembre": "2026-12-07",
   "t:insider delle 18 il tg di martedi 1 dicembre": "2026-12-01",
   "t:insider delle 18 il tg di martedi 15 dicembre": "2026-12-15",
+  "t:insider delle 18 il tg di martedi 22 dicembre": "2026-12-22",
   "t:insider delle 18 il tg di martedi 24 novembre": "2026-11-24",
   "t:insider delle 18 il tg di martedi 8 dicembre": "2026-12-08",
   "t:insider delle 18 il tg di mercoledi 16 dicembre": "2026-12-16",
@@ -7615,6 +7615,7 @@
   "u:https://insider.sm/insider-delle-18-2026-12-19/": "2026-12-19",
   "u:https://insider.sm/insider-delle-18-2026-12-20/": "2026-12-20",
   "u:https://insider.sm/insider-delle-18-2026-12-21/": "2026-12-21",
+  "u:https://insider.sm/insider-delle-18-2026-12-22/": "2026-12-22",
   "u:https://insider.sm/intelligenza-artificiale-e-lavoro-a-san-marino-la-cdls-chiede-un-tavolo-con-istituzioni-e-parti-sociali/": "2026-11-20",
   "u:https://insider.sm/investimenti-da-50-milioni-e-rendimenti-fino-al-10-al-mese-coinvolti-anche-risparmiatori-riminesi/": "2026-11-30",
   "u:https://insider.sm/iran-trump-insiste-sul-nucleare-teheran-mette-le-forze-armate-in-massima-allerta/": "2026-12-11",
@@ -9330,6 +9331,7 @@
   "u:https://www.libertas.sm/bilancio-2027-lapas-chiede-la-deducibilita-delle-spese-veterinarie/": "2026-12-15",
   "u:https://www.libertas.sm/bilancio-2027-maggioranza-difende-la-manovra-disavanzo-previsto-di-175-milioni/": "2026-12-15",
   "u:https://www.libertas.sm/bilancio-2027-repubblica-futura-un-governo-senza-idee-tra-sprechi-e-amici-potenti/": "2026-12-20",
+  "u:https://www.libertas.sm/bilancio-2027-san-marino-approva-la-manovra-disavanzo-previsto-a-177-milioni/": "2026-12-22",
   "u:https://www.libertas.sm/bilancio-bocciati-tutti-gli-emendamenti-dellopposizione-deficit-di-democrazia/": "2026-12-20",
   "u:https://www.libertas.sm/bilancio-dello-stato-domani-motus-liberi-chiede-una-revisione-della-spesa-pubblica/": "2026-12-03",
   "u:https://www.libertas.sm/bilancio-dello-stato-domani-motus-liberi-dove-finiscono-i-soldi-di-tutti/": "2026-11-29",
