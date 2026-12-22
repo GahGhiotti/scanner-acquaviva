@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-22T08:02:01+00:00",
-  "fonte:San Marino RTV": "2026-12-22T12:55:01+00:00",
-  "fonte:GiornaleSM": "2026-12-22T12:55:01+00:00",
-  "fonte:Insider": "2026-12-22T12:55:03+00:00",
-  "fonte:Libertas": "2026-12-22T12:55:04+00:00",
-  "fonte:Google News": "2026-12-22T12:55:05+00:00",
+  "fonte:San Marino RTV": "2026-12-22T13:01:24+00:00",
+  "fonte:GiornaleSM": "2026-12-22T13:01:24+00:00",
+  "fonte:Insider": "2026-12-22T13:01:26+00:00",
+  "fonte:Libertas": "2026-12-22T13:01:28+00:00",
+  "fonte:Google News": "2026-12-22T13:01:29+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-22T08:02:01+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-22T12:55:07+00:00"
  },
@@ -118,9 +118,9 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-22T12:55:50+00:00",
+   "quando": "2026-12-22T13:02:39+00:00",
    "webhook": "",
-   "in_coda_prima": 0,
+   "in_coda_prima": 2,
    "in_coda": 0,
    "tipi_permessi": [
     "message",
@@ -130,6 +130,9 @@
    "tipi": [],
    "messaggi": [],
    "errore": ""
+  },
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
   }
  },
  "visti": {
@@ -901,6 +904,7 @@
   "t:cesena raid notturno in centro storico assalto a martellate alla vetrina della boutique lenny e razzia nelle casette di natale di corso mazzini": "2026-12-09",
   "t:cesena soggiorno illegale 3 extracomunitari denunciati": "2026-11-30",
   "t:cesena sosta prima ora gratuita in centro dal 28 novembre al 6 gennaio": "2026-11-28",
+  "t:cesena spaccano la vetrata di una pizzeria e feriscono quattro poliziotti arrestati due 17enni": "2026-12-22",
   "t:cesenatico approvata in consiglio comunale una variazione di bilancio da 580 000 di investimenti manutenzioni strade ed impianti sportivi": "2026-12-06",
   "t:cesenatico avanzano i lavori per il nuovo waterfront di ponente": "2026-11-25",
   "t:cesenatico carabinieri rintracciano e arrestano 32enne marocchino in esecuzione di provvedimento detentivo": "2026-12-06",
@@ -5274,6 +5278,7 @@
   "t:truffa ai danni dello stato con le tessere smac fermata una coppia a domagnano": "2026-12-09",
   "t:truffa da 10mila euro ai danni di un sammarinese un 27enne condannato a otto mesi di carcere": "2026-12-02",
   "t:truffa del falso agente della polizia postale a urbino raggirato un 63enne per diecimila euro": "2026-12-11",
+  "t:truffa del falso carabiniere a verghereto inseguimento sulla e45 e arresto a citta di castello recuperati 7 500 euro oro e una pistola": "2026-12-22",
   "t:truffa del finto agente della polizia postale a urbino sottratti diecimila euro dal conto": "2026-12-14",
   "t:truffa del finto gendarme a san marino minorenne ingannata e derubata dei gioielli di casa": "2026-11-20",
   "t:truffa delle caldaie da 110mila euro sammarinese condannato": "2026-11-27",
@@ -5743,6 +5748,7 @@
   "u:https://giornalesm.com/cesena-nuova-stagione-per-i-notturnali-in-malatestiana-sabato-21-novembre-ritornano-le-visite-spettacolo-a-lume-di-candela-in-biblioteca/": "2026-11-21",
   "u:https://giornalesm.com/cesena-raid-notturno-in-centro-storico-assalto-a-martellate-alla-vetrina-della-boutique-lenny-e-razzia-nelle-casette-di-natale-di-corso-mazzini/": "2026-12-09",
   "u:https://giornalesm.com/cesena-soggiorno-illegale-3-extracomunitari-denunciati/": "2026-11-30",
+  "u:https://giornalesm.com/cesena-spaccano-la-vetrata-di-una-pizzeria-e-feriscono-quattro-poliziotti-arrestati-due-17enni/": "2026-12-22",
   "u:https://giornalesm.com/cesenatico-approvata-in-consiglio-comunale-una-variazione-di-bilancio-da-e-580-000-di-investimenti-manutenzioni-strade-ed-impianti-sportivi/": "2026-12-06",
   "u:https://giornalesm.com/cesenatico-avanzano-i-lavori-per-il-nuovo-waterfront-di-ponente/": "2026-11-25",
   "u:https://giornalesm.com/cesenatico-carabinieri-rintracciano-e-arrestano-32enne-marocchino-in-esecuzione-di-provvedimento-detentivo/": "2026-12-06",
@@ -6968,6 +6974,7 @@
   "u:https://giornalesm.com/tre-itinerari-strategici-per-collegare-quartieri-servizi-e-mare-senza-interruzioni-a-gennaio-2027-partono-i-lavori-per-le-nuove-ciclabili-a-rimini/": "2026-12-09",
   "u:https://giornalesm.com/trionfo-sammarinese-al-trofeo-della-romagna-2026-bis-assoluto-per-neri-berardi-e-pioggia-di-podi-per-lautomobile-club-san-marino/": "2026-12-13",
   "u:https://giornalesm.com/truffa-del-falso-agente-della-polizia-postale-a-urbino-raggirato-un-63enne-per-diecimila-euro/": "2026-12-11",
+  "u:https://giornalesm.com/truffa-del-falso-carabiniere-a-verghereto-inseguimento-sulla-e45-e-arresto-a-citta-di-castello-recuperati-7-500-euro-oro-e-una-pistola/": "2026-12-22",
   "u:https://giornalesm.com/truffa-del-finto-agente-della-polizia-postale-a-urbino-sottratti-diecimila-euro-dal-conto/": "2026-12-14",
   "u:https://giornalesm.com/truffa-delle-ricariche-smac-a-san-marino-la-guardia-di-rocca-intercetta-a-domagnano-due-68enni-marchigiani-e-sequestra-16-carte/": "2026-12-09",
   "u:https://giornalesm.com/tuo-figlio-ha-causato-un-incidente-porta-i-contanti-davanti-alla-chiesa-il-raggiro-sventato-a-pochi-giorni-dal-natale-nel-bolognese/": "2026-12-17",
