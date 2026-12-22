@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-22T08:02:01+00:00",
-  "fonte:San Marino RTV": "2026-12-22T09:07:50+00:00",
-  "fonte:GiornaleSM": "2026-12-22T09:07:51+00:00",
-  "fonte:Insider": "2026-12-22T09:07:52+00:00",
-  "fonte:Libertas": "2026-12-22T09:07:53+00:00",
-  "fonte:Google News": "2026-12-22T09:07:54+00:00",
+  "fonte:San Marino RTV": "2026-12-22T10:01:01+00:00",
+  "fonte:GiornaleSM": "2026-12-22T10:01:01+00:00",
+  "fonte:Insider": "2026-12-22T10:01:03+00:00",
+  "fonte:Libertas": "2026-12-22T10:01:04+00:00",
+  "fonte:Google News": "2026-12-22T10:01:06+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-22T08:02:01+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-22T09:08:06+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-22T10:01:09+00:00"
  },
  "pubblicati": [],
  "in_attesa": [],
@@ -70,7 +70,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-22T09:08:08+00:00",
+   "quando": "2026-12-22T10:01:18+00:00",
    "webhook": "",
    "in_coda_prima": null,
    "in_coda": null,
@@ -1727,6 +1727,7 @@
   "t:guerra putin al g20 pronti a collaborare con ucraina stati uniti ed europa": "2026-12-14",
   "t:guida autonoma tesla il sistema non e ancora operativo a san marino": "2026-11-24",
   "t:guidotti inconsciamente l abbiamo sottovalutata rivas siamo un bel gruppo possiamo far girare la ruota": "2026-11-21",
+  "t:hashish in auto e polvere esplosiva in casa nei guai due giovanissimi": "2026-12-22",
   "t:hera venerdi 4 dicembre possibili disservizi causa sciopero": "2026-12-01",
   "t:hikikomori quando la propria stanza diventa l unico mondo l allarme da rimini": "2026-12-18",
   "t:ho sposato un assassino il delitto di pierina raccontato dalla prospettiva di valeria bartolucci": "2026-12-10",
@@ -10173,6 +10174,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/giornata-mondiale-contro-il-cancro-in-anteprima-su-raiplay-il-documentario-che-racconta-il-male-del-secolo-a298912": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/italia-c7/gli-aiuti-all-ucraina-dividono-entrambi-gli-schieramenti-a300012": "2026-12-18",
   "u:https://www.sanmarinortv.sm/news/italia-c7/gli-italiani-nel-mondo-ospitati-alla-camera-dei-deputati-a299104": "2026-11-27",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/hashish-in-auto-e-polvere-esplosiva-in-casa-nei-guai-due-giovanissimi-a300160": "2026-12-22",
   "u:https://www.sanmarinortv.sm/news/italia-c7/il-campo-largo-prova-a-ricucire-lo-strappo-oggi-incontro-tra-schlein-e-conte-a299808": "2026-12-14",
   "u:https://www.sanmarinortv.sm/news/italia-c7/il-ministro-urso-e-una-manovra-di-bilancio-che-guarda-al-futuro-a299063": "2026-11-26",
   "u:https://www.sanmarinortv.sm/news/italia-c7/il-movimento-5-stelle-alla-presidente-meloni-lei-e-una-fascista-a299699": "2026-12-11",
