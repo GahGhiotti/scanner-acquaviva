@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import os
+import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -55,6 +56,7 @@ def raccogli(cfg: dict, memoria: Memoria, forza_arengo: bool) -> list[F.Articolo
                 continue
         except Exception as e:  # una fonte rotta non ferma le altre
             print(f"! {nome}: errore ({e})")
+            FONTI_IN_ERRORE[nome] = str(e)[:150]
             continue
         nuova = f"fonte:{nome}" not in memoria.ultimo
         for art in trovati:
@@ -187,6 +189,53 @@ def avviso_doppione(sospetto: dict) -> str:
     )
 
 
+FONTI_IN_ERRORE: dict[str, str] = {}
+GIRI_PRIMA_DI_AVVISARE = 3  # una fonte che non risponde per 3 giri di fila (3 ore)
+
+
+def spiega_errore_telegram(errore: str) -> str:
+    e = errore.lower()
+    m = re.search(r"(?:^|risposto )(\d{3})\b", e)
+    codice = m.group(1) if m else ""
+    if codice == "401":
+        return ("il token del bot Telegram non è valido (revocato o copiato male). "
+                "Va aggiornato il segreto TELEGRAM_BOT_TOKEN su GitHub.")
+    if codice == "403":
+        return "il bot non ha più il permesso di scrivere nel canale (forse non è più amministratore)."
+    if codice == "400" and "chat not found" in e:
+        return "il canale Telegram non viene trovato: controlla il segreto TELEGRAM_CHAT_ID."
+    if codice == "429":
+        return "Telegram ha bloccato temporaneamente il bot per troppi messaggi."
+    return f"Telegram non risponde come dovrebbe ({errore[:120]})."
+
+
+def controlla_fonti(memoria: Memoria) -> list[str]:
+    """Conta da quanti giri di fila ogni fonte è in errore; avvisa dopo 3 giri."""
+    ko = memoria.diagnostica.setdefault("fonti_ko", {})
+    for nome in list(ko):
+        if nome not in FONTI_IN_ERRORE:
+            del ko[nome]  # tornata a funzionare
+    problemi = []
+    for nome, errore in FONTI_IN_ERRORE.items():
+        ko[nome] = ko.get(nome, 0) + 1
+        if ko[nome] >= GIRI_PRIMA_DI_AVVISARE:
+            problemi.append(f"la fonte «{nome}» non risponde da {ko[nome]} ore ({errore}).")
+    return problemi
+
+
+def segnala_manutenzione(token: str, privato: str, problemi: list[str]) -> None:
+    """Avviso ogni giro finché c'è il problema: su Telegram in privato (se il bot funziona)
+    e come errore del giro su GitHub, che manda una email."""
+    testo = "🛠 MANUTENZIONE RICHIESTA\nScanner in sospeso perché:\n" + "\n".join(f"• {p}" for p in problemi)
+    for p in problemi:
+        print(f"::error title=Manutenzione richiesta::Scanner in sospeso perché {p}")
+    if token and privato:
+        try:
+            invia(token, privato, testo, html_mode=False)
+        except Exception:
+            pass  # se Telegram è il problema, resta l'email di GitHub
+
+
 def in_dizionario(art: F.Articolo) -> dict:
     return {"titolo": art.titolo, "url": art.url, "fonte": art.fonte,
             "nome_fonte_config": art.nome_fonte_config, "parola": art.parola, "etichette": art.etichette,
@@ -243,7 +292,13 @@ def main() -> int:
     canale = os.environ.get("TELEGRAM_CHAT_ID", "")
     privato = os.environ.get("TELEGRAM_ADMIN_CHAT_ID", "")  # facoltativo: copia per WhatsApp
     if not args.prova and not semina and not (token and canale):
-        print("Mancano i segreti TELEGRAM_BOT_TOKEN e/o TELEGRAM_CHAT_ID.")
+        segnala_manutenzione("", "", ["mancano i segreti TELEGRAM_BOT_TOKEN e/o TELEGRAM_CHAT_ID su GitHub."])
+        return 1
+    problemi: list[str] = []
+    if not args.prova and chiama(token, "getMe", {}) is None:
+        # Senza bot non si può pubblicare: si salta il giro, così le notizie restano
+        # da pubblicare e usciranno appena il bot torna a funzionare.
+        segnala_manutenzione(token, privato, [spiega_errore_telegram(ULTIMO_ERRORE.get("getMe", ""))])
         return 1
 
     # Le fonti presenti fin dal primo giro (20/11/2026) sono già state seminate.
@@ -371,14 +426,21 @@ def main() -> int:
         except Exception as e:
             print(f"  ! invio non riuscito, riprovo al prossimo giro ({e})")
             memoria.dimentica(art.url, art.titolo)
+            motivo = spiega_errore_telegram(str(e))
+            if motivo not in problemi:
+                problemi.append(motivo)
         time.sleep(cfg.get("pausa_messaggi", 3))
 
     if args.prova:
         print("\nProva finita: nessun messaggio inviato, memoria non salvata.")
         return 0
     memoria.inizializzata = True
+    problemi += controlla_fonti(memoria)
     memoria.salva()
     print("Memoria salvata.")
+    if problemi:
+        segnala_manutenzione(token, privato, problemi)
+        return 1
     return 0
 
 
