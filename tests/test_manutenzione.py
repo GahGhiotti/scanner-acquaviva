@@ -23,3 +23,34 @@ def test_fonte_avvisa_dopo_tre_giri():
 
 def test_errore_di_rete_non_e_un_codice():
     assert "non risponde" in spiega_errore_telegram("ProxyError('Tunnel connection failed: 403 Forbidden')")
+
+
+def test_scarta_e_ripensaci(monkeypatch):
+    import scanner.__main__ as S
+    chiamate = []
+    coda = []
+
+    def finto(token, metodo, dati):
+        chiamate.append((metodo, dati))
+        if metodo == "getUpdates":
+            return coda.pop(0) if coda else []
+        return {}
+    monkeypatch.setattr(S, "chiama", finto)
+
+    class Mem:
+        ultimo_update = 0
+        diagnostica = {}
+        valutare_pendenti = {"k1": {"titolo": "T", "fonte": "F", "url": "https://x", "msg_id": 5}}
+
+    def premi(dato, uid):
+        coda.append([{"update_id": uid, "callback_query": {"id": "q", "from": {"id": 9}, "data": dato}}])
+        return S.leggi_pulsanti("tok", "9", Mem, False)
+
+    def ultimi_pulsanti():
+        dati = [d for m, d in chiamate if m == "editMessageText"][-1]
+        return [b["callback_data"] for b in dati.get("reply_markup", {}).get("inline_keyboard", [[]])[0]]
+
+    assert premi("no:k1", 1) == [] and ultimi_pulsanti() == ["rip:k1"]
+    assert premi("rip:k1", 2) == [] and ultimi_pulsanti() == ["pub:k1", "no:k1"]
+    assert [a.titolo for a in premi("pub:k1", 3)] == ["T"] and ultimi_pulsanti() == []
+    assert "k1" not in Mem.valutare_pendenti

@@ -146,22 +146,43 @@ def leggi_pulsanti(token: str, privato: str, memoria: Memoria, notte: bool) -> l
         if not q or str(q.get("from", {}).get("id")) != str(privato):
             continue
         azione, _, chiave = (q.get("data") or "").partition(":")
-        d = memoria.valutare_pendenti.pop(chiave, None)
         chiama(token, "answerCallbackQuery", {"callback_query_id": q["id"]})
+        d = memoria.valutare_pendenti.get(chiave)
         if not d:
             continue
+        scartata = d.get("scartata", False)
+        if azione == "rip" and scartata:
+            # Ripensamento: torna l'avviso originale con Pubblica/Scarta.
+            d.pop("scartata", None)
+            print(f"  pulsante: ripensamento — {d['titolo']}")
+            modifica(token, privato, d, avviso_da_valutare(d), pulsanti_valutare(chiave))
+            continue
+        if scartata or azione not in ("pub", "no"):
+            continue  # pulsante vecchio, già gestito
         if azione == "pub":
+            memoria.valutare_pendenti.pop(chiave)
             approvati.append(da_dizionario(d))
             esito = "✅ Sarà pubblicata al mattino" if notte else "✅ Pubblicata sul canale"
+            pulsanti = None
         else:
+            d["scartata"] = True  # resta in memoria 7 giorni, per poterci ripensare
             esito = "❌ Scartata"
+            pulsanti = [("↩️ Ripensaci", f"rip:{chiave}")]
         print(f"  pulsante: {esito} — {d['titolo']}")
-        chiama(token, "editMessageText", {
-            "chat_id": privato, "message_id": d.get("msg_id"),
-            "text": f"{esito}\n«{d['titolo']}» — {d['fonte']}\n{d['url']}",
-            "link_preview_options": {"is_disabled": True},
-        })
+        modifica(token, privato, d, f"{esito}\n«{d['titolo']}» — {d['fonte']}\n{d['url']}", pulsanti)
     return approvati
+
+
+def pulsanti_valutare(chiave: str) -> list[tuple[str, str]]:
+    return [("✅ Pubblica", f"pub:{chiave}"), ("❌ Scarta", f"no:{chiave}")]
+
+
+def modifica(token: str, privato: str, d: dict, testo: str, pulsanti: list[tuple[str, str]] | None) -> None:
+    dati = {"chat_id": privato, "message_id": d.get("msg_id"), "text": testo,
+            "link_preview_options": {"is_disabled": True}}
+    if pulsanti:
+        dati["reply_markup"] = {"inline_keyboard": [[{"text": t, "callback_data": c} for t, c in pulsanti]]}
+    chiama(token, "editMessageText", dati)
 
 
 def forse_doppione(art: F.Articolo, pubblicati: list[dict]) -> dict | None:
@@ -354,7 +375,7 @@ def main() -> int:
                 chiave = hashlib.md5(d["url"].encode()).hexdigest()[:12]
                 try:
                     mid = invia(token, privato, avviso_da_valutare(d), html_mode=False,
-                                pulsanti=[("✅ Pubblica", f"pub:{chiave}"), ("❌ Scarta", f"no:{chiave}")])
+                                pulsanti=pulsanti_valutare(chiave))
                     memoria.valutare_pendenti[chiave] = {**d, "msg_id": mid, "inviato": adesso_iso()}
                 except Exception as e:
                     print(f"  ! avviso 'da valutare' non inviato ({e})")

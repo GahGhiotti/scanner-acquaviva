@@ -8,7 +8,6 @@ forti:
   - Gualdicciolo
   - Ca' Martino
   - Montecerreto
-  - Monte Cerreto
   - Moricce
   - Costa dello Spino
   - Rio Re
@@ -30,6 +29,8 @@ acquaviva:
   - Acquaviva
   # Squadra di calcio del castello (AC Virtus, ex SS Virtus)
   - Virtus
+  # Staccato: esiste anche un Monte Cerreto a Ravello (Costiera Amalfitana)
+  - Monte Cerreto
 
 # Queste parole contano solo se nel testo c'è anche una parola di "contesto".
 deboli:

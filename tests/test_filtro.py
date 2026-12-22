@@ -295,3 +295,10 @@ def test_sport_preciso_dal_testo():
     assert categoria_post(a, cfg)[1] == "Sport · Pattinaggio"
     a.corpo = ""
     assert categoria_post(a, cfg)[1] == "Sport"
+
+
+def test_monte_cerreto_di_ravello():
+    t = "Ravello, torna il brindisi di fine anno in vetta al Monte Cerreto"
+    assert not f.controlla(t, sammarinese=False)
+    assert f.controlla(t, sammarinese=True)
+    assert f.controlla("Festa a Montecerreto", sammarinese=False)
