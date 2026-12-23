@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-23T05:01:31+00:00",
-  "fonte:San Marino RTV": "2026-12-23T17:56:57+00:00",
-  "fonte:GiornaleSM": "2026-12-23T17:56:57+00:00",
-  "fonte:Insider": "2026-12-23T17:56:59+00:00",
-  "fonte:Libertas": "2026-12-23T17:57:00+00:00",
-  "fonte:Google News": "2026-12-23T17:57:02+00:00",
+  "fonte:San Marino RTV": "2026-12-23T18:01:07+00:00",
+  "fonte:GiornaleSM": "2026-12-23T18:01:07+00:00",
+  "fonte:Insider": "2026-12-23T18:01:08+00:00",
+  "fonte:Libertas": "2026-12-23T18:01:10+00:00",
+  "fonte:Google News": "2026-12-23T18:01:11+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-23T05:01:31+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-23T17:57:11+00:00"
  },
@@ -135,7 +135,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-23T17:57:40+00:00",
+   "quando": "2026-12-23T18:02:20+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -148,7 +148,9 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {}
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
+  }
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -1827,6 +1829,7 @@
   "t:graffi sul casco la storia di lorenzo cheli nel libro di sergio barducci": "2026-12-10",
   "t:gran marino riserva premium ventiquattro mesi tra noce e spezie": "2026-11-23",
   "t:granarolo dell emilia arrestato 37enne albanese per tentato omicidio": "2026-12-14",
+  "t:grande arte a rimini dal 4 febbraio al 2 maggio 2027 in mostra 69 capolavori di picasso provenienti da antibes": "2026-12-23",
   "t:grande partecipazione a palazzo graziani per l inaugurazione di vermilion vestige the red thread": "2026-11-26",
   "t:grande partecipazione di studenti a borgo maggiore per l incontro promosso dal soroptimist club san marino su bullismo cyberbullismo e consenso": "2026-12-01",
   "t:grande successo dell evento dal titolo tempo di rinascere organizzato dal comites": "2026-11-30",
@@ -4044,6 +4047,7 @@
   "t:saludecio nuove scritte vandaliche sulle mura del borgo il comune denuncia ai carabinieri": "2026-12-18",
   "t:salute dei bambini nei primi due anni di vita san marino avvia la nuova indagine": "2026-11-23",
   "t:salute e benessere 3 000 occupati e 484 milioni di fatturato": "2026-12-02",
+  "t:salute e festivita in crescita casi di influenza e covid": "2026-12-23",
   "t:salute nella prima infanzia a gennaio 2027 parte a san marino la nuova sorveglianza 0 2 anni": "2026-11-23",
   "t:salvini dopo il voto in spagna una diversa maggioranza a bruxelles e possibile": "2026-12-08",
   "t:sammarinesi all estero 40 anni di amicizia tra il comune di froges e il castello di acquaviva": "2026-11-21",
@@ -5492,6 +5496,7 @@
   "t:tre registi sammarinesi finalisti all amarcort film festival 2026": "2026-11-20",
   "t:tre stazioni di ricarica byd e 15 anni di suolo gratis": "2026-12-23",
   "t:tre tentativi di abbordaggio alla nave sammarinese golden joy": "2026-11-24",
+  "t:tre truffe del finto carabiniere in tre giorni tra fano pergola e sassocorvaro": "2026-12-23",
   "t:tribunale di san marino canzio auguri di natale e obiettivi per il nuovo anno": "2026-12-09",
   "t:trionfo sammarinese al trofeo della romagna 2026 bis assoluto per neri berardi e pioggia di podi per l automobile club san marino": "2026-12-13",
   "t:tris cailungo al murata 3 0 e play in agganciati": "2026-11-22",
@@ -6206,6 +6211,7 @@
   "u:https://giornalesm.com/global-crisis-group-dimissioni-del-segretario-roberto-raschi-lassociazione-ringrazia-per-limpegno-e-la-professionalita-dimostrati/": "2026-12-01",
   "u:https://giornalesm.com/golfo-di-aden-nave-mercantile-battente-bandiera-di-san-marino-sfugge-a-tre-tentativi-di-abbordaggio-dei-pirati-illesi-i-21-marinai-egiziani/": "2026-11-24",
   "u:https://giornalesm.com/granarolo-dellemilia-arrestato-37enne-albanese-per-tentato-omicidio/": "2026-12-14",
+  "u:https://giornalesm.com/grande-arte-a-rimini-dal-4-febbraio-al-2-maggio-2027-in-mostra-69-capolavori-di-picasso-provenienti-da-antibes/": "2026-12-23",
   "u:https://giornalesm.com/grande-partecipazione-di-studenti-a-borgo-maggiore-per-lincontro-promosso-dal-soroptimist-club-san-marino-su-bullismo-cyberbullismo-e-consenso/": "2026-12-01",
   "u:https://giornalesm.com/grotte-di-onferno-esercitazione-congiunta-per-testare-le-procedure-di-soccorso-in-emergenza-2/": "2026-11-24",
   "u:https://giornalesm.com/gruppo-hera-e-associazioni-dei-consumatori-insieme-per-rafforzare-le-tutele-dei-clienti-2/": "2026-12-21",
@@ -7321,6 +7327,7 @@
   "u:https://giornalesm.com/torraccia-ciacci-mette-i-numeri-sul-tavolo-nasce-il-tavolo-fra-le-parti/": "2026-11-25",
   "u:https://giornalesm.com/tradizione-e-divertimento-a-casole-di-san-marino-al-via-le-tombole-2026-con-premi-fino-a-2-000-euro-a-serata-gastronomia-e-vin-brule/": "2026-12-03",
   "u:https://giornalesm.com/tre-itinerari-strategici-per-collegare-quartieri-servizi-e-mare-senza-interruzioni-a-gennaio-2027-partono-i-lavori-per-le-nuove-ciclabili-a-rimini/": "2026-12-09",
+  "u:https://giornalesm.com/tre-truffe-del-finto-carabiniere-in-tre-giorni-tra-fano-pergola-e-sassocorvaro/": "2026-12-23",
   "u:https://giornalesm.com/trionfo-sammarinese-al-trofeo-della-romagna-2026-bis-assoluto-per-neri-berardi-e-pioggia-di-podi-per-lautomobile-club-san-marino/": "2026-12-13",
   "u:https://giornalesm.com/truffa-del-falso-agente-della-polizia-postale-a-urbino-raggirato-un-63enne-per-diecimila-euro/": "2026-12-11",
   "u:https://giornalesm.com/truffa-del-falso-carabiniere-a-verghereto-inseguimento-sulla-e45-e-arresto-a-citta-di-castello-recuperati-7-500-euro-oro-e-una-pistola/": "2026-12-22",
@@ -10112,6 +10119,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/roberto-sergio-nominato-cavaliere-di-gran-croce-della-repubblica-italiana-a299637": "2026-12-10",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/rtv-terzo-bilancio-in-utile-consecutivo-e-sviluppo-editoriale-il-dg-sergio-abbiamo-fatto-un-lavoro-straordinario-a300196": "2026-12-22",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/sal-da-vinci-su-san-marino-rtv-con-meravigliosamente-a298632": "2026-11-20",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/salute-e-festivita-in-crescita-casi-di-influenza-e-covid-a300245": "2026-12-23",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/salute-nella-prima-infanzia-a-gennaio-2027-parte-a-san-marino-la-nuova-sorveglianza-0-2-anni-a298928": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/san-marino-al-via-il-natale-delle-meraviglie-mercatini-spettacoli-e-villaggio-degli-elfi-a299132": "2026-11-28",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/san-marino-allerta-gialla-per-martedi-17-novembre-previsto-vento-forte-a298579": "2026-11-20",
