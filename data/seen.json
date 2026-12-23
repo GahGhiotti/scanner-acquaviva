@@ -1,14 +1,14 @@
 {
  "inizializzata": true,
  "ultimo": {
-  "arengo": "2026-12-22T08:02:01+00:00",
-  "fonte:San Marino RTV": "2026-12-23T04:00:57+00:00",
-  "fonte:GiornaleSM": "2026-12-23T04:00:57+00:00",
-  "fonte:Insider": "2026-12-23T04:00:59+00:00",
-  "fonte:Libertas": "2026-12-23T04:01:00+00:00",
-  "fonte:Google News": "2026-12-23T04:01:01+00:00",
-  "fonte:Consiglio Grande e Generale": "2026-12-22T08:02:01+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-23T03:01:06+00:00"
+  "arengo": "2026-12-23T05:01:31+00:00",
+  "fonte:San Marino RTV": "2026-12-23T05:01:03+00:00",
+  "fonte:GiornaleSM": "2026-12-23T05:01:03+00:00",
+  "fonte:Insider": "2026-12-23T05:01:05+00:00",
+  "fonte:Libertas": "2026-12-23T05:01:05+00:00",
+  "fonte:Google News": "2026-12-23T05:01:06+00:00",
+  "fonte:Consiglio Grande e Generale": "2026-12-23T05:01:31+00:00",
+  "fonte:Ordinanze Affari Interni": "2026-12-23T05:01:27+00:00"
  },
  "pubblicati": [
   {
@@ -159,7 +159,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-23T04:02:08+00:00",
+   "quando": "2026-12-23T05:01:53+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -172,9 +172,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 1
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -5176,6 +5174,7 @@
   "t:stati uniti chuck schumer annuncia l addio al senato nel 2028": "2026-12-07",
   "t:stati uniti la spesa sanitaria vola a 5 700 miliardi di dollari 28 milioni di persone senza assicurazione": "2026-12-18",
   "t:stati uniti proposta la stretta sull accesso agli asili head start": "2026-12-12",
+  "t:stefano benaglia caro diario credo che la lista civica dei comitati sia la novita piu rilevante degli ultimi anni nel panorama politico locale": "2026-12-23",
   "t:steven raoul james condannato ad un anno e mezzo di prigionia": "2026-11-20",
   "t:stili di vita di ranfo": "2026-11-20",
   "t:stipendi e caro vita bocciata la scala mobile di rete": "2026-12-22",
@@ -7109,6 +7108,7 @@
   "u:https://giornalesm.com/stadium-tour-a-cesena-nuovo-appuntamento-in-programma-giovedi-10-dicembre-al-dino-manuzzi/": "2026-12-06",
   "u:https://giornalesm.com/stalking-a-rimini-entra-due-volte-nellarea-vietata-nella-stessa-giornata-scatta-larresto-grazie-allallarme-del-braccialetto-elettronico/": "2026-11-20",
   "u:https://giornalesm.com/start-romagna-confermato-in-appello-il-licenziamento-per-un-verificatore-controlli-omessi-e-rapporti-falsi/": "2026-12-15",
+  "u:https://giornalesm.com/stefano-benaglia-caro-diario-credo-che-la-lista-civica-dei-comitati-sia-la-novita-piu-rilevante-degli-ultimi-anni-nel-panorama-politico-locale/": "2026-12-23",
   "u:https://giornalesm.com/strumenti-normativi-concreti-per-operare-oltre-confine-unione-sammarinese-del-commercio-e-del-turismo-usc/": "2026-11-30",
   "u:https://giornalesm.com/studente-cade-dal-secondo-piano-di-una-scuola-superiore-a-cecina-gravi-le-sue-condizioni-indagano-i-carabinieri/": "2026-12-02",
   "u:https://giornalesm.com/superciacci-comunita-abitative-adottato-lavviso-esplorativo-per-la-raccolta-di-manifestazioni-di-interesse/": "2026-12-11",
