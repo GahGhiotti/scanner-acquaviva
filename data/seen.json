@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-23T05:01:31+00:00",
-  "fonte:San Marino RTV": "2026-12-23T18:01:07+00:00",
-  "fonte:GiornaleSM": "2026-12-23T18:01:07+00:00",
-  "fonte:Insider": "2026-12-23T18:01:08+00:00",
-  "fonte:Libertas": "2026-12-23T18:01:10+00:00",
-  "fonte:Google News": "2026-12-23T18:01:11+00:00",
+  "fonte:San Marino RTV": "2026-12-23T19:00:57+00:00",
+  "fonte:GiornaleSM": "2026-12-23T19:00:57+00:00",
+  "fonte:Insider": "2026-12-23T19:00:58+00:00",
+  "fonte:Libertas": "2026-12-23T19:00:59+00:00",
+  "fonte:Google News": "2026-12-23T19:01:01+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-23T05:01:31+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-23T17:57:11+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-23T19:01:06+00:00"
  },
  "pubblicati": [
   {
@@ -135,7 +135,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-23T18:02:20+00:00",
+   "quando": "2026-12-23T19:01:33+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -148,9 +148,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 1
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -1022,6 +1020,7 @@
   "t:colpo da 8 000 euro in una ditta di sasso morelli inseguiti e bloccati dai carabinieri di imola arrestati un 41enne e un 50enne": "2026-12-23",
   "t:colpo di scena a portimao marquez cade e rinvia l appuntamento con il titolo prima sprint stagionale per bezzecchi": "2026-11-21",
   "t:colpo notturno a gualdicciolo rubati contanti e attrezzi da lavoro": "2026-11-20",
+  "t:coltivare il futuro difendere il made in italy agroalimentare tra sfide e innovazione": "2026-12-23",
   "t:com it es san marino emidio troiani eletto presidente guidera il comitato per cinque anni": "2026-12-21",
   "t:come si riconosce un caviale fresco vista olfatto e palato": "2026-12-01",
   "t:comitati federbocce tr coni 2024 fase regionale vince montecerreto": "2026-12-08",
@@ -1180,6 +1179,7 @@
   "t:costantini oggi nulla da dire ai ragazzi persichilli siamo una squadra forte": "2026-12-20",
   "t:covid colpito 1 paziente su 6 in italia gorini oxford vaccinare i soggetti fragili": "2026-12-14",
   "t:covid in risalita negli usa per il ringraziamento contagi in crescita in 34 stati": "2026-11-27",
+  "t:credenziali sotto le bombe chiaruzzi nuovo ambasciatore in ucraina durante gli attacchi missilistici": "2026-12-23",
   "t:crediti deteriorati scontro in consiglio sulla vigilanza renzi siamo di fronte a un muro di gomma": "2026-12-18",
   "t:crema di bianco marino per condire la pasta la ricetta": "2026-12-03",
   "t:cresce la protesta dei cittadini di gualdicciolo basta con rumore puzza inquinamento": "2026-11-22",
@@ -2869,6 +2869,7 @@
   "t:natale delle meraviglie ponte dell immacolata da record san marino registra una grande affluenza": "2026-12-10",
   "t:natale delle meraviglie quattro giorni di spettacoli e musica nel cuore di san marino": "2026-12-04",
   "t:natale delle meraviglie san marino registra un aumento delle presenze turistiche": "2026-12-23",
+  "t:natale delle meraviglie san marino si conferma destinazione di grande richiamo per le festivita": "2026-12-23",
   "t:natale delle meraviglie san marino si conferma una destinazione di grande richiamo per le festivita": "2026-12-23",
   "t:natale delle meraviglie san marino si prepara al ponte dell immacolata quattro giorni di musica spettacoli e mercatini": "2026-12-03",
   "t:natale delle meraviglie spazio alla solidarieta con gli angeli della sums femminile": "2026-11-29",
@@ -5137,6 +5138,7 @@
   "t:segni dal cielo di ranfo": "2026-12-23",
   "t:segretario fabbri novita nella legge per il paralimpico per kimi un evento importante il san marino calcio era una societa gloriosa": "2026-12-13",
   "t:segreteria lavoro fabbisogni formativi scuola e mondo del lavoro sempre piu vicini conclusa la rilevazione rivolta alle imprese sammarinesi": "2026-12-01",
+  "t:segreto d ufficio in banca centrale scontro in consiglio": "2026-12-23",
   "t:sei giorni di consiglio si vota l accordo con l europa": "2026-11-22",
   "t:sei nuovi ambasciatori accreditati hanno presentato le lettere credenziali agli ecc mi capitani reggenti": "2026-12-10",
   "t:seixas niente giro anche nel 2027 ma vuole il bis al lombardia": "2026-12-17",
@@ -5567,6 +5569,7 @@
   "t:ucraina raid russo su un centro commerciale a kiev almeno quattro morti": "2026-12-04",
   "t:ucraina scontro tra russia ed europa sulla presunta telefonata macron burnham": "2026-12-04",
   "t:ucraina si punta a un accordo di pace con mosca entro l inizio di gennaio": "2026-11-21",
+  "t:ucraina strage di civili alla vigilia della tregua almeno 15 morti": "2026-12-23",
   "t:ucraina telefonata tra zelensky e trump in arrivo nuovi intercettori per la difesa aerea": "2026-12-23",
   "t:ucraina trump annuncia due tregue per le feste dopo la telefonata con putin": "2026-12-12",
   "t:ucraina trump basterebbero 10 minuti per finire la guerra": "2026-12-16",
@@ -8395,6 +8398,7 @@
   "u:https://insider.sm/scuola-san-marino-cambia-passo-sabato-libero-alle-medie-e-tre-nuovi-percorsi-di-studio/": "2026-12-23",
   "u:https://insider.sm/scuole-medie-dal-2027-lezioni-su-cinque-giorni-il-consiglio-approva-la-settimana-corta/": "2026-12-23",
   "u:https://insider.sm/sedicenne-ucciso-a-milano-confessa-un-21enne-sono-stato-io/": "2026-12-11",
+  "u:https://insider.sm/segreto-dufficio-in-banca-centrale-scontro-in-consiglio/": "2026-12-23",
   "u:https://insider.sm/sei-giorni-di-consiglio-si-vota-laccordo-con-leuropa/": "2026-11-22",
   "u:https://insider.sm/selva-pdcs-la-violenza-nasce-anche-da-comportamenti-di-dominio-e-controllo-che-spesso-sono-diventati-quasi-normali/": "2026-11-26",
   "u:https://insider.sm/sentenza-banca-cis-santi-rete-rete-ha-pagato-un-prezzo-enorme/": "2026-11-24",
@@ -10085,6 +10089,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/natale-aumentano-del-21-le-ricerche-online-per-visitare-san-marino-in-crescita-anche-le-prenotazioni-a300115": "2026-12-21",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/natale-delle-meraviglie-domenica-da-sold-out-a299506": "2026-12-06",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/natale-delle-meraviglie-ponte-dell-immacolata-da-record-la-soddisfazione-di-pedini-amati-a299651": "2026-12-10",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/natale-delle-meraviglie-san-marino-si-conferma-destinazione-di-grande-richiamo-per-le-festivita-a300246": "2026-12-23",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/natale-delle-meraviglie-spazio-alla-solidarieta-con-gli-angeli-della-sums-femminile-a299158": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/natale-reggenza-nelle-scuole-di-borgo-maggiore-faetano-e-fiorentino-a299626": "2026-12-09",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/naturalizzazioni-135-nuovi-cittadini-giurano-davanti-alla-reggenza-a300057": "2026-12-19",
@@ -10747,6 +10752,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/cattolica-tentato-furto-nella-notte-in-un-hotel-dismesso-tre-arresti-a299021": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/italia-c7/centrosinistra-al-fulgor-applausi-per-angelini-ma-resta-il-nodo-candidatura-a298896": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/italia-c7/ciclista-morta-nel-sottopasso-a-riccione-confermato-il-risarcimento-di-oltre-419mila-euro-ai-familiari-a299130": "2026-11-28",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/coltivare-il-futuro-difendere-il-made-in-italy-agroalimentare-tra-sfide-e-innovazione-a300248": "2026-12-23",
   "u:https://www.sanmarinortv.sm/news/italia-c7/commissione-covid-scontro-tra-bignami-fdi-e-conte-m5s-a298911": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/italia-c7/confcommercio-rimini-premiati-i-vincitori-della-prima-edizione-del-premio-gianni-indino-a299611": "2026-12-09",
   "u:https://www.sanmarinortv.sm/news/italia-c7/conte-in-commissione-covid-non-potevamo-ragionare-per-algoritmi-a298932": "2026-11-23",
@@ -10901,6 +10907,7 @@
   "u:https://www.sanmarinortv.sm/news/mondo-c8/trump-valuta-un-intervento-militare-a-cuba-entro-fine-anno-a299738": "2026-12-12",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/ucraina-offensiva-di-droni-sulla-russia-la-lituania-rafforza-il-confine-con-kaliningrad-a299315": "2026-12-02",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/ucraina-scontro-tra-russia-ed-europa-sulla-presunta-telefonata-macron-burnham-a299412": "2026-12-04",
+  "u:https://www.sanmarinortv.sm/news/mondo-c8/ucraina-strage-di-civili-alla-vigilia-della-tregua-almeno-15-morti-a300247": "2026-12-23",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/whatsapp-instagram-e-facebook-down-disservizi-in-tutto-il-mondo-a299802": "2026-12-14",
   "u:https://www.sanmarinortv.sm/news/politica-c2/25-novembre-i-capitani-reggenti-donne-non-siete-sole-a299028": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/politica-c2/aborto-in-un-anno-casi-quasi-dimezzati-a-san-marino-a299713": "2026-12-11",
@@ -10944,6 +10951,7 @@
   "u:https://www.sanmarinortv.sm/news/politica-c2/cop31-di-antalya-bevitori-piu-autosufficienza-energetica-con-fotovoltaico-e-tutela-del-territorio-a298671": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/politica-c2/corte-penale-dell-aja-beccari-difendiamola-no-alla-legge-del-piu-forte-a299337": "2026-12-02",
   "u:https://www.sanmarinortv.sm/news/politica-c2/corte-penale-dell-aja-beccari-partecipa-alla-25ma-assemblea-nel-pomeriggio-l-intervento-a299337": "2026-12-02",
+  "u:https://www.sanmarinortv.sm/news/politica-c2/credenziali-sotto-le-bombe-chiaruzzi-nuovo-ambasciatore-in-ucraina-durante-gli-attacchi-missilistici-a300249": "2026-12-23",
   "u:https://www.sanmarinortv.sm/news/politica-c2/decreti-dibattito-fiume-sul-segreto-d-ufficio-di-banca-centrale-a300200": "2026-12-22",
   "u:https://www.sanmarinortv.sm/news/politica-c2/deducibilita-spese-veterinarie-respinto-l-emendamento-di-michela-pelliccioni-a300002": "2026-12-17",
   "u:https://www.sanmarinortv.sm/news/politica-c2/dentro-le-istituzioni-generamente-avvicina-i-cittadini-alla-democrazia-sammarinese-a299676": "2026-12-10",
