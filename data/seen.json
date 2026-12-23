@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-23T05:01:31+00:00",
-  "fonte:San Marino RTV": "2026-12-23T10:24:16+00:00",
-  "fonte:GiornaleSM": "2026-12-23T10:24:17+00:00",
-  "fonte:Insider": "2026-12-23T10:24:18+00:00",
-  "fonte:Libertas": "2026-12-23T10:24:19+00:00",
-  "fonte:Google News": "2026-12-23T10:24:21+00:00",
+  "fonte:San Marino RTV": "2026-12-23T11:01:24+00:00",
+  "fonte:GiornaleSM": "2026-12-23T11:01:24+00:00",
+  "fonte:Insider": "2026-12-23T11:01:26+00:00",
+  "fonte:Libertas": "2026-12-23T11:01:26+00:00",
+  "fonte:Google News": "2026-12-23T11:01:27+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-23T05:01:31+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-23T10:24:59+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-23T11:02:06+00:00"
  },
  "pubblicati": [
   {
@@ -133,7 +133,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-23T10:25:24+00:00",
+   "quando": "2026-12-23T11:02:35+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -1422,6 +1422,7 @@
   "t:emergenza abitativa la csdl striglia governo e maggioranza servono interventi urgenti": "2026-12-10",
   "t:emergenza abitativa la csdl striglia il governo e chiede interventi urgenti nella legge di bilancio 2027": "2026-12-10",
   "t:emergenza casa a san marino la csdl al governo abolire le residenze atipiche e raddoppiare l edilizia sociale": "2026-12-10",
+  "t:emergenza casa a san marino la csdl attacca intollerabile chiedere altri sacrifici alle famiglie": "2026-12-23",
   "t:emergenza casa libera chiede nuovi investimenti nella finanziaria": "2026-11-24",
   "t:emergenza casa libera il prossimo passo e investire": "2026-11-24",
   "t:emergenza casa parte l avviso esplorativo": "2026-12-11",
@@ -2003,6 +2004,7 @@
   "t:il registro navale di san marino a londra per l msc 112 al centro navi autonome e sicurezza": "2026-12-14",
   "t:il rimini chiude il girone d andata vincendo 4 1 contro il valsanterno": "2026-12-12",
   "t:il rimini chiude il girone d andata vincendo 4 2 contro il valsanterno": "2026-12-12",
+  "t:il ristorante brace da donati vince il premio chef dell anno di san marino da quest anno intitolato a boris pelliccioni in una sfida gastronomica dedicata al risotto": "2026-12-23",
   "t:il rito in un opera desertica franco cilena": "2026-11-20",
   "t:il ritorno di immagine ranfo": "2026-12-11",
   "t:il sacchificio industriale sammarinese celebra 60 anni di attivita": "2026-11-21",
@@ -4088,6 +4090,7 @@
   "t:san marino alida cerca casa dopo l incendio al canile di cagnano": "2026-11-23",
   "t:san marino all assemblea generale anoc": "2026-12-10",
   "t:san marino all universita 68 ospiti da 13 atenei per rafforzare la collaborazione internazionale": "2026-12-02",
+  "t:san marino alla conferenza l italia dei presepi al senato al centro turismo spirituale e cooperazione": "2026-12-23",
   "t:san marino alla conferenza ministeriale del consiglio d europa sull istruzione lonfernini a podgorica": "2026-12-04",
   "t:san marino alla cosac di dublino altra tappa verso l accordo ue": "2026-12-07",
   "t:san marino alla cosac si chiude la prima storica partecipazione": "2026-12-08",
@@ -6138,6 +6141,7 @@
   "u:https://giornalesm.com/il-punto-della-settimana-in-borsa-wall-street-rimbalza-di-joseph-gasperoni-jtrader/": "2026-12-04",
   "u:https://giornalesm.com/il-punto-della-settimana-in-borsa-wall-street-rimbalza-e-leuropa-di-jopseeh-gasperoni-jtrader/": "2026-11-27",
   "u:https://giornalesm.com/il-registro-navale-di-san-marino-a-londra-per-lmsc-112-al-centro-navi-autonome-e-sicurezza/": "2026-12-14",
+  "u:https://giornalesm.com/il-ristorante-brace-da-donati-vince-il-premio-chef-dellanno-di-san-marino-da-questanno-intitolato-a-boris-pelliccioni-in-una-sfida-gastronomica-dedicata-al-risotto/": "2026-12-23",
   "u:https://giornalesm.com/il-salotto-letterario-di-villino-bonelli-un-viaggio-tra-libri-autori-e-storie-in-programma-gli-incontri-con-alessandra-parenti-davide-pezzi-e-anna-chiara-macina/": "2026-11-29",
   "u:https://giornalesm.com/il-san-marino-baseball-ingaggia-linterbase-con-passaporto-spagnolo-edison-valerio-per-la-stagione-2027-reduce-da-dodici-anni-nella-division-de-honor/": "2026-12-13",
   "u:https://giornalesm.com/il-segretario-di-federazione-servizi-e-commercio-di-usl-ceccoli-traccia-il-bilancio-dei-rinnovi-contrattuali-e-indica-gli-obiettivi-per-il-2027/": "2026-12-13",
@@ -7542,6 +7546,7 @@
   "u:https://insider.sm/elezioni-in-spagna-trump-esulta-per-la-sconfitta-di-sanchez-una-grande-notizia/": "2026-12-01",
   "u:https://insider.sm/emanuele-santi-rete-non-abbiamo-alcuna-intenzione-di-dare-corda-a-coloro-che-cercano-di-sabotare-il-processo-di-associazione-con-lunione-europea/": "2026-11-24",
   "u:https://insider.sm/emergenza-casa-a-san-marino-la-csdl-al-governo-abolire-le-residenze-atipiche-e-raddoppiare-ledilizia-sociale/": "2026-12-10",
+  "u:https://insider.sm/emergenza-casa-a-san-marino-la-csdl-attacca-intollerabile-chiedere-altri-sacrifici-alle-famiglie/": "2026-12-23",
   "u:https://insider.sm/enrico-carattoni-rf-mantenere-alta-la-guardia-per-evitare-che-qualcuno-continui-a-sabotare-questo-percorso/": "2026-11-24",
   "u:https://insider.sm/enrico-mentana-lascia-la7-e-passa-a-tv8-dove-lancera-il-tg-delle-20/": "2026-12-08",
   "u:https://insider.sm/esplosione-nel-centro-di-ricerca-nucleare-di-sarov-cinque-morti/": "2026-12-05",
@@ -9688,6 +9693,7 @@
   "u:https://www.libertas.sm/san-marino-al-teatro-titano-la-morte-ovvero-il-pranzo-della-domenica/": "2026-11-20",
   "u:https://www.libertas.sm/san-marino-al-via-lo-screening-per-la-diagnosi-precoce-del-tumore-al-polmone/": "2026-11-20",
   "u:https://www.libertas.sm/san-marino-al-villino-bonelli-il-salotto-letterario-dedicato-a-padre-marcellino/": "2026-12-09",
+  "u:https://www.libertas.sm/san-marino-alla-conferenza-litalia-dei-presepi-al-senato-al-centro-turismo-spirituale-e-cooperazione/": "2026-12-23",
   "u:https://www.libertas.sm/san-marino-alla-conferenza-ministeriale-del-consiglio-deuropa-sullistruzione-lonfernini-a-podgorica/": "2026-12-04",
   "u:https://www.libertas.sm/san-marino-approva-la-legge-contro-violenze-e-molestie-nei-luoghi-di-lavoro/": "2026-11-26",
   "u:https://www.libertas.sm/san-marino-approva-la-legge-contro-violenze-e-molestie-sul-lavoro/": "2026-11-26",
