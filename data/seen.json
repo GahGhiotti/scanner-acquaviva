@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-23T05:01:31+00:00",
-  "fonte:San Marino RTV": "2026-12-23T05:01:03+00:00",
-  "fonte:GiornaleSM": "2026-12-23T05:01:03+00:00",
-  "fonte:Insider": "2026-12-23T05:01:05+00:00",
-  "fonte:Libertas": "2026-12-23T05:01:05+00:00",
-  "fonte:Google News": "2026-12-23T05:01:06+00:00",
+  "fonte:San Marino RTV": "2026-12-23T06:01:00+00:00",
+  "fonte:GiornaleSM": "2026-12-23T06:01:00+00:00",
+  "fonte:Insider": "2026-12-23T06:01:01+00:00",
+  "fonte:Libertas": "2026-12-23T06:01:03+00:00",
+  "fonte:Google News": "2026-12-23T06:01:04+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-23T05:01:31+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-23T05:01:27+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-23T06:01:17+00:00"
  },
  "pubblicati": [
   {
@@ -159,7 +159,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-23T05:01:53+00:00",
+   "quando": "2026-12-23T06:01:38+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -2026,6 +2026,7 @@
   "t:il team canicross san marino vince due titoli italiani al campionato italiano fidasc": "2026-12-01",
   "t:il titano regge fino al 42 pari poi il francesco francia scappa": "2026-11-22",
   "t:il tiziano vecellio un genio d oggi": "2026-12-10",
+  "t:il tre fiori apre con una goleada la fiorita e virtus ripartono da un pareggio": "2026-12-23",
   "t:il tre fiori cala il poker al domagnano e vola in semifinale": "2026-12-16",
   "t:il tre fiori frena ma mantiene la vetta la virtus e a 1 e il tre penne a 3": "2026-11-21",
   "t:il tre fiori mostra i muscoli 4 1 alla virtus nella sfida scudetto": "2026-11-21",
@@ -4222,6 +4223,7 @@
   "t:san marino consiglio grande e generale lunedi 14 dicembre 2026 mattina report by askanews": "2026-12-14",
   "t:san marino consiglio grande e generale martedi 22 dicembre 2026 mattina report by askanews": "2026-12-22",
   "t:san marino consiglio grande e generale verso la sessione di bilancio depositati oltre cento emendamenti": "2026-12-10",
+  "t:san marino consiglio martedi 22 dicembre 2026 sera": "2026-12-23",
   "t:san marino consiglio quello che e successo il 17 12 2026 sera": "2026-12-18",
   "t:san marino consiglio ratificati decreti su scuola carburanti ed e fattura lavori di venerdi 27 novembre pomeriggio": "2026-11-28",
   "t:san marino consiglio scontro zeppa lonfernini video esteso": "2026-11-27",
@@ -6664,6 +6666,7 @@
   "u:https://giornalesm.com/san-marino-consiglio-grande-e-generale-lunedi-14-dicembre-2026-mattina-report-by-askanews/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-consiglio-grande-e-generale-martedi-22-dicembre-2026-mattina-report-by-askanews/": "2026-12-22",
   "u:https://giornalesm.com/san-marino-consiglio-grande-e-generale-verso-la-sessione-di-bilancio-depositati-oltre-cento-emendamenti/": "2026-12-10",
+  "u:https://giornalesm.com/san-marino-consiglio-martedi-22-dicembre-2026-sera/": "2026-12-23",
   "u:https://giornalesm.com/san-marino-consiglio-quello-che-e-successo-il-17-12-2026-sera/": "2026-12-18",
   "u:https://giornalesm.com/san-marino-consiglio-ratificati-decreti-su-scuola-carburanti-ed-e-fattura-lavori-di-venerdi-27-novembre-pomeriggio/": "2026-11-28",
   "u:https://giornalesm.com/san-marino-consiglio-scontro-zeppa-lonfernini-video-esteso/": "2026-11-27",
@@ -8382,6 +8385,7 @@
   "u:https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFBuckNLN2JmMWZmMHFWNDVBT2xUa0E3N25aSXNab1M0V3Jxd09jOTFpS2RETS1lQ1FxSGpQUl9yWUxZbnZ4SWtTRENSSlVfbFhnazdLaWUzRHY5UHNDNGE2cmx3dHdyY3UzZmxvTEVnend4Nks0a3B0VkJ5bFlONHJBTjJ6ZVFUY21CWEw3ZXNIcEJ1dV91YWZiRW5LbF9uTTJzYjdPUTRRRm0xSnB6QWpQTkxvc1dNZlE1NnI5amhkQ1IyQlNJbmJyd29ncnVWTGZVZFdhMXBYZw?oc=5": "2026-11-26",
   "u:https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRnhYa1ZvSXc1SGQ0VWRIVEMzRG9JaG1SNzlaQTdzVVhMX2RtdmI0UndsdzhsNExTVktmV1RSUnFJUGlicnQ2N2NVS1pJR2hSRjFBU216UjZYOGluZHNBTkpCdVJEc1l5M1hhTlJ0dDhIRXZMdzdIcDFuQjktNHdBOXpqQUVDMzhqQURRcXZTQ0s3a2JFWXNWaE5PLTg2d05DSzc0MW02N04yQk5tYy1oUlFKcDBhd2ZoVDZHWjJKQ1J3VGhTRWxhRHZDMU5aU041MHN5NVc5ZHN3QQ?oc=5": "2026-11-24",
   "u:https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVjBHTG0wOEdia2xKbmhGcTJMSlRtZVAtZnJGTnd4NnZ0LVZORnVwSGlCa0dlOVRTcG1iY01mZktEdHZhZzR3Q1NmZWVnYjV6bkY4M1ZKUXZKSGNURzJRYUtjY2pBUjRDclpDNVoxV3dES2tsa2RhMGdpWjJPTzFsUUJtUWVlQmZBc0owZUh0b3doZG41WFpBQkFoaFJsZk02dENmSUxmZjY2UHZCdHRNRmh3UmkwMXFvV1NXY2Z4R19MQzY5X2pDYXEwX0NveTM3azhBbjh3T2pNdw?oc=5": "2026-12-09",
+  "u:https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNVF2MGJXcnEwLTlEUkttTzhqUmVtQ2VWWFdqTkhUTkU1OWdUMkl5OUlpbnNJZHBMb0p2OTlNWi1pSlNCdXpfeUllR29XWFl4bmtQNmcxMU94YzBPQUYzTFlsdG5SZ0hNRmp3ZzNZYk83OHVYdkNqc1dmNXh4RTFIYTVRVUg5Q0VZTlczYjRTZHlXX2dNMHJRNXFaYm1WemJrNl82bVUzY3o4ajdmc2RPMEFqWHVlZFU4bjFSTG9rWWVCQkV4S2Q2QUduSGZNM29Qb0hWNERTdUJNQlU?oc=5": "2026-12-23",
   "u:https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNVhKeUtualpfUDUwaGJoWi1DVEJUa3Y3UFhDajEwZ1kwbVF5dHF4SmswMkFDUTk0ZTFoS1c2VE9fTWp6V25YOVJvaE1aMkV0cXBPeHNGYlg0bEkta0dqQ1FBdFduZGxUTUlGMjFoWmV3ZWpOMXhYQ290QTZlTXlNcW16WnhEYWRtYlNfUnExWTIxR1VIb3lkUWZ4LWgxODExdVcxWm5nV2VDZkdHY2lGYjBMSEg3XzJKRm5pcU9kb0Z3VWNZLWpwVEZRNXJnaFNUdnVMWWtkYWJwRG8?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQXVydmJUSVVyNDBaSmwtNHpGOVBZcVcxVE81TVY5dU5xcTJIdThUR3lETTZDMEt4WHlUOTNVVkFsZEZXS1Z6clR2SEdZZUo1VUFxMU1zRjhqeHRGTXRqUUJRaTNDVUIyN0ZrSlZ0SG1sOGZJN3JXVmRGcUdOUk5qWjBZV2R6c2g4N1BMaGdPQnZDZkdXM3owN1V3c3hIbzM0aWF5OHN3TXM1NTBaQ2tRc3hmQ0pieG9DVnJmUUpqZGVWZzRzNlR0SzByYUlDR0JYUEF3VGxZT2NsTGs?oc=5": "2026-11-24",
   "u:https://news.google.com/rss/articles/CBMi2wFBVV95cUxNc0NFMlczYkpQVUF2V19UYnBmME51Vl83ZWEzU2hWb1kwMzJoYmpDZklkMVV5akZyM3A4TmlIemczSWNmVnBYQUVYRVctNXI4TXo3UFVPdjNuM2luRndvanJrZG5uTEs2RDBwWTJoRWFCcmRWNkFIR3d4cWZVdGs3NlRURFhXdlY4VkhYMktOSVZNTkZXU1ZuR0NnN0tzSVA4Vkx0S1c1Y3VISmpnX25mbHU2MmxiSjhMZWd6SFh0QThmTHhtNWc5Q2FfZHcyMm50bzFScmZ6YkxKcFE?oc=5": "2026-12-09",
