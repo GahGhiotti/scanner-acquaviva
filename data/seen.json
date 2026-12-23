@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-23T05:01:31+00:00",
-  "fonte:San Marino RTV": "2026-12-23T20:01:00+00:00",
-  "fonte:GiornaleSM": "2026-12-23T20:01:00+00:00",
-  "fonte:Insider": "2026-12-23T20:01:02+00:00",
-  "fonte:Libertas": "2026-12-23T20:01:03+00:00",
-  "fonte:Google News": "2026-12-23T20:01:05+00:00",
+  "fonte:San Marino RTV": "2026-12-23T21:01:08+00:00",
+  "fonte:GiornaleSM": "2026-12-23T21:01:08+00:00",
+  "fonte:Insider": "2026-12-23T21:01:20+00:00",
+  "fonte:Libertas": "2026-12-23T21:01:20+00:00",
+  "fonte:Google News": "2026-12-23T21:01:22+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-23T05:01:31+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-23T19:01:06+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-23T21:01:30+00:00"
  },
  "pubblicati": [
   {
@@ -135,7 +135,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-23T20:02:11+00:00",
+   "quando": "2026-12-23T21:01:52+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -148,9 +148,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 1
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
