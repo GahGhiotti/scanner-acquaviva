@@ -56,7 +56,7 @@ def raccogli(cfg: dict, memoria: Memoria, forza_arengo: bool) -> list[F.Articolo
                 continue
         except Exception as e:  # una fonte rotta non ferma le altre
             print(f"! {nome}: errore ({e})")
-            FONTI_IN_ERRORE[nome] = str(e)[:150]
+            FONTI_IN_ERRORE[nome] = spiega_errore_rete(str(e))
             continue
         nuova = f"fonte:{nome}" not in memoria.ultimo
         for art in trovati:
@@ -212,6 +212,29 @@ def avviso_doppione(sospetto: dict) -> str:
 
 FONTI_IN_ERRORE: dict[str, str] = {}
 GIRI_PRIMA_DI_AVVISARE = 3  # una fonte che non risponde per 3 giri di fila (3 ore)
+
+
+def spiega_errore_rete(errore: str) -> str:
+    """Errore tecnico di un sito → frase semplice in italiano."""
+    e = errore.lower()
+    m = re.search(r"\b([45]\d\d)\b", e)
+    if "timeout" in e or "timed out" in e or "connecttimeout" in e:
+        return "il sito non risponde (tempo scaduto)"
+    if "name or service" in e or "nameresolution" in e or "getaddrinfo" in e or "resolve" in e:
+        return "il sito non si trova (indirizzo non raggiungibile)"
+    if "connection refused" in e or "connection reset" in e or "connection aborted" in e:
+        return "il sito rifiuta la connessione"
+    if "ssl" in e or "certificate" in e:
+        return "il sito ha un problema con il certificato di sicurezza"
+    if m and m.group(1) in ("403", "401"):
+        return "il sito blocca l'accesso allo scanner"
+    if m and m.group(1) == "404":
+        return "la pagina non esiste più (forse il sito ha cambiato indirizzo)"
+    if m and m.group(1).startswith("5"):
+        return "il sito ha un guasto interno"
+    if "parse" in e or "xml" in e or "syntax" in e:
+        return "il sito risponde ma in un formato che lo scanner non riesce a leggere"
+    return "errore sconosciuto: " + errore[:80]
 
 
 def spiega_errore_telegram(errore: str) -> str:

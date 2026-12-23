@@ -54,3 +54,10 @@ def test_scarta_e_ripensaci(monkeypatch):
     assert premi("rip:k1", 2) == [] and ultimi_pulsanti() == ["pub:k1", "no:k1"]
     assert [a.titolo for a in premi("pub:k1", 3)] == ["T"] and ultimi_pulsanti() == []
     assert "k1" not in Mem.valutare_pendenti
+
+
+def test_errore_rete_in_italiano():
+    from scanner.__main__ import spiega_errore_rete
+    e = "HTTPSConnectionPool(host='www.interni.sm', port=443): Max retries exceeded (Caused by ConnectTimeoutError(...))"
+    assert spiega_errore_rete(e) == "il sito non risponde (tempo scaduto)"
+    assert "guasto" in spiega_errore_rete("503 Server Error: Service Unavailable")
