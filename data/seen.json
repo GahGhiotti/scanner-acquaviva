@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-24T01:01:56+00:00",
-  "fonte:San Marino RTV": "2026-12-24T09:01:03+00:00",
-  "fonte:GiornaleSM": "2026-12-24T09:01:03+00:00",
-  "fonte:Insider": "2026-12-24T09:01:05+00:00",
-  "fonte:Libertas": "2026-12-24T09:01:06+00:00",
-  "fonte:Google News": "2026-12-24T09:01:07+00:00",
+  "fonte:San Marino RTV": "2026-12-24T10:01:02+00:00",
+  "fonte:GiornaleSM": "2026-12-24T10:01:02+00:00",
+  "fonte:Insider": "2026-12-24T10:01:03+00:00",
+  "fonte:Libertas": "2026-12-24T10:01:04+00:00",
+  "fonte:Google News": "2026-12-24T10:01:06+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-24T01:01:56+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-24T09:01:09+00:00"
  },
@@ -135,7 +135,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-24T09:01:34+00:00",
+   "quando": "2026-12-24T10:02:14+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -148,7 +148,9 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {}
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
+  }
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -3462,6 +3464,7 @@
   "t:pesaro e urbino assalto esplosivo al bancomat di san costanzo per duemiladuecentocinquanta euro cinque condanne per diciotto anni e mezzo complessivi": "2026-11-26",
   "t:pesaro ecco l ala pivot c e chinellato da ruvo di puglia": "2026-12-23",
   "t:pesaro inchiesta sugli affidamenti diretti nei 129 vocali di santini e nelle intercettazioni gli sfoghi dell ex sindaco ricci e i timori sulla biosfera": "2026-12-09",
+  "t:pesaro incidente in strada della grancia due morti": "2026-12-24",
   "t:pesaro polemica politica sui ripetuti blackout elettrici in citta e apertura del nuovo sportello dell autorita portuale": "2026-11-28",
   "t:pesaro urbino diga del furlo svuotamento totale al via a gennaio per cercare riccardo branchini": "2026-12-23",
   "t:pesaro urbino e fano firmano l intesa per la candidatura a capitale europea della cultura 2033": "2026-12-14",
@@ -3555,6 +3558,7 @@
   "t:prima edizione del premio de sanctis san marino per la pace conferiti i riconoscimenti a tahani abbas e andrea riccardi": "2026-11-30",
   "t:prima puntata democragia a san marino figli desiderati figli possibili il divario che pesa sul futuro del paese dal serenissima sera": "2026-11-23",
   "t:prima vittoria in carriera per lara colturi nello slalom di grugl e in testa alla classifica di coppa del mondo": "2026-11-21",
+  "t:pro san marino augura buone feste alla repubblica": "2026-12-24",
   "t:pro san marino dalla spagna un monito per l europa e per san marino basta immigrazione incontrollata basta sudditanza alla ue": "2026-12-01",
   "t:pro san marino noi vi diremo ve lo avevamo detto": "2026-11-25",
   "t:problemi a trovare parcheggio la soluzione e stata ipotizzata da 5 studenti che hanno vinto un concorso all universita di san marino": "2026-12-09",
@@ -5015,6 +5019,7 @@
   "t:san marino tre donne e tre libri per raccontare come ricominciare a dogana la serata rinascere": "2026-11-26",
   "t:san marino tre nuovi ambasciatori accreditati hanno presentato le lettere credenziali agli ecc mi capitani reggenti": "2026-12-11",
   "t:san marino tre open day alla scuola superiore dal prossimo anno debutta il liceo delle scienze umane": "2026-11-20",
+  "t:san marino trent anni di rally per il pilota vagnini": "2026-12-24",
   "t:san marino trionfa alle regionali di beach bocce montecerreto vola al trofeo coni": "2026-11-20",
   "t:san marino truffa con le tessere smac denunciata una coppia di italiani": "2026-12-09",
   "t:san marino truffe telefoniche agli anziani sul titano la gendarmeria lancia un nuovo avviso": "2026-12-10",
@@ -5721,6 +5726,7 @@
   "t:verucchio 3 arrows presenta il report annuale tra memoria e futuro europeo": "2026-12-13",
   "t:verucchio al via paesaggi da cinema domenica la prima proiezione con loving vincent": "2026-11-27",
   "t:verucchio alla pinacoteca arriva l arte di nan lawson dall 8 dicembre al 14 febbraio in mostra i paesaggi da cinema": "2026-12-07",
+  "t:verucchio approvato il bilancio 2027 2029 da 2 5 milioni di opere pubbliche e tasse invariate": "2026-12-24",
   "t:verucchio dal 5 dicembre il cartellone viva il natale": "2026-12-05",
   "t:verucchio giornata internazionale dell infanzia e dell adolescenza municipio e centro civico illuminati": "2026-11-21",
   "t:verucchio l artista walter gasperoni dona l opera eco al comune": "2026-12-14",
@@ -6487,6 +6493,7 @@
   "u:https://giornalesm.com/pesaro-diramata-una-nuova-allerta-meteo-per-vento-forte-e-mareggiate-su-tutta-la-fascia-costiera-provinciale/": "2026-11-28",
   "u:https://giornalesm.com/pesaro-e-urbino-assalto-esplosivo-al-bancomat-di-san-costanzo-per-duemiladuecentocinquanta-euro-cinque-condanne-per-diciotto-anni-e-mezzo-complessivi/": "2026-11-26",
   "u:https://giornalesm.com/pesaro-inchiesta-sugli-affidamenti-diretti-nei-129-vocali-di-santini-e-nelle-intercettazioni-gli-sfoghi-dellex-sindaco-ricci-e-i-timori-sulla-biosfera/": "2026-12-09",
+  "u:https://giornalesm.com/pesaro-incidente-in-strada-della-grancia-due-morti/": "2026-12-24",
   "u:https://giornalesm.com/pesaro-polemica-politica-sui-ripetuti-blackout-elettrici-in-citta-e-apertura-del-nuovo-sportello-dellautorita-portuale/": "2026-11-28",
   "u:https://giornalesm.com/pesaro-urbino-diga-del-furlo-svuotamento-totale-al-via-a-gennaio-per-cercare-riccardo-branchini/": "2026-12-23",
   "u:https://giornalesm.com/pesaro-urbino-e-fano-firmano-lintesa-per-la-candidatura-a-capitale-europea-della-cultura-2033/": "2026-12-14",
@@ -6517,6 +6524,7 @@
   "u:https://giornalesm.com/prima-bottega-storica-fuori-dal-centro-cittadino-a-santarcangelo-premiato-il-negozio-della-famiglia-amati-presidio-della-comunita-dal-dopoguerra/": "2026-12-04",
   "u:https://giornalesm.com/prima-casa-a-prezzi-calmierati-a-san-marino-il-congresso-di-stato-avvia-la-ricognizione-sul-fabbisogno-abitativo-domande-fino-al-15-marzo-2027/": "2026-12-11",
   "u:https://giornalesm.com/prima-puntata-democragia-a-san-marino-figli-desiderati-figli-possibili-il-divario-che-pesa-sul-futuro-del-paese-dal-serenissima-sera/": "2026-11-23",
+  "u:https://giornalesm.com/pro-san-marino-augura-buone-feste-alla-repubblica/": "2026-12-24",
   "u:https://giornalesm.com/pro-san-marino-noi-vi-diremo-ve-lo-avevamo-detto/": "2026-11-25",
   "u:https://giornalesm.com/processo-al-killer-dei-cani-seconda-udienza-in-tribunale-sul-titano/": "2026-12-22",
   "u:https://giornalesm.com/processo-edi-giachi-a-ravenna-in-aula-il-video-cancellato-dellinvestimento/": "2026-12-10",
@@ -7247,6 +7255,7 @@
   "u:https://giornalesm.com/san-marino-torraccia-lo-scaricabarile-tutti-colpevoli-nessun-colpevole/": "2026-12-22",
   "u:https://giornalesm.com/san-marino-toto-wolff-insignito-dellonorificenza-di-santagata-apre-a-progetti-sul-titano/": "2026-12-09",
   "u:https://giornalesm.com/san-marino-tre-nuovi-ambasciatori-accreditati-hanno-presentato-le-lettere-credenziali-agli-ecc-mi-capitani-reggenti/": "2026-12-11",
+  "u:https://giornalesm.com/san-marino-trentanni-di-rally-per-il-pilota-vagnini/": "2026-12-24",
   "u:https://giornalesm.com/san-marino-truffe-telefoniche-agli-anziani-sul-titano-la-gendarmeria-lancia-un-nuovo-avviso/": "2026-12-10",
   "u:https://giornalesm.com/san-marino-tumore-al-pancreas-in-italia-il-nuovo-farmaco-diventa-gratuito-anche-liss-lo-garantira-ai-propri-assistiti/": "2026-12-06",
   "u:https://giornalesm.com/san-marino-turismo-ruco-cto-indicazioni-positive-e-21/": "2026-12-21",
@@ -7401,6 +7410,7 @@
   "u:https://giornalesm.com/vaticano-toffali-critica-il-ridimensionamento-della-figura-di-maria/": "2026-12-10",
   "u:https://giornalesm.com/verso-il-natale-tra-tradizioni-e-canti-popolari-appuntamento-domenica-13-dicembre-alle-16-a-canonica-di-santarcangelo-con-luva-grisa/": "2026-12-07",
   "u:https://giornalesm.com/verucchio-alla-pinacoteca-arriva-larte-di-nan-lawson-dall8-dicembre-al-14-febbraio-in-mostra-i-paesaggi-da-cinema/": "2026-12-07",
+  "u:https://giornalesm.com/verucchio-approvato-il-bilancio-2027-2029-da-25-milioni-di-opere-pubbliche-e-tasse-invariate/": "2026-12-24",
   "u:https://giornalesm.com/verucchio-dal-5-dicembre-il-cartellone-viva-il-natale/": "2026-12-05",
   "u:https://giornalesm.com/verucchio-giornata-internazionale-dellinfanzia-e-delladolescenza-municipio-e-centro-civico-illuminati/": "2026-11-21",
   "u:https://giornalesm.com/verucchio-lartista-walter-gasperoni-dona-lopera-eco-al-comune/": "2026-12-14",
