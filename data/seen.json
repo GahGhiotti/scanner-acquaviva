@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-24T01:01:56+00:00",
-  "fonte:San Marino RTV": "2026-12-24T10:01:02+00:00",
-  "fonte:GiornaleSM": "2026-12-24T10:01:02+00:00",
-  "fonte:Insider": "2026-12-24T10:01:03+00:00",
-  "fonte:Libertas": "2026-12-24T10:01:04+00:00",
-  "fonte:Google News": "2026-12-24T10:01:06+00:00",
+  "fonte:San Marino RTV": "2026-12-24T11:01:36+00:00",
+  "fonte:GiornaleSM": "2026-12-24T11:01:36+00:00",
+  "fonte:Insider": "2026-12-24T11:01:37+00:00",
+  "fonte:Libertas": "2026-12-24T11:01:38+00:00",
+  "fonte:Google News": "2026-12-24T11:01:39+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-24T01:01:56+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-24T09:01:09+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-24T11:02:17+00:00"
  },
  "pubblicati": [
   {
@@ -135,7 +135,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-24T10:02:14+00:00",
+   "quando": "2026-12-24T11:02:41+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -148,9 +148,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 1
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -1064,6 +1062,7 @@
   "t:condono edilizio ipotesi riapertura delle domande nel 2027": "2026-12-19",
   "t:condono edilizio maggioranza verso l intesa silenzio assenso per le pratiche ancora aperte": "2026-12-03",
   "t:condono edilizio raggiunto l accordo nel governo via libera di giuli": "2026-12-14",
+  "t:confartigianato e coldiretti consegnano una statuina del presepe al vescovo di rimini dopo la consegna al vescovo di san marino montefeltro": "2026-12-24",
   "t:confartigianato imprese rimini incontra la nuova comandante della capitaneria di porto": "2026-12-23",
   "t:confcommercio rimini premiati i vincitori della prima edizione del premio gianni indino": "2026-12-09",
   "t:conference league atalanta contro il mjallby per centrare gli ottavi di finale": "2026-12-17",
@@ -1378,6 +1377,7 @@
   "t:domenica 20 dicembre 2026 a domagnano un presepe vivente e una tombola benefica sosterranno il convento dei servi di maria di valdragone dopo i vandali": "2026-12-19",
   "t:domenica 22 novembre 2026 a villa verucchio si e tenuta l iniziativa contro la violenza sulle donne con la sindaca gobbi e il centro rompi il silenzio": "2026-11-24",
   "t:domenica 22 novembre 2026 mondaino ospita fossa tartufo venere mostra mercato del tartufo bianco apertura delle fosse musica mostre e visite ai musei": "2026-11-22",
+  "t:domenica 27 dicembre 2026 il cinema fulgor di rimini propone colazione e film con edward mani di forbice e chi ha incastrato roger rabbit dalle 10": "2026-12-24",
   "t:domenica c e la res ad acquaviva limardi noi affamate di riscatto": "2026-11-25",
   "t:donazione multiorgano nel pesarese grazie a una paziente di 65 anni": "2026-12-17",
   "t:donne private del futuro di giulia muratori": "2026-12-14",
@@ -2384,6 +2384,7 @@
   "t:kuwait due tecnici italiani uccisi in un attacco con droni erano nel paese per lavoro": "2026-11-27",
   "t:l afd conquista la sassonia anhalt weidel attacca la commissione europea": "2026-12-10",
   "t:l ai ha trovato una crepa nella crittografia di tutti i giorni il tempo per cambiarla si e accorciato": "2026-12-05",
+  "t:l altro piano mattei marcello bussi milano finanza scrive del sammarinese stiven muccioli e del suo investimento di 50 milioni in startup nel medio oriente e nord africa": "2026-12-24",
   "t:l ambasciatore del principato di monaco anne eastwood in visita a marlu": "2026-12-01",
   "t:l ambasciatrice del principato di monaco anne eastwood in visita a marlu": "2026-11-30",
   "t:l amica cina al top di marino cecchetti": "2026-12-23",
@@ -2856,6 +2857,7 @@
   "t:myrta confidential di maio e casini tra politica e vita privata stasera su san marino rtv": "2026-11-21",
   "t:n 52 cuore vita magazine dicembre 2025 dell ass cuore vita san marino l intervista al dott claudio vagnini direttore generale iss": "2026-12-17",
   "t:n 52 cuore vita magazine dicembre 2025 dell ass cuore vita san marino pagina 3 saluto del presidente dr sanzio castelli": "2026-12-10",
+  "t:n 52 cuore vita magazine dicembre 2025 dell ass cuore vita san marino un regalo di natale di 70 anni fa a cura del dr antonio morri medico chirurgo e studioso di storia sammarinese": "2026-12-24",
   "t:nanni fa doppietta un emozione ancora da realizzare record di selva e un obiettivo": "2026-11-20",
   "t:nasce giornalesm prima mattina ogni giorno alle 9 00 venti notizie su titano italia e mondo": "2026-11-29",
   "t:nasce il gelato del titano i gelatieri del territorio protagonisti di un nuovo progetto per sigep 2027": "2026-12-11",
@@ -6071,6 +6073,7 @@
   "u:https://giornalesm.com/concerto-di-natale-in-vaticano-anche-la-sammarinese-mara-verbena-tra-i-protagonisti-degli-allestimenti-per-papa-leone-xiv/": "2026-12-22",
   "u:https://giornalesm.com/concerto-emozioni-della-camerata-al-teatro-titano-domenica-29-novembre-alle-16-30-al-teatro-titano-di-san-marino/": "2026-11-24",
   "u:https://giornalesm.com/concorso-per-medici-di-pronto-soccorso-nellast-pesaro-urbino-solo-nove-candidati-per-dieci-posti/": "2026-12-18",
+  "u:https://giornalesm.com/confartigianato-e-coldiretti-consegnano-una-statuina-del-presepe-al-vescovo-di-rimini-dopo-la-consegna-al-vescovo-di-san-marino-montefeltro/": "2026-12-24",
   "u:https://giornalesm.com/confartigianato-imprese-rimini-incontra-la-nuova-comandante-della-capitaneria-di-porto/": "2026-12-23",
   "u:https://giornalesm.com/conservatorio-giuseppe-verdi-di-ravenna-in-stallo-il-comune-scrive-al-ministero/": "2026-12-14",
   "u:https://giornalesm.com/consiglio-gerande-e-generale-dallassistenza-agli-anziani-al-mondo-dei-motori-definite-le-priorita-di-san-marino-per-il-2027/": "2026-12-23",
@@ -6144,6 +6147,7 @@
   "u:https://giornalesm.com/domenica-20-dicembre-2026-a-domagnano-un-presepe-vivente-e-una-tombola-benefica-sosterranno-il-convento-dei-servi-di-maria-di-valdragone-dopo-i-vandali/": "2026-12-19",
   "u:https://giornalesm.com/domenica-22-novembre-2026-a-villa-verucchio-si-e-tenuta-liniziativa-contro-la-violenza-sulle-donne-con-la-sindaca-gobbi-e-il-centro-rompi-il-silenzio/": "2026-11-24",
   "u:https://giornalesm.com/domenica-22-novembre-2026-mondaino-ospita-fossa-tartufo-venere-mostra-mercato-del-tartufo-bianco-apertura-delle-fosse-musica-mostre-e-visite-ai-musei/": "2026-11-22",
+  "u:https://giornalesm.com/domenica-27-dicembre-2026-il-cinema-fulgor-di-rimini-propone-colazione-e-film-con-edward-mani-di-forbice-e-chi-ha-incastrato-roger-rabbit-dalle-10/": "2026-12-24",
   "u:https://giornalesm.com/donazione-multiorgano-nel-pesarese-grazie-a-una-paziente-di-65-anni/": "2026-12-17",
   "u:https://giornalesm.com/dove-vai-a-capodanno-ovviamente-al-piccolo-ecco-il-super-menu/": "2026-12-23",
   "u:https://giornalesm.com/due-arresti-e-otto-denunce-per-reati-predatori-operazione-straordinaria-dei-carabinieri-di-cesenatico/": "2026-11-27",
@@ -6344,6 +6348,7 @@
   "u:https://giornalesm.com/la-scuderia-san-marino-fa-il-pieno-di-podi-al-rally-del-brunello/": "2026-12-04",
   "u:https://giornalesm.com/la-segnalazione-domagnano-panchine-deteriorate-al-campo-sportivo-la-segnalazione-per-la-sicurezza-dei-bambini/": "2026-12-17",
   "u:https://giornalesm.com/la-vigilia-di-natale-alla-locanda-de-borg-e-tutta-di-mare/": "2026-12-10",
+  "u:https://giornalesm.com/laltro-piano-mattei-marcello-bussi-milano-finanza-scrive-del-sammarinese-stiven-muccioli-e-del-suo-investimento-di-50-milioni-in-startup-nel-medio-oriente-e-nord-africa/": "2026-12-24",
   "u:https://giornalesm.com/lamico-del-15enne-di-urbania-conferma-il-bullismo-subito-prima-dellaggressione/": "2026-12-15",
   "u:https://giornalesm.com/lampadari-e-punti-luce-con-il-passepartout-la-luce-giusta-cambia-una-stanza/": "2026-12-07",
   "u:https://giornalesm.com/lapprofondimento-kimi-fron-here-si-e-rivelato-uno-straordinario-spot-per-promuovere-san-marino-anche-oltre-gli-oceani/": "2026-12-23",
@@ -6429,6 +6434,7 @@
   "u:https://giornalesm.com/morte-di-madre-e-figlia-a-pietracatella-labitazione-bonificata-dalligiene-pubblica-prima-dellarrivo-della-squadra-mobile-portati-via-due-sacchi/": "2026-12-02",
   "u:https://giornalesm.com/motus-il-paese-ha-bisogno-di-risposte-non-di-provocazioni-e-questioni-personali-san-marino/": "2026-11-25",
   "u:https://giornalesm.com/n-52-cuore-vita-magazine-dicembre-2025-dellass-cuore-vita-san-marino-lintervista-al-dott-claudio-vagnini-direttore-generale-iss/": "2026-12-17",
+  "u:https://giornalesm.com/n-52-cuore-vita-magazine-dicembre-2025-dellass-cuore-vita-san-marino-un-regalo-di-natale-di-70-anni-fa-a-cura-del-dr-antonio-morri-medico-chirurgo-e-studioso-di-storia-sam/": "2026-12-24",
   "u:https://giornalesm.com/nasce-giornalesm-prima-mattina-ogni-giorno-alle-900-venti-notizie-su-titano-italia-e-mondo/": "2026-11-29",
   "u:https://giornalesm.com/nasce-il-liceo-delle-scienze-umane-e-si-completa-il-triennio-tecnico-tecnologico-tutte-le-novita-agli-open-day-della-scuola-superiore-di-san-marino/": "2026-11-20",
   "u:https://giornalesm.com/natale-2026-catalogo-dei-prodotti-delle-monache-delladorazione-perpetua-di-pietrarubbia-e-san-marino/": "2026-11-23",
