@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-24T01:01:56+00:00",
-  "fonte:San Marino RTV": "2026-12-24T20:00:58+00:00",
-  "fonte:GiornaleSM": "2026-12-24T20:00:58+00:00",
-  "fonte:Insider": "2026-12-24T20:00:59+00:00",
-  "fonte:Libertas": "2026-12-24T20:01:00+00:00",
-  "fonte:Google News": "2026-12-24T20:01:02+00:00",
+  "fonte:San Marino RTV": "2026-12-24T21:01:00+00:00",
+  "fonte:GiornaleSM": "2026-12-24T21:01:00+00:00",
+  "fonte:Insider": "2026-12-24T21:01:02+00:00",
+  "fonte:Libertas": "2026-12-24T21:01:04+00:00",
+  "fonte:Google News": "2026-12-24T21:01:05+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-24T01:01:56+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-24T20:01:03+00:00"
  },
@@ -135,7 +135,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-24T20:01:24+00:00",
+   "quando": "2026-12-24T21:02:12+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -148,7 +148,9 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {}
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
+  }
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -4790,6 +4792,7 @@
   "t:san marino litigio lonfernini zeppa ecco il video dell intervento di lonfernini che ha scatenato zeppa": "2026-11-28",
   "t:san marino lonfernini a podgorica per la conferenza del consiglio d europa sull istruzione": "2026-12-04",
   "t:san marino lorenzo bugli dc riferisce sui lavori della cosac e sollecita un confronto rapido sulle norme di cybersicurezza per l accordo ue": "2026-12-14",
+  "t:san marino lotteria di natale bsm 2026 i biglietti vincenti": "2026-12-24",
   "t:san marino lu santo jullare francesco matthias martelli porta in scena il san francesco di dario fo e franca rame": "2026-11-30",
   "t:san marino luce e gas fino al 30 novembre per passare alla tariffa fissa": "2026-11-27",
   "t:san marino lunedi 23 novembre firma del protocollo d intesa tra aass e acea": "2026-11-21",
@@ -7197,6 +7200,7 @@
   "u:https://giornalesm.com/san-marino-litigio-lonfernini-zeppa-ecco-il-video-dellintervento-di-lonfernini-che-ha-scatenato-zeppa/": "2026-11-28",
   "u:https://giornalesm.com/san-marino-lopposizione-assetata-di-polemiche-e-lacqua-che-bevitori-ha-finalmente-portato-a-casa-e-nelle-fabbriche/": "2026-11-21",
   "u:https://giornalesm.com/san-marino-lorenzo-bugli-dc-riferisce-sui-lavori-della-cosac-e-sollecita-un-confronto-rapido-sulle-norme-di-cybersicurezza-per-laccordo-ue/": "2026-12-14",
+  "u:https://giornalesm.com/san-marino-lotteria-di-natale-bsm-2026-i-biglietti-vincenti/": "2026-12-24",
   "u:https://giornalesm.com/san-marino-lu-santo-jullare-francesco-matthias-martelli-porta-in-scena-il-san-francesco-di-dario-fo-e-franca-rame/": "2026-11-30",
   "u:https://giornalesm.com/san-marino-lufficio-del-lavoro-cerca-una-nuova-sede-dal-serenissima-sera/": "2026-11-27",
   "u:https://giornalesm.com/san-marino-lultima-copia-del-serenissima-sera/": "2026-12-01",
