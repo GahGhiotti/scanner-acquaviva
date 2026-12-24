@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-24T01:01:56+00:00",
-  "fonte:San Marino RTV": "2026-12-24T18:55:10+00:00",
-  "fonte:GiornaleSM": "2026-12-24T18:55:10+00:00",
-  "fonte:Insider": "2026-12-24T18:55:11+00:00",
-  "fonte:Libertas": "2026-12-24T18:55:13+00:00",
-  "fonte:Google News": "2026-12-24T18:55:14+00:00",
+  "fonte:San Marino RTV": "2026-12-24T19:00:57+00:00",
+  "fonte:GiornaleSM": "2026-12-24T19:00:57+00:00",
+  "fonte:Insider": "2026-12-24T19:00:58+00:00",
+  "fonte:Libertas": "2026-12-24T19:00:59+00:00",
+  "fonte:Google News": "2026-12-24T19:01:01+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-24T01:01:56+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-24T17:01:07+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-24T19:01:14+00:00"
  },
  "pubblicati": [
   {
@@ -135,7 +135,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-24T18:56:30+00:00",
+   "quando": "2026-12-24T19:01:36+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -148,9 +148,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 2
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -2932,6 +2930,7 @@
   "t:natale gentile 2026 consegnati i doni ai piccoli pazienti della pediatria di pesaro": "2026-12-22",
   "t:natale gianni toffali contesta il cardinale zuppi gesu bambino profugo una lettura da zelig che non regge sul piano storico e teologico": "2026-12-21",
   "t:natale il caro prezzi accorcia il menu una famiglia su tre rinuncia ad almeno una portata": "2026-12-19",
+  "t:natale il messaggio dei capitani reggenti unita vicinanza e fiducia nel futuro della nostra repubblica": "2026-12-24",
   "t:natale la solidarieta si trasforma in speranza torna la campagna di raccolta fondi di aslem": "2026-11-25",
   "t:natale nel cuore della valconca dal 5 dicembre al 6 gennaio morciano si veste a festa con la pista di pattinaggio concerti spettacoli e laboratori per tutta la famiglia": "2026-12-04",
   "t:natale nel messaggio della reggenza i valori il futuro e un pensiero a chi e solo": "2026-12-24",
@@ -8151,6 +8150,7 @@
   "u:https://insider.sm/natale-delle-meraviglie-san-marino-si-prepara-al-ponte-dellimmacolata-quattro-giorni-di-musica-spettacoli-e-mercatini/": "2026-12-03",
   "u:https://insider.sm/natale-delle-meraviglie-spazio-alla-solidarieta-con-i-mercatini-delle-associazioni-sammarinesi/": "2026-11-30",
   "u:https://insider.sm/natale-il-caro-prezzi-accorcia-il-menu-una-famiglia-su-tre-rinuncia-ad-almeno-una-portata/": "2026-12-19",
+  "u:https://insider.sm/natale-il-messaggio-dei-capitani-reggenti-unita-vicinanza-e-fiducia-nel-futuro-della-nostra-repubblica/": "2026-12-24",
   "u:https://insider.sm/natale-sotto-la-neve-negli-usa-maltempo-e-disagi-per-milioni-di-viaggiatori/": "2026-12-22",
   "u:https://insider.sm/nazionale-femminile-oggi-san-marino-sfida-gibilterra-ad-acquaviva/": "2026-12-05",
   "u:https://insider.sm/nero-marino-il-pecorino-a-buccia-nera-della-fabbrica-sammarinese/": "2026-11-30",
