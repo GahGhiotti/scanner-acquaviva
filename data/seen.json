@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-24T22:01:56+00:00",
-  "fonte:San Marino RTV": "2026-12-25T17:01:37+00:00",
-  "fonte:GiornaleSM": "2026-12-25T17:01:37+00:00",
-  "fonte:Insider": "2026-12-25T17:01:38+00:00",
-  "fonte:Libertas": "2026-12-25T17:01:39+00:00",
-  "fonte:Google News": "2026-12-25T17:01:40+00:00",
+  "fonte:San Marino RTV": "2026-12-25T18:01:02+00:00",
+  "fonte:GiornaleSM": "2026-12-25T18:01:03+00:00",
+  "fonte:Insider": "2026-12-25T18:01:04+00:00",
+  "fonte:Libertas": "2026-12-25T18:01:05+00:00",
+  "fonte:Google News": "2026-12-25T18:01:06+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-24T22:01:56+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-25T16:02:35+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-25T18:01:12+00:00"
  },
  "pubblicati": [
   {
@@ -60,7 +60,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-25T17:02:49+00:00",
+   "quando": "2026-12-25T18:01:36+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -73,9 +73,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 1
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -347,6 +345,7 @@
   "t:allerta meteo per domenica 22 novembre 2026": "2026-11-21",
   "t:allerta smog estesa da domani a tutta la regione incluse rimini e forli cesena": "2026-12-11",
   "t:allevamento di maiolo comitato e verdi a confronto perizia indipendente sulla superficie netta di pascolo da li passano capi e bilancio dell azoto": "2026-12-15",
+  "t:alta valmarecchia i babbi natale in moto portano la festa nella vallata": "2026-12-25",
   "t:alto reno terme caos in pronto soccorso ferisce due carabinieri e viene trovato con due coltelli nello zaino arrestato un 32enne": "2026-12-22",
   "t:altro colpo della virtus arriva il 23enne de santis": "2026-11-20",
   "t:alvisi rimini si sta adeguando e modernizzando auspichiamo una collaborazione con la fsgc": "2026-12-22",
@@ -1206,6 +1205,7 @@
   "t:dacia senza frontiere san marino alla festa nazionale della romania": "2026-12-08",
   "t:dagli sbuffi all entusiasmo di don luca bernardi": "2026-11-23",
   "t:dai classici latini alla fantascienza cyberpunk i prossimi appuntamenti culturali promossi dalla biblioteca comunale di bellaria igea marina": "2026-12-02",
+  "t:dal 1 gennaio cambia tutto pos fatture case e saldi": "2026-12-25",
   "t:dal 2 al 4 dicembre una rappresentanza di attiva mente tornera a bruxelles per partecipare all european day of persons with disabilities 2026": "2026-12-02",
   "t:dal 22 novembre a gennaio il cartellone votes for women a santarcangelo spettacoli proiezioni e iniziative contro la violenza sulle donne": "2026-11-21",
   "t:dal centro storico a viserba anthea realizzera opere di manutenzione da 60mila euro nei due mercati comunali di rimini": "2026-12-01",
@@ -5689,6 +5689,7 @@
   "t:urbania 15enne accoltella un compagno di scuola ferita anche un insegnante": "2026-12-11",
   "t:urbania accoltella un compagno di scuola e ferisce la prof arrestato il 15enne": "2026-12-13",
   "t:urbania il racconto del fotografo sopravvissuto alla caduta sul ghiaccio vivo per miracolo ma sui social solo odio": "2026-12-04",
+  "t:urbi et orbi di natale e ora che l uomo si svegli": "2026-12-25",
   "t:urbino incidente mortale sul lavoro a montefelcino condanne per 7 anni ai titolari delle imprese": "2026-12-23",
   "t:urbino pesaro e fano insieme verso la candidatura a capitale europea della cultura 2033": "2026-12-11",
   "t:usa corsa contro il tempo per evitare un nuovo shutdown": "2026-11-28",
@@ -7755,6 +7756,7 @@
   "u:https://insider.sm/da-elton-john-ai-queen-la-corale-san-marino-festeggia-il-natale-con-back-to-england/": "2026-12-08",
   "u:https://insider.sm/da-san-marino-al-congo-attiva-mente-chiude-lanno-nel-segno-della-solidarieta/": "2026-12-15",
   "u:https://insider.sm/da-san-marino-al-congo-creme-solari-e-scuola-per-250-bambini/": "2026-12-15",
+  "u:https://insider.sm/dal-1-gennaio-cambia-tutto-pos-fatture-case-e-saldi/": "2026-12-25",
   "u:https://insider.sm/dalle-missioni-internazionali-alla-gendarmeria-il-generale-zuccarelli-si-racconta-in-tv/": "2026-12-15",
   "u:https://insider.sm/dalleuropa-alla-casa-tutte-le-partite-aperte-per-san-marino-nel-2027/": "2026-12-21",
   "u:https://insider.sm/dario-amodei-e-la-persona-dellanno-2026-secondo-il-time/": "2026-12-11",
@@ -10903,6 +10905,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/a-roberto-sergio-il-premio-italia-informa-2026-a298793": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/italia-c7/accoltellamento-a-scuola-arrestato-il-15enne-per-duplice-tentato-omicidio-a299757": "2026-12-12",
   "u:https://www.sanmarinortv.sm/news/italia-c7/adescava-ragazzini-sui-social-procura-di-rimini-chiede-9-anni-di-reclusione-per-26enne-a299339": "2026-12-02",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/alta-valmarecchia-i-babbi-natale-in-moto-portano-la-festa-nella-vallata-a300291": "2026-12-25",
   "u:https://www.sanmarinortv.sm/news/italia-c7/amarcort-al-via-a-rimini-oltre-200-cortometraggi-in-gara-premio-a-luigi-serafini-a298907": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/italia-c7/arresto-per-spaccio-a-riccione-sequestrati-oltre-230-grammi-di-droga-a299382": "2026-12-03",
   "u:https://www.sanmarinortv.sm/news/italia-c7/assalto-alla-gioielleria-pesaresi-di-viserbella-ladri-messi-in-fuga-da-una-vicina-foto-a299740": "2026-12-12",
@@ -11084,6 +11087,7 @@
   "u:https://www.sanmarinortv.sm/news/mondo-c8/ucraina-offensiva-di-droni-sulla-russia-la-lituania-rafforza-il-confine-con-kaliningrad-a299315": "2026-12-02",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/ucraina-scontro-tra-russia-ed-europa-sulla-presunta-telefonata-macron-burnham-a299412": "2026-12-04",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/ucraina-strage-di-civili-alla-vigilia-della-tregua-almeno-15-morti-a300247": "2026-12-23",
+  "u:https://www.sanmarinortv.sm/news/mondo-c8/urbi-et-orbi-di-natale-e-ora-che-l-uomo-si-svegli-a300290": "2026-12-25",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/whatsapp-instagram-e-facebook-down-disservizi-in-tutto-il-mondo-a299802": "2026-12-14",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/yemen-e-arabia-saudita-houthi-all-attacco-su-piu-fronti-a300252": "2026-12-24",
   "u:https://www.sanmarinortv.sm/news/politica-c2/25-novembre-i-capitani-reggenti-donne-non-siete-sole-a299028": "2026-11-25",
