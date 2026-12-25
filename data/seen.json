@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-24T22:01:56+00:00",
-  "fonte:San Marino RTV": "2026-12-25T07:01:05+00:00",
-  "fonte:GiornaleSM": "2026-12-25T07:01:05+00:00",
-  "fonte:Insider": "2026-12-25T07:01:07+00:00",
-  "fonte:Libertas": "2026-12-25T07:01:08+00:00",
-  "fonte:Google News": "2026-12-25T07:01:09+00:00",
+  "fonte:San Marino RTV": "2026-12-25T08:01:07+00:00",
+  "fonte:GiornaleSM": "2026-12-25T08:01:07+00:00",
+  "fonte:Insider": "2026-12-25T08:01:09+00:00",
+  "fonte:Libertas": "2026-12-25T08:01:10+00:00",
+  "fonte:Google News": "2026-12-25T08:01:11+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-24T22:01:56+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-25T07:01:46+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-25T08:01:13+00:00"
  },
  "pubblicati": [
   {
@@ -135,7 +135,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-25T07:02:09+00:00",
+   "quando": "2026-12-25T08:01:39+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -3988,6 +3988,7 @@
   "t:rimini piano da 40 milioni per lo sport stadio romeo neri fino a 12mila posti e nuovo polo per l atletica": "2026-12-18",
   "t:rimini picchia la madre invalida 50enne in carcere": "2026-11-25",
   "t:rimini polizia ferroviaria salva un 34enne sui binari": "2026-12-14",
+  "t:rimini pranzo di natale solidale alla colonia stella maris": "2026-12-25",
   "t:rimini pretende di essere servito gratis e minaccia di morte un ristoratore di marina centro denunciato per estorsione": "2026-12-24",
   "t:rimini prima per laureati l entroterra accelera": "2026-12-17",
   "t:rimini processo misano connection assoluzione definitiva nell appello bis per l avvocato guglielmo guerra e gli altri due imputati": "2026-12-10",
@@ -4122,6 +4123,7 @@
   "t:salute dei bambini nei primi due anni di vita san marino avvia la nuova indagine": "2026-11-23",
   "t:salute e benessere 3 000 occupati e 484 milioni di fatturato": "2026-12-02",
   "t:salute e festivita in crescita casi di influenza e covid": "2026-12-23",
+  "t:salute l oms chiude il 2026 con 12 buone notizie dal mondo": "2026-12-25",
   "t:salute nella prima infanzia a gennaio 2027 parte a san marino la nuova sorveglianza 0 2 anni": "2026-11-23",
   "t:salvini dopo il voto in spagna una diversa maggioranza a bruxelles e possibile": "2026-12-08",
   "t:sammarinesi all estero 40 anni di amicizia tra il comune di froges e il castello di acquaviva": "2026-11-21",
@@ -5657,6 +5659,7 @@
   "t:u17 san marino sfiora l impresa ma l ungheria si impone 3 2 all 87": "2026-11-20",
   "t:ucraina carita senza confini completa la nona spedizione di aiuti consegnati 44 pallet di materiale": "2026-12-23",
   "t:ucraina il m5s frena sulla proposta di avs resta la distanza sulle armi": "2026-12-18",
+  "t:ucraina la tregua di natale regge a meta scade stasera": "2026-12-25",
   "t:ucraina londra e parigi smentiscono la telefonata tra macron e burnham": "2026-12-05",
   "t:ucraina merz annuncia canali di dialogo con mosca dopo il vertice di berlino": "2026-11-20",
   "t:ucraina offensiva di droni sulla russia la lituania rafforza il confine con kaliningrad": "2026-12-02",
@@ -8262,6 +8265,7 @@
   "u:https://insider.sm/rimini-passano-con-il-semaforo-rosso-quasi-6-500-automobilisti-multati-in-undici-mesi/": "2026-11-26",
   "u:https://insider.sm/rimini-piange-gian-luigi-rinaldi-il-prof-che-ha-cresciuto-generazioni-di-cestisti/": "2026-12-10",
   "u:https://insider.sm/rimini-piano-da-40-milioni-per-lo-sport-stadio-romeo-neri-fino-a-12mila-posti-e-nuovo-polo-per-latletica/": "2026-12-18",
+  "u:https://insider.sm/rimini-pranzo-di-natale-solidale-alla-colonia-stella-maris/": "2026-12-25",
   "u:https://insider.sm/rimini-pugile-arrestato-in-lettonia-accusato-di-aver-organizzato-sabotaggi-per-conto-dei-servizi-segreti-russi/": "2026-12-22",
   "u:https://insider.sm/rimini-riaperto-il-ponte-di-tiberio-dopo-i-lavori-di-restauro/": "2026-12-05",
   "u:https://insider.sm/rimini-rinasce-lo-storico-paradiso-sul-colle-di-covignano-un-nuovo-spazio-per-arte-cultura-e-imprese/": "2026-11-27",
@@ -8278,6 +8282,7 @@
   "u:https://insider.sm/rossini-psd-san-marino-si-candidi-alla-sperimentazione-delleuro-digitale-coinvolgiamo-i-privati-negli-investimenti-strategici/": "2026-12-16",
   "u:https://insider.sm/sabato-libero-alle-medie-san-marino-approva-la-settimana-corta/": "2026-12-23",
   "u:https://insider.sm/salute-e-benessere-3-000-occupati-e-484-milioni-di-fatturato/": "2026-12-02",
+  "u:https://insider.sm/salute-loms-chiude-il-2026-con-12-buone-notizie-dal-mondo/": "2026-12-25",
   "u:https://insider.sm/salvini-dopo-il-voto-in-spagna-una-diversa-maggioranza-a-bruxelles-e-possibile/": "2026-12-08",
   "u:https://insider.sm/san-marino-120mila-euro-per-celebrare-il-campione-del-mondo-kimi-antonelli/": "2026-12-07",
   "u:https://insider.sm/san-marino-120mila-euro-per-la-festa-di-kimi-antonelli-rf-attacca-il-governo-dei-fanfaroni/": "2026-12-07",
@@ -8659,6 +8664,7 @@
   "u:https://insider.sm/tumore-del-pancreas-via-libera-dellaifa-al-daraxonrasib-a-carico-del-servizio-sanitario/": "2026-12-04",
   "u:https://insider.sm/tutela-degli-animali-premiata-lapas-al-pet-friendly-gala-di-montescudo/": "2026-12-14",
   "u:https://insider.sm/ucraina-il-m5s-frena-sulla-proposta-di-avs-resta-la-distanza-sulle-armi/": "2026-12-18",
+  "u:https://insider.sm/ucraina-la-tregua-di-natale-regge-a-meta-scade-stasera/": "2026-12-25",
   "u:https://insider.sm/ucraina-londra-e-parigi-smentiscono-la-telefonata-tra-macron-e-burnham/": "2026-12-05",
   "u:https://insider.sm/ucraina-merz-annuncia-canali-di-dialogo-con-mosca-dopo-il-vertice-di-berlino/": "2026-11-20",
   "u:https://insider.sm/ucraina-parigi-e-londra-smentiscono-la-presunta-telefonata-tra-macron-e-burnham/": "2026-12-05",
