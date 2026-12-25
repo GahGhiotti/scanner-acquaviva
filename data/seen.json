@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-24T22:01:56+00:00",
-  "fonte:San Marino RTV": "2026-12-25T14:52:25+00:00",
-  "fonte:GiornaleSM": "2026-12-25T14:52:25+00:00",
-  "fonte:Insider": "2026-12-25T14:52:26+00:00",
-  "fonte:Libertas": "2026-12-25T14:52:27+00:00",
-  "fonte:Google News": "2026-12-25T14:52:28+00:00",
+  "fonte:San Marino RTV": "2026-12-25T15:00:56+00:00",
+  "fonte:GiornaleSM": "2026-12-25T15:00:56+00:00",
+  "fonte:Insider": "2026-12-25T15:00:57+00:00",
+  "fonte:Libertas": "2026-12-25T15:00:59+00:00",
+  "fonte:Google News": "2026-12-25T15:01:00+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-24T22:01:56+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-25T14:01:08+00:00"
  },
@@ -60,7 +60,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-25T14:53:34+00:00",
+   "quando": "2026-12-25T15:02:12+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -74,7 +74,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 1
+   "Ordinanze Affari Interni": 2
   }
  },
  "visti": {
@@ -2579,6 +2579,7 @@
   "t:le nazionali sammarinesi under 15 e 16 in campo ad acquaviva": "2026-11-21",
   "t:le partite aperte per san marino nel 2027": "2026-12-21",
   "t:le pistole sexy del punk anarchico anni 70 80 e novanta": "2026-12-17",
+  "t:le piu grandi squadre nba della storia": "2026-12-25",
   "t:le specie di storione del caviale e come si leggono in etichetta": "2026-12-08",
   "t:le terre nostre di tondelli": "2026-12-10",
   "t:legge di bilancio avviata la votazione dell articolato": "2026-12-16",
@@ -2607,7 +2608,9 @@
   "t:lorenzo cheli grande protagonista al mugello secondo posto sotto il diluvio nel campionato italiano aci esport": "2026-12-01",
   "t:lotta alla disinformazione in una tavola rotonda a confronto san marino e polonia": "2026-11-20",
   "t:lotta alla plastica l aass rilancia le case dell acqua nei castelli di san marino": "2026-12-17",
+  "t:lotteria di natale bsm 2026 i biglietti vincenti": "2026-12-25",
   "t:lotteria di natale bsm ecco gli otto biglietti vincenti": "2026-12-25",
+  "t:lotteria di natale bsm ecco tutti i biglietti vincenti": "2026-12-25",
   "t:luca lazzari psd il mercato unico europeo ci apre delle possibilita nuove": "2026-11-24",
   "t:luce e gas il 30 novembre scade il termine per passare alla tariffa fissa la tabella esplicativa di csdl e sportello consumatori": "2026-11-28",
   "t:luce e gas l eventuale passaggio alla tariffa fissa va fatto entro il 30 novembre 2026": "2026-11-27",
@@ -5711,6 +5714,7 @@
   "t:usl primo sindacato e chiede il contratto subito": "2026-12-20",
   "t:va a forli il derby con la fortitudo dilaga rimini contro cento crisi vl pesaro livorno allunga in vetta": "2026-12-21",
   "t:vado italiano di 50 anni arrestato dopo aggressione all ex compagna": "2026-12-08",
+  "t:valanga al passo fedaia auto sommersa dalla neve illese le due persone a bordo": "2026-12-25",
   "t:valdagno auto pirata travolge una donna incinta e la figlia di un anno gravissima la madre caccia al conducente": "2026-12-04",
   "t:valdragone ospita il seminario nazionale degli educatori di azione cattolica": "2026-11-20",
   "t:valdragone si ribalta il rimorchio di un autoarticolato all uscita del consorzio capa carico di granoturco e farina di soia sulla carreggiata nessun ferito san marino": "2026-12-03",
@@ -10225,6 +10229,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/le-finali-del-tour-music-fest-tornano-a-san-marino-dal-21-al-29-novembre-a298787": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/lettere-credenziali-6-nuovi-ambasciatori-accreditati-sul-titano-a299663": "2026-12-10",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/lotta-alla-disinformazione-in-una-tavola-rotonda-a-confronto-san-marino-e-polonia-a298804": "2026-11-20",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/lotteria-di-natale-bsm-ecco-tutti-i-biglietti-vincenti-a300287": "2026-12-25",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/maltempo-allerta-arancione-in-romagna-per-vento-forte-raffiche-fino-a-88-km-h-a298617": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/maltempo-piogge-e-neve-sull-italia-nuova-perturbazione-in-arrivo-nel-weekend-a300047": "2026-12-18",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/meteo-natale-a-san-marino-temperature-in-calo-ma-cielo-sereno-a300126": "2026-12-21",
@@ -10534,6 +10539,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/libera-carovita-bollette-e-servizi-affrontare-i-problemi-con-serieta-e-concretezza-a299169": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/libera-giornata-internazionale-delle-persone-con-disabilita-i-progressi-di-san-marino-e-le-sfide-aperte-verso-la-piena-inclusione-a299361": "2026-12-02",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/liste-d-attesa-la-soluzione-gia-esiste-ma-chi-lo-sa-a299469": "2026-12-05",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/lotteria-di-natale-bsm-2026-i-biglietti-vincenti-a300286": "2026-12-25",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/luce-e-gas-l-eventuale-passaggio-alla-tariffa-fissa-va-fatto-entro-il-30-novembre-2026-a299105": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/luigi-mastrangelo-sfida-stefano-corti-nell-ultima-puntata-di-sfida-impossibile-a-san-marino-sabato-19-dicembre-alle-14-20-su-italia-1-a299969": "2026-12-17",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/maestri-e-allievi-una-sola-orchestra-l-istituto-musicale-sammarinese-festeggia-santa-cecilia-e-apre-il-nuovo-anno-a298838": "2026-11-21",
@@ -11029,6 +11035,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/uomo-trovato-morto-in-auto-a-riccione-indagano-i-carabinieri-a299859": "2026-12-14",
   "u:https://www.sanmarinortv.sm/news/italia-c7/urbania-15enne-accoltella-un-compagno-di-scuola-ferita-anche-un-insegnante-a299731": "2026-12-11",
   "u:https://www.sanmarinortv.sm/news/italia-c7/urbino-pesaro-e-fano-insieme-verso-la-candidatura-a-capitale-europea-della-cultura-2033-a299702": "2026-12-11",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/valanga-al-passo-fedaia-auto-sommersa-dalla-neve-illese-le-due-persone-a-bordo-a300284": "2026-12-25",
   "u:https://www.sanmarinortv.sm/news/italia-c7/vernice-sui-manifestanti-inammissibile-l-emendamento-di-fratelli-d-italia-a298947": "2026-11-24",
   "u:https://www.sanmarinortv.sm/news/italia-c7/viene-fermato-e-rompe-il-naso-al-poliziotto-con-una-gomitata-arrestato-a298871": "2026-11-22",
   "u:https://www.sanmarinortv.sm/news/italia-c7/voto-fuori-sede-il-governo-non-sta-informando-a299838": "2026-12-14",
@@ -11282,6 +11289,7 @@
   "u:https://www.sanmarinortv.sm/sport/basket-c18/la-pallacanestro-titano-cade-in-casa-66-58-contro-lugo-non-bastano-24-punti-di-fusco-a299191": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/la-pallacanestro-titano-torna-a-vincere-a299495": "2026-12-06",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/la-vl-libera-pini-il-contratto-del-lungo-non-sara-rinnovato-a299168": "2026-11-29",
+  "u:https://www.sanmarinortv.sm/sport/basket-c18/le-piu-grandi-squadre-nba-della-storia-a300285": "2026-12-25",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/matteo-tambone-lascia-pesaro-e-va-a-pistoia-a298977": "2026-11-24",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/nuovo-acquisto-per-la-pallacanestro-titano-arriva-mathias-cadiman-a299725": "2026-12-11",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/pallacanestro-titano-sconfitta-al-supplementare-da-modena-a299801": "2026-12-13",
