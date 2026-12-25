@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-24T22:01:56+00:00",
-  "fonte:San Marino RTV": "2026-12-25T05:01:31+00:00",
-  "fonte:GiornaleSM": "2026-12-25T05:01:31+00:00",
-  "fonte:Insider": "2026-12-25T05:01:34+00:00",
-  "fonte:Libertas": "2026-12-25T05:01:35+00:00",
-  "fonte:Google News": "2026-12-25T05:01:36+00:00",
+  "fonte:San Marino RTV": "2026-12-25T06:01:03+00:00",
+  "fonte:GiornaleSM": "2026-12-25T06:01:03+00:00",
+  "fonte:Insider": "2026-12-25T06:01:05+00:00",
+  "fonte:Libertas": "2026-12-25T06:01:07+00:00",
+  "fonte:Google News": "2026-12-25T06:01:08+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-24T22:01:56+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-25T05:01:38+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-25T06:01:11+00:00"
  },
  "pubblicati": [
   {
@@ -135,7 +135,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-25T05:01:59+00:00",
+   "quando": "2026-12-25T06:01:34+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -4791,6 +4791,7 @@
   "t:san marino lonfernini a podgorica per la conferenza del consiglio d europa sull istruzione": "2026-12-04",
   "t:san marino lorenzo bugli dc riferisce sui lavori della cosac e sollecita un confronto rapido sulle norme di cybersicurezza per l accordo ue": "2026-12-14",
   "t:san marino lotteria di natale bsm 2026 i biglietti vincenti": "2026-12-24",
+  "t:san marino lotteria di natale bsm ecco i biglietti vincenti": "2026-12-25",
   "t:san marino lu santo jullare francesco matthias martelli porta in scena il san francesco di dario fo e franca rame": "2026-11-30",
   "t:san marino luce e gas fino al 30 novembre per passare alla tariffa fissa": "2026-11-27",
   "t:san marino lunedi 23 novembre firma del protocollo d intesa tra aass e acea": "2026-11-21",
@@ -8438,6 +8439,7 @@
   "u:https://insider.sm/san-marino-libera-dopo-il-centro-sanitario-di-borgo-maggiore-ora-avanti-con-murata/": "2026-11-27",
   "u:https://insider.sm/san-marino-listruzione-parentale-in-consiglio-la-proposta-prevede-esami-ogni-anno/": "2026-12-06",
   "u:https://insider.sm/san-marino-lonfernini-a-podgorica-per-la-conferenza-del-consiglio-deuropa-sullistruzione/": "2026-12-04",
+  "u:https://insider.sm/san-marino-lotteria-di-natale-bsm-ecco-i-biglietti-vincenti/": "2026-12-25",
   "u:https://insider.sm/san-marino-luce-e-gas-fino-al-30-novembre-per-passare-alla-tariffa-fissa/": "2026-11-27",
   "u:https://insider.sm/san-marino-lunione-sammarinese-sui-referendum-sovranita-e-identita-a-rischio/": "2026-12-11",
   "u:https://insider.sm/san-marino-lusl-chiede-lassegno-familiare-anche-per-chi-ha-figli-con-pensione-di-disabilita/": "2026-12-01",
