@@ -2,30 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-24T22:01:56+00:00",
-  "fonte:San Marino RTV": "2026-12-25T14:01:01+00:00",
-  "fonte:GiornaleSM": "2026-12-25T14:01:01+00:00",
-  "fonte:Insider": "2026-12-25T14:01:02+00:00",
-  "fonte:Libertas": "2026-12-25T14:01:04+00:00",
-  "fonte:Google News": "2026-12-25T14:01:05+00:00",
+  "fonte:San Marino RTV": "2026-12-25T14:52:25+00:00",
+  "fonte:GiornaleSM": "2026-12-25T14:52:25+00:00",
+  "fonte:Insider": "2026-12-25T14:52:26+00:00",
+  "fonte:Libertas": "2026-12-25T14:52:27+00:00",
+  "fonte:Google News": "2026-12-25T14:52:28+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-24T22:01:56+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-25T14:01:08+00:00"
  },
  "pubblicati": [
-  {
-   "id": 95,
-   "data": "2026-12-22T14:03:03+00:00",
-   "articoli": [
-    {
-     "titolo": "Caso Killer dei cani, DNA dell’imputato trovato su un’esca e un sacco di concime. Nuove analisi disposte sui reperti del 2022",
-     "url": "https://www.libertas.sm/caso-killer-dei-cani-dna-dellimputato-trovato-su-unesca-e-un-sacco-di-concime-nuove-analisi-disposte-sui-reperti-del-2022/",
-     "fonte": "Libertas",
-     "nome_fonte_config": "Libertas",
-     "parola": "montecerreto",
-     "etichette": "AA Slide homepage Cronaca San Marino Borgo Maggiore cani avvelenati Dna esche avvelenate fiorentino gendarmeria Giorgio Cellarosi Montecerreto Vincenzo Agostini Nell’udienza di questa mattina il perito ha riferito di una corrispondenza genetica con l’imputato per i casi del 2025. Processo L'articolo Caso Killer dei cani, DNA dell’imputato trovato su un’esca e un sacco di concime. Nuove analisi disposte sui reperti del 2022 proviene da libertas .",
-     "corpo": "Nell’udienza di questa mattina il perito ha riferito di una corrispondenza genetica con l’imputato per i casi del 2025. Processo aggiornato al 14 giugno 2027, nel frattempo il giudice ha disposto ulteriori accertamenti sui materiali sequestrati nei primi episodi di avvelenamento del 2022. SAN MARINO – Il DNA di Giorgio Cellarosi individuato su un’esca e su un sacco di concime recuperato in un cassonetto. È quanto riferito dal perito Vincenzo Agostini nel corso dell’udienza del processo per gli avvelenamenti dei cani a San Marino, in corso davanti al giudice Vico Valentini . Gli accertamenti genetici, effettuati sui reperti sequestrati durante le indagini relative agli episodi dell’aprile 2025, hanno evidenziato una corrispondenza con il profilo del DNA dell’imputato. Secondo i calcoli il perito, l’indice di coincidenza ha raggiunto valori nell’ordine di 10 alla 17 (i parametri sufficienti per il riscontro di responsabilità sono di 10 alla 6, ha spiegto il perito in aula). La difesa ha tuttavia richiamato la presenza di altri profili genetici sui reperti, appartenenti anche a soggetti non identificati. Nel corso dell’udienza sono stati ricostruiti gli episodi del febbraio 2022, nelle zone di Montecerreto e Borgo Maggiore, e quelli dell’aprile 2025, a Fiorentino e località Capanne. Il capitano della Gendarmeria Federico Angelini ha illustrato le indagini, i ritrovamenti delle esche e gli accertamenti attraverso le telecamere di videosorveglianza. Ascoltata anche la veterinaria "
-    }
-   ]
-  },
   {
    "id": 96,
    "data": "2026-12-23T16:02:25+00:00",
@@ -75,7 +60,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-25T14:01:33+00:00",
+   "quando": "2026-12-25T14:53:34+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -88,7 +73,9 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {}
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
+  }
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
