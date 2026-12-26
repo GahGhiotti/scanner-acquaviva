@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-25T19:01:47+00:00",
-  "fonte:San Marino RTV": "2026-12-26T14:00:59+00:00",
-  "fonte:GiornaleSM": "2026-12-26T14:00:59+00:00",
-  "fonte:Insider": "2026-12-26T14:01:00+00:00",
-  "fonte:Libertas": "2026-12-26T14:01:01+00:00",
-  "fonte:Google News": "2026-12-26T14:01:02+00:00",
+  "fonte:San Marino RTV": "2026-12-26T14:19:19+00:00",
+  "fonte:GiornaleSM": "2026-12-26T14:19:19+00:00",
+  "fonte:Insider": "2026-12-26T14:19:22+00:00",
+  "fonte:Libertas": "2026-12-26T14:19:24+00:00",
+  "fonte:Google News": "2026-12-26T14:19:25+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-25T19:01:47+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-26T14:01:15+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-26T14:19:27+00:00"
  },
  "pubblicati": [
   {
@@ -60,7 +60,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-26T14:01:42+00:00",
+   "quando": "2026-12-26T14:19:50+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -3381,6 +3381,7 @@
   "t:palazzo del turismo e rotatorie in arancione il 25 novembre riccione aderisce alla campagna onu orange the world contro la violenza di genere": "2026-11-21",
   "t:palazzo pubblico cassa di risparmio dona 15 000 euro al fondo di solidarieta della reggenza": "2026-12-15",
   "t:palazzo pubblico presentati i calendari 2027 di bac e bsi": "2026-12-09",
+  "t:palio di siena in lutto trovato morto il fantino jonatan bartoletti detto scompiglio": "2026-12-26",
   "t:pallacanestro titano e gemini med in trasferta la beach park affronta la capolista in casa": "2026-11-21",
   "t:pallacanestro titano prima parte di stagione in chiaro scuro ma con netti margini di miglioramento": "2026-12-22",
   "t:pallacanestro titano rimonta sfiorata contro modena i titans cedono 75 77 dopo un overtime": "2026-12-13",
@@ -11018,6 +11019,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/morciano-tentata-truffa-dei-falsi-carabinieri-un-arresto-e-due-in-fuga-a299569": "2026-12-08",
   "u:https://www.sanmarinortv.sm/news/italia-c7/morto-gianni-de-gennaro-ex-capo-della-polizia-aveva-78-anni-a298832": "2026-11-21",
   "u:https://www.sanmarinortv.sm/news/italia-c7/natale-a-san-patrignano-per-quasi-400-ragazzi-le-prime-feste-in-comunita-a300170": "2026-12-24",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/palio-di-siena-in-lutto-trovato-morto-il-fantino-jonatan-bartoletti-detto-scompiglio-a300296": "2026-12-26",
   "u:https://www.sanmarinortv.sm/news/italia-c7/panettoni-di-ghiaccio-e-pacchi-regalo-con-gustose-sorprese-il-natale-e-una-cosa-seria-anche-per-gli-animali-a300219": "2026-12-23",
   "u:https://www.sanmarinortv.sm/news/italia-c7/pensionati-e-lavoratori-in-piazza-contro-la-manovra-di-bilancio-a299973": "2026-12-17",
   "u:https://www.sanmarinortv.sm/news/italia-c7/pesaro-auto-si-schianta-contro-un-albero-morti-un-19enne-e-un-25enne-a300254": "2026-12-24",
