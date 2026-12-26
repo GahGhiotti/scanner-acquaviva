@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-26T16:01:19+00:00",
-  "fonte:San Marino RTV": "2026-12-26T20:00:59+00:00",
-  "fonte:GiornaleSM": "2026-12-26T20:01:00+00:00",
-  "fonte:Insider": "2026-12-26T20:01:10+00:00",
-  "fonte:Libertas": "2026-12-26T20:01:11+00:00",
-  "fonte:Google News": "2026-12-26T20:01:13+00:00",
+  "fonte:San Marino RTV": "2026-12-26T21:01:09+00:00",
+  "fonte:GiornaleSM": "2026-12-26T21:01:09+00:00",
+  "fonte:Insider": "2026-12-26T21:01:11+00:00",
+  "fonte:Libertas": "2026-12-26T21:01:12+00:00",
+  "fonte:Google News": "2026-12-26T21:01:13+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-26T16:01:19+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-26T19:01:41+00:00"
  },
@@ -44,7 +44,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-26T20:02:20+00:00",
+   "quando": "2026-12-26T21:02:20+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -58,7 +58,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 1
+   "Ordinanze Affari Interni": 2
   }
  },
  "visti": {
