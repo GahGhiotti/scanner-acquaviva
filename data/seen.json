@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-26T16:01:19+00:00",
-  "fonte:San Marino RTV": "2026-12-26T19:01:33+00:00",
-  "fonte:GiornaleSM": "2026-12-26T19:01:33+00:00",
-  "fonte:Insider": "2026-12-26T19:01:34+00:00",
-  "fonte:Libertas": "2026-12-26T19:01:35+00:00",
-  "fonte:Google News": "2026-12-26T19:01:37+00:00",
+  "fonte:San Marino RTV": "2026-12-26T20:00:59+00:00",
+  "fonte:GiornaleSM": "2026-12-26T20:01:00+00:00",
+  "fonte:Insider": "2026-12-26T20:01:10+00:00",
+  "fonte:Libertas": "2026-12-26T20:01:11+00:00",
+  "fonte:Google News": "2026-12-26T20:01:13+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-26T16:01:19+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-26T19:01:41+00:00"
  },
@@ -44,7 +44,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-26T19:02:02+00:00",
+   "quando": "2026-12-26T20:02:20+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -57,7 +57,9 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {}
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
+  }
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -660,6 +662,7 @@
   "t:borgo maggiore cambiano le regole per i parcheggi dei residenti un permesso per famiglia": "2026-12-26",
   "t:borgo maggiore due giorni di festa natalizia sotto i portici venerdi 18 e sabato 19 dicembre 2026": "2026-11-27",
   "t:borgo maggiore e san marino citta un weekend dedicato al rispetto e alla prevenzione della violenza di genere": "2026-11-20",
+  "t:borgo maggiore un solo permesso di sosta per famiglia": "2026-12-26",
   "t:borsa cali per titoli ai dopo timori su crittografia ropa qn non e la vigilia di un crollo": "2026-12-07",
   "t:borse europee in calo milano perde il 2 48": "2026-11-21",
   "t:boschi libera la riforma igr ha richiesto coraggio politico ora sosteniamo le famiglie in difficolta e il ceto medio": "2026-12-16",
@@ -7700,6 +7703,7 @@
   "u:https://insider.sm/bollette-chi-supera-di-poco-la-soglia-perde-tutto/": "2026-12-10",
   "u:https://insider.sm/bollette-la-maggioranza-prepara-il-tetto-ai-prezzi-lo-stato-e-aass-pronti-a-mettere-sul-tavolo-diversi-milioni/": "2026-12-10",
   "u:https://insider.sm/borgo-maggiore-cambiano-le-regole-per-i-parcheggi-dei-residenti-un-permesso-per-famiglia/": "2026-12-26",
+  "u:https://insider.sm/borgo-maggiore-un-solo-permesso-di-sosta-per-famiglia/": "2026-12-26",
   "u:https://insider.sm/borse-europee-in-calo-milano-perde-il-248/": "2026-11-21",
   "u:https://insider.sm/boschi-libera-la-riforma-igr-ha-richiesto-coraggio-politico-ora-sosteniamo-le-famiglie-in-difficolta-e-il-ceto-medio/": "2026-12-16",
   "u:https://insider.sm/bronzetti-ar-carovita-aiuti-in-base-al-reddito-delle-famiglie-investimenti-privati-per-rilanciare-turismo-e-sport/": "2026-12-16",
