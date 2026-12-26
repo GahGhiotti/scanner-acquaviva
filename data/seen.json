@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-25T19:01:47+00:00",
-  "fonte:San Marino RTV": "2026-12-26T08:01:01+00:00",
-  "fonte:GiornaleSM": "2026-12-26T08:01:01+00:00",
-  "fonte:Insider": "2026-12-26T08:01:02+00:00",
-  "fonte:Libertas": "2026-12-26T08:01:04+00:00",
-  "fonte:Google News": "2026-12-26T08:01:05+00:00",
+  "fonte:San Marino RTV": "2026-12-26T09:00:59+00:00",
+  "fonte:GiornaleSM": "2026-12-26T09:00:59+00:00",
+  "fonte:Insider": "2026-12-26T09:01:01+00:00",
+  "fonte:Libertas": "2026-12-26T09:01:01+00:00",
+  "fonte:Google News": "2026-12-26T09:01:03+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-25T19:01:47+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-26T08:01:10+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-26T09:01:09+00:00"
  },
  "pubblicati": [
   {
@@ -60,7 +60,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-26T08:01:31+00:00",
+   "quando": "2026-12-26T09:01:31+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -429,6 +429,7 @@
   "t:ase cc a san marino quasi un occupato su otto lavora per la salute e il benessere delle persone": "2026-12-02",
   "t:aslem torna la campagna di raccolta fondi in occasione del natale": "2026-12-01",
   "t:asp vallesavio a cesena prosegue la protesta contro i mancati rinnovi": "2026-12-24",
+  "t:aspettando i re magi di ranfo": "2026-12-26",
   "t:assalto al bancomat gualdicciolo filiale carisp chiusa tutto il giorno": "2026-11-26",
   "t:assalto alla gioielleria pesaresi di viserbella ladri messi in fuga da una vicina foto": "2026-12-12",
   "t:assalto notturno con esplosivo al postamat di marina di montemarciano ingenti danni": "2026-12-14",
@@ -857,6 +858,7 @@
   "t:cdls in lutto per la scomparsa di gian carlo felici gia segretario generale aggiunto": "2026-12-03",
   "t:cdls la vera sfida con l europa comincia adesso": "2026-11-29",
   "t:cecchetti psd conti pubblici in sicurezza ora puntiamo sullo sviluppo economico la maggioranza indica sei priorita per il 2027": "2026-12-15",
+  "t:cenone di carne e dj set il capodanno alla locanda de borg": "2026-12-26",
   "t:centedario fo a 10 anni dalla morte": "2026-11-20",
   "t:cento domande per le case popolari gli alloggi sono sessanta": "2026-11-27",
   "t:centomila euro per la festa di kimi antonelli bollette a rischio rincari e famiglie in difficolta scintille in consiglio": "2026-12-14",
@@ -5444,6 +5446,7 @@
   "t:tennis tavolo san marino tra impegni internazionali e italiani": "2026-12-09",
   "t:tennis tavolo tre vittorie e una sconfitta per la juvenes": "2026-11-20",
   "t:tennis tavolo un successo e una sconfitta per la juvenes": "2026-11-24",
+  "t:tennistavolo federico giardi e campione sammarinese assoluto per la terza volta": "2026-12-26",
   "t:tennistavolo lorenzo ragni conquista il terzo posto a terni morri e mazza in gara all open di finlandia": "2026-12-08",
   "t:tennistavolo tre vittorie per la juvenes nella terza giornata dei campionati a squadre": "2026-11-20",
   "t:tensione nel mar nero la romania abbatte un drone colpite tre navi mercantili": "2026-12-20",
@@ -6062,6 +6065,7 @@
   "u:https://giornalesm.com/cattolica-maltrattamenti-e-violenza-sessuale-sullex-moglie-a-processo-un-38enne-ucraino-dal-4-febbraio/": "2026-12-17",
   "u:https://giornalesm.com/cattolica-teatro-della-regina-venerdi-18-dicembre-veronica-pivetti-manuela-mandracchia-e-lucia-vasini-protagoniste-di-breaking-brecht-un-cabaret-musicale-tra-ironia-storia-e-attualita/": "2026-12-16",
   "u:https://giornalesm.com/cattolica-tentato-furto-notturno-in-una-struttura-alberghiera-dismessa-di-via-verdi-i-carabinieri-arrestano-in-flagranza-tre-uomini-originari-della-provincia-di-taranto/": "2026-11-26",
+  "u:https://giornalesm.com/cenone-di-carne-e-dj-set-il-capodanno-alla-locanda-de-borg/": "2026-12-26",
   "u:https://giornalesm.com/cervia-cade-dal-monopattino-in-via-pinarella-positivo-allalcoltest-180-g-l-senza-casco-ne-assicurazione-e-con-divieto-di-ritorno-in-citta/": "2026-12-02",
   "u:https://giornalesm.com/cervia-funzionamento-tariffe-permessi-e-agevolazioni-della-sosta-a-pagamento-per-lanno-2027/": "2026-12-23",
   "u:https://giornalesm.com/cervia-intitolata-al-cardinale-ersilio-tonini-la-piazza-nella-malva-nord/": "2026-12-08",
@@ -9731,6 +9735,7 @@
   "u:https://www.libertas.sm/approvata-risoluzione-della-russia-allonu-contro-il-nazismo-espediente-usato-per-giustificare-linvasione-dellucrania-san-marino-vota-no-con-andorra-monaco-stati-uniti-e/": "2026-11-20",
   "u:https://www.libertas.sm/asdico-approva-il-nuovo-logo-e-mette-al-centro-il-caro-vita-e-le-tariffe-sociali/": "2026-12-19",
   "u:https://www.libertas.sm/asdos-ringrazia-insieme-e-meglio-per-la-donazione-a-sostegno-della-prevenzione-senologica/": "2026-11-27",
+  "u:https://www.libertas.sm/aspettando-i-re-magi-di-ranfo/": "2026-12-26",
   "u:https://www.libertas.sm/assemblea-anis-le-imprese-chiedono-infrastrutture-riforme-e-costi-energetici-competitivi/": "2026-12-01",
   "u:https://www.libertas.sm/atletica-due-nuovi-record-nazionali-indoor-per-daniel-lotti-e-probo-benvenuti/": "2026-12-15",
   "u:https://www.libertas.sm/atletica-la-federazione-sammarinese-presenta-il-programma-tecnico-per-il-2027/": "2026-11-20",
@@ -10115,6 +10120,7 @@
   "u:https://www.libertas.sm/teatro-galli-dal-5-dicembre-al-via-le-prevendite-per-la-seconda-parte-della-stagione/": "2026-12-03",
   "u:https://www.libertas.sm/teatro-galli-torna-a-teatro-con-soroptimist-coinvolti-18-studenti-riminesi/": "2026-11-20",
   "u:https://www.libertas.sm/tennis-silvia-alletti-si-ferma-allultimo-turno-delle-qualificazioni-ad-antalya/": "2026-12-08",
+  "u:https://www.libertas.sm/tennistavolo-federico-giardi-e-campione-sammarinese-assoluto-per-la-terza-volta/": "2026-12-26",
   "u:https://www.libertas.sm/tennistavolo-lorenzo-ragni-conquista-il-terzo-posto-a-terni-morri-e-mazza-in-gara-allopen-di-finlandia/": "2026-12-08",
   "u:https://www.libertas.sm/tennistavolo-tre-vittorie-per-la-juvenes-nella-terza-giornata-dei-campionati-a-squadre/": "2026-11-20",
   "u:https://www.libertas.sm/test-di-cittadinanza-a-san-marino-promosso-il-94-dei-candidati-nella-sessione-di-novembre/": "2026-12-04",
