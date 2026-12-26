@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-25T19:01:47+00:00",
-  "fonte:San Marino RTV": "2026-12-26T12:01:09+00:00",
-  "fonte:GiornaleSM": "2026-12-26T12:01:09+00:00",
-  "fonte:Insider": "2026-12-26T12:01:11+00:00",
-  "fonte:Libertas": "2026-12-26T12:01:12+00:00",
-  "fonte:Google News": "2026-12-26T12:01:13+00:00",
+  "fonte:San Marino RTV": "2026-12-26T13:00:55+00:00",
+  "fonte:GiornaleSM": "2026-12-26T13:00:55+00:00",
+  "fonte:Insider": "2026-12-26T13:00:57+00:00",
+  "fonte:Libertas": "2026-12-26T13:00:57+00:00",
+  "fonte:Google News": "2026-12-26T13:00:59+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-25T19:01:47+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-26T12:01:22+00:00"
  },
@@ -60,7 +60,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-26T12:01:43+00:00",
+   "quando": "2026-12-26T13:02:12+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -73,7 +73,9 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {}
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
+  }
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -5131,6 +5133,7 @@
   "t:santi rete contro il caro bollette appena 133 euro a famiglia meno dell 1 delle entrate dello stato destinato al sociale e alla casa": "2026-12-17",
   "t:santi rete entrate igr quasi raddoppiate dal 2019 ma le maggiori risorse sono state assorbite dalla spesa corrente": "2026-12-15",
   "t:santo stefano a san marino e dintorni cosa fare il 26 dicembre": "2026-12-25",
+  "t:santo stefano sul titano si balla dentro la funivia": "2026-12-26",
   "t:sara casasola si regala una storica vittoria nella coppa del mondo di ciclocross": "2026-11-30",
   "t:sara conti rf dobbiamo essere capaci di aprirci all esterno senza paura": "2026-11-24",
   "t:sara curtis oro nei 50 dorso quadarella d argento nei 1500": "2026-12-04",
@@ -5618,6 +5621,7 @@
   "t:tutto pronto per snow borg deejay in funivia tra musica e beneficenza": "2026-12-23",
   "t:u17 san marino sfiora l impresa ma l ungheria si impone 3 2 all 87": "2026-11-20",
   "t:ucraina carita senza confini completa la nona spedizione di aiuti consegnati 44 pallet di materiale": "2026-12-23",
+  "t:ucraina finita la tregua missili su kiev e mezza citta senz acqua": "2026-12-26",
   "t:ucraina il m5s frena sulla proposta di avs resta la distanza sulle armi": "2026-12-18",
   "t:ucraina la tregua di natale regge a meta scade stasera": "2026-12-25",
   "t:ucraina londra e parigi smentiscono la telefonata tra macron e burnham": "2026-12-05",
@@ -8540,6 +8544,7 @@
   "u:https://insider.sm/santi-rete-contro-il-caro-bollette-appena-133-euro-a-famiglia-meno-dell1-delle-entrate-dello-stato-destinato-al-sociale-e-alla-casa/": "2026-12-17",
   "u:https://insider.sm/santi-rete-entrate-igr-quasi-raddoppiate-dal-2019-ma-le-maggiori-risorse-sono-state-assorbite-dalla-spesa-corrente/": "2026-12-15",
   "u:https://insider.sm/santo-stefano-a-san-marino-e-dintorni-cosa-fare-il-26-dicembre/": "2026-12-25",
+  "u:https://insider.sm/santo-stefano-sul-titano-si-balla-dentro-la-funivia/": "2026-12-26",
   "u:https://insider.sm/sara-conti-rf-dobbiamo-essere-capaci-di-aprirci-allesterno-senza-paura/": "2026-11-24",
   "u:https://insider.sm/savoretti-rf-festeggiamenti-per-kimi-antonelli-serve-maggiore-sobrieta-nellutilizzo-delle-risorse-pubbliche/": "2026-12-14",
   "u:https://insider.sm/savoretti-rf-il-lavoro-per-una-donna-e-autonomia-liberta-personale-e-soprattutto-dignita/": "2026-11-26",
@@ -8646,6 +8651,7 @@
   "u:https://insider.sm/trump-rilancia-la-trumpcare-gia-bocciata-dalla-casa-bianca/": "2026-11-23",
   "u:https://insider.sm/tumore-del-pancreas-via-libera-dellaifa-al-daraxonrasib-a-carico-del-servizio-sanitario/": "2026-12-04",
   "u:https://insider.sm/tutela-degli-animali-premiata-lapas-al-pet-friendly-gala-di-montescudo/": "2026-12-14",
+  "u:https://insider.sm/ucraina-finita-la-tregua-missili-su-kiev-e-mezza-citta-senzacqua/": "2026-12-26",
   "u:https://insider.sm/ucraina-il-m5s-frena-sulla-proposta-di-avs-resta-la-distanza-sulle-armi/": "2026-12-18",
   "u:https://insider.sm/ucraina-la-tregua-di-natale-regge-a-meta-scade-stasera/": "2026-12-25",
   "u:https://insider.sm/ucraina-londra-e-parigi-smentiscono-la-telefonata-tra-macron-e-burnham/": "2026-12-05",
