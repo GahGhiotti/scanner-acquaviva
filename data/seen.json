@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-25T19:01:47+00:00",
-  "fonte:San Marino RTV": "2026-12-26T10:01:37+00:00",
-  "fonte:GiornaleSM": "2026-12-26T10:01:37+00:00",
-  "fonte:Insider": "2026-12-26T10:01:39+00:00",
-  "fonte:Libertas": "2026-12-26T10:01:40+00:00",
-  "fonte:Google News": "2026-12-26T10:01:42+00:00",
+  "fonte:San Marino RTV": "2026-12-26T11:01:05+00:00",
+  "fonte:GiornaleSM": "2026-12-26T11:01:06+00:00",
+  "fonte:Insider": "2026-12-26T11:01:07+00:00",
+  "fonte:Libertas": "2026-12-26T11:01:08+00:00",
+  "fonte:Google News": "2026-12-26T11:01:09+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-25T19:01:47+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-26T10:01:51+00:00"
  },
@@ -60,7 +60,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-26T10:02:12+00:00",
+   "quando": "2026-12-26T11:02:15+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -73,7 +73,9 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {}
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
+  }
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -249,6 +251,7 @@
   "t:acqua la politica degli slogan non disseta il paese": "2026-11-20",
   "t:acqua libera replica a repubblica futura la sicurezza idrica si costruisce con investimenti e opere": "2026-11-21",
   "t:acquaviva acquaviva san marino previsioni meteo tre giorni": "2026-11-20",
+  "t:acquaviva auto esce di strada nella rotonda": "2026-12-26",
   "t:acquaviva auto ribaltata conducente portata all ospedale di stato": "2026-11-21",
   "t:acquaviva bici contro auto ciclista 79enne finisce in ospedale": "2026-11-21",
   "t:acquaviva contro michelotti": "2026-11-25",
@@ -8943,6 +8946,7 @@
   "u:https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0Y5QkFEdHN3ZHNWYTBYNlBDVEJEN1dUeDBvMHhfOXVaNGJVLU9KYmFaeFM5Qkx5ZWlEa3RDeFZhR2FqVHp6TGhJQmtwVEUyT3JYM1pFRjhKUUNTS2VQS0xxOEVFRTVGekQ3OFRUMVhVUnBLREpMWFF1UjJNTHB0N0RMRnBWSjkzQ0dTb3BISkJkaDV4N2JHOWVB?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMimwFBVV95cUxNSWFYNF9oRC1JMW5iMXNjYUZJeklYdTRnUWZhbUpHVmY4Y29FV0loN0NxR3pFczFWN253d2RrbWFBaDZ3ZlV5b0ZZX092OWZSWEVybFRINDVYZTRLd2t5TjAxWVlISHRDcU8wYUV1Z3Njc0pkaGgwV0tKTUF6R0twQWRjdDhBem9qT0pISWh3V0RGdUgtQzluNWZ6MA?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzAzazJOYmhScVVmZlpCMUhxM0tqc05xb0o3ODJEdVZYeVFiRG9CTFpPdWpndmc5X2J3NlpQdVJWc2lnOUhmMGQ2T3pTYktMcTh3Z291WnJEWjlkUDByQld3R0RlWTlEdEN1dnNVeWRsbDY1ZUxKOHZSNktFUzlfeXQzNnlOdU96OXlNeDNzOGVTbGZSem9RaVZfZw?oc=5": "2026-12-05",
+  "u:https://news.google.com/rss/articles/CBMimwFBVV95cUxOUG5OZ0k5RVlKVmYzQTJiVzk2eTZzTmNyaGU0T2diVWNidzljN1BtUmUyYTBOeWJmZUd5bXJ6aXZzVUcyUlRpUmpCOTgzd1F0WTBqMDRzVnpDNEhhNHMxaXN6OHEwU3BnZHBkMUMxVkkzaWt0dXJucVZEU05RdE1YbUNmLWd6SWFQd2N2REJhTWQ3WkYwR1dJUDZIaw?oc=5": "2026-12-26",
   "u:https://news.google.com/rss/articles/CBMimwFBVV95cUxOaEtocC1tZGhpQnZ1bkdIcml6TGs1VkR5RGRLZmxrUzJza1ZoaWpsLVRlQnN0dWZPVG9EVENCdzVjdnRvWHdwa0hTbnRPdHB2OFVQYjVHS2FYc1lpOC1PTVdReXFSWkJ6d0ZLQTZRQ3NWVVpnVVVOUkMzN2YxWklGbFdIcS1JZUZ3ZW9OV1EyQmFUSGpURW5rWXN1VQ?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMimwFBVV95cUxPYmFETjFVZDdScFdNbHJnZWdhWEdHaTZ6bU1EWjhCWFktQjIxbU1id0l6ZnNscGdSbFpwZjBNMkVYODJIbm5odUNJOEFpSVJBbnRoZ3drUkJDWlVXRDZ2TGZjeFdVWWVCT0M0cklNNU0ySmJ4NUM3VjNiWl9KSjkzd1g3MS1HX2oyX3BNcXB0LVJLSF9lZ2FkX0JIZw?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2Rzak1UV2hqanp0SGxESmlja3FmdEpXZUdPdTduTm1fdjFUNTM3U0k3WFg4ZmtXMjkyM1dLanNiZFNsbDFod0ZSbm5CeUNicEZPZndNVU0yT1ZmOGQzb2xnaHdJbjVwUExlblRKajhpVUZRWnVXZlJxdEhZdGNjT1U2T0hBOTBmNkQ5OExuRm1LQzBLSzVYdDJvRQ?oc=5": "2026-11-20",
