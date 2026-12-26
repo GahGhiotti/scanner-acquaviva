@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-25T19:01:47+00:00",
-  "fonte:San Marino RTV": "2026-12-26T04:01:01+00:00",
-  "fonte:GiornaleSM": "2026-12-26T04:01:02+00:00",
-  "fonte:Insider": "2026-12-26T04:01:03+00:00",
-  "fonte:Libertas": "2026-12-26T04:01:05+00:00",
-  "fonte:Google News": "2026-12-26T04:01:06+00:00",
+  "fonte:San Marino RTV": "2026-12-26T05:01:03+00:00",
+  "fonte:GiornaleSM": "2026-12-26T05:01:03+00:00",
+  "fonte:Insider": "2026-12-26T05:01:05+00:00",
+  "fonte:Libertas": "2026-12-26T05:01:06+00:00",
+  "fonte:Google News": "2026-12-26T05:01:07+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-25T19:01:47+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-26T04:01:08+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-26T05:01:16+00:00"
  },
  "pubblicati": [
   {
@@ -60,7 +60,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-26T04:01:29+00:00",
+   "quando": "2026-12-26T05:01:38+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -5030,6 +5030,7 @@
   "t:san marino titoli di stato per 50 milioni di euro tasso fisso al 2 50": "2026-12-03",
   "t:san marino titoli di stato pronta una nuova emissione da 50 milioni di euro 8211": "2026-12-04",
   "t:san marino torna a sostenere la croce rossa internazionale": "2026-12-15",
+  "t:san marino torna il concerto di beneficenza great good friends il 26 e 27 dicembre il gospel al teatro titano": "2026-12-26",
   "t:san marino torna il natale delle meraviglie corsa dei babbi natale musica e spettacoli in centro storico": "2026-12-11",
   "t:san marino torraccia lo scaricabarile tutti colpevoli nessun colpevole": "2026-12-22",
   "t:san marino toto wolff insignito dell onorificenza di sant agata apre a progetti sul titano": "2026-12-09",
@@ -7317,6 +7318,7 @@
   "u:https://giornalesm.com/san-marino-tennistavolo-juvenes-tra-luci-e-ombre-nelle-marche-la-b2-cede-al-fotofinish-con-il-tt-vita-ma-resta-terza-la-d3-travolge-montemarciano-7-0-e-vola-in-vetta/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-titoli-di-stato-pronta-una-nuova-emissione-da-50-milioni-di-euro-dal-serenissima-sera/": "2026-12-04",
   "u:https://giornalesm.com/san-marino-torna-a-sostenere-la-croce-rossa-internazionale/": "2026-12-15",
+  "u:https://giornalesm.com/san-marino-torna-il-concerto-di-beneficenza-great-good-friends-il-26-e-27-dicembre-il-gospel-al-teatro-titano/": "2026-12-26",
   "u:https://giornalesm.com/san-marino-torraccia-lo-scaricabarile-tutti-colpevoli-nessun-colpevole/": "2026-12-22",
   "u:https://giornalesm.com/san-marino-toto-wolff-insignito-dellonorificenza-di-santagata-apre-a-progetti-sul-titano/": "2026-12-09",
   "u:https://giornalesm.com/san-marino-tre-nuovi-ambasciatori-accreditati-hanno-presentato-le-lettere-credenziali-agli-ecc-mi-capitani-reggenti/": "2026-12-11",
