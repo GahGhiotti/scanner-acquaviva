@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-26T16:01:19+00:00",
-  "fonte:San Marino RTV": "2026-12-27T05:01:01+00:00",
-  "fonte:GiornaleSM": "2026-12-27T05:01:01+00:00",
-  "fonte:Insider": "2026-12-27T05:01:03+00:00",
-  "fonte:Libertas": "2026-12-27T05:01:04+00:00",
-  "fonte:Google News": "2026-12-27T05:01:05+00:00",
+  "fonte:San Marino RTV": "2026-12-27T06:01:06+00:00",
+  "fonte:GiornaleSM": "2026-12-27T06:01:07+00:00",
+  "fonte:Insider": "2026-12-27T06:01:08+00:00",
+  "fonte:Libertas": "2026-12-27T06:01:09+00:00",
+  "fonte:Google News": "2026-12-27T06:01:11+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-26T16:01:19+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-27T05:01:07+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-27T06:01:23+00:00"
  },
  "pubblicati": [],
  "in_attesa": [],
@@ -44,7 +44,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-27T05:01:28+00:00",
+   "quando": "2026-12-27T06:01:47+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -3900,6 +3900,7 @@
   "t:rimini e cattolica l oncologo lorenzo gianni riceve il riconoscimento umberto veronesi al laudato medico 2026": "2026-12-02",
   "t:rimini e san marino insieme guaitoli guida il gect": "2026-12-05",
   "t:rimini e san marino manuela guaitoli eletta presidente del gect ora lavoriamo per portare risorse europee sul territorio": "2026-12-05",
+  "t:rimini eleonora torna veterinaria un anno dopo crans montana": "2026-12-27",
   "t:rimini entra in tribunale per testimoniare con un coltello da 10 centimetri nel borsello denunciato un 66enne": "2026-12-16",
   "t:rimini esercitazione di soccorso alla diga del conca": "2026-12-13",
   "t:rimini federica piersimoni presenta ciao rimini alla biblioteca gambalunga": "2026-11-30",
@@ -8309,6 +8310,7 @@
   "u:https://insider.sm/rimini-controlli-delle-forze-dellordine-in-centro-oltre-100-persone-identificate/": "2026-12-06",
   "u:https://insider.sm/rimini-e-san-marino-insieme-guaitoli-guida-il-gect/": "2026-12-05",
   "u:https://insider.sm/rimini-e-san-marino-manuela-guaitoli-eletta-presidente-del-gect-ora-lavoriamo-per-portare-risorse-europee-sul-territorio/": "2026-12-05",
+  "u:https://insider.sm/rimini-eleonora-torna-veterinaria-un-anno-dopo-crans-montana/": "2026-12-27",
   "u:https://insider.sm/rimini-fermata-unauto-con-targa-sammarinese-calci-e-pugni-ai-poliziotti-un-arresto/": "2026-12-12",
   "u:https://insider.sm/rimini-furto-in-una-profumeria-alle-befane/": "2026-11-21",
   "u:https://insider.sm/rimini-il-consiglio-vota-lo-stop-ai-gadget-che-celebrano-i-regimi-totalitari/": "2026-11-22",
