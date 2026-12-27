@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-26T16:01:19+00:00",
-  "fonte:San Marino RTV": "2026-12-27T04:00:54+00:00",
-  "fonte:GiornaleSM": "2026-12-27T04:00:55+00:00",
-  "fonte:Insider": "2026-12-27T04:00:56+00:00",
-  "fonte:Libertas": "2026-12-27T04:00:57+00:00",
-  "fonte:Google News": "2026-12-27T04:00:58+00:00",
+  "fonte:San Marino RTV": "2026-12-27T05:01:01+00:00",
+  "fonte:GiornaleSM": "2026-12-27T05:01:01+00:00",
+  "fonte:Insider": "2026-12-27T05:01:03+00:00",
+  "fonte:Libertas": "2026-12-27T05:01:04+00:00",
+  "fonte:Google News": "2026-12-27T05:01:05+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-26T16:01:19+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-27T04:01:04+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-27T05:01:07+00:00"
  },
  "pubblicati": [],
  "in_attesa": [],
@@ -44,7 +44,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-27T04:01:24+00:00",
+   "quando": "2026-12-27T05:01:28+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -1172,6 +1172,7 @@
   "t:cucina italiana una serata per celebrare territori e filiere d eccellenza": "2026-11-22",
   "t:cultura aeronautica rimini lezione speciale per 160 studenti": "2026-11-23",
   "t:cultura e territorio a verucchio grazie a rivierabanca recuperate tre tele storiche e finanziata l esposizione sulle origini della pinacoteca": "2026-12-09",
+  "t:cultura toffali alle radici del natale senza segni cristiani": "2026-12-27",
   "t:cure personale e risorse authority e iss presentano i dati della sanita sammarinese": "2026-12-18",
   "t:custodire la memoria valorizzare la storia l archivio di stato della repubblica di san marino": "2026-12-04",
   "t:cybersicurezza bazzoni piramis attacchi sempre piu insidiosi con l ai fondamentale il fattore umano": "2026-12-20",
@@ -6196,6 +6197,7 @@
   "u:https://giornalesm.com/cronaca-santa-sofia-lite-in-casa-degenera-in-aggressione-con-un-coltello-da-cucina-arrestato-un-46enne-per-tentato-femminicidio/": "2026-11-23",
   "u:https://giornalesm.com/cronaca-santarcangelo-tenta-di-rubare-uno-scooter-arrestato-18enne/": "2026-11-23",
   "u:https://giornalesm.com/cultura-e-territorio-a-verucchio-grazie-a-rivierabanca-recuperate-tre-tele-storiche-e-finanziata-lesposizione-sulle-origini-della-pinacoteca/": "2026-12-09",
+  "u:https://giornalesm.com/cultura-toffali-alle-radici-del-natale-senza-segni-cristiani/": "2026-12-27",
   "u:https://giornalesm.com/custodire-la-memoria-valorizzare-la-storia-larchivio-di-stato-della-repubblica-di-san-marino/": "2026-12-04",
   "u:https://giornalesm.com/da-easy-class-la-bmw-serie-1-m-sport-tecnologia-senza-complicazioni-2/": "2026-12-01",
   "u:https://giornalesm.com/da-easyclass-cyber-monday-bmw-serie1-in-offerta/": "2026-11-28",
