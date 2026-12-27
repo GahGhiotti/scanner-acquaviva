@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-26T16:01:19+00:00",
-  "fonte:San Marino RTV": "2026-12-27T02:40:08+00:00",
-  "fonte:GiornaleSM": "2026-12-27T02:40:08+00:00",
-  "fonte:Insider": "2026-12-27T02:40:09+00:00",
-  "fonte:Libertas": "2026-12-27T02:40:10+00:00",
-  "fonte:Google News": "2026-12-27T02:40:12+00:00",
+  "fonte:San Marino RTV": "2026-12-27T03:01:18+00:00",
+  "fonte:GiornaleSM": "2026-12-27T03:01:18+00:00",
+  "fonte:Insider": "2026-12-27T03:01:20+00:00",
+  "fonte:Libertas": "2026-12-27T03:01:21+00:00",
+  "fonte:Google News": "2026-12-27T03:01:22+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-26T16:01:19+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-27T02:01:14+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-27T03:01:24+00:00"
  },
  "pubblicati": [],
  "in_attesa": [],
@@ -44,7 +44,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-27T02:41:18+00:00",
+   "quando": "2026-12-27T03:01:45+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -57,9 +57,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 1
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -2783,6 +2781,7 @@
   "t:montalbo esumazione delle tombe degli animali richieste per il ritiro delle ceneri entro il 24 novembre": "2026-11-20",
   "t:monte cerignone la rocca feltresca riaccende la sua luce l arte di andrea da montefeltro da vita ad arcana il leone del nuovo orizzonte": "2026-12-22",
   "t:monte cerreto da minori per ravello e discesa per la vena secata": "2026-11-22",
+  "t:monte cerreto i vigili del fuoco salvano 19 scout dispersi": "2026-12-27",
   "t:monte cerreto notte di paura per 19 scout dispersi salvati all alba dai vigili del fuoco salernonotizie it": "2026-12-03",
   "t:montecerreto piccolo guasto alla rete idrica": "2026-11-25",
   "t:montecopiolo arbitro colpito con una gomitata al volto durante la partita di terza categoria quattro anni di inibizione a un dirigente": "2026-12-11",
@@ -9107,6 +9106,7 @@
   "u:https://news.google.com/rss/articles/CBMipwFBVV95cUxQSDF1Ym1FNnFTY25BRlhKQlA5ZUU1aEw2eDZaY2pPenBjX0lPcU9iMzcyN0hSbUpMRnpTdElvYllfdmY0bGVrNU9uQjdNWGdaeWVVLVlKNDU4M19fbGdkbVgtQ1VhUkhBOUxTU3RhU0RjbmF6MGx0aWRNSklGNEhGSlY3M21KdTRKcG9neEdYV3NRSHpGQXpSTGNZU0VNMmhmQXA4QTg3NA?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdDZoVEtSamRMRHRFT0Q5UUZjYldJRXd1WWVTV29ob21td1I2aVVGd1pNeXFEVlduQlZ2eHFsZUZITWlkOFRpRnFpN3puYWQycE91eFk5OUZNckw5akRZRW92cjNMeVAtX0NmZkVoLVZBQXFaTnF0U2lmdFBhekQzd1N5ejVuN0YxMnN5SEVMSkR0NEtVUEx3cElPSm1oYW9fZTIzSV9Fal8?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMiqAFBVV95cUxORWZoZXkweW12aFdjeTJUTE9wUGxsanJFOC1MVHpaOHhFa0NfTWotdzVfdUhUZFQ1Qy12dmZfeVFlUUVOdmJVNFdsaUZaeHBSWl9pQ1kxZFVuZnFwRExpOExPZFBSeVZfMVdRYmNqbC1zUnhnOUthSE5ySXJTaE12LUFTVkFsWnZLakg1TVQ3dVYzNWEwcXlhVGxpOXRLOVpmM2VicHFIRXQ?oc=5": "2026-11-24",
+  "u:https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHFROWhZOXUzc2xkUWRfM1lGdEhmRUoySHozYU5ZczAzVExTY0w2NTZYNV84bGZveE5taG5sRXpUZTJZdDh2TEpLMzVFTUVINERnc2lyTXVpR29WQ2Jic0JTZ2hiamhJbGd6czFGNm1ONExjSnRhQzZ5cHdVUnEzMTZZOG1GQUFvTjMwRGdpQndySTVTdUdxeW5iMXBsTUtBU21IUUd3cnXSAa4BQVVfeXFMTW1PblZsUWJ6ZGZueXF2cUtFVXl0RlJ0dlNaQ2JnVG9qUVM5aWxCRG9iR0ZKQlVrb2hyQ3BDOFZGamJRenFtTG9xWU9vLWMxRWx0REJmMGN4MkpnMHd0Xy1ESVVQV0xlbFQ2SldDelFLYjlVWkZsYks5VkJ4RmlTMHN0Vk02cHpJUjJwUnZ6Z0gyNFIwQUpFUXkyTDVwSVBHLS1QMFRneFplendvcFZR?oc=5": "2026-12-27",
   "u:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNVZaZS12a1RReGR5U3ppZXAxWXVCMmZTMi1lWV85c29aUmxmM0I2TUU5UnYtTWhuQWNmcDE3cUFpd1p2ZTRrYmpvV1Q2UzliWk1RNEV6Mkg4U0doWFlSenJXSjNxZXRRV08yTUNwUXZzR1N3YnNvdDFZN25xdWw0NWpKN1BlNDJSNWU4YWNMVnRySzdrWWI3aFJQSjBRSmUwQVRQNVJmRHU?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV091WGNrZDZ4a0ljTlVKS01sRTJfWlpCMV9JRUpjNEdHZUFNeHhNRDJNVlNIMURwbEpCQzQwNVhhdzd6c0V3eG9TcnNvOGtWNFpYbTZlTThyci1qclFVMGNEWDBhS3NodFhJbXJiajA0d0VROFNhYkYtQm96Q3piUEJGR3ZNVGxaSTRQdEk2c0RDdThpY1VnY2JXYW9pd1E4bUNvdTBLZ20?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTVIZ0ZyYng4TzhJMzFmM1VQM1dMU3hkUWpueUpZZ0lMUjd3Z0Rodm9FendOQ1JXZVBmX2ZUSHVFR3BOdlFFZ3h0SU1rSF8zU3B6SkxVVnBHVGZxdkozQ01BWWxnX3cyMGVQeUg2QXdfbHlXRS1mQk5naUc0WnFZclRQQ0tpT3pYOVRHelNIdThGdG9Kc2lUbllmSnUzaUdHR3F5SGNjMUY?oc=5": "2026-11-22",
