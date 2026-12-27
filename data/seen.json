@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-27T13:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-27T16:01:00+00:00",
-  "fonte:GiornaleSM": "2026-12-27T16:01:01+00:00",
-  "fonte:Insider": "2026-12-27T16:01:02+00:00",
-  "fonte:Libertas": "2026-12-27T16:01:04+00:00",
-  "fonte:Google News": "2026-12-27T16:01:06+00:00",
+  "fonte:San Marino RTV": "2026-12-27T17:01:00+00:00",
+  "fonte:GiornaleSM": "2026-12-27T17:01:00+00:00",
+  "fonte:Insider": "2026-12-27T17:01:02+00:00",
+  "fonte:Libertas": "2026-12-27T17:01:03+00:00",
+  "fonte:Google News": "2026-12-27T17:01:05+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-27T13:01:55+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-27T16:01:08+00:00"
  },
@@ -44,7 +44,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-27T16:01:44+00:00",
+   "quando": "2026-12-27T17:02:14+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -57,7 +57,9 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {}
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
+  }
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -464,6 +466,7 @@
   "t:autonoleggio a san marino in consiglio due proposte per riaprire il mercato": "2026-11-27",
   "t:autonoleggio due leggi a confronto in consiglio": "2026-11-27",
   "t:autostrada a14 chiusure notturne tra mercoledi 2 e giovedi 3 dicembre ai caselli di riccione e cattolica": "2026-12-01",
+  "t:autovelox a san marino a dieci anni dalle prime installazioni la rete continua ad allargarsi": "2026-12-27",
   "t:aviosuperficie di torraccia a domagnano un confronto pubblico sul futuro della pista": "2026-11-22",
   "t:aviosuperficie di torraccia a domagnano un confronto pubblico sul futuro dello scalo": "2026-11-22",
   "t:aviosuperficie di torraccia il comitato abbandona il tavolo di confronto un dialogo con le mani legate dietro la schiena non e democrazia": "2026-12-19",
@@ -2138,6 +2141,7 @@
   "t:insider delle 18 il tg di domenica 13 dicembre": "2026-12-13",
   "t:insider delle 18 il tg di domenica 20 dicembre": "2026-12-20",
   "t:insider delle 18 il tg di domenica 22 novembre": "2026-11-22",
+  "t:insider delle 18 il tg di domenica 27 dicembre": "2026-12-27",
   "t:insider delle 18 il tg di domenica 29 novembre": "2026-11-29",
   "t:insider delle 18 il tg di domenica 6 dicembre": "2026-12-06",
   "t:insider delle 18 il tg di giovedi 10 dicembre": "2026-12-10",
@@ -8159,6 +8163,7 @@
   "u:https://insider.sm/insider-delle-18-2026-12-24/": "2026-12-24",
   "u:https://insider.sm/insider-delle-18-2026-12-25/": "2026-12-25",
   "u:https://insider.sm/insider-delle-18-2026-12-26/": "2026-12-26",
+  "u:https://insider.sm/insider-delle-18-2026-12-27/": "2026-12-27",
   "u:https://insider.sm/intelligenza-artificiale-e-lavoro-a-san-marino-la-cdls-chiede-un-tavolo-con-istituzioni-e-parti-sociali/": "2026-11-20",
   "u:https://insider.sm/investimenti-da-50-milioni-e-rendimenti-fino-al-10-al-mese-coinvolti-anche-risparmiatori-riminesi/": "2026-11-30",
   "u:https://insider.sm/io-san-marino-il-libro-in-dono-ai-pazienti-dellospedale-e-agli-ospiti-della-rsa/": "2026-12-23",
@@ -10383,6 +10388,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/alla-biennale-accordo-storico-tra-scalpellini-sammarinesi-e-vetrai-veneziani-a298857": "2026-11-21",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/anche-quest-anno-torna-la-carovana-dei-babbi-natale-alla-guida-delle-loro-vespe-multicolore-a300277": "2026-12-24",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/aslem-torna-la-campagna-di-raccolta-fondi-in-occasione-del-natale-a299286": "2026-12-01",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/autovelox-a-san-marino-a-dieci-anni-dalle-prime-installazioni-la-rete-continua-ad-allargarsi-a300159": "2026-12-27",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/aviosuperficie-il-comitato-civico-torraccia-abbandona-il-tavolo-di-confronto-a300076": "2026-12-20",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/aviosuperficie-nella-serata-pubblica-confronto-sul-futuro-dell-area-a299018": "2026-11-25",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/boom-di-societa-immobiliari-a-san-marino-csdl-lancia-l-allarme-coincidenza-sospetta-con-le-residenze-atipiche-a299850": "2026-12-14",
