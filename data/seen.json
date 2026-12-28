@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-27T13:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-28T04:01:03+00:00",
-  "fonte:GiornaleSM": "2026-12-28T04:01:03+00:00",
-  "fonte:Insider": "2026-12-28T04:01:04+00:00",
-  "fonte:Libertas": "2026-12-28T04:01:05+00:00",
-  "fonte:Google News": "2026-12-28T04:01:06+00:00",
+  "fonte:San Marino RTV": "2026-12-28T05:01:02+00:00",
+  "fonte:GiornaleSM": "2026-12-28T05:01:03+00:00",
+  "fonte:Insider": "2026-12-28T05:01:04+00:00",
+  "fonte:Libertas": "2026-12-28T05:01:05+00:00",
+  "fonte:Google News": "2026-12-28T05:01:06+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-27T13:01:55+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-28T03:01:18+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-28T05:01:11+00:00"
  },
  "pubblicati": [],
  "in_attesa": [],
@@ -44,7 +44,7 @@
  "ultimo_update": 46534503,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-28T04:02:13+00:00",
+   "quando": "2026-12-28T05:01:34+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -57,9 +57,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 1
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -1993,6 +1991,7 @@
   "t:il latina non si ferma piu perugia ko 1 0": "2026-12-06",
   "t:il latina vince 1 0 a vado in una partita con poche emozioni": "2026-11-21",
   "t:il lavoro che verra puntata 1 le scrivanie sono morte benvenuti nell ufficio del 2027 approfondimento di giornalesm": "2026-12-27",
+  "t:il lavoro che verra puntata 2 pagare l ia non basta senza capi capaci di usarla i dipendenti la ignorano ecco il dato shock approfondimento di giornalesm": "2026-12-28",
   "t:il libro censurato esce gratis mi chiesero di togliere il conto mazzini": "2026-12-10",
   "t:il libro censurato sul conto mazzini": "2026-12-12",
   "t:il libro sulla reggenza che non fu mai pubblicato": "2026-12-14",
@@ -4762,6 +4761,7 @@
   "t:san marino l approfondimento gas dal contratto a 47 centesimi a smc alla nuova corsa dei prezzi ecco i conti della cessione delle coperture a costo fisso di aass dal serenissima sera": "2026-12-02",
   "t:san marino l approfondimento la soglia dei 35 anni quando il desiderio di figli si scontra con il tempo dal serenissima sera": "2026-11-26",
   "t:san marino l arte incontra la prevenzione l opera con cura nella sala mammografica dell ospedale": "2026-11-26",
+  "t:san marino l astrolabio 9 castelli una comunita di augusto casali": "2026-12-28",
   "t:san marino l astrolabio l annebbiamento titanico di augusto casali": "2026-12-06",
   "t:san marino l astrolabio sempre piu nel labirinto di augusto casali": "2026-12-14",
   "t:san marino l atletica leggera sammarinese celebra i suoi atleti": "2026-12-01",
@@ -5993,6 +5993,7 @@
   "t:w15 di antalya silvia alletti si ferma ad un passo dal main draw": "2026-12-08",
   "t:w15 di sharm el sheikh alletti sconfitta dall italiana nosei sfuma l accesso al main draw": "2026-11-20",
   "t:wall street a picco l inflazione usa sale al 3 8 e aumentano le tensioni sui dazi": "2026-11-26",
+  "t:walter fabbri una cucina smontata in mezza giornata e nove mesi di fiducia": "2026-12-28",
   "t:weekend culturale al villino bonelli rivive il canto di natale alla pieve l opera per la pace": "2026-12-21",
   "t:weekend di grande musica a san marino con altus new breath ensemble sabato sera ad acquaviva domenica pomeriggio all antica colombaia di valdragone": "2026-11-21",
   "t:whatsapp facebook e instagram in tilt migliaia di segnalazioni in tutto il mondo": "2026-12-14",
@@ -6454,6 +6455,7 @@
   "u:https://giornalesm.com/il-forno-ceralli-arriva-a-casa-tua-i-sapori-del-forno-a-legna-ora-su-lenny/": "2026-12-17",
   "u:https://giornalesm.com/il-governo-italiano-ha-espresso-parere-favorevole-allordine-del-giorno-colombo-alla-legge-di-bilancio-2027-sui-pensionati-ex-frontalieri-di-san-marino/": "2026-12-23",
   "u:https://giornalesm.com/il-gruppo-hera-a-fianco-dei-propri-clienti-per-affrontare-le-bollette-invernali/": "2026-12-17",
+  "u:https://giornalesm.com/il-lavoro-che-verra-puntata-2-pagare-lia-non-basta-senza-capi-capaci-di-usarla-i-dipendenti-la-ignorano-ecco-il-dato-shock-approfondimento-di-giornalesm/": "2026-12-28",
   "u:https://giornalesm.com/il-natale-nei-luoghi-dellanima-di-santarcangelo-sabato-5-dicembre-linaugurazione-con-babbo-natale-in-grotta-spettacolo-di-neve-e-musica/": "2026-11-30",
   "u:https://giornalesm.com/il-passepartout-di-walter-fabbri-il-ragazzo-della-porta-accanto-che-risolve-i-problemi-delle-case/": "2026-12-11",
   "u:https://giornalesm.com/il-premio-de-sanctis-inaugura-a-san-marino-la-sezione-per-la-pace-nonostante-la-neutralita-persa-con-le-sanzioni-alla-russia/": "2026-11-22",
@@ -7306,6 +7308,7 @@
   "u:https://giornalesm.com/san-marino-lapprofondimento-cronaca-un-anno-e-mezzo-inflitto-a-steven-james-dagli-abusi-su-quattro-bambini-al-caso-del-lavoro-negli-asili-nido-dal-serenissima-sera/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-lapprofondimento-gas-dal-contratto-a-47-centesimi-a-smc-alla-nuova-corsa-dei-prezzi-ecco-i-conti-della-cessione-delle-coperture-a-costo-fisso-di-aass-dal-serenissima-sera/": "2026-12-02",
   "u:https://giornalesm.com/san-marino-lapprofondimento-la-soglia-dei-35-anni-quando-il-desiderio-di-figli-si-scontra-con-il-tempo-dal-serenissima-sera/": "2026-11-26",
+  "u:https://giornalesm.com/san-marino-lastrolabio-9-castelli-una-comunita-di-augusto-casali/": "2026-12-28",
   "u:https://giornalesm.com/san-marino-lastrolabio-lannebbiamento-titanico-di-augusto-casali/": "2026-12-06",
   "u:https://giornalesm.com/san-marino-lastrolabio-sempre-piu-nel-labirinto-di-augusto-casali/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-latletica-leggera-sammarinese-celebra-i-suoi-atleti/": "2026-12-01",
@@ -7654,6 +7657,7 @@
   "u:https://giornalesm.com/violenza-domestica-nel-bolognese-i-carabinieri-arrestano-e-portano-in-carcere-un-45enne-dopo-la-denuncia-della-moglie/": "2026-12-15",
   "u:https://giornalesm.com/volkswagen-id-polo-arriva-da-reggini-porte-aperte-sabato-21-e-domenica-22-novembre/": "2026-11-20",
   "u:https://giornalesm.com/volontariato-e-solidarieta-a-riccione-il-comitato-locale-della-croce-rossa-apre-le-porte-alla-citta-sabato-5-dicembre-dalle-15-alle-18/": "2026-12-02",
+  "u:https://giornalesm.com/walter-fabbri-una-cucina-smontata-in-mezza-giornata-e-nove-mesi-di-fiducia/": "2026-12-28",
   "u:https://giornalesm.com/zola-predosa-bo-non-si-ferma-allalt-e-compie-circa-dieci-sorpassi-pericolosi-durante-la-fuga-arrestato-un-48enne-dai-carabinieri-di-casalecchio-di-reno/": "2026-12-09",
   "u:https://insider.sm/120mila-euro-per-festeggiare-kimi-antonelli/": "2026-12-07",
   "u:https://insider.sm/120mila-euro-per-la-festa-di-kimi-antonelli-rf-attacca/": "2026-12-08",
