@@ -1,0 +1,22 @@
+name: sonda-pulsanti
+on:
+  push:
+    paths: [".github/workflows/sonda.yml"]
+permissions:
+  contents: write
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python tools/sonda_pulsanti.py
+      - run: |
+          git config user.name "scanner-acquaviva"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sonda.json && git commit -q -m "Sonda pulsanti [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
