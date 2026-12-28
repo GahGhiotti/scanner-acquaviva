@@ -24,7 +24,7 @@ from . import fonti as F
 from .doppioni import forse_stessa_notizia, priorita, stessa_notizia
 from .filtro import Filtro, estratto
 from .memoria import Memoria
-from .telegram import ULTIMO_ERRORE, categoria, chiama, invia, post_telegram, post_whatsapp
+from .telegram import NOME_BOT, ULTIMO_ERRORE, tastiera, categoria, chiama, invia, post_telegram, post_whatsapp
 
 RADICE = Path(__file__).resolve().parent.parent
 
@@ -113,6 +113,14 @@ def leggi_pulsanti(token: str, privato: str, memoria: Memoria, notte: bool) -> l
     vengono letti al giro successivo (al massimo un'ora dopo).
     """
     approvati = []
+    # Avvisi inviati con i vecchi pulsanti: li trasformiamo in pulsanti-link (una volta sola).
+    if NOME_BOT["username"]:
+        for chiave, d in memoria.valutare_pendenti.items():
+            if not d.get("link") and d.get("msg_id"):
+                tasti = [("↩️ Ripensaci", f"rip:{chiave}")] if d.get("scartata") else pulsanti_valutare(chiave)
+                if chiama(token, "editMessageReplyMarkup", {"chat_id": privato, "message_id": d["msg_id"],
+                                                            "reply_markup": tastiera(tasti)}) is not None:
+                    d["link"] = True
     # Quanti pulsanti/messaggi aspettano PRIMA che li leggiamo: se è 0 anche dopo
     # un tasto premuto, qualcun altro li ha già presi con lo stesso token.
     prima = (chiama(token, "getWebhookInfo", {}) or {}).get("pending_update_count")
@@ -150,10 +158,17 @@ def leggi_pulsanti(token: str, privato: str, memoria: Memoria, notte: bool) -> l
     for u in aggiornamenti:
         memoria.ultimo_update = u.get("update_id", 0)
         q = u.get("callback_query")
-        if not q or str(q.get("from", {}).get("id")) != str(privato):
+        msg = u.get("message") or {}
+        testo = msg.get("text") or ""
+        if q and str(q.get("from", {}).get("id")) == str(privato):
+            azione, _, chiave = (q.get("data") or "").partition(":")
+            chiama(token, "answerCallbackQuery", {"callback_query_id": q["id"]})
+        elif testo.startswith("/start ") and str(msg.get("from", {}).get("id")) == str(privato):
+            # pulsante-link: "/start pub_<chiave>". Il messaggio di servizio lo cancelliamo.
+            azione, _, chiave = testo[7:].strip().partition("_")
+            chiama(token, "deleteMessage", {"chat_id": privato, "message_id": msg.get("message_id")})
+        else:
             continue
-        azione, _, chiave = (q.get("data") or "").partition(":")
-        chiama(token, "answerCallbackQuery", {"callback_query_id": q["id"]})
         d = memoria.valutare_pendenti.get(chiave)
         if not d:
             continue
@@ -188,7 +203,7 @@ def modifica(token: str, privato: str, d: dict, testo: str, pulsanti: list[tuple
     dati = {"chat_id": privato, "message_id": d.get("msg_id"), "text": testo,
             "link_preview_options": {"is_disabled": True}}
     if pulsanti:
-        dati["reply_markup"] = {"inline_keyboard": [[{"text": t, "callback_data": c} for t, c in pulsanti]]}
+        dati["reply_markup"] = tastiera(pulsanti)
     chiama(token, "editMessageText", dati)
 
 
@@ -347,7 +362,10 @@ def main() -> int:
         segnala_manutenzione("", "", ["mancano i segreti TELEGRAM_BOT_TOKEN e/o TELEGRAM_CHAT_ID su GitHub."])
         return 1
     problemi: list[str] = []
-    if not args.prova and chiama(token, "getMe", {}) is None:
+    io = None if args.prova else chiama(token, "getMe", {})
+    if io:
+        NOME_BOT["username"] = io.get("username", "")
+    if not args.prova and io is None:
         # Senza bot non si può pubblicare: si salta il giro, così le notizie restano
         # da pubblicare e usciranno appena il bot torna a funzionare.
         segnala_manutenzione(token, privato, [spiega_errore_telegram(ULTIMO_ERRORE.get("getMe", ""))])
@@ -407,7 +425,7 @@ def main() -> int:
                 try:
                     mid = invia(token, privato, avviso_da_valutare(d), html_mode=False,
                                 pulsanti=pulsanti_valutare(chiave))
-                    memoria.valutare_pendenti[chiave] = {**d, "msg_id": mid, "inviato": adesso_iso()}
+                    memoria.valutare_pendenti[chiave] = {**d, "msg_id": mid, "inviato": adesso_iso(), "link": bool(NOME_BOT["username"])}
                 except Exception as e:
                     print(f"  ! avviso 'da valutare' non inviato ({e})")
         memoria.valutare_in_attesa = []

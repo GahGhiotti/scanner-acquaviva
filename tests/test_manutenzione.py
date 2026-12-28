@@ -72,3 +72,25 @@ def test_limite_per_fonte():
         assert controlla_fonti(m, cfg) == []
     assert controlla_fonti(m, cfg)
     FONTI_IN_ERRORE.clear()
+
+
+def test_pulsanti_link(monkeypatch):
+    import scanner.__main__ as S
+    from scanner.telegram import tastiera
+    monkeypatch.setitem(S.NOME_BOT, "username", "Acquavivanews_bot")
+    assert tastiera([("✅ Pubblica", "pub:k1")])["inline_keyboard"][0][0]["url"] == \
+        "https://t.me/Acquavivanews_bot?start=pub_k1"
+    coda, chiamate = [], []
+
+    def finto(token, metodo, dati):
+        chiamate.append(metodo)
+        return coda.pop(0) if metodo == "getUpdates" and coda else ([] if metodo == "getUpdates" else {})
+    monkeypatch.setattr(S, "chiama", finto)
+
+    class Mem:
+        ultimo_update = 0
+        diagnostica = {}
+        valutare_pendenti = {"k1": {"titolo": "T", "fonte": "F", "url": "https://x", "msg_id": 5, "link": True}}
+    coda.append([{"update_id": 7, "message": {"message_id": 30, "from": {"id": 9}, "text": "/start pub_k1"}}])
+    assert [a.titolo for a in S.leggi_pulsanti("tok", "9", Mem, False)] == ["T"]
+    assert "deleteMessage" in chiamate

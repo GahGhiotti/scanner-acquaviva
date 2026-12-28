@@ -92,7 +92,7 @@ def invia(token: str, chat_id: str, testo: str, anteprima: str | None = None, ht
     """
     dati = {"chat_id": chat_id, "text": testo}
     if pulsanti:
-        dati["reply_markup"] = {"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in pulsanti]]}
+        dati["reply_markup"] = tastiera(pulsanti)
     metodo = "sendMessage"
     if modifica_id:
         dati["message_id"] = modifica_id
@@ -117,6 +117,22 @@ def invia(token: str, chat_id: str, testo: str, anteprima: str | None = None, ht
 
 
 ULTIMO_ERRORE: dict = {}
+
+
+NOME_BOT = {"username": ""}  # impostato da main() con getMe
+
+
+def tastiera(pulsanti: list[tuple[str, str]]) -> dict:
+    """Pulsanti sotto un messaggio. Se conosciamo il nome del bot, ogni pulsante è un
+    link t.me/<bot>?start=<azione>_<chiave>: premendolo Telegram manda al bot il
+    messaggio "/start <azione>_<chiave>". I messaggi arrivano sempre allo scanner,
+    mentre i pulsanti "callback" classici andavano persi."""
+    u = NOME_BOT["username"]
+    if u:
+        riga = [{"text": t, "url": f"https://t.me/{u}?start={d.replace(':', '_')}"} for t, d in pulsanti]
+    else:
+        riga = [{"text": t, "callback_data": d} for t, d in pulsanti]
+    return {"inline_keyboard": [riga]}
 
 
 def chiama(token: str, metodo: str, dati: dict) -> dict | list | None:
