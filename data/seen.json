@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-28T09:02:55+00:00",
-  "fonte:San Marino RTV": "2026-12-28T10:01:01+00:00",
-  "fonte:GiornaleSM": "2026-12-28T10:01:01+00:00",
-  "fonte:Insider": "2026-12-28T10:01:03+00:00",
-  "fonte:Libertas": "2026-12-28T10:01:03+00:00",
-  "fonte:Google News": "2026-12-28T10:01:05+00:00",
+  "fonte:San Marino RTV": "2026-12-28T11:01:43+00:00",
+  "fonte:GiornaleSM": "2026-12-28T11:01:43+00:00",
+  "fonte:Insider": "2026-12-28T11:01:44+00:00",
+  "fonte:Libertas": "2026-12-28T11:01:45+00:00",
+  "fonte:Google News": "2026-12-28T11:01:46+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-28T09:02:55+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-28T06:01:09+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-28T11:01:50+00:00"
  },
  "pubblicati": [],
  "in_attesa": [],
@@ -41,25 +41,27 @@
    "inviato": "2026-12-22T16:01:41+00:00"
   }
  },
- "ultimo_update": 46534503,
+ "ultimo_update": 46534521,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-28T10:02:19+00:00",
+   "quando": "2026-12-28T11:01:54+00:00",
    "webhook": "",
-   "in_coda_prima": 0,
+   "in_coda_prima": 1,
    "in_coda": 0,
    "tipi_permessi": [
     "message",
     "callback_query"
    ],
-   "aggiornamenti": 0,
-   "tipi": [],
-   "messaggi": [],
+   "aggiornamenti": 1,
+   "tipi": [
+    "message"
+   ],
+   "messaggi": [
+    "Ciao"
+   ],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 4
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -1264,6 +1266,7 @@
   "t:debito di 640mila euro per l affitto di rocca costanza a pesaro si accende il confronto": "2026-12-16",
   "t:debutto sulla scena internazionale per la ritmica sammarinese con anna lambertini": "2026-11-30",
   "t:decreti dibattito fiume sul segreto d ufficio di banca centrale": "2026-12-22",
+  "t:decreto del segreto con finalita di minaccia e intimidazione all opposizione": "2026-12-28",
   "t:decreto scuola ancora un voto di fiducia posto dal governo": "2026-11-24",
   "t:deducibilita spese veterinarie respinto l emendamento di michela pelliccioni": "2026-12-17",
   "t:deejayfox radio station annuncia la partnership con nova armonia ai music festival san marino": "2026-12-11",
@@ -1361,6 +1364,7 @@
   "t:doppia tassazione pensioni afis sollecita intesa tra italia e san marino e studia un azione in sede europea": "2026-12-04",
   "t:dossetti il monaco costituente": "2026-12-15",
   "t:dove vai a capodanno ovviamente al piccolo ecco il super menu": "2026-12-23",
+  "t:dramma al parcheggio del centro commerciale atlante muore un 59enne marchigiano residente a verucchio": "2026-12-28",
   "t:dreaming san marino song contest gia candidati oltre 500 artisti da 42 paesi": "2026-11-20",
   "t:dreaming san marino song contest oltre 500 artisti da 42 paesi per l edizione 2026 2027": "2026-11-20",
   "t:dreaming san marino song contest oltre 800 candidature da 51 nazioni sei relatori internazionali per la stage live academy": "2026-12-21",
@@ -3084,6 +3088,7 @@
   "t:ondata di freddo dai balcani monte carpegna avvolto dal ghiaccio": "2026-11-30",
   "t:onorificenza dell ordine equestre di sant agata per toto wolff ad abu dhabi i segretari di stato fabbri e bevitori consegnano il titolo di commendatore": "2026-12-08",
   "t:onorificenze e materiali aass d ml chiede chiarimenti al governo": "2026-12-17",
+  "t:opacita del sistema finanziario di ranfo": "2026-12-28",
   "t:open day 2026 la scuola superiore apre le sue porte alle famiglie": "2026-11-20",
   "t:open day per l istituto di istruzione e formazione professionale di san marino": "2026-12-16",
   "t:open day per scalpellini e restauratori della pietra a gualdicciolo": "2026-11-22",
@@ -6372,6 +6377,7 @@
   "u:https://giornalesm.com/domenica-27-dicembre-2026-il-cinema-fulgor-di-rimini-propone-colazione-e-film-con-edward-mani-di-forbice-e-chi-ha-incastrato-roger-rabbit-dalle-10/": "2026-12-24",
   "u:https://giornalesm.com/donazione-multiorgano-nel-pesarese-grazie-a-una-paziente-di-65-anni/": "2026-12-17",
   "u:https://giornalesm.com/dove-vai-a-capodanno-ovviamente-al-piccolo-ecco-il-super-menu/": "2026-12-23",
+  "u:https://giornalesm.com/dramma-al-parcheggio-del-centro-commerciale-atlante-muore-un-59enne-marchigiano-residente-a-verucchio/": "2026-12-28",
   "u:https://giornalesm.com/due-arresti-e-otto-denunce-per-reati-predatori-operazione-straordinaria-dei-carabinieri-di-cesenatico/": "2026-11-27",
   "u:https://giornalesm.com/due-auto-avvolte-dalle-fiamme-in-via-lunga-a-forli/": "2026-12-09",
   "u:https://giornalesm.com/e-morto-clint-eastwood-dal-western-agli-oscar-addio-alla-leggenda-del-cinema-dallo-sguardo-di-ghiaccio/": "2026-12-23",
@@ -10130,6 +10136,7 @@
   "u:https://www.libertas.sm/dagli-sbuffi-allentusiasmo-di-don-luca-bernardi/": "2026-11-23",
   "u:https://www.libertas.sm/dal-gaudete-a-homo-alien-riscoprire-la-gioia-di-essere-di-don-luca-bernardi/": "2026-12-13",
   "u:https://www.libertas.sm/dante-alighieri-premio-per-la-pace-ad-andrea-riccardi-e-in-arrivo-il-nuovo-annuario/": "2026-12-03",
+  "u:https://www.libertas.sm/decreto-del-segreto-con-finalita-di-minaccia-e-intimidazione-allopposizione/": "2026-12-28",
   "u:https://www.libertas.sm/dimissioni-online-via-libera-del-congresso-di-stato-a-san-marino/": "2026-11-20",
   "u:https://www.libertas.sm/diritti-delle-persone-con-disabilita-attiva-mente-richiama-san-marino-su-mobilita-e-vita-indipendente/": "2026-12-10",
   "u:https://www.libertas.sm/diritto-allo-studio-a-san-marino-domande-prorogate-al-31-dicembre-2026/": "2026-12-23",
@@ -10243,6 +10250,7 @@
   "u:https://www.libertas.sm/nuove-idee-nuove-imprese-25-anni-di-startup-cresciute-fino-ad-attrarre-investimenti/": "2026-11-20",
   "u:https://www.libertas.sm/oltre-il-velo-del-silenzio-a-san-marino-una-mostra-sulla-violenza-invisibile-contro-le-donne-lesbiche/": "2026-11-20",
   "u:https://www.libertas.sm/onorificenze-e-materiali-aass-d-ml-chiede-chiarimenti-al-governo/": "2026-12-17",
+  "u:https://www.libertas.sm/opacita-del-sistema-finanziario-di-ranfo/": "2026-12-28",
   "u:https://www.libertas.sm/osla-rinnova-i-vertici-irish-de-biagi-e-il-nuovo-presidente/": "2026-11-21",
   "u:https://www.libertas.sm/outlook-e-microsoft-365-in-tilt-in-74-paesi-disagi-anche-per-molte-aziende-di-san-marino/": "2026-11-20",
   "u:https://www.libertas.sm/pallacanestro-titano-rimonta-sfiorata-contro-modena-i-titans-cedono-75-77-dopo-un-overtime/": "2026-12-13",
