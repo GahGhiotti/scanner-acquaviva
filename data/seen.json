@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-28T09:02:55+00:00",
-  "fonte:San Marino RTV": "2026-12-28T21:01:01+00:00",
-  "fonte:GiornaleSM": "2026-12-28T21:01:01+00:00",
-  "fonte:Insider": "2026-12-28T21:01:02+00:00",
-  "fonte:Libertas": "2026-12-28T21:01:04+00:00",
-  "fonte:Google News": "2026-12-28T21:01:05+00:00",
+  "fonte:San Marino RTV": "2026-12-28T22:01:06+00:00",
+  "fonte:GiornaleSM": "2026-12-28T22:01:06+00:00",
+  "fonte:Insider": "2026-12-28T22:01:07+00:00",
+  "fonte:Libertas": "2026-12-28T22:01:08+00:00",
+  "fonte:Google News": "2026-12-28T22:01:10+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-28T09:02:55+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-28T21:01:11+00:00"
  },
@@ -46,7 +46,7 @@
  "ultimo_update": 46534521,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-28T21:01:33+00:00",
+   "quando": "2026-12-28T22:02:18+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -59,7 +59,9 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {}
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
+  }
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -978,6 +980,8 @@
   "t:cimiteri slittano a gennaio due incontri pubblici": "2026-12-07",
   "t:cina stati uniti e russia firmano una dichiarazione di pace intesa sul dialogo nucleare": "2026-11-20",
   "t:cinema a rimini il fine settimana tra cineteca e fulgor film incontri e documentari": "2026-12-11",
+  "t:cinema concordia jumanji open world con dwayne johnson jack black kevin hart karen gillan di jake kasdan": "2026-12-28",
+  "t:cinema concordia salute con antonio albanese virginia raffaele francesco paolantoni biagio izzo leo gullotta marina confalone emilio solfrizzi di riccardo milani": "2026-12-28",
   "t:cinema e inclusione al concordia prende il via la rassegna oltre lo sguardo": "2026-12-02",
   "t:cinema turismo progetto rivisto e lavori da inizio 2028": "2026-12-11",
   "t:cinquantacinque anni di amicizia tra san marino e cina cultura e giovani al centro delle celebrazioni al kursaal": "2026-12-11",
@@ -6188,6 +6192,7 @@
   "u:https://giornalesm.com/1239661-2/": "2026-12-01",
   "u:https://giornalesm.com/1241883-2/": "2026-12-03",
   "u:https://giornalesm.com/1251784-2/": "2026-12-16",
+  "u:https://giornalesm.com/1260483-2/": "2026-12-28",
   "u:https://giornalesm.com/25-novembre-il-congresso-di-stato-la-liberta-delle-donne-e-la-misura-della-nostra-democrazia-san-marino/": "2026-11-25",
   "u:https://giornalesm.com/31-gran-premio-san-marino-di-tiro-a-segno-quattro-medaglie-per-i-sammarinesi/": "2026-12-01",
   "u:https://giornalesm.com/7-referendum-presentati-da-i-capifamiglia-e-da-pro-san-marino-con-il-nostro-alfredo-del-bianco-il-comunicato/": "2026-12-01",
@@ -6389,6 +6394,7 @@
   "u:https://giornalesm.com/chiusura-alle-19-per-sei-mesi-e-alcol-vietato-dalle-15-per-30-giorni-le-misure-del-comune-di-forli-per-il-locale-di-via-delle-torri/": "2026-11-30",
   "u:https://giornalesm.com/christmas-jazz-la-grande-musica-arricchisce-il-programma-degli-eventi-natalizi-di-bellaria-igea-marina-dal-6-dicembre/": "2026-12-06",
   "u:https://giornalesm.com/ci-hanno-lasciato-leggi-chi-e-scomparso-a-san-marino-ultimamente/": "2026-12-10",
+  "u:https://giornalesm.com/cinema-concordia/": "2026-12-28",
   "u:https://giornalesm.com/citta-di-san-marino-prevenzione-cardiovascolare-e-corretti-stili-di-vita-grande-partecipazione-allincontro-pubblico-promosso-dallistituto-per-la-sicurezza-sociale/": "2026-11-26",
   "u:https://giornalesm.com/cittadinanza-allavvocato-alvaro-selva-lincarico-di-scrivere-il-testo-unico-12-705-euro/": "2026-12-11",
   "u:https://giornalesm.com/class-action-allo-studio-a-ravenna-per-i-disagi-dopo-il-crollo-del-ponte-sul-canale-magni/": "2026-12-09",
