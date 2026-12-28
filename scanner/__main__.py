@@ -119,14 +119,21 @@ def leggi_pulsanti(token: str, privato: str, memoria: Memoria, notte: bool) -> l
     # Attesa di 20 secondi: se un altro programma sta leggendo lo stesso bot nello stesso
     # momento, Telegram risponde "Conflict" e lo sappiamo (diagnostica).
     aggiornamenti = chiama(token, "getUpdates", {
-        "offset": memoria.ultimo_update + 1, "timeout": 20, "allowed_updates": ["message", "callback_query"],
+        "timeout": 20, "allowed_updates": ["message", "callback_query"],
     })
     if aggiornamenti is None and "webhook" in ULTIMO_ERRORE.get("getUpdates", "").lower():
         # Un webhook attivo impedisce getUpdates: lo togliamo e riproviamo.
         chiama(token, "deleteWebhook", {"drop_pending_updates": False})
         aggiornamenti = chiama(token, "getUpdates", {
-            "offset": memoria.ultimo_update + 1, "timeout": 0, "allowed_updates": ["message", "callback_query"],
+            "timeout": 0, "allowed_updates": ["message", "callback_query"],
         })
+    # Senza "offset" Telegram consegna tutto ciò che non è ancora confermato.
+    # (Con l'offset salvato, quando Telegram ricomincia la numerazione da un numero
+    # più basso, i nuovi tocchi venivano scartati senza mai arrivare.)
+    # Ora confermiamo quelli ricevuti, così non tornano al giro dopo.
+    if aggiornamenti:
+        massimo = max(u.get("update_id", 0) for u in aggiornamenti)
+        chiama(token, "getUpdates", {"offset": massimo + 1, "timeout": 0})
     info = chiama(token, "getWebhookInfo", {}) or {}
     memoria.diagnostica["pulsanti"] = {
         "quando": adesso_iso(),
@@ -141,7 +148,7 @@ def leggi_pulsanti(token: str, privato: str, memoria: Memoria, notte: bool) -> l
     }
     aggiornamenti = aggiornamenti or []
     for u in aggiornamenti:
-        memoria.ultimo_update = max(memoria.ultimo_update, u.get("update_id", 0))
+        memoria.ultimo_update = u.get("update_id", 0)
         q = u.get("callback_query")
         if not q or str(q.get("from", {}).get("id")) != str(privato):
             continue
