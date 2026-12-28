@@ -87,6 +87,8 @@ fonti:
   - nome: Ordinanze Affari Interni
     tipo: ordinanze
     sammarinese: true
+    # sito spesso lento: avviso di manutenzione solo dopo 12 ore di silenzio
+    avviso_dopo_ore: 12
 
   - nome: Consiglio Grande e Generale
     tipo: arengo

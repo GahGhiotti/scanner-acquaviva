@@ -253,7 +253,7 @@ def spiega_errore_telegram(errore: str) -> str:
     return f"Telegram non risponde come dovrebbe ({errore[:120]})."
 
 
-def controlla_fonti(memoria: Memoria) -> list[str]:
+def controlla_fonti(memoria: Memoria, cfg: dict | None = None) -> list[str]:
     """Conta da quanti giri di fila ogni fonte è in errore; avvisa dopo 3 giri."""
     ko = memoria.diagnostica.setdefault("fonti_ko", {})
     for nome in list(ko):
@@ -262,7 +262,8 @@ def controlla_fonti(memoria: Memoria) -> list[str]:
     problemi = []
     for nome, errore in FONTI_IN_ERRORE.items():
         ko[nome] = ko.get(nome, 0) + 1
-        if ko[nome] >= GIRI_PRIMA_DI_AVVISARE:
+        limite = next((f.get("avviso_dopo_ore") for f in (cfg or {}).get("fonti", []) if f.get("nome") == nome), None)
+        if ko[nome] >= (limite or GIRI_PRIMA_DI_AVVISARE):
             problemi.append(f"la fonte «{nome}» non risponde da {ko[nome]} ore ({errore}).")
     return problemi
 
@@ -479,7 +480,7 @@ def main() -> int:
         print("\nProva finita: nessun messaggio inviato, memoria non salvata.")
         return 0
     memoria.inizializzata = True
-    problemi += controlla_fonti(memoria)
+    problemi += controlla_fonti(memoria, cfg)
     memoria.salva()
     print("Memoria salvata.")
     if problemi:

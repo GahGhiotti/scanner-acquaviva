@@ -61,3 +61,14 @@ def test_errore_rete_in_italiano():
     e = "HTTPSConnectionPool(host='www.interni.sm', port=443): Max retries exceeded (Caused by ConnectTimeoutError(...))"
     assert spiega_errore_rete(e) == "il sito non risponde (tempo scaduto)"
     assert "guasto" in spiega_errore_rete("503 Server Error: Service Unavailable")
+
+
+def test_limite_per_fonte():
+    m = M()
+    FONTI_IN_ERRORE.clear()
+    FONTI_IN_ERRORE["Ordinanze Affari Interni"] = "tempo scaduto"
+    cfg = {"fonti": [{"nome": "Ordinanze Affari Interni", "avviso_dopo_ore": 12}]}
+    for _ in range(11):
+        assert controlla_fonti(m, cfg) == []
+    assert controlla_fonti(m, cfg)
+    FONTI_IN_ERRORE.clear()
