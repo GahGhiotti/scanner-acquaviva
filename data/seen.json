@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-29T06:01:23+00:00",
-  "fonte:San Marino RTV": "2026-12-29T18:01:06+00:00",
-  "fonte:GiornaleSM": "2026-12-29T18:01:06+00:00",
-  "fonte:Insider": "2026-12-29T18:01:09+00:00",
-  "fonte:Libertas": "2026-12-29T18:01:10+00:00",
-  "fonte:Google News": "2026-12-29T18:01:12+00:00",
+  "fonte:San Marino RTV": "2026-12-29T19:01:26+00:00",
+  "fonte:GiornaleSM": "2026-12-29T19:01:26+00:00",
+  "fonte:Insider": "2026-12-29T19:01:28+00:00",
+  "fonte:Libertas": "2026-12-29T19:01:28+00:00",
+  "fonte:Google News": "2026-12-29T19:01:30+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-29T06:01:23+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-29T18:01:16+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-29T19:01:42+00:00"
  },
  "pubblicati": [
   {
@@ -77,7 +77,7 @@
  "ultimo_update": 46534523,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-29T18:01:48+00:00",
+   "quando": "2026-12-29T19:02:04+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -493,6 +493,7 @@
   "t:attacco di droni in kuwait morti due tecnici italiani": "2026-11-26",
   "t:attacco hacker ai sistemi della cia e dell intelligence americana": "2026-11-26",
   "t:attacco hacker al colosso europeo sap cosa e successo e perche riguarda tutti": "2026-12-28",
+  "t:attacco usa a cuba guterres all onu la forza del diritto prevalga sul diritto alla forza": "2026-12-29",
   "t:attacco usa a cuba l avana avverte trump rispondera con forza a ogni aggressione": "2026-12-28",
   "t:attacco usa a cuba la csdl condanna l intervento militare i lavoratori desiderano la pace non la guerra": "2026-12-29",
   "t:attacco usa a cuba san marino in allerta restate nelle abitazioni o nelle strutture ricettive": "2026-12-28",
@@ -8205,6 +8206,7 @@
   "u:https://insider.sm/attacco-americano-a-cuba-rimini-scende-in-piazza-cuba-non-e-sola/": "2026-12-28",
   "u:https://insider.sm/attacco-di-droni-in-kuwait-morti-due-tecnici-italiani/": "2026-11-26",
   "u:https://insider.sm/attacco-hacker-ai-sistemi-della-cia-e-dellintelligence-americana/": "2026-11-26",
+  "u:https://insider.sm/attacco-usa-a-cuba-guterres-allonu-la-forza-del-diritto-prevalga-sul-diritto-alla-forza/": "2026-12-29",
   "u:https://insider.sm/attacco-usa-a-cuba-la-csdl-condanna-lintervento-militare-i-lavoratori-desiderano-la-pace-non-la-guerra/": "2026-12-29",
   "u:https://insider.sm/attacco-usa-a-cuba-lavana-avverte-trump-rispondera-con-forza-a-ogni-aggressione/": "2026-12-28",
   "u:https://insider.sm/attacco-usa-a-cuba-san-marino-in-allerta-restate-nelle-abitazioni-o-nelle-strutture-ricettive/": "2026-12-28",
