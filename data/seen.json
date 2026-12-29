@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-29T06:01:23+00:00",
-  "fonte:San Marino RTV": "2026-12-29T13:40:33+00:00",
-  "fonte:GiornaleSM": "2026-12-29T13:40:33+00:00",
-  "fonte:Insider": "2026-12-29T13:40:35+00:00",
-  "fonte:Libertas": "2026-12-29T13:40:36+00:00",
-  "fonte:Google News": "2026-12-29T13:40:37+00:00",
+  "fonte:San Marino RTV": "2026-12-29T14:01:35+00:00",
+  "fonte:GiornaleSM": "2026-12-29T14:01:35+00:00",
+  "fonte:Insider": "2026-12-29T14:01:36+00:00",
+  "fonte:Libertas": "2026-12-29T14:01:36+00:00",
+  "fonte:Google News": "2026-12-29T14:01:37+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-29T06:01:23+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-29T13:41:15+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-29T14:01:43+00:00"
  },
  "pubblicati": [
   {
@@ -105,7 +105,7 @@
  "ultimo_update": 46534523,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-29T13:41:40+00:00",
+   "quando": "2026-12-29T14:02:05+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -870,6 +870,7 @@
   "t:capodanno senza botti il rispetto e la solidarieta siano il vero modo di festeggiare": "2026-12-28",
   "t:capodanno senza botti l apas rilancia l appello solidarieta al posto dei fuochi": "2026-12-29",
   "t:capodanno senza botti l apas rinnova l appello il rispetto sia il vero modo di festeggiare": "2026-12-28",
+  "t:capodanno senza botti l appello dell apas": "2026-12-29",
   "t:capodanno senza botti l appello dell apas di san marino per proteggere gli animali": "2026-12-26",
   "t:capodanno tra fuochi e musica spettacoli a rimini riccione e santarcangelo": "2026-12-27",
   "t:capotreno ucciso alla stazione di bologna ergastolo per marin jelenic": "2026-11-26",
@@ -4223,6 +4224,7 @@
   "t:rimini miramare urina sui muri delle case e colpisce un carabiniere arrestato 37enne": "2026-12-28",
   "t:rimini morte di una 41enne visitata dalla guardia medica turistica il gip archivia l indagine sul medico": "2026-12-16",
   "t:rimini morto a 84 anni don piergiorgio terenzi fondo il settimanale il ponte": "2026-12-23",
+  "t:rimini morto mauro vagnini aveva 58 anni il sovrintendente della polizia penitenziaria che fermava i borseggiatori": "2026-12-29",
   "t:rimini moto d oro a valentino rossi standing ovation al teatro galli": "2026-12-11",
   "t:rimini nabucco apre il 2027 al teatro amintore galli": "2026-12-03",
   "t:rimini nasce prima pietra dall ascolto dei giovani alla costruzione del futuro della citta": "2026-12-28",
@@ -5475,6 +5477,7 @@
   "t:san marino visita della reggenza alle scuole di chiesanuova e acquaviva photo gallery": "2026-11-26",
   "t:san marino visite fuori territorio e rimborsi sanitari l iss pubblica una guida per gli assistiti": "2026-12-16",
   "t:san martini molto contenta sia dell esperienza che del risultato ai giochi giovanili": "2026-11-20",
+  "t:san martino in fiume fc uomo trovato morto al capolinea del bus 21 si indaga sulle cause": "2026-12-29",
   "t:san patrignano giovedi 10 dicembre il festival delle professioni": "2026-12-08",
   "t:san patrignano oggi 1 200 persone all evolution forum day con buffon cruciani gamberale e howe": "2026-11-28",
   "t:san patrignano primo natale in comunita per quasi 400 ragazzi": "2026-12-25",
@@ -7274,6 +7277,7 @@
   "u:https://giornalesm.com/rimini-miramare-urina-sui-muri-delle-case-e-colpisce-un-carabiniere-arrestato-37enne/": "2026-12-28",
   "u:https://giornalesm.com/rimini-morte-di-una-41enne-visitata-dalla-guardia-medica-turistica-il-gip-archivia-lindagine-sul-medico/": "2026-12-16",
   "u:https://giornalesm.com/rimini-morto-a-84-anni-don-piergiorgio-terenzi-fondo-il-settimanale-il-ponte/": "2026-12-23",
+  "u:https://giornalesm.com/rimini-morto-mauro-vagnini-aveva-58-anni-il-sovrintendente-della-polizia-penitenziaria-che-fermava-i-borseggiatori/": "2026-12-29",
   "u:https://giornalesm.com/rimini-nabucco-apre-il-2027-al-teatro-amintore-galli/": "2026-12-03",
   "u:https://giornalesm.com/rimini-nasce-prima-pietra-dallascolto-dei-giovani-alla-costruzione-del-futuro-della-citta/": "2026-12-28",
   "u:https://giornalesm.com/rimini-notte-di-tensione-in-centro-storico-tra-rissa-in-piazza-malatesta-e-tentata-spaccata-al-nuovo-caffe-turismo/": "2026-11-23",
@@ -7913,6 +7917,7 @@
   "u:https://giornalesm.com/san-marino-violenza-e-molestie-sul-lavoro-csu-finalmente-la-legge-ora-strumenti-concreti-per-far-emergere-e-reprimere-il-fenomeno/": "2026-11-26",
   "u:https://giornalesm.com/san-mariono-inclusione-e-diritto-al-lavoro-dopo-35-anni-si-cambia-per-valorizzare-le-capacita-di-ogni-persona-dal-serenissima-sera/": "2026-12-02",
   "u:https://giornalesm.com/san-mariono-la-vignetta-del-giorno-dal-serenissima-sera-3/": "2026-12-04",
+  "u:https://giornalesm.com/san-martino-in-fiume-fc-uomo-trovato-morto-al-capolinea-del-bus-21-si-indaga-sulle-cause/": "2026-12-29",
   "u:https://giornalesm.com/san-patrignano-giovedi-10-dicembre-il-festival-delle-professioni/": "2026-12-08",
   "u:https://giornalesm.com/san-patrignano-oggi-1-200-persone-allevolution-forum-day-con-buffon-cruciani-gamberale-e-howe/": "2026-11-28",
   "u:https://giornalesm.com/sanita-emilia-romagna-siglato-laccordo-con-i-pediatri-per-una-copertura-di-12-ore-al-giorno/": "2026-12-04",
@@ -8270,6 +8275,7 @@
   "u:https://insider.sm/caos-in-hotel-dopo-una-serata-a-base-di-alcol-calciatore-aggredito-con-una-stecca-da-biliardo-multati-quattro-dirigenti/": "2026-12-17",
   "u:https://insider.sm/capodanno-2027-da-clara-a-goran-bregovic-la-riviera-si-prepara-a-tre-giorni-di-festa/": "2026-12-27",
   "u:https://insider.sm/capodanno-senza-botti-lappello-dellapas-di-san-marino-per-proteggere-gli-animali/": "2026-12-26",
+  "u:https://insider.sm/capodanno-senza-botti-lappello-dellapas/": "2026-12-29",
   "u:https://insider.sm/capodanno-tra-fuochi-e-musica-spettacoli-a-rimini-riccione-e-santarcangelo/": "2026-12-27",
   "u:https://insider.sm/capotreno-ucciso-alla-stazione-di-bologna-ergastolo-per-marin-jelenic/": "2026-11-26",
   "u:https://insider.sm/cappelletti-in-brodo-per-natale-con-il-gran-marino-nel-ripieno/": "2026-12-24",
