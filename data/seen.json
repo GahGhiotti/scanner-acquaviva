@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T03:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-30T10:01:04+00:00",
-  "fonte:GiornaleSM": "2026-12-30T10:01:05+00:00",
-  "fonte:Insider": "2026-12-30T10:01:06+00:00",
-  "fonte:Libertas": "2026-12-30T10:01:08+00:00",
-  "fonte:Google News": "2026-12-30T10:01:09+00:00",
+  "fonte:San Marino RTV": "2026-12-30T11:01:03+00:00",
+  "fonte:GiornaleSM": "2026-12-30T11:01:03+00:00",
+  "fonte:Insider": "2026-12-30T11:01:04+00:00",
+  "fonte:Libertas": "2026-12-30T11:01:05+00:00",
+  "fonte:Google News": "2026-12-30T11:01:06+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T03:01:55+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-30T10:01:10+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-30T11:01:13+00:00"
  },
  "pubblicati": [
   {
@@ -52,6 +52,21 @@
      "nome_fonte_config": "GiornaleSM",
      "parola": "nazionale ad acquaviva",
      "etichette": "Prima Pagina San Marino Sport L’accordo che affida gli impianti di calcio alla Federazione Sammarinese Giuoco Calcio farà risparmiare 360.000 euro al bilancio del Comitato Olimpico Nazionale Sammarinese. La somma potrà essere destinata alle altre Federazioni. Lo ha spiegato il segretario di Stato per lo Sport, avv. Rossano Fabbr",
+     "corpo": ""
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "data": "2026-12-30T11:01:41+00:00",
+   "articoli": [
+    {
+     "titolo": "\"The Christmas Stars 2026\": ad Acquaviva una serata di sport e amicizia",
+     "url": "https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/the-christmas-stars-2026-ad-acquaviva-una-serata-di-sport-e-amicizia-a300406",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "nazionale ad acquaviva",
+     "etichette": "Calcio Samm. In campo Federazione Sammarinese Sport Speciali, Nazionale del Consiglio Grande e Generale, Ordine dei Geometri e Under 16 femminile. Un quadrangolare composto da sfide tutte amichevoli, all'insegna dei sorrisi e della voglia di stare insieme",
      "corpo": ""
     }
    ]
@@ -107,7 +122,7 @@
  "ultimo_update": 46534523,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-30T10:01:12+00:00",
+   "quando": "2026-12-30T11:01:41+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -115,10 +130,10 @@
     "message",
     "callback_query"
    ],
-   "aggiornamenti": null,
+   "aggiornamenti": 0,
    "tipi": [],
    "messaggi": [],
-   "errore": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   "errore": ""
   },
   "fonti_ko": {}
  },
@@ -340,6 +355,7 @@
   "t:addio a warren buffett il re degli investimenti aveva 96 anni": "2026-12-02",
   "t:addio ad andy taylor storico chitarrista dei duran duran aveva 65 anni": "2026-11-26",
   "t:addio al punto nascite di faenza protestano le vallate vicine": "2026-12-23",
+  "t:addio all ex hotel coronado il 13 gennaio partono i lavori di demolizione": "2026-12-30",
   "t:addizionale irpef coriano futura cade la foglia di fico dei debiti ereditati ritocco dello 0 01 e solo propaganda pre elettorale": "2026-12-02",
   "t:adescamento e ricatti a sfondo sessuale ai danni di un 14enne la procura chiede 9 anni di carcere": "2026-12-02",
   "t:adescamento ed estorsione ai danni di un 14enne chiesti 9 anni per un 26enne di reggio emilia": "2026-12-02",
@@ -1266,6 +1282,7 @@
   "t:costantini oggi nulla da dire ai ragazzi persichilli siamo una squadra forte": "2026-12-20",
   "t:covid colpito 1 paziente su 6 in italia gorini oxford vaccinare i soggetti fragili": "2026-12-14",
   "t:covid in risalita negli usa per il ringraziamento contagi in crescita in 34 stati": "2026-11-27",
+  "t:crans montana a un anno dalla tragedia arriva la docuserie sull incendio di capodanno": "2026-12-30",
   "t:crans montana eleonora torna a curare gli animali scene che non dimentichero mai": "2026-12-28",
   "t:crans montana un anno dopo la strage sky racconta la tragedia con dopo la notte": "2026-12-27",
   "t:credenziali sotto le bombe chiaruzzi nuovo ambasciatore in ucraina durante gli attacchi missilistici": "2026-12-23",
@@ -2071,6 +2088,7 @@
   "t:i capifamiglia il collegio boccia anche le garanzie per la volonta popolare": "2026-12-23",
   "t:i capifamiglia il collegio garante aveva indicato una strada oggi con una nuova sentenza sembra chiuderla": "2026-12-29",
   "t:i capifamiglia prima ratifichiamo poi vediamo seconda puntata": "2026-11-27",
+  "t:i capifamiglia quando una facolta diventa un tabu e la sovranita popolare si ferma davanti a un trattato internazionale": "2026-12-30",
   "t:i capifamiglia san marino international press release shameful but we will not stop": "2026-12-22",
   "t:i capifamiglia vergognoso ma non ci fermiamo": "2026-12-22",
   "t:i capitani reggenti a roma incontrano i sammarinesi residenti nella capitale": "2026-12-12",
@@ -3125,6 +3143,7 @@
   "t:n 52 cuore vita magazine dicembre 2025 dell ass cuore vita san marino l intervista al dott claudio vagnini direttore generale iss": "2026-12-17",
   "t:n 52 cuore vita magazine dicembre 2025 dell ass cuore vita san marino pagina 3 saluto del presidente dr sanzio castelli": "2026-12-10",
   "t:n 52 cuore vita magazine dicembre 2025 dell ass cuore vita san marino un regalo di natale di 70 anni fa a cura del dr antonio morri medico chirurgo e studioso di storia sammarinese": "2026-12-24",
+  "t:nabucco al teatro galli di rimini per il capodanno 2027 tre recite l 1 il 3 e il 5 gennaio": "2026-12-30",
   "t:nanni fa doppietta un emozione ancora da realizzare record di selva e un obiettivo": "2026-11-20",
   "t:nasce giornalesm prima mattina ogni giorno alle 9 00 venti notizie su titano italia e mondo": "2026-11-29",
   "t:nasce il gelato del titano i gelatieri del territorio protagonisti di un nuovo progetto per sigep 2027": "2026-12-11",
@@ -3279,6 +3298,7 @@
   "t:olimpus quattro vittorie al cross dell adriatico e doppietta sui 17 km a serravalle": "2026-11-23",
   "t:oltre 2 milioni per consolidare le frane in via ebola a brisighella": "2026-12-18",
   "t:oltre 300 partecipanti per l urban trail dei castelli": "2026-11-22",
+  "t:oltre 40 000 visite in un solo giorno per giornalesm un risultato che merita un grazie speciale a tutto san marino e non solo": "2026-12-30",
   "t:oltre cento emendamenti sul bilancio 2027": "2026-12-13",
   "t:oltre il pregiudizio le violenze di genere al centro della formazione": "2026-12-05",
   "t:oltre il velo del silenzio a san marino una mostra sulla violenza invisibile contro le donne lesbiche": "2026-11-20",
@@ -3925,6 +3945,7 @@
   "t:raccolta differenziata acquaviva il prossimo castello ad avere il porta a porta": "2026-12-17",
   "t:radici comuni terza reunion delle famiglie nanni pedini e giovagnoli": "2026-11-29",
   "t:radici ed ali ecco le eredita eterne per progettare il futuro della nostra cultura comunitaria": "2026-12-13",
+  "t:raffica di controlli della polizia di stato tra rimini e riccione verifiche in stazione aeroporto sulle strade e nei luoghi della movida": "2026-12-30",
   "t:raffica di controlli tra rimini e riccione due denunce e 384 persone identificate": "2026-12-30",
   "t:rally del brunello la scuderia san marino fa incetta di podi e conquista la classifica a squadre": "2026-12-04",
   "t:rally del brunello la scuderia san marino protagonista del gran finale di stagione": "2026-11-27",
@@ -5758,6 +5779,8 @@
   "t:smuvi estratti i vincitori di vinci misano 2027 cinque biglietti per la motogp": "2026-12-27",
   "t:smuvi nuovi investimenti e miglioramento del servizio aass presenta gli ultimi dati": "2026-12-27",
   "t:snowborg a santo stefano la funivia di san marino diventa una discoteca": "2026-12-23",
+  "t:snowborg alla funivia di borgo maggiore oltre mille partecipanti e 500 biglietti venduti il bilancio completo e il progetto solidale per il centro anch io": "2026-12-30",
+  "t:snowborg fa il pieno di pubblico oltre mille persone alla festa in funivia": "2026-12-30",
   "t:snowborg il successo costruito insieme il grazie di rinascita culturale e symbol": "2026-12-29",
   "t:snowborg oltre mille partecipanti alla christmas edition": "2026-12-29",
   "t:snowborg una notte in funivia a san marino": "2026-12-23",
@@ -5957,6 +5980,7 @@
   "t:test di naturalizzazione promosso il 94 dei candidati": "2026-12-04",
   "t:test naturalizzazione segr interni numeri importanti per un momento identitario e di consapevolezza": "2026-11-24",
   "t:tetto agli interessi sui mutui la proposta e bocciata": "2026-12-19",
+  "t:the christmas stars 2026 ad acquaviva una serata di sport e amicizia": "2026-12-30",
   "t:the space dona all associazione sportiva e culturale sordi san marino il ricavato dell evento unboxed": "2026-12-22",
   "t:tifo pulito la brigata mai 1 gioia conquista il premio europeo per il fair play": "2026-12-04",
   "t:tifoserie violente quant e cambiato il fenomeno negli anni": "2026-12-02",
@@ -7077,6 +7101,7 @@
   "u:https://giornalesm.com/motus-il-paese-ha-bisogno-di-risposte-non-di-provocazioni-e-questioni-personali-san-marino/": "2026-11-25",
   "u:https://giornalesm.com/n-52-cuore-vita-magazine-dicembre-2025-dellass-cuore-vita-san-marino-lintervista-al-dott-claudio-vagnini-direttore-generale-iss/": "2026-12-17",
   "u:https://giornalesm.com/n-52-cuore-vita-magazine-dicembre-2025-dellass-cuore-vita-san-marino-un-regalo-di-natale-di-70-anni-fa-a-cura-del-dr-antonio-morri-medico-chirurgo-e-studioso-di-storia-sam/": "2026-12-24",
+  "u:https://giornalesm.com/nabucco-al-teatro-galli-di-rimini-per-il-capodanno-2027-tre-recite-l1-il-3-e-il-5-gennaio/": "2026-12-30",
   "u:https://giornalesm.com/nasce-giornalesm-prima-mattina-ogni-giorno-alle-900-venti-notizie-su-titano-italia-e-mondo/": "2026-11-29",
   "u:https://giornalesm.com/nasce-il-liceo-delle-scienze-umane-e-si-completa-il-triennio-tecnico-tecnologico-tutte-le-novita-agli-open-day-della-scuola-superiore-di-san-marino/": "2026-11-20",
   "u:https://giornalesm.com/natale-2026-catalogo-dei-prodotti-delle-monache-delladorazione-perpetua-di-pietrarubbia-e-san-marino/": "2026-11-23",
@@ -7110,6 +7135,7 @@
   "u:https://giornalesm.com/offese-alla-repubblica-su-facebook-gabriele-geminiani-querelato-dal-segretario-di-stato-alessandro-bevitori-san-marino/": "2026-11-30",
   "u:https://giornalesm.com/ogni-creatura-larte-partecipata-di-manolo-benvenuti-al-museo-mulino-sapignoli-di-poggio-torriana/": "2026-12-02",
   "u:https://giornalesm.com/oltre-2-milioni-per-consolidare-le-frane-in-via-ebola-a-brisighella/": "2026-12-18",
+  "u:https://giornalesm.com/oltre-40-000-visite-in-un-solo-giorno-per-giornalesm-un-risultato-che-merita-un-grazie-speciale-a-tutto-san-marino-e-non-solo/": "2026-12-30",
   "u:https://giornalesm.com/oltre-la-scuola-per-garantire-continuita-educativa-a-rimini-cresce-limpegno-per-linclusione-tra-assistenza-scolastica-e-doposcuola-territoriali/": "2026-12-10",
   "u:https://giornalesm.com/oltre-lo-schermo-oltre-il-silenzio-san-marino-insieme-contro-bullismo-cyberbullismo-e-cyberviolenza-lunedi-30-novembre-al-teatro-concordia/": "2026-11-28",
   "u:https://giornalesm.com/omicidio-chiara-poggi-nella-richiesta-di-revisione-per-alberto-stasi-pesano-i-dubbi-sui-gradini-della-villetta-e-sui-tappetini-della-golf/": "2026-12-01",
@@ -7201,6 +7227,7 @@
   "u:https://giornalesm.com/quattro-morti-sullautostrada-a4-venezia-trieste-nello-schianto-di-una-vettura-contro-un-tir-in-coda-chiuso-il-tratto-tra-san-dona-di-piave-e-san-stino-di-livenza/": "2026-12-03",
   "u:https://giornalesm.com/questo-natale-scegli-la-solidarieta-con-aslem-san-marino/": "2026-11-25",
   "u:https://giornalesm.com/questore-di-rimini-ivo-morelli-saluta-la-cittadinanza/": "2026-12-20",
+  "u:https://giornalesm.com/raffica-di-controlli-della-polizia-di-stato-tra-rimini-e-riccione-verifiche-in-stazione-aeroporto-sulle-strade-e-nei-luoghi-della-movida/": "2026-12-30",
   "u:https://giornalesm.com/rapina-a-mano-armata-in-una-gioielleria-di-milano-bottino-da-un-milione-di-euro/": "2026-12-17",
   "u:https://giornalesm.com/rapina-in-gioielleria-a-pesaro-al-vaglio-i-filmati-dellassalto-brutale-al-titolare-75enne/": "2026-12-04",
   "u:https://giornalesm.com/rassegna-stampa-la-prima-pagina-dei-quotidiani-nazionali-146/": "2026-11-21",
@@ -8082,6 +8109,7 @@
   "u:https://giornalesm.com/smac-3-0-dal-1-gennaio-cambiano-le-regole-per-gli-esercenti-convegno-il-27-novembre/": "2026-11-23",
   "u:https://giornalesm.com/smog-e-qualita-dellaria-a-rimini-tre-giorni-di-misure-straordinarie-in-area-urbana-in-attesa-del-nuovo-bollettino-arpae-di-lunedi-7-dicembre/": "2026-12-04",
   "u:https://giornalesm.com/smuvi-estratti-i-vincitori-del-concorso-vinci-misano-2027-e-bilancio-sul-trasporto-pubblico-di-san-marino/": "2026-12-27",
+  "u:https://giornalesm.com/snowborg-alla-funivia-di-borgo-maggiore-oltre-mille-partecipanti-e-500-biglietti-venduti-il-bilancio-completo-e-il-progetto-solidale-per-il-centro-anchio/": "2026-12-30",
   "u:https://giornalesm.com/soldi-spariti-dai-contrassegni-nellentroterra-pesarese-confermato-il-licenziamento-di-un-postino/": "2026-12-28",
   "u:https://giornalesm.com/sospensioni-idriche-programmate-tra-pesaro-e-tavullia-per-lavori-alla-rete/": "2026-12-22",
   "u:https://giornalesm.com/sosta-gratuita-in-centro-per-le-festivita-natalizie-lassessore-allo-sviluppo-economico-lorenzo-plumari-replica-a-fratelli-ditalia-misura-gia-programmata-e-condivisa-con-le/": "2026-11-28",
@@ -8245,6 +8273,7 @@
   "u:https://insider.sm/addio-a-bruno-bernabei-il-cordoglio-di-san-marino-per-la-scomparsa-dellimprenditore-riccionese/": "2026-12-07",
   "u:https://insider.sm/addio-a-clint-eastwood-morto-a-96-anni-il-gigante-del-cinema-americano/": "2026-12-23",
   "u:https://insider.sm/addio-a-warren-buffett-il-re-degli-investimenti-aveva-96-anni/": "2026-12-02",
+  "u:https://insider.sm/addio-allex-hotel-coronado-il-13-gennaio-partono-i-lavori-di-demolizione/": "2026-12-30",
   "u:https://insider.sm/adescamento-e-ricatti-a-sfondo-sessuale-ai-danni-di-un-14enne-la-procura-chiede-9-anni-di-carcere/": "2026-12-02",
   "u:https://insider.sm/adriano-galliani-eletto-presidente-della-figc-battuto-malago/": "2026-12-14",
   "u:https://insider.sm/aeffe-illegittimi-i-licenziamenti-dei-dipendenti-il-giudice-ordina-23-reintegri/": "2026-12-17",
@@ -8468,6 +8497,7 @@
   "u:https://insider.sm/corleone-il-sindaco-vuole-fermare-i-tour-sulle-tombe-dei-boss/": "2026-12-16",
   "u:https://insider.sm/cosa-accade-quando-lequilibrio-tra-i-poteri-salta-di-sara-conti/": "2026-12-03",
   "u:https://insider.sm/cosa-bere-con-il-caviale-vodka-champagne-o-solo-acqua/": "2026-12-22",
+  "u:https://insider.sm/crans-montana-a-un-anno-dalla-tragedia-arriva-la-docuserie-sullincendio-di-capodanno/": "2026-12-30",
   "u:https://insider.sm/crans-montana-eleonora-torna-a-curare-gli-animali-scene-che-non-dimentichero-mai/": "2026-12-28",
   "u:https://insider.sm/crans-montana-un-anno-dopo-la-strage-sky-racconta-la-tragedia-con-dopo-la-notte/": "2026-12-27",
   "u:https://insider.sm/crediti-deteriorati-scontro-in-consiglio-sulla-vigilanza-renzi-siamo-di-fronte-a-un-muro-di-gomma/": "2026-12-18",
@@ -9386,6 +9416,7 @@
   "u:https://insider.sm/sinner-operato-al-ginocchio-destro-intervento-riuscito/": "2026-11-25",
   "u:https://insider.sm/siria-quattro-caschi-blu-nepalesi-uccisi-sul-monte-hermon/": "2026-12-17",
   "u:https://insider.sm/sirio-cerca-casa-lappello-dellapas-per-lo-spinone-di-tre-anni/": "2026-12-01",
+  "u:https://insider.sm/snowborg-fa-il-pieno-di-pubblico-oltre-mille-persone-alla-festa-in-funivia/": "2026-12-30",
   "u:https://insider.sm/sorpresi-a-forzare-una-porta-finestra-due-arresti-a-coriano/": "2026-12-20",
   "u:https://insider.sm/spaghetti-freddi-al-caviale-ed-erba-cipollina-la-ricetta/": "2026-12-11",
   "u:https://insider.sm/spagna-bufera-su-feijoo-per-il-lei-stia-zitta-rivolto-ad-ada-colau/": "2026-11-28",
@@ -11395,6 +11426,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/green-festival-la-campagna-acqua-viva-bocciata-da-aass-conquista-il-comune-di-rimini-e-romagna-acque-e-a-pagare-a-san-marino-sono-sempre-poveri-e-ambiente-a299980": "2026-12-17",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-capifamiglia-ammesso-il-referendum-per-ridurre-le-firme-e-semplificare-la-raccolta-a300316": "2026-12-27",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-capifamiglia-il-collegio-garante-aveva-indicato-una-strada-oggi-con-una-nuova-sentenza-sembra-chiuderla-a300368": "2026-12-29",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-capifamiglia-quando-una-facolta-diventa-un-tabu-e-la-sovranita-popolare-si-ferma-davanti-a-un-trattato-internazionale-a300405": "2026-12-30",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-capifamiglia-vergognoso-ma-non-ci-fermiamo-a300182": "2026-12-22",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-pink-floyd-diventano-danza-e-teatro-con-the-wall-dance-tribute-teatro-nuovo-venerdi-27-novembre-a298955": "2026-11-24",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/icee-doveva-garantire-equita-ora-rischia-di-diventare-uno-strumento-di-controllo-sui-cittadini-a298815": "2026-11-20",
@@ -12512,6 +12544,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/serie-b-femminile-san-marino-academy-sconfitta-4-0-dal-lumezzane-a298626": "2026-11-20",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/sperindio-ci-siamo-fatti-tre-goal-da-soli-bravi-a-rimontare-guida-nella-ripresa-caliamo-sempre-a299159": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/sperindio-col-pennarossa-saremo-senza-portiere-rossi-nella-ripresa-la-squadra-ha-fatto-uno-switch-mentale-a298863": "2026-11-21",
+  "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/the-christmas-stars-2026-ad-acquaviva-una-serata-di-sport-e-amicizia-a300406": "2026-12-30",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/torna-la-coppa-titano-con-i-quarti-di-andata-a298967": "2026-11-25",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/tre-fiori-domagnano-atto-3-in-palio-la-semifinale-contro-il-cosmos-a299844": "2026-12-15",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/tre-penne-libertas-socciarelli-una-buona-partita-ma-non-basta-dobbiamo-migliorare-ceccaroli-era-importante-ripartire-a299798": "2026-12-14",
