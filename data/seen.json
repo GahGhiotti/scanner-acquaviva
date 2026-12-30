@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T03:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-30T09:00:59+00:00",
-  "fonte:GiornaleSM": "2026-12-30T09:01:00+00:00",
-  "fonte:Insider": "2026-12-30T09:01:01+00:00",
-  "fonte:Libertas": "2026-12-30T09:01:02+00:00",
-  "fonte:Google News": "2026-12-30T09:01:04+00:00",
+  "fonte:San Marino RTV": "2026-12-30T09:33:03+00:00",
+  "fonte:GiornaleSM": "2026-12-30T09:33:03+00:00",
+  "fonte:Insider": "2026-12-30T09:33:04+00:00",
+  "fonte:Libertas": "2026-12-30T09:33:05+00:00",
+  "fonte:Google News": "2026-12-30T09:33:07+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T03:01:55+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-30T09:01:11+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-30T09:33:09+00:00"
  },
  "pubblicati": [
   {
@@ -107,7 +107,7 @@
  "ultimo_update": 46534523,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-30T09:01:40+00:00",
+   "quando": "2026-12-30T09:33:30+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -3925,6 +3925,7 @@
   "t:raccolta differenziata acquaviva il prossimo castello ad avere il porta a porta": "2026-12-17",
   "t:radici comuni terza reunion delle famiglie nanni pedini e giovagnoli": "2026-11-29",
   "t:radici ed ali ecco le eredita eterne per progettare il futuro della nostra cultura comunitaria": "2026-12-13",
+  "t:raffica di controlli tra rimini e riccione due denunce e 384 persone identificate": "2026-12-30",
   "t:rally del brunello la scuderia san marino fa incetta di podi e conquista la classifica a squadre": "2026-12-04",
   "t:rally del brunello la scuderia san marino protagonista del gran finale di stagione": "2026-11-27",
   "t:rally marchioro e darderi vincono la classe al prealpi master show": "2026-12-16",
@@ -8977,6 +8978,7 @@
   "u:https://insider.sm/quasi-900-milioni-di-spesa-d-ml-chiede-conto-al-governo/": "2026-11-29",
   "u:https://insider.sm/quattro-giorni-di-fiaba-sul-titano/": "2026-12-03",
   "u:https://insider.sm/quattro-semestri-di-reggenza-raccontati-dai-loro-discorsi/": "2026-12-23",
+  "u:https://insider.sm/raffica-di-controlli-tra-rimini-e-riccione-due-denunce-e-384-persone-identificate/": "2026-12-30",
   "u:https://insider.sm/rally-del-brunello-la-scuderia-san-marino-fa-incetta-di-podi-e-conquista-la-classifica-a-squadre/": "2026-12-04",
   "u:https://insider.sm/rally-del-brunello-la-scuderia-san-marino-protagonista-del-gran-finale-di-stagione/": "2026-11-27",
   "u:https://insider.sm/rallylegend-potrebbe-lasciare-san-marino-decisione-entro-fine-anno/": "2026-12-02",
