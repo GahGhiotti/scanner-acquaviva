@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T03:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-30T18:00:58+00:00",
-  "fonte:GiornaleSM": "2026-12-30T18:00:58+00:00",
-  "fonte:Insider": "2026-12-30T18:01:00+00:00",
-  "fonte:Libertas": "2026-12-30T18:01:02+00:00",
-  "fonte:Google News": "2026-12-30T18:01:03+00:00",
+  "fonte:San Marino RTV": "2026-12-30T19:01:31+00:00",
+  "fonte:GiornaleSM": "2026-12-30T19:01:31+00:00",
+  "fonte:Insider": "2026-12-30T19:01:33+00:00",
+  "fonte:Libertas": "2026-12-30T19:01:34+00:00",
+  "fonte:Google News": "2026-12-30T19:01:35+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T03:01:55+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-30T17:45:34+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-30T19:01:57+00:00"
  },
  "pubblicati": [
   {
@@ -122,7 +122,7 @@
  "ultimo_update": 46534523,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-30T18:02:12+00:00",
+   "quando": "2026-12-30T19:02:21+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -135,9 +135,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 1
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -2913,6 +2911,7 @@
   "t:libera fa il punto su traguardi raggiunti e obiettivi del 2027 dall europa all emergenza casa": "2026-12-30",
   "t:libera giornata internazionale delle persone con disabilita i progressi di san marino e le sfide aperte verso la piena inclusione": "2026-12-02",
   "t:libera il rating di san marino conferma i risultati di due anni e mezzo di governo": "2026-12-13",
+  "t:libera traccia le priorita per il 2027 casa europa sanita ed energia": "2026-12-30",
   "t:liberta di stampa intelligenza artificiale e disinformazione san marino al confronto europeo sui media": "2026-12-10",
   "t:libertas quattro acquisti per il girone di ritorno": "2026-12-28",
   "t:libertas quattro nuovi acquisti per rinforzare la rosa": "2026-12-28",
@@ -4304,6 +4303,7 @@
   "t:rimini i comitati scendono in campo nasce una lista civica alternativa ai due schieramenti": "2026-12-18",
   "t:rimini i vigili del fuoco celebrano santa barbara l omaggio ai caduti in caserma e la messa officiata dal vescovo nicolo anselmi": "2026-12-04",
   "t:rimini il 1 gennaio torna la marcia della pace il corteo dal ponte di tiberio al duomo": "2026-12-30",
+  "t:rimini il 1 gennaio torna la marcia della pace quindicesima edizione dedicata alla tecnologia": "2026-12-30",
   "t:rimini il bar del comune cambia gestione dopo 31 anni marcello e bruna passano il testimone dello sfizio": "2026-12-16",
   "t:rimini il consiglio comunale approva all unanimita l acquisto della sede universitaria di via anghera per 7 milioni di euro": "2026-12-04",
   "t:rimini il consiglio vota lo stop ai gadget che celebrano i regimi totalitari": "2026-11-22",
@@ -4435,6 +4435,7 @@
   "t:rimini torna e tendoun le tombole di natale a viserbella dal 18 dicembre al 6 gennaio": "2026-12-17",
   "t:rimini torna il corteo dell epifania in viaggio con i re magi partenza dal rinnovato ponte di tiberio fino al duomo": "2026-12-15",
   "t:rimini torna l oscar della vetrina per il natale 2026": "2026-11-25",
+  "t:rimini torna la corrida di san silvestro debutta il premio eleganza": "2026-12-30",
   "t:rimini torre pedrera notti di spaccio e violenza nelle vie interne associazione quartiere 5 i residenti hanno paura servono interventi rapidi di stefano benaglia": "2026-11-25",
   "t:rimini trattenuta del 2 5 sul tfr ai precari della scuola il tribunale ordina al ministero di restituire oltre 2 700 euro a una docente": "2026-12-14",
   "t:rimini tredicesime da 364 milioni di euro 191 milioni per gli acquisti": "2026-12-08",
@@ -10907,6 +10908,7 @@
   "u:https://www.libertas.sm/lavoro-migrazioni-e-dignita-universita-e-sindacati-insieme-per-i-diritti-delle-donne/": "2026-11-22",
   "u:https://www.libertas.sm/libera-condanna-lattacco-usa-a-cuba-la-liberta-non-si-impone-con-le-armi/": "2026-12-30",
   "u:https://www.libertas.sm/libera-il-rating-di-san-marino-conferma-i-risultati-di-due-anni-e-mezzo-di-governo/": "2026-12-13",
+  "u:https://www.libertas.sm/libera-traccia-le-priorita-per-il-2027-casa-europa-sanita-ed-energia/": "2026-12-30",
   "u:https://www.libertas.sm/lintelligenza-artificiale-e-lalbero-di-natale-di-don-luca-bernardi/": "2026-12-06",
   "u:https://www.libertas.sm/luce-e-gas-il-30-novembre-scade-il-termine-per-passare-alla-tariffa-fissa-la-tabella-esplicativa-di-csdl-e-sportello-consumatori/": "2026-11-28",
   "u:https://www.libertas.sm/magica-gilly-a-domenica-in-silvan-le-rende-omaggio-e-le-regala-un-mazzo-di-carte/": "2026-12-27",
@@ -11000,11 +11002,13 @@
   "u:https://www.libertas.sm/rimini-controlli-della-polizia-di-stato-pattuglie-a-piedi-nel-centro-storico/": "2026-12-27",
   "u:https://www.libertas.sm/rimini-dedica-una-targa-al-beato-alberto-marvelli-a-80-anni-dalla-morte/": "2026-12-04",
   "u:https://www.libertas.sm/rimini-federica-piersimoni-presenta-ciao-rimini-alla-biblioteca-gambalunga/": "2026-11-30",
+  "u:https://www.libertas.sm/rimini-il-1-gennaio-torna-la-marcia-della-pace-quindicesima-edizione-dedicata-alla-tecnologia/": "2026-12-30",
   "u:https://www.libertas.sm/rimini-in-arrivo-364-milioni-di-euro-di-tredicesime-confesercenti-stima-191-milioni-per-gli-acquisti/": "2026-12-08",
   "u:https://www.libertas.sm/rimini-individuato-il-presunto-responsabile-di-un-furto-in-un-negozio-disposto-il-foglio-di-via/": "2026-12-29",
   "u:https://www.libertas.sm/rimini-rintracciato-un-47enne-sospeso-laffidamento-in-prova-accompagnato-in-carcere/": "2026-12-30",
   "u:https://www.libertas.sm/rimini-si-veste-di-natale-danza-teatro-cinema-sport-e-mercatini-tutti-gli-eventi-fino-all8-dicembre/": "2026-11-30",
   "u:https://www.libertas.sm/rimini-strappa-una-borsa-a-una-donna-e-fugge-in-bici-arrestato-dalla-polizia/": "2026-11-23",
+  "u:https://www.libertas.sm/rimini-torna-la-corrida-di-san-silvestro-debutta-il-premio-eleganza/": "2026-12-30",
   "u:https://www.libertas.sm/rimini-via-libera-al-boulevard-blu-urbano-75-milioni-per-riqualificare-le-banchine-del-porto-canale/": "2026-12-23",
   "u:https://www.libertas.sm/rimini-viola-le-prescrizioni-dellaffidamento-in-prova-arrestato-un-32enne-condannato-per-droga-rapine-lesioni-maltrattamenti-e-violenza-sessuale/": "2026-12-29",
   "u:https://www.libertas.sm/rinascere-tre-autrici-e-uno-psicoterapeuta-raccontano-come-ricominciare/": "2026-11-26",
