@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T03:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-30T04:01:41+00:00",
-  "fonte:GiornaleSM": "2026-12-30T04:01:41+00:00",
-  "fonte:Insider": "2026-12-30T04:01:42+00:00",
-  "fonte:Libertas": "2026-12-30T04:01:44+00:00",
-  "fonte:Google News": "2026-12-30T04:01:45+00:00",
+  "fonte:San Marino RTV": "2026-12-30T05:02:14+00:00",
+  "fonte:GiornaleSM": "2026-12-30T05:02:14+00:00",
+  "fonte:Insider": "2026-12-30T05:02:16+00:00",
+  "fonte:Libertas": "2026-12-30T05:02:17+00:00",
+  "fonte:Google News": "2026-12-30T05:02:19+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T03:01:55+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-30T04:01:48+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-30T05:02:20+00:00"
  },
  "pubblicati": [
   {
@@ -77,7 +77,7 @@
  "ultimo_update": 46534523,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-30T04:02:10+00:00",
+   "quando": "2026-12-30T05:02:42+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -2149,6 +2149,7 @@
   "t:il lavoro che verra puntata 1 le scrivanie sono morte benvenuti nell ufficio del 2027 approfondimento di giornalesm": "2026-12-27",
   "t:il lavoro che verra puntata 2 pagare l ia non basta senza capi capaci di usarla i dipendenti la ignorano ecco il dato shock approfondimento di giornalesm": "2026-12-28",
   "t:il lavoro che verra puntata 3 addio tastiera entro il 2028 parleremo ai computer per lavorare ecco la rivoluzione vocale che cambia tutto approfondimento di giornalesm": "2026-12-29",
+  "t:il lavoro che verra puntata 4 parlare con l ia taglia lo stress del 24 ma attenzione alla trappola della privacy e dei microfoni sempre accesi approfondimento di giornalesm": "2026-12-30",
   "t:il libro censurato esce gratis mi chiesero di togliere il conto mazzini": "2026-12-10",
   "t:il libro censurato sul conto mazzini": "2026-12-12",
   "t:il libro sulla reggenza che non fu mai pubblicato": "2026-12-14",
@@ -6836,6 +6837,7 @@
   "u:https://giornalesm.com/il-gruppo-hera-a-fianco-dei-propri-clienti-per-affrontare-le-bollette-invernali/": "2026-12-17",
   "u:https://giornalesm.com/il-lavoro-che-verra-puntata-2-pagare-lia-non-basta-senza-capi-capaci-di-usarla-i-dipendenti-la-ignorano-ecco-il-dato-shock-approfondimento-di-giornalesm/": "2026-12-28",
   "u:https://giornalesm.com/il-lavoro-che-verra-puntata-3-addio-tastiera-entro-il-2028-parleremo-ai-computer-per-lavorare-ecco-la-rivoluzione-vocale-che-cambia-tutto-approfondimento-di-giornalesm/": "2026-12-29",
+  "u:https://giornalesm.com/il-lavoro-che-verra-puntata-4-parlare-con-lia-taglia-lo-stress-del-24-ma-attenzione-alla-trappola-della-privacy-e-dei-microfoni-sempre-accesi-approfondimento-di-giornalesm/": "2026-12-30",
   "u:https://giornalesm.com/il-natale-nei-luoghi-dellanima-di-santarcangelo-sabato-5-dicembre-linaugurazione-con-babbo-natale-in-grotta-spettacolo-di-neve-e-musica/": "2026-11-30",
   "u:https://giornalesm.com/il-passepartout-di-walter-fabbri-il-ragazzo-della-porta-accanto-che-risolve-i-problemi-delle-case/": "2026-12-11",
   "u:https://giornalesm.com/il-premio-de-sanctis-inaugura-a-san-marino-la-sezione-per-la-pace-nonostante-la-neutralita-persa-con-le-sanzioni-alla-russia/": "2026-11-22",
