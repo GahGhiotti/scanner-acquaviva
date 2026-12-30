@@ -1,14 +1,14 @@
 {
  "inizializzata": true,
  "ultimo": {
-  "arengo": "2026-12-30T03:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-30T23:01:06+00:00",
-  "fonte:GiornaleSM": "2026-12-30T23:01:06+00:00",
-  "fonte:Insider": "2026-12-30T23:01:07+00:00",
-  "fonte:Libertas": "2026-12-30T23:01:08+00:00",
-  "fonte:Google News": "2026-12-30T23:01:09+00:00",
-  "fonte:Consiglio Grande e Generale": "2026-12-30T03:01:55+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-30T23:01:11+00:00"
+  "arengo": "2026-12-30T23:44:57+00:00",
+  "fonte:San Marino RTV": "2026-12-30T23:44:47+00:00",
+  "fonte:GiornaleSM": "2026-12-30T23:44:47+00:00",
+  "fonte:Insider": "2026-12-30T23:44:49+00:00",
+  "fonte:Libertas": "2026-12-30T23:44:49+00:00",
+  "fonte:Google News": "2026-12-30T23:44:51+00:00",
+  "fonte:Consiglio Grande e Generale": "2026-12-30T23:44:57+00:00",
+  "fonte:Ordinanze Affari Interni": "2026-12-30T23:44:53+00:00"
  },
  "pubblicati": [
   {
@@ -122,7 +122,7 @@
  "ultimo_update": 46534523,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-30T23:01:32+00:00",
+   "quando": "2026-12-30T23:45:18+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -6130,6 +6130,7 @@
   "t:tre penne libertas socciarelli una buona partita ma non basta dobbiamo migliorare ceccaroli era importante ripartire": "2026-12-14",
   "t:tre penne libertas sociarelli una buona partita ma non basta dobbiamo migliorare ceccaroli era importante ripartire": "2026-12-13",
   "t:tre penne virtus bizzotto buona reazione all espulsione bonini ora e tutto piu difficile": "2026-11-21",
+  "t:tre penne virtus fuori la seconda tre fiori testacoda con il murata": "2026-12-30",
   "t:tre penne virtus uno 0 0 che premia la folgore": "2026-12-03",
   "t:tre registi sammarinesi finalisti all amarcort film festival 2026": "2026-11-20",
   "t:tre stazioni di ricarica byd e 15 anni di suolo gratis": "2026-12-23",
@@ -10190,6 +10191,7 @@
   "u:https://news.google.com/rss/articles/CBMiywFBVV95cUxPaTZ2SkdzSkhuVF9JdTE3UTJSZ2ZSbkw4OGJpOWhudS1tWkVBdUliNjRzRnlUel9RSnpTMG9nNmlMWHNjWk4yR216aHhlSG5ub1NQVWdSbG9zRmxobWxsaEZtcWpwTU91QjdleUd6dTNhYkVkcXJVRmthdmxwSWF4VmFORUh4ZFJZUDlvTlRpcFZfLWRJbTJsbkdEN1pQNUF0VTlTNk5ITWlFa3drZ05Sc3JIcTV3dFpHV2k4ZUt6WHo2UVpOYWt6c2lRVQ?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMiywFBVV95cUxPeGdJWElxZWFHYVlBeFhqZ1BFZUhWYUhSMGpIei0wT1VhZ3FpcTJiRjFKMlZCVGEtbzgtYVE4cDZtOEdBMTFxMlUtOUZfNDdyMjhsb0tUS3NoUmlQVUNjUFJyUGpib2xoOFo4R1lmMWdRaHR1ZWgxQ2NuQmVHOEdFdUF0LVRrUXJ6cDJoaTlQMWFBNkhOMnJnTmJESFVmTHA1anhMZmROeklSMDN5djgtMWxSRzdBSVZkeS1LcUNzVFlSd3Nfc0lJa0xkMA?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMiywFBVV95cUxQSWdXTXlWN08tZzh1WFd1WjNId0pLVW9mTXBmN3dyRlZHUktyaVBLMHFvazRnZVFZUzVTS0dBTmYweFMwdGFVVkViVTBJZlhSSVZITkpIcmlBMmljb1J1Si1SUk9DRE9HT2RsU2I2TGpzamphU2wwVHdId3FESFJDTHhGR2tRRHhIbEZ3UDRvRjhITTlRWlplME41TVVoOS0xTkdKbjJvNjhCNDFmc3JQQl92TUpQTV9VWDl6Nm9ZVGFqOWZuWkwxR2lSRQ?oc=5": "2026-11-22",
+  "u:https://news.google.com/rss/articles/CBMizAFBVV95cUxNTWZZUU42aWo2YlhYRUFUVkdZWmI0ZndVcUtfTmlZZjRQMzkxa1BzbEZsbDJuTzQxVzI5WWlzWkhiVUlxSTBsRUs5TTBndjZvV3JSZHBrNzE3UkxBS2pxelNXd2J6TEdkZ3NhLVBscjhRX0J6WF9xUlctc21tZnd4Qm1qVkIyNEhHTjQxUzdySkFQX3hvR3hSUVI0NHlSWWU4Q2xaVE9wZzB4eUs2VkRyd2RwRkM0Y3MyYkU2b2U1bG43SFBpMVFkdnFLWXE?oc=5": "2026-12-30",
   "u:https://news.google.com/rss/articles/CBMizAFBVV95cUxNUjlMQ3BnY3NqdDdGY1NGUUdlM3UtdWYyZDNRY3hrQWlvbVprYUExdy0zVVViYnNjNXd4NnBReFctcDZzT0hSX3N1aVVjdHdVMk5pcGo5VHBnRlpQUjVEQVhKZW1rc3JoRnNqRE5JLTNVN0ZNUk4yNzlBc05tdXRVOXdySGR5MmZnYl85OERYR01saGxyaEpNZkZUNFZHdFV4WWVnNGd4UTR4QlhXOE1sWi1UZ3ZINkpISnZfQjNmNVRDTnV0WFBibjJzdWc?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMizAFBVV95cUxNZlA4Rm9TUFExTVpoZDRGOW5XcUpvSDRKZUpzamc4NzR1Y3hMLXdESlV6eTRRUFZYYnZYOVhOUV9lRHpRVzdYMjJ5MTdQcFlZT0NraE5aREF1MVphTG9qb0RPRm5CX01LenhTN2pxMHZ0ektPUk14OGZoUXBXUFhZR3luSzRrRHUxVkNXNk9ha05VNVVtSDEtUnhOOTk4dXl1WUxWajJ4dmxzeXhUVlk1TVAxZl85T2I2Mk1WLUYtanE4eWNVQy14NEg1aXk?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMizAFBVV95cUxPX1R3bWd5aWd5WGUzVmc0cWozWUdvTWdWM3NfcF9aaW9NSnZLNW9uLWZVWjBkQ0ViZ3NEV0RSRmlaWXpweHFsc3Nkdkh5Unhzb2Rvd3JLemxLQTAwYTZDd0dGQko4Z3N5YS0zRzBKSmV0MU9GdWRnU21VUUowMEs0TTFzTThuRjRpYnRpSFduRFRMTElmSzVQaTM1c1huam1GS0NRMDh0NlZQZ29YeTNqQnM5cVFKbGEwOE1nYllZUFhyTmVSNW1ialBOTkw?oc=5": "2026-11-21",
