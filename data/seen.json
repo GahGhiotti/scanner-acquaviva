@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T03:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-30T17:45:25+00:00",
-  "fonte:GiornaleSM": "2026-12-30T17:45:25+00:00",
-  "fonte:Insider": "2026-12-30T17:45:27+00:00",
-  "fonte:Libertas": "2026-12-30T17:45:28+00:00",
-  "fonte:Google News": "2026-12-30T17:45:30+00:00",
+  "fonte:San Marino RTV": "2026-12-30T18:00:58+00:00",
+  "fonte:GiornaleSM": "2026-12-30T18:00:58+00:00",
+  "fonte:Insider": "2026-12-30T18:01:00+00:00",
+  "fonte:Libertas": "2026-12-30T18:01:02+00:00",
+  "fonte:Google News": "2026-12-30T18:01:03+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T03:01:55+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-30T17:45:34+00:00"
  },
@@ -122,7 +122,7 @@
  "ultimo_update": 46534523,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-30T17:46:02+00:00",
+   "quando": "2026-12-30T18:02:12+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -135,7 +135,9 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {}
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
+  }
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -908,6 +910,7 @@
   "t:capodanno a san marino musica e spettacoli per salutare il 2026 ecco tutti gli appuntamenti": "2026-12-30",
   "t:capodanno alla romagnola da marinon tra cotechino brindisi e dj set": "2026-12-13",
   "t:capodanno in riviera hotel quasi pieni a riccione camere occupate all 83 5 e prezzi piu alti": "2026-12-29",
+  "t:capodanno nella penisola il cenone vale 2 75 miliardi": "2026-12-30",
   "t:capodanno senza botti il rispetto e la solidarieta siano il vero modo di festeggiare": "2026-12-28",
   "t:capodanno senza botti l apas rilancia l appello solidarieta al posto dei fuochi": "2026-12-29",
   "t:capodanno senza botti l apas rinnova l appello il rispetto sia il vero modo di festeggiare": "2026-12-28",
@@ -11194,6 +11197,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/botti-di-capodanno-l-appello-di-apas-spendete-quei-soldi-in-solidarieta-senza-far-soffrire-gli-animali-a300425": "2026-12-30",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/caccia-al-cinghiale-vicino-al-canile-l-apas-insorge-fermate-subito-la-girata-a299607": "2026-12-09",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/capitale-relazionale-vigini-prima-lo-liberiamo-prima-faremo-la-differenza-nelle-nostre-vite-a299445": "2026-12-08",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/capodanno-nella-penisola-il-cenone-vale-2-75-miliardi-a300420": "2026-12-30",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/capodanno-senza-botti-l-apas-rilancia-l-appello-solidarieta-al-posto-dei-fuochi-a300359": "2026-12-29",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/carburanti-san-marino-proroga-lo-scudo-anti-rincari-confermati-sconti-smac-e-agevolazioni-fiscali-a299106": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/caritas-san-marino-aiuti-a-90-famiglie-nel-2026-a300169": "2026-12-22",
