@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T03:01:55+00:00",
-  "fonte:San Marino RTV": "2026-12-30T06:01:02+00:00",
-  "fonte:GiornaleSM": "2026-12-30T06:01:02+00:00",
-  "fonte:Insider": "2026-12-30T06:01:03+00:00",
-  "fonte:Libertas": "2026-12-30T06:01:04+00:00",
-  "fonte:Google News": "2026-12-30T06:01:06+00:00",
+  "fonte:San Marino RTV": "2026-12-30T07:01:06+00:00",
+  "fonte:GiornaleSM": "2026-12-30T07:01:06+00:00",
+  "fonte:Insider": "2026-12-30T07:01:07+00:00",
+  "fonte:Libertas": "2026-12-30T07:01:09+00:00",
+  "fonte:Google News": "2026-12-30T07:01:10+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T03:01:55+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-30T05:02:20+00:00"
  },
@@ -23,6 +23,36 @@
      "parola": "gualdicciolo",
      "etichette": "Economia Tre corsisti hanno completato le 720 ore di formazione e superato l’esame finale. Un percorso per dare continuità a un mestiere legato all’identità sammarinese",
      "corpo": "Dalla formazione al lavoro, per tramandare il mestiere dello scalpellino.     Il Consiglio di amministrazione dell’ Azienda Autonoma di Stato per i Lavori Pubblici ha dato il nulla osta all’assunzione di tre scalpellini e restauratori della pietra . La decisione è contenuta     nella delibera n. 570 del 1° dicembre 2026 , che dispone la trasmissione     della richiesta di avviamento al lavoro dei tre corsisti. Tutti hanno completato il percorso di 720 ore, suddivise in 120 di teoria     e 600 di pratica , superando l’esame finale dell’11 novembre. Si conclude     così la fase formativa del progetto organizzato nel 2026 per preparare nuove     professionalità nella lavorazione e nel restauro della pietra. Un investimento che risponde anche a una necessità dell’Azienda. La delibera     fotografa una squadra ridotta dai pensionamenti a quattro addetti,     a fronte delle dieci posizioni previste dal fabbisogno aziendale.     Da qui l’esigenza di \"garantire il ricambio generazionale e favorire la     trasmissione delle competenze artigianali specialistiche\". Il progetto, nato dalla collaborazione tra Aaslp e Centro di Formazione Professionale ,     era stato annunciato già nel novembre 2025 ,     prima di entrare nel vivo nei primi mesi del 2026. \"È un mestiere antico e     affascinante che dobbiamo stringere a noi, curare e tramandare\", aveva sottolineato     a RTV il presidente dell’Aaslp Marco Nicolini , richiamando il valore     di una professione profondamente legata alla st"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "data": "2026-12-30T07:02:23+00:00",
+   "articoli": [
+    {
+     "titolo": "Futsal, la nuova Arena di Serravalle debutta il 17 gennaio con la Supercoppa tra Murata e Virtus",
+     "url": "https://giornalesm.com/futsal-la-nuova-arena-di-serravalle-debutta-il-17-gennaio-con-la-supercoppa-tra-murata-e-virtus/",
+     "fonte": "GiornaleSM",
+     "nome_fonte_config": "GiornaleSM",
+     "parola": "virtus",
+     "etichette": "Highlights Prima Pagina San Marino Sport Sarà la Supercoppa sammarinese tra Murata e Virtus la prima partita con un trofeo in palio nella nuova Futsal Arena di Serravalle. La gara è in programma domenica 17 gennaio 2027 alle 20.30. L’impianto sarà inaugurato nelle prime settimane del nuovo anno, prima dell’incontro. La data e la sede sono ",
+     "corpo": ""
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "data": "2026-12-30T07:02:23+00:00",
+   "articoli": [
+    {
+     "titolo": "San Marino, impianti di calcio alla Federazione: 360.000 euro liberati per le altre discipline sportive",
+     "url": "https://giornalesm.com/san-marino-impianti-di-calcio-alla-federazione-360-000-euro-liberati-per-le-altre-discipline-sportive/",
+     "fonte": "GiornaleSM",
+     "nome_fonte_config": "GiornaleSM",
+     "parola": "nazionale ad acquaviva",
+     "etichette": "Prima Pagina San Marino Sport L’accordo che affida gli impianti di calcio alla Federazione Sammarinese Giuoco Calcio farà risparmiare 360.000 euro al bilancio del Comitato Olimpico Nazionale Sammarinese. La somma potrà essere destinata alle altre Federazioni. Lo ha spiegato il segretario di Stato per lo Sport, avv. Rossano Fabbr",
+     "corpo": ""
     }
    ]
   }
@@ -77,7 +107,7 @@
  "ultimo_update": 46534523,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-30T06:02:12+00:00",
+   "quando": "2026-12-30T07:02:23+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -91,7 +121,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 1
+   "Ordinanze Affari Interni": 2
   }
  },
  "visti": {
@@ -847,6 +877,7 @@
   "t:capodanno a ravenna dopo il via libera ai botti il comune invita al senso civico": "2026-12-29",
   "t:capodanno a riccione cattolica e santarcangelo musica nelle piazze fuochi sul mare e tuffi di inizio anno": "2026-12-29",
   "t:capodanno a rimini 2027 musica dal vivo dj set sul mare incendio al castello e musei aperti tutto il programma": "2026-12-29",
+  "t:capodanno a rimini allarme del silb sulle feste abusive gia oltre 30 segnalazioni": "2026-12-30",
   "t:capodanno a rimini prenotazioni alberghiere oltre il 70 quattro punti in piu rispetto al 2025": "2026-12-23",
   "t:capodanno alla romagnola da marinon tra cotechino brindisi e dj set": "2026-12-13",
   "t:capodanno in riviera hotel quasi pieni a riccione camere occupate all 83 5 e prezzi piu alti": "2026-12-29",
@@ -1788,6 +1819,7 @@
   "t:fusco abbiamo provato a dare il massimo anche in situazione di emergenza": "2026-11-29",
   "t:futsal alessandro vandi al corso uefa core per arbitri a clairefontaine": "2026-12-15",
   "t:futsal arena esordio il 17 gennaio con la supercoppa tra murata e virtus": "2026-12-21",
+  "t:futsal arena nasce la nuova casa del calcio a 5 sammarinese": "2026-12-30",
   "t:futsal campionato sammarinese manita virtus sul cosmos": "2026-11-20",
   "t:futsal ecco le quattro semifinaliste murata tre penne virtus e pennarossa": "2026-11-29",
   "t:futsal femminile movimento in crescita cresce l attesa per l inaugurazione della futsal arena di serravalle": "2026-12-22",
@@ -1809,6 +1841,7 @@
   "t:futsal la fiorita resta imbattuta e il faetano sale in classifica vittorie per pennarossa murata e tre fiori": "2026-12-08",
   "t:futsal la juvenes dogana vince il derby in rimonta e aggancia la folgore": "2026-11-25",
   "t:futsal la nazionale di san marino ospitera l ungheria in amichevole": "2026-12-03",
+  "t:futsal la nuova arena di serravalle debutta il 17 gennaio con la supercoppa tra murata e virtus": "2026-12-30",
   "t:futsal la virtus si ferma sul piu bello e il murata allunga": "2026-11-21",
   "t:futsal la virtus travolge il domagnano e aggancia la zona playoff settima vittoria di fila per il tre penne": "2026-12-01",
   "t:futsal la virtus vuole essere grande big match vinto e allungo al 2 posto": "2026-12-06",
@@ -4201,6 +4234,7 @@
   "t:rimini il tribunale di bologna concede tempo ad aeffe di alberta ferretti fino al 9 dicembre": "2026-12-09",
   "t:rimini in arrivo 364 milioni di euro di tredicesime confesercenti stima 191 milioni per gli acquisti": "2026-12-08",
   "t:rimini inaugurato il nuovo piazzale della stazione di viserba una piazza piu verde luminosa e accessibile per rimini nord": "2026-12-14",
+  "t:rimini incendio all ex hotel coronado davanti all aeroporto chiusa via losanna si temeva per chi vi trova riparo": "2026-12-30",
   "t:rimini incendio del camper a bados la madre di samuel imbuzan testimonia in aula quel fornello non era nostro": "2026-12-23",
   "t:rimini individuato il presunto responsabile di un furto in un negozio disposto il foglio di via": "2026-12-29",
   "t:rimini insediato il nuovo questore renato panvino la carriera tra reggio calabria dia e crotone": "2026-12-22",
@@ -4231,6 +4265,7 @@
   "t:rimini morto mauro vagnini aveva 58 anni il sovrintendente della polizia penitenziaria che fermava i borseggiatori": "2026-12-29",
   "t:rimini moto d oro a valentino rossi standing ovation al teatro galli": "2026-12-11",
   "t:rimini nabucco apre il 2027 al teatro amintore galli": "2026-12-03",
+  "t:rimini nabucco esaurito per la prima di capodanno al galli ancora posti per il 3 e il 5 gennaio": "2026-12-30",
   "t:rimini nasce prima pietra dall ascolto dei giovani alla costruzione del futuro della citta": "2026-12-28",
   "t:rimini notte di tensione in centro storico tra rissa in piazza malatesta e tentata spaccata al nuovo caffe turismo": "2026-11-23",
   "t:rimini nuovo stadio scatta la diffida di aurora immobiliare al comune il sindaco tira dritto sul piano pubblico da 40 milioni": "2026-12-28",
@@ -4917,6 +4952,7 @@
   "t:san marino i capitani reggenti in visita alla fratellanza di roma": "2026-12-13",
   "t:san marino i capitani reggenti in visita alle scuole del titano la giornata raccontata in foto": "2026-12-06",
   "t:san marino i partner della federcalcio allo stadium prima della sfida con la bielorussia": "2026-12-02",
+  "t:san marino i progetti del governo per il 2027 studio sull iva per le grandi imprese superstrada piu sicura e acqua": "2026-12-30",
   "t:san marino i sindacati chiedono piu diritti per le badanti si ratifichi al piu presto la convenzione oil 189": "2026-11-24",
   "t:san marino icee nessun rinvio della riforma prosegue il percorso previsto dalla legge": "2026-12-02",
   "t:san marino il 1 dicembre le udienze sui sette quesiti referendari": "2026-11-23",
@@ -4985,6 +5021,7 @@
   "t:san marino il vizio di arrivare sempre dopo di michela pelliccioni": "2026-12-14",
   "t:san marino immigrazione al femminile oltre il 75 degli stranieri non italiani e donna": "2026-12-11",
   "t:san marino immobile di ca rigo in locazione bando al 9 dicembre": "2026-11-27",
+  "t:san marino impianti di calcio alla federazione 360 000 euro liberati per le altre discipline sportive": "2026-12-30",
   "t:san marino imprenditoria giovanile allo studio una riforma per sostenere la nascita e supportare la crescita di imprese capaci di durare nel tempo": "2026-12-23",
   "t:san marino imprese scambi e tutela dei frontalieri spinelli sottolinea l importanza dei tavoli tematici del governo italiano per il futuro del titano": "2026-11-20",
   "t:san marino in commissione finanze l intesa con l italia sulla vigilanza bancaria e il nodo delle patenti": "2026-11-20",
@@ -5548,6 +5585,7 @@
   "t:scalpellini e restauratori della pietra un open day al laboratorio di gualdicciolo per scoprire il corso di formazione": "2026-11-23",
   "t:scatta l allerta smog in tutta la regione fino a lunedi 28 dicembre": "2026-12-24",
   "t:scheda virtus dilettanti campionato sanmarinese san marino": "2026-11-20",
+  "t:scherza coi fanti ma lascia stare i santi lo scivolone di campagna e fedez su padre pio di gianni toffali": "2026-12-30",
   "t:schiacciato dal trattore a brisighella muore un 75enne": "2026-12-16",
   "t:schiamazzi in strada poi l aggressione ai carabinieri 37enne in manette a rimini": "2026-12-28",
   "t:schianto mortale nel pesarese oggi l autopsia sui due giovani ucraini funerali a rimini per il 19enne": "2026-12-29",
@@ -5752,6 +5790,7 @@
   "t:ss virtus contro san marino academy u22 risultati in diretta testa a testa e formazioni": "2026-11-20",
   "t:ss virtus contro sp cailungo risultati in diretta testa a testa e formazioni": "2026-11-29",
   "t:ss virtus contro ss murata risultati in diretta testa a testa e formazioni": "2026-12-04",
+  "t:stadio neri e scontro totale diffida di aurora ma il comune non si ferma": "2026-12-30",
   "t:stadium tour a cesena nuovo appuntamento in programma giovedi 10 dicembre al dino manuzzi": "2026-12-06",
   "t:stalking a rimini 129 telefonate in dieci ore arrestato l ex compagno": "2026-11-26",
   "t:stalking a rimini entra due volte nell area vietata nella stessa giornata scatta l arresto grazie all allarme del braccialetto elettronico": "2026-11-20",
@@ -6781,6 +6820,7 @@
   "u:https://giornalesm.com/furto-in-unofficina-di-rimini-arrestato-un-trentacinquenne-ex-campione-di-kickboxing/": "2026-12-14",
   "u:https://giornalesm.com/futsal-la-fiorita-batte-il-pennarossa-e-guida-la-classifica/": "2026-11-24",
   "u:https://giornalesm.com/futsal-la-nazionale-di-san-marino-ospitera-lungheria-in-amichevole/": "2026-12-03",
+  "u:https://giornalesm.com/futsal-la-nuova-arena-di-serravalle-debutta-il-17-gennaio-con-la-supercoppa-tra-murata-e-virtus/": "2026-12-30",
   "u:https://giornalesm.com/futsal-san-marino-faetano-supera-cailungo-e-sale-in-classifica/": "2026-12-09",
   "u:https://giornalesm.com/futuro-nazionale-rimini-il-commercio-muore-455-attivita-in-meno-dal-2012-quale-futuro-per-il-centro-storico/": "2026-11-21",
   "u:https://giornalesm.com/futuro-nazionale-rimini-violenza-sulle-donne-334-richieste-di-aiuto-nel-2026/": "2026-11-24",
@@ -7294,6 +7334,7 @@
   "u:https://giornalesm.com/rimini-il-tribunale-annulla-12-licenziamenti-di-aeffe-e-dispone-9-risarcimenti-accolti-tutti-i-21-ricorsi/": "2026-12-17",
   "u:https://giornalesm.com/rimini-il-tribunale-di-bologna-concede-tempo-ad-aeffe-di-alberta-ferretti-fino-al-9-dicembre/": "2026-12-09",
   "u:https://giornalesm.com/rimini-inaugurato-il-nuovo-piazzale-della-stazione-di-viserba-una-piazza-piu-verde-luminosa-e-accessibile-per-rimini-nord/": "2026-12-14",
+  "u:https://giornalesm.com/rimini-incendio-allex-hotel-coronado-davanti-allaeroporto-chiusa-via-losanna-si-temeva-per-chi-vi-trova-riparo/": "2026-12-30",
   "u:https://giornalesm.com/rimini-incendio-del-camper-a-bados-la-madre-di-samuel-imbuzan-testimonia-in-aula-quel-fornello-non-era-nostro/": "2026-12-23",
   "u:https://giornalesm.com/rimini-insediato-il-nuovo-questore-renato-panvino-la-carriera-tra-reggio-calabria-dia-e-crotone/": "2026-12-22",
   "u:https://giornalesm.com/rimini-intitola-a-tina-lagostena-bassi-la-rotonda-vicino-al-tribunale-mercoledi-9-dicembre-la-cerimonia-in-onore-dellavvocata-delle-donne/": "2026-12-07",
@@ -7315,6 +7356,7 @@
   "u:https://giornalesm.com/rimini-morto-a-84-anni-don-piergiorgio-terenzi-fondo-il-settimanale-il-ponte/": "2026-12-23",
   "u:https://giornalesm.com/rimini-morto-mauro-vagnini-aveva-58-anni-il-sovrintendente-della-polizia-penitenziaria-che-fermava-i-borseggiatori/": "2026-12-29",
   "u:https://giornalesm.com/rimini-nabucco-apre-il-2027-al-teatro-amintore-galli/": "2026-12-03",
+  "u:https://giornalesm.com/rimini-nabucco-esaurito-per-la-prima-di-capodanno-al-galli-ancora-posti-per-il-3-e-il-5-gennaio/": "2026-12-30",
   "u:https://giornalesm.com/rimini-nasce-prima-pietra-dallascolto-dei-giovani-alla-costruzione-del-futuro-della-citta/": "2026-12-28",
   "u:https://giornalesm.com/rimini-notte-di-tensione-in-centro-storico-tra-rissa-in-piazza-malatesta-e-tentata-spaccata-al-nuovo-caffe-turismo/": "2026-11-23",
   "u:https://giornalesm.com/rimini-nuovo-stadio-scatta-la-diffida-di-aurora-immobiliare-al-comune-il-sindaco-tira-dritto-sul-piano-pubblico-da-40-milioni/": "2026-12-28",
@@ -7648,6 +7690,7 @@
   "u:https://giornalesm.com/san-marino-i-capifamiglia-vergognoso-ma-non-ci-fermiamo/": "2026-12-22",
   "u:https://giornalesm.com/san-marino-i-capitani-reggenti-in-visita-alla-fratellanza-di-roma/": "2026-12-13",
   "u:https://giornalesm.com/san-marino-i-capitani-reggenti-in-visita-alle-scuole-del-titano-la-giornata-raccontata-in-foto/": "2026-12-06",
+  "u:https://giornalesm.com/san-marino-i-progetti-del-governo-per-il-2027-studio-sulliva-per-le-grandi-imprese-superstrada-piu-sicura-e-acqua/": "2026-12-30",
   "u:https://giornalesm.com/san-marino-icee-nessun-rinvio-della-riforma-prosegue-il-percorso-previsto-dalla-legge/": "2026-12-02",
   "u:https://giornalesm.com/san-marino-il-14-dicembre-conferenza-sui-piccoli-stati-al-kursaal-con-il-prof-de-vergottini/": "2026-12-06",
   "u:https://giornalesm.com/san-marino-il-26-novembre-si-accende-il-natale-delle-meraviglie/": "2026-11-24",
@@ -7695,6 +7738,7 @@
   "u:https://giornalesm.com/san-marino-il-vescovo-beneventi-in-visita-ad-aass-la-benedizione-e-lincontro-con-dipendenti-e-dirigenza/": "2026-12-22",
   "u:https://giornalesm.com/san-marino-il-vizio-di-arrivare-sempre-dopo-di-michela-pelliccioni/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-immobile-di-ca-rigo-in-locazione-bando-al-9-dicembre/": "2026-11-27",
+  "u:https://giornalesm.com/san-marino-impianti-di-calcio-alla-federazione-360-000-euro-liberati-per-le-altre-discipline-sportive/": "2026-12-30",
   "u:https://giornalesm.com/san-marino-imprenditoria-giovanile-allo-studio-una-riforma-per-sostenere-la-nascita-e-supportare-la-crescita-di-imprese-capaci-di-durare-nel-tempo/": "2026-12-23",
   "u:https://giornalesm.com/san-marino-imprese-scambi-e-tutela-dei-frontalieri-spinelli-sottolinea-limportanza-dei-tavoli-tematici-del-governo-italiano-per-il-futuro-del-titano/": "2026-11-20",
   "u:https://giornalesm.com/san-marino-in-consiglio-grande-e-generale-prosegue-il-confronto-sulla-legge-di-bilancio-tra-investimenti-sulle-infrastrutture-e-misure-per-le-famiglie/": "2026-11-26",
@@ -7984,6 +8028,7 @@
   "u:https://giornalesm.com/satira-il-dito-nellocchio-i-contabili-della-cricca-e-del-tracollo-miliardario-fanno-le-pulci-ai-centomila-euro-mentre-antonelli-ci-paga-il-bilancio/": "2026-12-09",
   "u:https://giornalesm.com/savignano-si-svela-il-nuovo-capitolo-del-granaio-della-memoria-6-7-11-dicembre-2026-cinema-teatro-moderno/": "2026-12-06",
   "u:https://giornalesm.com/scatta-lallerta-smog-in-tutta-la-regione-fino-a-lunedi-28-dicembre/": "2026-12-24",
+  "u:https://giornalesm.com/scherza-coi-fanti-ma-lascia-stare-i-santi-lo-scivolone-di-campagna-e-fedez-su-padre-pio-di-gianni-toffali/": "2026-12-30",
   "u:https://giornalesm.com/schiacciato-dal-trattore-a-brisighella-muore-un-75enne/": "2026-12-16",
   "u:https://giornalesm.com/schianto-mortale-nel-pesarese-oggi-lautopsia-sui-due-giovani-ucraini-funerali-a-rimini-per-il-19enne/": "2026-12-29",
   "u:https://giornalesm.com/sci-coppa-del-mondo-odermatt-vince-la-discesa-di-bormio-trocker-quarta-a-18-anni-nel-gigante-di-gosau/": "2026-12-29",
@@ -11780,6 +11825,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/bologna-capotreno-ucciso-ergastolo-per-marin-jelenic-a299084": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/italia-c7/bologna-trovata-carbonizzata-una-ragazza-di-20-anni-la-procura-indaga-per-omicidio-a300399": "2026-12-29",
   "u:https://www.sanmarinortv.sm/news/italia-c7/capodanno-2027-vacanze-da-3-1-miliardi-il-40-dei-viaggiatori-riduce-le-spese-a300023": "2026-12-19",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/capodanno-a-rimini-allarme-del-silb-sulle-feste-abusive-gia-oltre-30-segnalazioni-a300402": "2026-12-30",
   "u:https://www.sanmarinortv.sm/news/italia-c7/carcere-di-bologna-tre-agenti-feriti-il-sappe-attacca-il-governo-la-misura-e-colma-a299299": "2026-12-01",
   "u:https://www.sanmarinortv.sm/news/italia-c7/carceri-al-collasso-in-emilia-romagna-nove-istituti-su-dieci-sovraffollati-a299604": "2026-12-09",
   "u:https://www.sanmarinortv.sm/news/italia-c7/carceri-sovraffollate-e-scontro-col-ministro-nordio-a299373": "2026-12-03",
@@ -12313,6 +12359,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/serie-d-tropical-coriano-ko-2-0-contro-la-casatese-a298889": "2026-11-22",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/sono-8-gli-avvicendamenti-in-panchina-in-19-giornate-a300234": "2026-12-28",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/soufiane-belward-dal-pennarossa-al-rimini-a299432": "2026-12-04",
+  "u:https://www.sanmarinortv.sm/sport/calcio-c14/stadio-neri-e-scontro-totale-diffida-di-aurora-ma-il-comune-non-si-ferma-a300378": "2026-12-30",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/tifoserie-violente-quant-e-cambiato-il-fenomeno-negli-anni-a299348": "2026-12-02",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/tropical-coriano-matteo-guiducci-pensiamo-di-poter-raggiungere-la-salvezza-a298982": "2026-11-24",
   "u:https://www.sanmarinortv.sm/sport/calcio-c14/tropical-coriano-sconfitto-in-casa-dal-pavia-animi-accesi-sugli-spalti-a299518": "2026-12-06",
@@ -12365,6 +12412,7 @@
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/folgore-prima-da-sola-tre-fiori-20-il-cailungo-beffa-il-cosmos-a299363": "2026-12-03",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/folgore-prima-mini-fuga-della-stagione-frenano-virtus-e-tre-fiori-la-juvenes-dogana-riparte-a299508": "2026-12-06",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-arena-esordio-il-17-gennaio-con-la-supercoppa-tra-murata-e-virtus-a300046": "2026-12-21",
+  "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-arena-nasce-la-nuova-casa-del-calcio-a-5-sammarinese-a300391": "2026-12-30",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-femminile-movimento-in-crescita-cresce-l-attesa-per-l-inaugurazione-della-futsal-arena-di-serravalle-a300155": "2026-12-22",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-femminile-movimento-in-crescita-sale-l-attesa-per-l-inaugurazione-della-futsal-arena-di-serravalle-a300155": "2026-12-22",
   "u:https://www.sanmarinortv.sm/sport/calcio-sammarinese-c15/futsal-i-risultati-della-12-giornata-a299420": "2026-12-04",
