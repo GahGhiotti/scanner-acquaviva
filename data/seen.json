@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T23:44:57+00:00",
-  "fonte:San Marino RTV": "2026-12-31T13:01:07+00:00",
-  "fonte:GiornaleSM": "2026-12-31T13:01:07+00:00",
-  "fonte:Insider": "2026-12-31T13:01:09+00:00",
-  "fonte:Libertas": "2026-12-31T13:01:09+00:00",
-  "fonte:Google News": "2026-12-31T13:01:11+00:00",
+  "fonte:San Marino RTV": "2026-12-31T14:00:55+00:00",
+  "fonte:GiornaleSM": "2026-12-31T14:00:55+00:00",
+  "fonte:Insider": "2026-12-31T14:00:57+00:00",
+  "fonte:Libertas": "2026-12-31T14:00:58+00:00",
+  "fonte:Google News": "2026-12-31T14:00:59+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T23:44:57+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-31T13:01:12+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-31T14:01:05+00:00"
  },
  "pubblicati": [
   {
@@ -137,7 +137,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-31T13:01:43+00:00",
+   "quando": "2026-12-31T14:01:27+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -799,6 +799,7 @@
   "t:bologna per l europa non bastano i miracoli di palladino di giuseppe tassi": "2026-12-22",
   "t:bologna ragazza trovata morta in casa potrebbe essere la 22enne scomparsa prima di natale": "2026-12-30",
   "t:bologna sequestrati volatili selvatici in aeroporto": "2026-11-27",
+  "t:bologna tensioni e scontri per sgombero rave party tre poliziotti feriti": "2026-12-31",
   "t:bologna tratto in salvo lungo il fiume reno in zona noce decisivo il coordinamento tra forze dell ordine vigili del fuoco e 118": "2026-11-30",
   "t:bologna trovata carbonizzata una ragazza di 20 anni la procura indaga per omicidio": "2026-12-29",
   "t:bologna un uomo indagato per l omicidio di lethicia": "2026-12-30",
@@ -1086,6 +1087,7 @@
   "t:cesenatico scomparsa di cristina catrani segnalazione di furto di rolex e anelli mentre era in fin di vita": "2026-12-29",
   "t:cesenatico tentato furto all eurospin si strappa i punti di sutura al collo per far fuggire la complice": "2026-12-21",
   "t:cesenatico torna l ora di sosta gratuita sulle strisce blu misura attiva su tutto il territorio fino al 31 gennaio 2027": "2026-12-01",
+  "t:cesenatico valverde incendio in un condominio di via canova": "2026-12-31",
   "t:cevoli nei sorteggi per euro 28 spero in un girone da 5 della balda mi ha impressionato": "2026-11-26",
   "t:cevoli troppe ingenuita ma la squadra e cresciuta molto e puo diventare davvero forte": "2026-11-20",
   "t:champions allegri alleniamo per giocare queste partite de bruyne dobbiamo essere pronti": "2026-11-24",
@@ -1216,6 +1218,7 @@
   "t:congresso dai risultati del 2026 ai prossimi obiettivi dossier principale l accordo di associazione con l ue": "2026-12-29",
   "t:congresso del consiglio d europa aperte le candidature per l edizione 2027 di rejuvenating politics": "2026-11-23",
   "t:congresso di stato il bilancio del 2026 e le sfide del 2027 sara un anno di grandi cambiamenti": "2026-12-29",
+  "t:congresso di stato pedini amati illustra i risultati del 2026 tra turismo bilanci di poste e rtv": "2026-12-31",
   "t:congresso di stato segreteria giustizia illustra novita su pensioni e caregiver familiare": "2026-12-30",
   "t:conguagli fiscali in romagna tagliata la tredicesima ai sanitari": "2026-12-28",
   "t:cons e marlu accordo pluriennale per sostenere lo sport sammarinese": "2026-12-19",
@@ -6713,6 +6716,7 @@
   "u:https://giornalesm.com/bologna-omicidio-di-lethicia-aline-willians-indagato-a-piede-libero-il-proprietario-dellappartamento/": "2026-12-31",
   "u:https://giornalesm.com/bologna-per-leuropa-non-bastano-i-miracoli-di-palladino-di-giuseppe-tassi/": "2026-12-22",
   "u:https://giornalesm.com/bologna-sequestrati-volatili-selvatici-in-aeroporto/": "2026-11-27",
+  "u:https://giornalesm.com/bologna-tensioni-e-scontri-per-sgombero-rave-party-tre-poliziotti-feriti/": "2026-12-31",
   "u:https://giornalesm.com/bologna-tratto-in-salvo-lungo-il-fiume-reno-in-zona-noce-decisivo-il-coordinamento-tra-forze-dellordine-vigili-del-fuoco-e-118/": "2026-11-30",
   "u:https://giornalesm.com/borghi-rubata-per-la-terza-volta-la-madonnina-della-celletta-al-suo-posto-una-lettera-ai-ladri/": "2026-12-31",
   "u:https://giornalesm.com/borgo-maggiore-due-giorni-di-festa-natalizia-sotto-i-portici-venerdi-18-e-sabato-19-dicembre-2026/": "2026-11-27",
@@ -6804,6 +6808,7 @@
   "u:https://giornalesm.com/cesenatico-scomparsa-di-cristina-catrani-segnalazione-di-furto-di-rolex-e-anelli-mentre-era-in-fin-di-vita/": "2026-12-29",
   "u:https://giornalesm.com/cesenatico-tentato-furto-alleurospin-si-strappa-i-punti-di-sutura-al-collo-per-far-fuggire-la-complice/": "2026-12-21",
   "u:https://giornalesm.com/cesenatico-torna-lora-di-sosta-gratuita-sulle-strisce-blu-misura-attiva-su-tutto-il-territorio-fino-al-31-gennaio-2027/": "2026-12-01",
+  "u:https://giornalesm.com/cesenatico-valverde-incendio-in-un-condominio-di-via-canova/": "2026-12-31",
   "u:https://giornalesm.com/chi-abita-il-nostro-orto-a-cesena-il-12-dicembre-per-conoscere-gli-insetti-utili-e-nocivi-prosegue-il-percorso-sui-500-orti-comunali-assegnati-gratuitamente-dal-comune/": "2026-12-06",
   "u:https://giornalesm.com/chiusura-alle-19-per-sei-mesi-e-alcol-vietato-dalle-15-per-30-giorni-le-misure-del-comune-di-forli-per-il-locale-di-via-delle-torri/": "2026-11-30",
   "u:https://giornalesm.com/christmas-jazz-la-grande-musica-arricchisce-il-programma-degli-eventi-natalizi-di-bellaria-igea-marina-dal-6-dicembre/": "2026-12-06",
@@ -12374,6 +12379,7 @@
   "u:https://www.sanmarinortv.sm/news/politica-c2/concluso-il-dibattito-sul-bilancio-da-ora-decorrono-i-tempi-della-tagliola-a299926": "2026-12-16",
   "u:https://www.sanmarinortv.sm/news/politica-c2/congresso-dai-risultati-del-2026-ai-prossimi-obiettivi-dossier-principale-l-accordo-di-associazione-con-l-ue-a300397": "2026-12-29",
   "u:https://www.sanmarinortv.sm/news/politica-c2/congresso-di-stato-il-bilancio-del-2026-e-le-sfide-del-2027-sara-un-anno-di-grandi-cambiamenti-a300382": "2026-12-29",
+  "u:https://www.sanmarinortv.sm/news/politica-c2/congresso-di-stato-pedini-amati-illustra-i-risultati-del-2026-tra-turismo-bilanci-di-poste-e-rtv-a300439": "2026-12-31",
   "u:https://www.sanmarinortv.sm/news/politica-c2/consiglio-chiusa-la-sessione-di-dicembre-al-centro-il-confronto-sul-sistema-scolastico-a300205": "2026-12-23",
   "u:https://www.sanmarinortv.sm/news/politica-c2/consiglio-grande-e-generale-arriva-in-aula-la-ratifica-dell-accordo-con-l-ue-sei-giornate-di-lavori-dal-23-novembre-a298695": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/politica-c2/consiglio-grande-e-generale-maratona-di-fine-anno-otto-giornate-tra-bilancio-giustizia-e-riforme-a299443": "2026-12-04",
