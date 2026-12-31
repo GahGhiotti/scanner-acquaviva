@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-31T20:01:54+00:00",
-  "fonte:San Marino RTV": "2026-12-31T21:01:28+00:00",
-  "fonte:GiornaleSM": "2026-12-31T21:01:28+00:00",
-  "fonte:Insider": "2026-12-31T21:01:29+00:00",
-  "fonte:Libertas": "2026-12-31T21:01:30+00:00",
-  "fonte:Google News": "2026-12-31T21:01:53+00:00",
+  "fonte:San Marino RTV": "2026-12-31T21:56:57+00:00",
+  "fonte:GiornaleSM": "2026-12-31T21:56:57+00:00",
+  "fonte:Insider": "2026-12-31T21:56:59+00:00",
+  "fonte:Libertas": "2026-12-31T21:57:00+00:00",
+  "fonte:Google News": "2026-12-31T21:57:01+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-31T20:01:54+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T18:03:57+00:00"
  },
@@ -137,7 +137,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-31T21:02:59+00:00",
+   "quando": "2026-12-31T21:58:08+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -151,7 +151,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 2
+   "Ordinanze Affari Interni": 3
   }
  },
  "visti": {
@@ -5360,6 +5360,7 @@
   "t:san marino mercoledi 25 novembre la trappola di venere torna a domagnano": "2026-11-23",
   "t:san marino mercoledi 25 novembre serata degustazione primi al piccolo prenota subito 366 845 2991": "2026-11-24",
   "t:san marino messaggio degli ecc mi capitani reggenti gerardo giovagnoli e william casali in occasione del natale 2026": "2026-12-24",
+  "t:san marino messaggio di fine anno degli ecc mi capitani reggenti gerardo giovagnoli e william casali": "2026-12-31",
   "t:san marino meteo debutto di dicembre tra sole e freddo al mattino settimana stabile fino al weekend": "2026-11-30",
   "t:san marino meteo fino a giovedi stabile e mite poi weekend con vento forte da sud nuvole e piovaschi": "2026-12-16",
   "t:san marino meteo le previsioni di oggi dal serenissima sera": "2026-12-01",
@@ -8096,6 +8097,7 @@
   "u:https://giornalesm.com/san-marino-mercoledi-16-dicembre-alle-ore-20-45-a-dogana-un-momento-di-riflessione-sulla-comunita-cristiana-oggi-con-don-salvatore-miscio/": "2026-12-15",
   "u:https://giornalesm.com/san-marino-mercoledi-25-novembre-la-trappola-di-venere-torna-a-domagnano/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-mercoledi-25-novembre-serata-degustazione-primi-al-piccolo-prenota-subito-366-845-2991/": "2026-11-24",
+  "u:https://giornalesm.com/san-marino-messaggio-di-fine-anno-degli-ecc-mi-capitani-reggenti-gerardo-giovagnoli-e-william-casali/": "2026-12-31",
   "u:https://giornalesm.com/san-marino-meteo-le-previsioni-di-oggi-dal-serenissima-sera/": "2026-12-01",
   "u:https://giornalesm.com/san-marino-miracolo-sulle-bollette-lo-stato-scopre-con-quattro-anni-di-ritardo-che-puo-chiedere-meno-soldi-ai-cittadini-meglio-tardi-che-mai-di-enrico-lazzari/": "2026-12-01",
   "u:https://giornalesm.com/san-marino-mirko-dolcini-motus-in-comma-comunicazioni-lancia-lallarme-denatalita-con-113-nascite-a-novembre-99-famiglie-alla-caritas-e-solo-il-12-che-risparmia-chiedendo-5-milioni-nel-bilanci/": "2026-12-14",
