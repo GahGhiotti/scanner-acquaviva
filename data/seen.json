@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T23:44:57+00:00",
-  "fonte:San Marino RTV": "2026-12-31T09:01:06+00:00",
-  "fonte:GiornaleSM": "2026-12-31T09:01:06+00:00",
-  "fonte:Insider": "2026-12-31T09:01:08+00:00",
-  "fonte:Libertas": "2026-12-31T09:01:08+00:00",
-  "fonte:Google News": "2026-12-31T09:01:10+00:00",
+  "fonte:San Marino RTV": "2026-12-31T10:01:04+00:00",
+  "fonte:GiornaleSM": "2026-12-31T10:01:04+00:00",
+  "fonte:Insider": "2026-12-31T10:01:05+00:00",
+  "fonte:Libertas": "2026-12-31T10:01:06+00:00",
+  "fonte:Google News": "2026-12-31T10:01:08+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T23:44:57+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T09:01:12+00:00"
  },
@@ -137,24 +137,22 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-31T09:01:18+00:00",
+   "quando": "2026-12-31T10:02:20+00:00",
    "webhook": "",
-   "in_coda_prima": 1,
+   "in_coda_prima": 0,
    "in_coda": 0,
    "tipi_permessi": [
     "message",
     "callback_query"
    ],
-   "aggiornamenti": 1,
-   "tipi": [
-    "message"
-   ],
-   "messaggi": [
-    "/start no_b08d9f6d0f52"
-   ],
+   "aggiornamenti": 0,
+   "tipi": [],
+   "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {}
+  "fonti_ko": {
+   "Ordinanze Affari Interni": 1
+  }
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -477,6 +475,7 @@
   "t:antenna telefonica a gualdicciolo giunta a breve un altro incontro con le segreterie": "2026-11-20",
   "t:anteprima finale coppa delle regioni 2025 aragon dolnoslaski": "2026-12-16",
   "t:anthropic rallenta lo sviluppo dell intelligenza artificiale priorita alla sicurezza": "2026-12-01",
+  "t:anthropic sventa un attacco informatico l annuncio del ceo amodei": "2026-12-31",
   "t:anticipi 11 giornata la folgore vola in testa ora tocca a virtus e tre penne": "2026-12-02",
   "t:anticipi quarta giornata virtus batte tre fiori e torna in vetta pari libertas faetano": "2026-11-21",
   "t:anticorpi monoclonali e farmaci innovativi la nuova frontiera delle terapie oncologiche": "2026-12-16",
@@ -2136,6 +2135,7 @@
   "t:i capifamiglia il collegio boccia anche le garanzie per la volonta popolare": "2026-12-23",
   "t:i capifamiglia il collegio garante aveva indicato una strada oggi con una nuova sentenza sembra chiuderla": "2026-12-29",
   "t:i capifamiglia prima ratifichiamo poi vediamo seconda puntata": "2026-11-27",
+  "t:i capifamiglia quando la democrazia diretta avanza vincono i cittadini": "2026-12-31",
   "t:i capifamiglia quando una facolta diventa un tabu e la sovranita popolare si ferma davanti a un trattato internazionale": "2026-12-30",
   "t:i capifamiglia san marino international press release shameful but we will not stop": "2026-12-22",
   "t:i capifamiglia vergognoso ma non ci fermiamo": "2026-12-22",
@@ -2923,6 +2923,7 @@
   "t:le piu grandi squadre nba della storia": "2026-12-25",
   "t:le specie di storione del caviale e come si leggono in etichetta": "2026-12-08",
   "t:le terre nostre di tondelli": "2026-12-10",
+  "t:legambiente 350 eventi meteo estremi in italia nel 2026": "2026-12-31",
   "t:legge di bilancio 2027 dai bonus casa ai vecchi condoni tutte le novita": "2026-12-31",
   "t:legge di bilancio avviata la votazione dell articolato": "2026-12-16",
   "t:legge di bilancio da rete 22 emendamenti non affronta le emergenze sulla casa misure pauperistiche": "2026-12-15",
@@ -3903,6 +3904,7 @@
   "t:porto di cesenatico il pd chiede l intervento del governo per il dragaggio complessivo servono oltre 10 milioni di euro lo stato finanzi il ripristino dei fondali": "2026-12-21",
   "t:portofranco e il ponte di stelle nel presepe c e tutto un pomeriggio di gioia condivisa e solidarieta": "2026-12-24",
   "t:portofranco san marino nel presepe c e tutto un pomeriggio di gioia condivisa e solidarieta": "2026-12-24",
+  "t:possibili cyber attacchi alle banche stop ai servizi online anche a san marino": "2026-12-31",
   "t:poste italiane chiusura dell ufficio di saludecio per consentire il trasferimento presso nuova sede in via ospedale 95": "2026-12-07",
   "t:poste italiane da domani 1 dicembre scatta il pagamento delle pensioni di dicembre nella provincia di rimini": "2026-11-30",
   "t:posti di controllo lungo le principali arterie di imola verificati 177 mezzi segnalati due conducenti in possesso di stupefacenti": "2026-12-02",
@@ -4877,10 +4879,12 @@
   "t:san marino da gennaio 2027 la nuova indagine sulla salute dei bambini 0 2 anni": "2026-11-23",
   "t:san marino da gennaio una nuova indagine sulla salute dei bambini da 0 a 2 anni": "2026-11-23",
   "t:san marino da palazzo pubblico alla cricca quando in consiglio si parla di colpo di stato il silenzio e una complicita di enrico lazzari": "2026-11-25",
+  "t:san marino da stasera app e conti online delle banche fermi fino al 4 gennaio che cosa funziona e che cosa no": "2026-12-31",
   "t:san marino dagli affitti alle pensioni repubblica futura presenta 78 emendamenti al bilancio": "2026-12-14",
   "t:san marino dal 1 gennaio cambia la smac incontro per gli esercenti a domagnano": "2026-11-23",
   "t:san marino dal 2027 scioglimento automatico per le societa senza bilancio": "2026-12-04",
   "t:san marino dal consiglio via libera ai nuovi naturalizzati i nuovi cognomi raccontano una societa che cambia": "2026-11-25",
+  "t:san marino dal liceo delle scienze umane ai diritti delle famiglie omogenitoriali cinque istanze d arengo in commissione": "2026-12-31",
   "t:san marino dal papa all europa i fatti che hanno segnato il 2026": "2026-12-31",
   "t:san marino dal paradiso fiscale alla trasparenza il video di starting finance supera le 46mila visualizzazioni": "2026-12-06",
   "t:san marino dalla casa alle pensioni dalle residenze atipiche al caro vita e scontro sulla finanziaria": "2026-12-17",
@@ -6245,6 +6249,7 @@
   "t:ucraina la tregua di natale regge a meta scade stasera": "2026-12-25",
   "t:ucraina londra e parigi smentiscono la telefonata tra macron e burnham": "2026-12-05",
   "t:ucraina merz annuncia canali di dialogo con mosca dopo il vertice di berlino": "2026-11-20",
+  "t:ucraina nuovi raid prima della tregua di capodanno trump e putin si sentono al telefono": "2026-12-31",
   "t:ucraina offensiva di droni sulla russia la lituania rafforza il confine con kaliningrad": "2026-12-02",
   "t:ucraina parigi e londra smentiscono la presunta telefonata tra macron e burnham": "2026-12-05",
   "t:ucraina putin e zelensky aprono alla tregua per le feste tensione tra trump e kiev": "2026-12-13",
@@ -7766,6 +7771,7 @@
   "u:https://giornalesm.com/san-marino-d-ml-chiede-al-governo-revisione-della-spesa-pubblica/": "2026-12-03",
   "u:https://giornalesm.com/san-marino-da-carita-senza-confini-nuova-spedizione-in-ucraina-la-nona-dallinizio-della-guerra/": "2026-12-23",
   "u:https://giornalesm.com/san-marino-da-palazzo-pubblico-alla-cricca-se-in-consiglio-si-parla-di-colpo-di-stato-il-silenzio-e-una-complicita-di-enrico-lazzari/": "2026-11-25",
+  "u:https://giornalesm.com/san-marino-da-stasera-app-e-conti-online-delle-banche-fermi-fino-al-4-gennaio-che-cosa-funziona-e-che-cosa-no/": "2026-12-31",
   "u:https://giornalesm.com/san-marino-dal-2027-scioglimento-automatico-per-le-societa-senza-bilancio/": "2026-12-04",
   "u:https://giornalesm.com/san-marino-decreto-icee-al-centro-dello-scontro-politico-rete-ritira-gli-emendamenti-per-evitare-la-decadenza-ma-avverte-il-governo/": "2026-12-09",
   "u:https://giornalesm.com/san-marino-della-balda-e-il-granchio-che-cammina-di-lato-dal-serenissima-sera/": "2026-12-03",
@@ -8433,6 +8439,7 @@
   "u:https://insider.sm/angeli-alluncinetto-e-manufatti-il-natale-solidale-in-centro/": "2026-11-30",
   "u:https://insider.sm/annata-filatelica-di-san-marino-tutto-il-2026-in-un-box-da-collezione/": "2026-12-11",
   "u:https://insider.sm/anthropic-rallenta-lo-sviluppo-dellintelligenza-artificiale-priorita-alla-sicurezza/": "2026-12-01",
+  "u:https://insider.sm/anthropic-sventa-un-attacco-informatico-lannuncio-del-ceo-amodei/": "2026-12-31",
   "u:https://insider.sm/anticorpi-monoclonali-e-farmaci-innovativi-la-nuova-frontiera-delle-terapie-oncologiche/": "2026-12-16",
   "u:https://insider.sm/antiriciclaggio-a-san-marino-controlli-allingresso-della-casa-da-gioco-dal-1-gennaio/": "2026-12-10",
   "u:https://insider.sm/antiriciclaggio-nicola-muccioli-ha-aperto-il-vertice-di-gibilterra-sulla-criminalita-finanziaria/": "2026-12-13",
@@ -9322,6 +9329,7 @@
   "u:https://insider.sm/san-marino-da-gennaio-una-nuova-indagine-sulla-salute-dei-bambini-da-0-a-2-anni/": "2026-11-23",
   "u:https://insider.sm/san-marino-dagli-affitti-alle-pensioni-repubblica-futura-presenta-78-emendamenti-al-bilancio/": "2026-12-14",
   "u:https://insider.sm/san-marino-dal-1-gennaio-cambia-la-smac-incontro-per-gli-esercenti-a-domagnano/": "2026-11-23",
+  "u:https://insider.sm/san-marino-dal-liceo-delle-scienze-umane-ai-diritti-delle-famiglie-omogenitoriali-cinque-istanze-darengo-in-commissione/": "2026-12-31",
   "u:https://insider.sm/san-marino-dal-papa-alleuropa-i-fatti-che-hanno-segnato-il-2026/": "2026-12-31",
   "u:https://insider.sm/san-marino-dal-paradiso-fiscale-alla-trasparenza-il-video-di-starting-finance-supera-le-46mila-visualizzazioni/": "2026-12-06",
   "u:https://insider.sm/san-marino-dalla-casa-alle-pensioni-dalle-residenze-atipiche-al-caro-vita-e-scontro-sulla-finanziaria/": "2026-12-17",
@@ -9668,6 +9676,7 @@
   "u:https://insider.sm/ucraina-la-tregua-di-natale-regge-a-meta-scade-stasera/": "2026-12-25",
   "u:https://insider.sm/ucraina-londra-e-parigi-smentiscono-la-telefonata-tra-macron-e-burnham/": "2026-12-05",
   "u:https://insider.sm/ucraina-merz-annuncia-canali-di-dialogo-con-mosca-dopo-il-vertice-di-berlino/": "2026-11-20",
+  "u:https://insider.sm/ucraina-nuovi-raid-prima-della-tregua-di-capodanno-trump-e-putin-si-sentono-al-telefono/": "2026-12-31",
   "u:https://insider.sm/ucraina-parigi-e-londra-smentiscono-la-presunta-telefonata-tra-macron-e-burnham/": "2026-12-05",
   "u:https://insider.sm/ucraina-putin-e-zelensky-aprono-alla-tregua-per-le-feste-tensione-tra-trump-e-kiev/": "2026-12-13",
   "u:https://insider.sm/ucraina-putin-invita-i-rappresentanti-europei-a-mosca-dopo-il-vertice-di-shenzhen/": "2026-11-20",
@@ -11612,6 +11621,7 @@
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/green-festival-la-campagna-acqua-viva-bocciata-da-aass-conquista-il-comune-di-rimini-e-romagna-acque-e-a-pagare-a-san-marino-sono-sempre-poveri-e-ambiente-a299980": "2026-12-17",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-capifamiglia-ammesso-il-referendum-per-ridurre-le-firme-e-semplificare-la-raccolta-a300316": "2026-12-27",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-capifamiglia-il-collegio-garante-aveva-indicato-una-strada-oggi-con-una-nuova-sentenza-sembra-chiuderla-a300368": "2026-12-29",
+  "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-capifamiglia-quando-la-democrazia-diretta-avanza-vincono-i-cittadini-a300430": "2026-12-31",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-capifamiglia-quando-una-facolta-diventa-un-tabu-e-la-sovranita-popolare-si-ferma-davanti-a-un-trattato-internazionale-a300405": "2026-12-30",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-capifamiglia-vergognoso-ma-non-ci-fermiamo-a300182": "2026-12-22",
   "u:https://www.sanmarinortv.sm/news/comunicati-c9/i-pink-floyd-diventano-danza-e-teatro-con-the-wall-dance-tribute-teatro-nuovo-venerdi-27-novembre-a298955": "2026-11-24",
@@ -12044,6 +12054,7 @@
   "u:https://www.sanmarinortv.sm/news/economia-c5/pensionati-penalizzati-dal-caro-vita-e-il-governo-non-risponde-alla-richiesta-di-incontro-a298363": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/economia-c5/pensioni-sindacati-perso-il-16-del-potere-d-acquisto-servono-misure-urgenti-a297997": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/economia-c5/politiche-energetiche-anis-incontra-il-governo-ecco-cos-e-emerso-dal-confronto-a298393": "2026-11-20",
+  "u:https://www.sanmarinortv.sm/news/economia-c5/possibili-cyber-attacchi-alle-banche-stop-ai-servizi-online-anche-a-san-marino-a300428": "2026-12-31",
   "u:https://www.sanmarinortv.sm/news/economia-c5/presentati-i-dati-dell-osservatorio-anis-imprese-solide-ma-con-qualche-difficolta-a299356": "2026-12-02",
   "u:https://www.sanmarinortv.sm/news/economia-c5/pubblico-impiego-usl-primo-sindacato-per-rappresentativita-nella-pa-focus-sul-rinnovo-del-contratto-a300084": "2026-12-20",
   "u:https://www.sanmarinortv.sm/news/economia-c5/ratificato-in-consiglio-il-decreto-sulla-fatturazione-elettronica-a299142": "2026-11-28",
@@ -12141,6 +12152,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/la-rinascita-di-eleonora-palmieri-dopo-il-rogo-di-crans-montana-torno-a-fare-la-veterinaria-a300262": "2026-12-24",
   "u:https://www.sanmarinortv.sm/news/italia-c7/la-societa-del-gratuito-di-don-oreste-benzi-un-esempio-ancora-attuale-a299764": "2026-12-12",
   "u:https://www.sanmarinortv.sm/news/italia-c7/lavoro-domestico-il-quadro-dal-rapporto-dell-osservatorio-domina-a299254": "2026-11-30",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/legambiente-350-eventi-meteo-estremi-in-italia-nel-2026-a300414": "2026-12-31",
   "u:https://www.sanmarinortv.sm/news/italia-c7/legge-elettorale-la-ministra-casellati-i-ricorsi-non-ci-preoccupano-a299532": "2026-12-07",
   "u:https://www.sanmarinortv.sm/news/italia-c7/legge-sul-clima-obiettivo-neutralita-carbonica-entro-il-2050-a299359": "2026-12-02",
   "u:https://www.sanmarinortv.sm/news/italia-c7/lupo-tra-le-case-a-montefiore-conca-l-opposizione-il-comune-si-attivi-subito-video-a299744": "2026-12-12",
