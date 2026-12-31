@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T23:44:57+00:00",
-  "fonte:San Marino RTV": "2026-12-31T10:01:04+00:00",
-  "fonte:GiornaleSM": "2026-12-31T10:01:04+00:00",
-  "fonte:Insider": "2026-12-31T10:01:05+00:00",
-  "fonte:Libertas": "2026-12-31T10:01:06+00:00",
-  "fonte:Google News": "2026-12-31T10:01:08+00:00",
+  "fonte:San Marino RTV": "2026-12-31T11:01:02+00:00",
+  "fonte:GiornaleSM": "2026-12-31T11:01:03+00:00",
+  "fonte:Insider": "2026-12-31T11:01:04+00:00",
+  "fonte:Libertas": "2026-12-31T11:01:06+00:00",
+  "fonte:Google News": "2026-12-31T11:01:07+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T23:44:57+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-31T09:01:12+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-31T11:01:10+00:00"
  },
  "pubblicati": [
   {
@@ -137,7 +137,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-31T10:02:20+00:00",
+   "quando": "2026-12-31T11:01:35+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -150,9 +150,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 1
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -637,6 +635,7 @@
   "t:banche firmato il nuovo contratto aumenti salariali fino al 2029": "2026-12-24",
   "t:banche in europa servono cinque sette anni": "2026-11-26",
   "t:banche intesa sul rinnovo del contratto aumenti fino al 3 2": "2026-12-23",
+  "t:banche nuovo stop all home banking per capodanno coinvolta anche san marino": "2026-12-31",
   "t:banche sammarinesi nel mercato ue in 5 7 anni gatti servono piu capitali e adeguamento agli standard europei": "2026-11-27",
   "t:banche sammarinesi passaporto europeo entro cinque sette anni gatti nuovi capitali per accelerare i tempi": "2026-11-26",
   "t:banche siglato il contratto quadriennale aumenti fino al 3 2": "2026-12-23",
@@ -801,6 +800,7 @@
   "t:bonifici istantanei a san marino l istante dura quattro giorni fermi fino al 4 gennaio ma la norma li vuole attivi sempre": "2026-12-31",
   "t:bonini dovevamo chiuderla a inizio ripresa selva siamo partiti troppo morbidi": "2026-11-29",
   "t:boom di societa immobiliari a san marino csdl lancia l allarme coincidenza sospetta con le residenze atipiche": "2026-12-14",
+  "t:borghi rubata per la terza volta la madonnina della celletta al suo posto una lettera ai ladri": "2026-12-31",
   "t:borgo maggiore cambiano le regole per i parcheggi dei residenti un permesso per famiglia": "2026-12-26",
   "t:borgo maggiore due giorni di festa natalizia sotto i portici venerdi 18 e sabato 19 dicembre 2026": "2026-11-27",
   "t:borgo maggiore e san marino citta un weekend dedicato al rispetto e alla prevenzione della violenza di genere": "2026-11-20",
@@ -2131,6 +2131,7 @@
   "t:hyrox a milano sventola la bandiera di san marino con andrea gorini": "2026-12-06",
   "t:i capifamiglia ammesso il referendum per ridurre le firme e semplificare la raccolta": "2026-12-27",
   "t:i capifamiglia chiedono di posticipare la ratifica dell accordo ue": "2026-11-20",
+  "t:i capifamiglia complimenti a pro san marino e ad alfredo del bianco per l ammissibilita del quesito referendario": "2026-12-31",
   "t:i capifamiglia contante documenti in forma analogica e liberta di scelta il collegio boccia la tutela dei cittadini": "2026-12-24",
   "t:i capifamiglia il collegio boccia anche le garanzie per la volonta popolare": "2026-12-23",
   "t:i capifamiglia il collegio garante aveva indicato una strada oggi con una nuova sentenza sembra chiuderla": "2026-12-29",
@@ -3158,6 +3159,7 @@
   "t:monti lattari 19 escursionisti si perdono sul monte cerreto salvati dai vigili del fuoco": "2026-11-22",
   "t:monti lattari 19 scout dispersi salvati all alba": "2026-12-03",
   "t:morbillo gli stati uniti perdono lo status di paese libero dalla malattia kennedy jr raccomanda il vaccino": "2026-11-20",
+  "t:morciano addio al dottor geo agostini per decenni medico di famiglia guido l ordine dei medici di rimini": "2026-12-31",
   "t:morciano di romagna accordo comune e rivierabanca per il teatro nella sala del consiglio comunale mercoledi 16 dicembre alle 11": "2026-12-14",
   "t:morciano di romagna domenica 6 dicembre torna la winter cup": "2026-11-30",
   "t:morciano di romagna il 22 novembre vintage sotto i portici": "2026-11-22",
@@ -4440,6 +4442,7 @@
   "t:rimini rubano una cassaforte da 50mila euro in hotel denunciato un 40enne recuperati 30mila euro": "2026-12-24",
   "t:rimini rubrica caro diario stefano benaglia critica il sindaco sadegholvaad e il centrosinistra": "2026-12-14",
   "t:rimini ruggieri inaugura il presepe di ghiaccio a lignano": "2026-12-07",
+  "t:rimini sabato 2 gennaio i funerali del 19enne ucraino morto nello schianto di pesaro": "2026-12-31",
   "t:rimini scatta il piano inverno per i senza dimora 15 nuove stanze all albergo sociale da dicembre a marzo grazie a un finanziamento di 40mila euro": "2026-12-03",
   "t:rimini scheda elettorale compilata ritrovata vicino ai rifiuti il consigliere paci presenta denuncia in procura": "2026-11-24",
   "t:rimini sciopero autobus venerdi 4 dicembre orari e fasce": "2026-12-01",
@@ -5375,6 +5378,7 @@
   "t:san marino otto giorni di consiglio prima di natale bilancio giustizia e riforme": "2026-12-13",
   "t:san marino otto squadre in gara al torneo di natale di bocce": "2026-12-29",
   "t:san marino ottobre rosa l opera con cura collocata nella sala mammografica dell ospedale": "2026-11-27",
+  "t:san marino outlet i saldi partono sabato 2 gennaio sconti fino al 50 e pista di ghiaccio gratuita": "2026-12-31",
   "t:san marino parcheggi dell ospedale disco orario obbligatorio e sosta massima di tre ore": "2026-12-10",
   "t:san marino parcheggi intelligenti e posti liberi segnalati da un app premiato il progetto di cinque studenti": "2026-12-09",
   "t:san marino parte l iter per ampliare il lago torello bevitori oggi passiamo dalle parole ai fatti": "2026-12-17",
@@ -6685,6 +6689,7 @@
   "u:https://giornalesm.com/bologna-per-leuropa-non-bastano-i-miracoli-di-palladino-di-giuseppe-tassi/": "2026-12-22",
   "u:https://giornalesm.com/bologna-sequestrati-volatili-selvatici-in-aeroporto/": "2026-11-27",
   "u:https://giornalesm.com/bologna-tratto-in-salvo-lungo-il-fiume-reno-in-zona-noce-decisivo-il-coordinamento-tra-forze-dellordine-vigili-del-fuoco-e-118/": "2026-11-30",
+  "u:https://giornalesm.com/borghi-rubata-per-la-terza-volta-la-madonnina-della-celletta-al-suo-posto-una-lettera-ai-ladri/": "2026-12-31",
   "u:https://giornalesm.com/borgo-maggiore-due-giorni-di-festa-natalizia-sotto-i-portici-venerdi-18-e-sabato-19-dicembre-2026/": "2026-11-27",
   "u:https://giornalesm.com/botti-e-fuochi-dartificio-a-ravenna-il-tar-sospende-lordinanza-del-sindaco/": "2026-12-28",
   "u:https://giornalesm.com/breve-tregua-a-inizio-settimana-poi-vortice-sul-mediterraneo-2/": "2026-11-22",
@@ -7015,6 +7020,7 @@
   "u:https://giornalesm.com/hera-venerdi-4-dicembre-possibili-disservizi-causa-sciopero/": "2026-12-01",
   "u:https://giornalesm.com/hotel-nel-mirino-degli-hacker-a-rimini-tra-ricatti-e-truffe-ai-turisti/": "2026-12-15",
   "u:https://giornalesm.com/i-capifamiglia-ammesso-il-referendum-per-ridurre-le-firme-e-semplificare-la-raccolta/": "2026-12-27",
+  "u:https://giornalesm.com/i-capifamiglia-complimenti-a-pro-san-marino-e-ad-alfredo-del-bianco-per-lammissibilita-del-quesito-referendario/": "2026-12-31",
   "u:https://giornalesm.com/i-capifamiglia-contante-documenti-in-forma-analogica-e-liberta-di-scelta-il-collegio-boccia-la-tutela-dei-cittadini/": "2026-12-24",
   "u:https://giornalesm.com/i-capifamiglia-il-collegio-boccia-anche-le-garanzie-per-la-volonta-popolare/": "2026-12-23",
   "u:https://giornalesm.com/i-capifamiglia-prima-ratifichiamo-poi-vediamo-seconda-puntata/": "2026-11-27",
@@ -7215,6 +7221,7 @@
   "u:https://giornalesm.com/monteleone-tutto-pronto-per-la-festa-degli-auguri-2026-con-babbo-natale-e-il-coro-gospel-in-piazza-byron/": "2026-12-20",
   "u:https://giornalesm.com/montescudo-lappello-di-letizia-cappelli-per-finanziare-una-terapia-oncologica-non-ancora-gratuita-in-italia/": "2026-12-02",
   "u:https://giornalesm.com/montescudo-monte-colombo-celebra-lolio-formosa-17-lazienda-di-pietro-allevi-primeggia-su-107-campioni-regionali-in-gara/": "2026-12-16",
+  "u:https://giornalesm.com/morciano-addio-al-dottor-geo-agostini-per-decenni-medico-di-famiglia-guido-lordine-dei-medici-di-rimini/": "2026-12-31",
   "u:https://giornalesm.com/morciano-di-romagna-accordo-comune-e-rivierabanca-per-il-teatro-nella-sala-del-consiglio-comunale-mercoledi-16-dicembre-alle-11/": "2026-12-14",
   "u:https://giornalesm.com/morciano-di-romagna-domenica-6-dicembre-torna-la-winter-cup/": "2026-11-30",
   "u:https://giornalesm.com/morciano-di-romagna-il-22-novembre-vintage-sotto-i-portici/": "2026-11-22",
@@ -7568,6 +7575,7 @@
   "u:https://giornalesm.com/rimini-rubano-una-cassaforte-da-50mila-euro-in-hotel-denunciato-un-40enne-recuperati-30mila-euro/": "2026-12-24",
   "u:https://giornalesm.com/rimini-rubrica-caro-diario-stefano-benaglia-critica-il-sindaco-sadegholvaad-e-il-centrosinistra/": "2026-12-14",
   "u:https://giornalesm.com/rimini-ruggieri-inaugura-il-presepe-di-ghiaccio-a-lignano/": "2026-12-07",
+  "u:https://giornalesm.com/rimini-sabato-2-gennaio-i-funerali-del-19enne-ucraino-morto-nello-schianto-di-pesaro/": "2026-12-31",
   "u:https://giornalesm.com/rimini-scatta-il-piano-inverno-per-i-senza-dimora-15-nuove-stanze-allalbergo-sociale-da-dicembre-a-marzo-grazie-a-un-finanziamento-di-40mila-euro/": "2026-12-03",
   "u:https://giornalesm.com/rimini-scheda-elettorale-compilata-ritrovata-vicino-ai-rifiuti-il-consigliere-paci-presenta-denuncia-in-procura/": "2026-11-24",
   "u:https://giornalesm.com/rimini-sciopero-autobus-venerdi-4-dicembre-orari-e-fasce/": "2026-12-01",
@@ -8045,6 +8053,7 @@
   "u:https://giornalesm.com/san-marino-ospitera-il-meeting-europeo-dei-tifosi-di-calcio-di-fse-la-soddisfazione-della-brigata-mai-1-gioia-capitale-del-tifo-pulito/": "2026-12-17",
   "u:https://giornalesm.com/san-marino-ottava-edizione-del-concorso-meritamente-otto-vincitori/": "2026-12-08",
   "u:https://giornalesm.com/san-marino-ottobre-rosa-lopera-con-cura-collocata-nella-sala-mammografica-dellospedale/": "2026-11-27",
+  "u:https://giornalesm.com/san-marino-outlet-i-saldi-partono-sabato-2-gennaio-sconti-fino-al-50-e-pista-di-ghiaccio-gratuita/": "2026-12-31",
   "u:https://giornalesm.com/san-marino-pdcs-essere-cristiani-sempre/": "2026-12-10",
   "u:https://giornalesm.com/san-marino-pdcs-vince-la-spagna-moderata-europeista-e-riformatrice-un-risultato-che-rafforza-tutta-la-famiglia-del-partito-popolare-europeo/": "2026-11-30",
   "u:https://giornalesm.com/san-marino-pelliccioni-attacca-licee-nato-per-garantire-equita-ora-rischia-di-diventare-un-controllo-sui-cittadini/": "2026-11-21",
@@ -8485,6 +8494,7 @@
   "u:https://insider.sm/banche-firmato-il-contratto-aumenti-fino-al-2029/": "2026-12-24",
   "u:https://insider.sm/banche-firmato-il-nuovo-contratto-aumenti-salariali-fino-al-2029/": "2026-12-24",
   "u:https://insider.sm/banche-in-europa-servono-cinque-sette-anni/": "2026-11-26",
+  "u:https://insider.sm/banche-nuovo-stop-allhome-banking-per-capodanno-coinvolta-anche-san-marino/": "2026-12-31",
   "u:https://insider.sm/banche-sammarinesi-passaporto-europeo-entro-cinque-sette-anni-gatti-nuovi-capitali-per-accelerare-i-tempi/": "2026-11-26",
   "u:https://insider.sm/bangladesh-lex-premier-condannata-a-morte-vuole-tornare-lunedi/": "2026-12-26",
   "u:https://insider.sm/basket-il-titano-rimonta-ma-si-arrende-alla-capolista-modena-dopo-un-supplementare/": "2026-12-13",
