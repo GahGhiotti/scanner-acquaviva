@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T23:44:57+00:00",
-  "fonte:San Marino RTV": "2026-12-31T15:01:00+00:00",
-  "fonte:GiornaleSM": "2026-12-31T15:01:01+00:00",
-  "fonte:Insider": "2026-12-31T15:01:02+00:00",
-  "fonte:Libertas": "2026-12-31T15:01:03+00:00",
-  "fonte:Google News": "2026-12-31T15:01:05+00:00",
+  "fonte:San Marino RTV": "2026-12-31T15:26:08+00:00",
+  "fonte:GiornaleSM": "2026-12-31T15:26:08+00:00",
+  "fonte:Insider": "2026-12-31T15:26:09+00:00",
+  "fonte:Libertas": "2026-12-31T15:26:10+00:00",
+  "fonte:Google News": "2026-12-31T15:26:11+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T23:44:57+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T14:01:05+00:00"
  },
@@ -137,7 +137,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-31T15:02:32+00:00",
+   "quando": "2026-12-31T15:27:19+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -151,7 +151,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 1
+   "Ordinanze Affari Interni": 2
   }
  },
  "visti": {
@@ -3201,6 +3201,7 @@
   "t:morte di gianni de gennaro emergono i contenuti delle lettere lasciate dall ex capo della polizia": "2026-11-26",
   "t:morte di madre e figlia a pietracatella l abitazione bonificata dall igiene pubblica prima dell arrivo della squadra mobile portati via due sacchi": "2026-12-02",
   "t:morte maradona condannati due medici fu omicidio volontario": "2026-12-22",
+  "t:morto cesare scaioli direttore di electrolux forli dal 2014 aveva 68 anni": "2026-12-31",
   "t:morto gianni de gennaro ex capo della polizia aveva 78 anni": "2026-11-21",
   "t:morto il dottor geo agostini lutto nella sanita riminese e in valconca": "2026-12-31",
   "t:morto marley supercane il pastore tedesco cieco diventato mascotte della guardia costiera": "2026-12-29",
@@ -6554,6 +6555,7 @@
   "t:volantini in tutte le case di san marino il servizio di poste": "2026-11-25",
   "t:volkswagen id polo arriva da reggini porte aperte sabato 21 e domenica 22 novembre": "2026-11-20",
   "t:volley due sconfitte per gemini med e beach park": "2026-11-22",
+  "t:volley l under 19 femminile chiude al 31 posto il torneo anderlini": "2026-12-31",
   "t:volley la gemini med fallisce la rimonta la beach park no": "2026-11-29",
   "t:volley quarta vittoria di fila per la b p gemini med terzultima": "2026-12-20",
   "t:volley san marino chiude al 13 posto la winter cup esperienza preziosa per gli juniores": "2026-12-31",
@@ -7283,6 +7285,7 @@
   "u:https://giornalesm.com/morciano-sconfinamenti-ospita-davide-arlotti-storie-dal-mondo-attraverso-la-fotografia-2/": "2026-11-25",
   "u:https://giornalesm.com/morte-di-madre-e-figlia-a-pietracatella-labitazione-bonificata-dalligiene-pubblica-prima-dellarrivo-della-squadra-mobile-portati-via-due-sacchi/": "2026-12-02",
   "u:https://giornalesm.com/morte-per-malore-di-luciano-venturini-allesterno-del-centro-latlante-due-filmati-documentano-larrivo-della-gendarmeria-e-le-ultime-fasi/": "2026-12-29",
+  "u:https://giornalesm.com/morto-cesare-scaioli-direttore-di-electrolux-forli-dal-2014-aveva-68-anni/": "2026-12-31",
   "u:https://giornalesm.com/morto-il-dottor-geo-agostini-lutto-nella-sanita-riminese-e-in-valconca/": "2026-12-31",
   "u:https://giornalesm.com/morto-marley-supercane-il-pastore-tedesco-cieco-diventato-mascotte-della-guardia-costiera/": "2026-12-29",
   "u:https://giornalesm.com/motori-e-territorio-la-riflessione-di-fabbri-sul-legame-autentico-tra-la-famiglia-antonelli-e-san-marino/": "2026-12-28",
@@ -13045,6 +13048,7 @@
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/tre-giovani-per-il-rooster-del-san-marino-baseball-a299011": "2026-11-25",
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/tre-giovani-per-il-roster-del-san-marino-baseball-a299011": "2026-11-25",
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/volley-due-sconfitte-per-gemini-med-e-beach-park-a298867": "2026-11-22",
+  "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/volley-l-under-19-femminile-chiude-al-310-posto-il-torneo-anderlini-a300445": "2026-12-31",
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/volley-la-gemini-med-fallisce-la-rimonta-la-beach-park-no-a299180": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/volley-quarta-vittoria-di-fila-per-la-b-p-gemini-med-terzultima-a300088": "2026-12-20",
   "u:https://www.sanmarinortv.sm/sport/sport-sammarinese-c16/volley-san-marino-chiude-al-130-posto-la-winter-cup-esperienza-preziosa-per-gli-juniores-a300444": "2026-12-31",
