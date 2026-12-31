@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T23:44:57+00:00",
-  "fonte:San Marino RTV": "2026-12-31T06:01:30+00:00",
-  "fonte:GiornaleSM": "2026-12-31T06:01:30+00:00",
-  "fonte:Insider": "2026-12-31T06:01:32+00:00",
-  "fonte:Libertas": "2026-12-31T06:01:32+00:00",
-  "fonte:Google News": "2026-12-31T06:01:33+00:00",
+  "fonte:San Marino RTV": "2026-12-31T06:45:35+00:00",
+  "fonte:GiornaleSM": "2026-12-31T06:45:35+00:00",
+  "fonte:Insider": "2026-12-31T06:45:36+00:00",
+  "fonte:Libertas": "2026-12-31T06:45:38+00:00",
+  "fonte:Google News": "2026-12-31T06:45:39+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T23:44:57+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-31T06:01:54+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-31T06:45:46+00:00"
  },
  "pubblicati": [
   {
@@ -117,12 +117,26 @@
    "msg_id": 112,
    "inviato": "2026-12-29T13:01:29+00:00",
    "link": true
+  },
+  "b08d9f6d0f52": {
+   "titolo": "Il 2026 raccontato da San Marino Rtv, un anno di notizie ed eventi storici",
+   "url": "https://www.sanmarinortv.sm/news/attualita-c4/il-2026-raccontato-da-san-marino-rtv-un-anno-di-notizie-ed-eventi-storici-a300365",
+   "fonte": "San Marino RTV",
+   "nome_fonte_config": "San Marino RTV",
+   "parola": "gualdicciolo",
+   "etichette": "Attualità L'accordo con l'Ue, l’abbraccio della Repubblica a Leone XIV, le lacrime per Mariella Mularoni e Matteo Fiorini, la gioia per il Mondiale di Kimi, i processi su Banca Cis e sul \"piano parallelo\". Le storie e i protagonisti di dodici mesi vissuti insieme",
+   "corpo": "Dalla firma dell’Accordo con l’Unione europea alla visita di Leone XIV, dal lutto per Mariella Mularoni alla festa per Kimi Antonelli. Un anno sul Titano e nel mondo attraverso le immagini e le voci di San Marino RTV. Il 22 agosto, a Palazzo Pubblico, si apre una porta sul balcone. A salutare la piazza, per la prima volta da lì, è un Papa. Il 19 ottobre, al Kursaal, una sala intera si alza in piedi davanti alle immagini che arrivano da Bruxelles. E il primo novembre, davanti a un altro schermo, ci sono gli amici di un ragazzo che a San Marino ha preso la patente appena l’anno prima. Adesso è campione del mondo di Formula 1. Per ritrovare tutto quello che è successo prima, e anche dopo, abbiamo riaperto l’archivio di San Marino RTV . Gennaio – La tragedia di Crans-Montana, la neve sul Titano e l'invito a Papa Leone XIV È il 3 gennaio quando la Console Generale Onoraria di San Marino a Caracas, Amelia Patricia Attardi, comunica al Dipartimento Affari Esteri di essere riuscita a contattare due cittadini sammarinesi che stavano per raggiungere la capitale venezuelana. La situazione nel Paese è precipitata e i due, convinti dalla diplomatica, rinunciano al volo all'ultimo momento . Ma il 2026 si è aperto con una tragedia che ha sconvolto l'Europa. Nella notte di Capodanno il devastante incendio nel locale Le Constellation di Crans-Montana , in Svizzera, spezza la vita di decine di giovani. Ore di angoscia anche nel Riminese per Eleonora Palmieri, veterinaria 29enne di Cattolica , ",
+   "estratto": "…ati internazionali il 10 marzo la cronaca porta le nostre telecamere a gualdicciolo due uomini con il volto coperto tentano di forzare l ingresso della…",
+   "volte": 1,
+   "msg_id": 117,
+   "inviato": "2026-12-31T06:45:51+00:00",
+   "link": true
   }
  },
  "ultimo_update": 46534523,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-31T06:02:15+00:00",
+   "quando": "2026-12-31T06:46:13+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -780,6 +794,7 @@
   "t:bologna tratto in salvo lungo il fiume reno in zona noce decisivo il coordinamento tra forze dell ordine vigili del fuoco e 118": "2026-11-30",
   "t:bologna trovata carbonizzata una ragazza di 20 anni la procura indaga per omicidio": "2026-12-29",
   "t:bologna un uomo indagato per l omicidio di lethicia": "2026-12-30",
+  "t:bonifici istantanei a san marino l istante dura quattro giorni fermi fino al 4 gennaio ma la norma li vuole attivi sempre": "2026-12-31",
   "t:bonini dovevamo chiuderla a inizio ripresa selva siamo partiti troppo morbidi": "2026-11-29",
   "t:boom di societa immobiliari a san marino csdl lancia l allarme coincidenza sospetta con le residenze atipiche": "2026-12-14",
   "t:borgo maggiore cambiano le regole per i parcheggi dei residenti un permesso per famiglia": "2026-12-26",
@@ -1586,6 +1601,7 @@
   "t:eca e federcalcio vincono il ricorso contro la virtus san mauro mare": "2026-11-20",
   "t:eccellenze sammarinesi le aziende del titano in francobolli d artista": "2026-11-24",
   "t:ecco che cosa ha detto kimi antonelli in videocollegamento ad atreju": "2026-12-14",
+  "t:ecco i 25 articoli piu letti su san marino rtv nel 2026": "2026-12-31",
   "t:ecco il menu del pranzo di amici fun station san marino": "2026-11-27",
   "t:ecco il menu di oggi di amici fun station san marino": "2026-11-25",
   "t:ecoarea cultura del riuso nel weekend il mercatino vintage itinerante di unsane": "2026-12-12",
@@ -2149,6 +2165,7 @@
   "t:il 15enne dell accoltellamento a scuola a urbania lascia il carcere per una comunita terapeutica": "2026-12-23",
   "t:il 2026 di san marino l anno dell accordo con l europa e della visita di papa leone xiv": "2026-12-27",
   "t:il 2026 di san marino l europa e il papa sul titano": "2026-12-28",
+  "t:il 2026 raccontato da san marino rtv un anno di notizie ed eventi storici": "2026-12-31",
   "t:il 29 novembre comincia lo spettacolo del natale di cesenatico": "2026-11-29",
   "t:il 30 novembre a palazzo pubblico la prima edizione del premio de sanctis san marino per la pace": "2026-11-22",
   "t:il bagno si rinnova senza ristrutturarlo ci pensa il passepartout": "2026-12-22",
@@ -8482,6 +8499,7 @@
   "u:https://insider.sm/bollette-chi-supera-di-poco-la-soglia-perde-tutto/": "2026-12-10",
   "u:https://insider.sm/bollette-la-maggioranza-prepara-il-tetto-ai-prezzi-lo-stato-e-aass-pronti-a-mettere-sul-tavolo-diversi-milioni/": "2026-12-10",
   "u:https://insider.sm/bologna-ragazza-trovata-morta-in-casa-potrebbe-essere-la-22enne-scomparsa-prima-di-natale/": "2026-12-30",
+  "u:https://insider.sm/bonifici-istantanei-a-san-marino-listante-dura-quattro-giorni-fermi-fino-al-4-gennaio-ma-la-norma-li-vuole-attivi-sempre/": "2026-12-31",
   "u:https://insider.sm/borgo-maggiore-cambiano-le-regole-per-i-parcheggi-dei-residenti-un-permesso-per-famiglia/": "2026-12-26",
   "u:https://insider.sm/borgo-maggiore-un-solo-permesso-di-sosta-per-famiglia/": "2026-12-26",
   "u:https://insider.sm/borse-europee-in-calo-milano-perde-il-248/": "2026-11-21",
@@ -11227,6 +11245,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/domagnano-insieme-per-il-natale-raccolta-fondi-per-il-convento-dei-servi-di-maria-a300105": "2026-12-20",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/dreaming-san-marino-song-contest-gia-candidati-oltre-500-artisti-da-42-paesi-a298616": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/dreaming-san-marino-song-contest-sempre-piu-internazionale-oltre-800-candidature-da-51-paesi-a300147": "2026-12-21",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/ecco-i-25-articoli-piu-letti-su-san-marino-rtv-nel-2026-a300338": "2026-12-31",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/economia-istituzioni-e-prospettive-di-integrazione-per-san-marino-in-un-evento-al-teatro-tiberio-di-rimini-a298786": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/emergenza-cimiteri-segretari-agli-interni-e-territorio-incontrano-la-cittadinanza-a-faetano-a299924": "2026-12-16",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/emilia-romagna-giovani-in-crisi-8-studenti-su-10-ansiosi-ed-insicuri-a298933": "2026-11-23",
@@ -11257,6 +11276,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/ia-e-piccole-imprese-l-esperto-matteo-mazzocchi-il-mestiere-torna-al-centro-di-tutto-a299293": "2026-12-04",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/ia-sanita-il-dg-iss-claudio-vagnini-tra-i-relatori-dell-assemblea-di-legacoop-a299876": "2026-12-15",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/identita-sammarinese-presentato-ai-reggenti-il-180-annuario-a299630": "2026-12-09",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/il-2026-raccontato-da-san-marino-rtv-un-anno-di-notizie-ed-eventi-storici-a300365": "2026-12-31",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/il-butterfly-gala-emoziona-san-marino-a300371": "2026-12-29",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/il-cfp-apre-le-sue-porte-open-day-per-conoscere-il-nuovo-percorso-quinquennale-a300064": "2026-12-19",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/il-dg-di-rtv-roberto-sergio-consegna-a-papa-leone-xiv-il-cofanetto-dedicato-alla-visita-pastorale-a-san-marino-a300049": "2026-12-19",
