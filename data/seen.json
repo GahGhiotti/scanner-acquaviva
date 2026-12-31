@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T23:44:57+00:00",
-  "fonte:San Marino RTV": "2026-12-31T15:26:08+00:00",
-  "fonte:GiornaleSM": "2026-12-31T15:26:08+00:00",
-  "fonte:Insider": "2026-12-31T15:26:09+00:00",
-  "fonte:Libertas": "2026-12-31T15:26:10+00:00",
-  "fonte:Google News": "2026-12-31T15:26:11+00:00",
+  "fonte:San Marino RTV": "2026-12-31T16:01:27+00:00",
+  "fonte:GiornaleSM": "2026-12-31T16:01:28+00:00",
+  "fonte:Insider": "2026-12-31T16:01:29+00:00",
+  "fonte:Libertas": "2026-12-31T16:01:30+00:00",
+  "fonte:Google News": "2026-12-31T16:01:31+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T23:44:57+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T14:01:05+00:00"
  },
@@ -137,7 +137,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-31T15:27:19+00:00",
+   "quando": "2026-12-31T16:02:39+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -151,7 +151,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 2
+   "Ordinanze Affari Interni": 3
   }
  },
  "visti": {
@@ -3854,6 +3854,7 @@
   "t:pensionati ex frontalieri spiragli sulla doppia tassazione a f i s hanno gia aspettato troppo": "2026-12-23",
   "t:pensionati penalizzati dal caro vita e il governo non risponde alla richiesta di incontro": "2026-11-20",
   "t:pensioni 2027 arriva quota 64 come funziona e quali sono i requisiti": "2026-12-27",
+  "t:pensioni cade il tetto del 2 2 e arriva il caregiver": "2026-12-31",
   "t:pensioni degli ex frontalieri il csir sollecita italia e san marino servono risposte concrete": "2026-12-23",
   "t:pensioni degli ex frontalieri positivo il confronto tra italia e san marino ma servono risposte concrete": "2026-12-22",
   "t:pensioni dei frontalieri il nodo della doppia imposta": "2026-12-05",
@@ -6424,6 +6425,7 @@
   "t:valico di chiunzi monte cerreto monte candelitto e santa maria dei monti": "2026-11-20",
   "t:valle del bidente controlli straordinari dei carabinieri una persona arrestata due denunciate e una segnalata per uso di sostanze stupefacenti": "2026-12-23",
   "t:valli su imola ci sono diversi colloqui in corso lavoriamo per ripristinare il gp di san marino": "2026-12-20",
+  "t:valmarecchia in arrivo fino a 10 milioni di euro per i comuni montani": "2026-12-31",
   "t:valsamoggia armeno di 40 anni arrestato per furto di 59 bottiglie di superalcolici pregiati": "2026-12-09",
   "t:valsamoggia cade dal muletto mentre carica un furgone ferito un operaio 36enne terzo incidente simile nel bolognese in due settimane": "2026-12-16",
   "t:valzania ribalta la reggiana 2 1 pescara ora terzo in solitaria": "2026-12-14",
@@ -8414,6 +8416,7 @@
   "u:https://giornalesm.com/valdagno-auto-pirata-travolge-una-donna-incinta-e-la-figlia-di-un-anno-gravissima-la-madre-caccia-al-conducente/": "2026-12-04",
   "u:https://giornalesm.com/valdragone-si-ribalta-il-rimorchio-di-un-autoarticolato-alluscita-del-consorzio-capa-carico-di-granoturco-e-farina-di-soia-sulla-carreggiata-nessun-ferito-san-marino/": "2026-12-03",
   "u:https://giornalesm.com/valle-del-bidente-controlli-straordinari-dei-carabinieri-una-persona-arrestata-due-denunciate-e-una-segnalata-per-uso-di-sostanze-stupefacenti/": "2026-12-23",
+  "u:https://giornalesm.com/valmarecchia-in-arrivo-fino-a-10-milioni-di-euro-per-i-comuni-montani/": "2026-12-31",
   "u:https://giornalesm.com/valsamoggia-armeno-di-40-anni-arrestato-per-furto-di-59-bottiglie-di-superalcolici-pregiati/": "2026-12-09",
   "u:https://giornalesm.com/valsamoggia-cade-dal-muletto-mentre-carica-un-furgone-ferito-un-operaio-36enne-terzo-incidente-simile-nel-bolognese-in-due-settimane/": "2026-12-16",
   "u:https://giornalesm.com/vaticano-gianni-toffali-attacca-leone-xiv-sulle-convivenze-strappo-definitivo-con-la-dottrina/": "2026-12-12",
@@ -9220,6 +9223,7 @@
   "u:https://insider.sm/pena-di-morte-negli-usa-trump-ordina-di-accelerare-le-esecuzioni-federali/": "2026-11-29",
   "u:https://insider.sm/pensionati-ex-frontalieri-spiragli-sulla-doppia-tassazione-a-f-i-s-hanno-gia-aspettato-troppo/": "2026-12-23",
   "u:https://insider.sm/pensioni-2027-arriva-quota-64-come-funziona-e-quali-sono-i-requisiti/": "2026-12-27",
+  "u:https://insider.sm/pensioni-cade-il-tetto-del-22-e-arriva-il-caregiver/": "2026-12-31",
   "u:https://insider.sm/pensioni-degli-ex-frontalieri-il-csir-sollecita-italia-e-san-marino-servono-risposte-concrete/": "2026-12-23",
   "u:https://insider.sm/pensioni-dei-frontalieri-il-nodo-della-doppia-imposta/": "2026-12-05",
   "u:https://insider.sm/perche-uno-storione-impiega-fino-a-dieci-anni-per-dare-il-caviale/": "2026-12-15",
