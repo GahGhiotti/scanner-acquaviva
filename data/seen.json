@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T23:44:57+00:00",
-  "fonte:San Marino RTV": "2026-12-31T02:00:58+00:00",
-  "fonte:GiornaleSM": "2026-12-31T02:00:58+00:00",
-  "fonte:Insider": "2026-12-31T02:01:00+00:00",
-  "fonte:Libertas": "2026-12-31T02:01:01+00:00",
-  "fonte:Google News": "2026-12-31T02:01:02+00:00",
+  "fonte:San Marino RTV": "2026-12-31T03:01:05+00:00",
+  "fonte:GiornaleSM": "2026-12-31T03:01:05+00:00",
+  "fonte:Insider": "2026-12-31T03:01:07+00:00",
+  "fonte:Libertas": "2026-12-31T03:01:08+00:00",
+  "fonte:Google News": "2026-12-31T03:01:09+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T23:44:57+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-31T02:01:03+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-31T03:01:15+00:00"
  },
  "pubblicati": [
   {
@@ -122,7 +122,7 @@
  "ultimo_update": 46534523,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-31T02:01:24+00:00",
+   "quando": "2026-12-31T03:01:36+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -4033,6 +4033,7 @@
   "t:rating sovrano di san marino in crescita per morningstar dbrs e fitch": "2026-12-14",
   "t:ravello 30 dicembre tradizionale brindisi di fine anno sul monte cerreto": "2026-12-20",
   "t:ravello grande partecipazione all escursione sul monte cerreto trekking e brindisi di fine anno": "2026-12-16",
+  "t:ravello numeri record per il brindisi di fine anno al monte cerreto salernonotizie it": "2026-12-31",
   "t:ravello torna il brindisi di fine anno in vetta al monte cerreto il 29 dicembre la 16a edizione": "2026-12-22",
   "t:ravenna 80enne trovato morto in via dello zuccherificio a borgo masotti ipotesi pirata della strada": "2026-12-04",
   "t:ravenna alcol a minorenni nella serata di santo stefano sospesa per tre giorni la licenza a un locale del centro": "2026-12-30",
@@ -10025,6 +10026,7 @@
   "u:https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHBFMGJPQTJrNVNNWGpzMnBPaTd6QjJvYkhFTDdaQW5yVHlHUFZ6eGZ5RGEzZ3Y0LXZMRng3OWVteWMweUNHUklubFlrSXZTYkltV3lWU3AySm9BNzJLT0g1YlJOdzdib2VaNDlzSnBsaXVlR19nMkdMSGZGVHo4cHVXNDV4WTdncDBPTmUxaV9xVHgzQ0x0bUNrdVd2STFISzNLRjI1UjNJOE5kaFE?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMirgFBVV95cUxOY2syblpXMWZrcDNJeVBtZ1E1VmkwMEdKRWJJbWpZTl9SOE41MU5QRXM2WGdjYUFaaG9iclJSdGkxMjFvTDc2NlF1UEN1U2R5aklreHFaMW0wdzBfUTNZTTNxQ3QwZlJ2MXd1MHBYUkR2ZERieEZ1MEFvazBma1RkX1hieWdGY3FOU3FObDhvMWpENjFDX3BRMHdSQnFRNnQ5NWJxLTJYUHhVOXhxdkE?oc=5": "2026-11-22",
   "u:https://news.google.com/rss/articles/CBMirgFBVV95cUxPYjhtZnN5OWRFLXhaOWdYaUdFTjQwY3FrdWJMWGJoRGJFYTgwcFIxTTNpUUIzWDlaeFMtS3dQeXlqRGtFY1pnY3JMZVprbXp2U1lwNEV6LVZrajdNakpCeThyY2tiUE9FVnpZVGpZZGxyRWZRVVJBVy12d0VnRXNkVVIwSU5uWGF1V1VySEtIbUhTYVlCMm1xbkZtemU5emJLM0owZzhmOEJoWW9OVmc?oc=5": "2026-11-21",
+  "u:https://news.google.com/rss/articles/CBMirgFBVV95cUxPcDB5Qkt4Q3dlbkd2X3doMGtwYW9SaURJYUpacWw2TXZIc2M3MjVHSmtpUDdjUGxHYk1Gb01GX1h1YU1iWWRYUzVCTzM5Z19mQzk2bzc3VmtLN3oySU9WY19BLTRHaUlkU1RYQkU5VHFCaTVJbjgzazd6eWZxajh3d1c1U00tcFlkNXJDSUtxM0NPX1JELUdfSThZa0tfbFBNSW02eDZ3VTRQb3l4VXfSAbMBQVVfeXFMTzVPWHBXaGpuYXVlVUQydXEycTZyWGNQV29FTjVETWlOdUJtVHFkM2htUWZXTll4LW50LXBNYVRuekpCYmlsSDFNei1nSW9fVXJTNEZLb1l2bGJMSjdZSVdwUGtNZlZtR28wVDFEdFl4a1c3azFYNWdJVWFCZjJVTVRzUVkwYjF2RkNMaVZ1QXlhbF9vWlpaT3NiQ0lreExGazgycUsxX3BZSmc0aGpqazhKNms?oc=5": "2026-12-31",
   "u:https://news.google.com/rss/articles/CBMirgFBVV95cUxPd19hbG42cVFxRjFlb1hxX0psbmQtbWpscTRVMHlKLVdlTy0teWFGYnB4TThoQkdCV2pFMGxpUkJFYzcxX3ZtQlRMUElFTnp6UXRjdmJnY190Y0NOZWZlYTk5cmNLOFR4X3EyTVFhWHZPM1FPNzlEMUhrZjhkaEk2ODhtR3NqZ1ZhTDc5WS00ZEstVENJNTRBZElxYjZrUHZvSlJYNlJWeVRwUlRfdUE?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMirgFBVV95cUxPektyVGJyTjh2SU1JN1lYU2NYWlFaNEswd3cyRFZCM1Q5aXFNZXRCR0o0Sm1mcUR4UHhPaVJPbC1qel9KSUpSc01tMFNWWTdxYUxXcWU5OHVMOF9qVGlBOFhGUmtyRlpwV3UwamhJbVJpN3IwMEhmSEg3c2FoeXdXRjlZXzJzbGxKQ3Y4R0RxWGo1TnhWcXVjdGxITVNLUkZZa3JwMlpodGk4d282YWc?oc=5": "2026-11-21",
   "u:https://news.google.com/rss/articles/CBMirgFBVV95cUxQRjdmWllXLXJJMmlzV3ZkUkg0TW1rZjczUmNfallkbzk0R1hVSWdma3E0YW9fTGJ6X3lGV2Z0cHBIaE9BMEtWRkk4VEo1dlZsRmd5cjJ6YS04ZUV0QUhSOEE5Z0VqTjZ4cE83aVBIenVYb3VwSHVhcl80ZTRrY2pXNlA1TS1uM2tFYXRYenZXWnN1cDVudUZ4Vl9fYVREbTFTNjNtd0I4OW5hTGoyUWc?oc=5": "2026-11-27",
