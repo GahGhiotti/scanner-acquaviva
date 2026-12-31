@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T23:44:57+00:00",
-  "fonte:San Marino RTV": "2026-12-31T08:01:26+00:00",
-  "fonte:GiornaleSM": "2026-12-31T08:01:26+00:00",
-  "fonte:Insider": "2026-12-31T08:01:28+00:00",
-  "fonte:Libertas": "2026-12-31T08:01:28+00:00",
-  "fonte:Google News": "2026-12-31T08:01:29+00:00",
+  "fonte:San Marino RTV": "2026-12-31T09:01:06+00:00",
+  "fonte:GiornaleSM": "2026-12-31T09:01:06+00:00",
+  "fonte:Insider": "2026-12-31T09:01:08+00:00",
+  "fonte:Libertas": "2026-12-31T09:01:08+00:00",
+  "fonte:Google News": "2026-12-31T09:01:10+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T23:44:57+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-31T08:01:32+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-31T09:01:12+00:00"
  },
  "pubblicati": [
   {
@@ -130,23 +130,28 @@
    "volte": 1,
    "msg_id": 117,
    "inviato": "2026-12-31T06:45:51+00:00",
-   "link": true
+   "link": true,
+   "scartata": true
   }
  },
- "ultimo_update": 46534523,
+ "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-31T08:01:54+00:00",
+   "quando": "2026-12-31T09:01:18+00:00",
    "webhook": "",
-   "in_coda_prima": 0,
+   "in_coda_prima": 1,
    "in_coda": 0,
    "tipi_permessi": [
     "message",
     "callback_query"
    ],
-   "aggiornamenti": 0,
-   "tipi": [],
-   "messaggi": [],
+   "aggiornamenti": 1,
+   "tipi": [
+    "message"
+   ],
+   "messaggi": [
+    "/start no_b08d9f6d0f52"
+   ],
    "errore": ""
   },
   "fonti_ko": {}
@@ -1009,6 +1014,7 @@
   "t:castellammare di stabia minori per monte muto monte cerreto fontana carosa": "2026-12-01",
   "t:catania women coppa italia a san marino il 30 agosto alle 17": "2026-11-21",
   "t:cattolica cade in casa e resta a terra per quasi 24 ore 88enne salvata dai carabinieri": "2026-11-20",
+  "t:cattolica chiude il centro per disabili i delfini 20 ragazzi senza servizio le famiglie chiedono di riaprirlo": "2026-12-31",
   "t:cattolica lite in strada e aggressione ai carabinieri arrestato 33enne": "2026-11-26",
   "t:cattolica maltrattamenti e violenza sessuale sull ex moglie a processo un 38enne ucraino dal 4 febbraio": "2026-12-17",
   "t:cattolica teatro della regina venerdi 18 dicembre veronica pivetti manuela mandracchia e lucia vasini protagoniste di breaking brecht un cabaret musicale tra ironia storia e attualita": "2026-12-16",
@@ -1131,6 +1137,7 @@
   "t:cittadinanza per naturalizzazione conclusa nuova sessione del test": "2026-11-21",
   "t:cittadinanza sammarinese sabato 21 novembre la terza sessione del test di conoscenza della storia e delle istituzioni della repubblica": "2026-11-24",
   "t:clamoroso a rimini via dell agnello panchina a caja": "2026-12-08",
+  "t:clara sul palco del lungomare riccione entra nel vivo dei festeggiamenti di capodanno": "2026-12-31",
   "t:class action allo studio a ravenna per i disagi dopo il crollo del ponte sul canale magni": "2026-12-09",
   "t:clima e turismo al via il progetto europeo nextcape riccione in prima linea tra italia e croazia fino al 2029": "2026-12-28",
   "t:clima la cop31 in turchia si chiude senza un accordo": "2026-11-22",
@@ -1652,6 +1659,7 @@
   "t:emergenza idrica rf sull acqua siamo ancora fermi al palo ma bevitori si fa bello con il lago del torello": "2026-11-20",
   "t:emilia romagna 38 milioni per la natalita pediatri reperibili 12 ore al giorno": "2026-12-04",
   "t:emilia romagna al via il nuovo progetto regionale per lettori e lettrici fin dalla nascita": "2026-12-29",
+  "t:emilia romagna dal 1 gennaio niente piu spid in farmacia chi lo ha gia puo usarlo ecco dove chiederlo": "2026-12-31",
   "t:emilia romagna giovani in crisi 8 studenti su 10 ansiosi ed insicuri": "2026-11-23",
   "t:emilia romagna vaccino antinfluenzale gratis per tutti dal 9 dicembre": "2026-12-08",
   "t:emozioni al teatro titano da bach a williams": "2026-11-27",
@@ -2732,6 +2740,7 @@
   "t:la crisi di cuba arriva all onu diaz canel agli stati uniti non cederemo": "2026-12-29",
   "t:la dante alighieri il premio per la pace ad andrea riccardi e la xviii edizione di identita sammarinese": "2026-12-03",
   "t:la democrazia sotto scacco cosi la tagliola imbavaglia il consiglio di sara conti": "2026-12-24",
+  "t:la dole rimini chiude il 2026 vincendo 91 73 contro la valtur brindisi": "2026-12-31",
   "t:la fame del cuore di nanni moretti al cinema": "2026-12-03",
   "t:la famiglia al 7 cielo": "2026-12-23",
   "t:la famiglia antonelli dona 10mila euro agli sport speciali di san marino": "2026-12-14",
@@ -4312,6 +4321,7 @@
   "t:rimini fermato in strada con un taglierino denunciato un 44enne": "2026-12-29",
   "t:rimini feste abusive a capodanno oltre 30 segnalazioni dal silb fipe appello alla sicurezza": "2026-12-29",
   "t:rimini fino al 6 gennaio e attivo c entro facile il servizio gratuito di trenini che collega il centro storico con i parcheggi settebello marzabotto palacongressi e celle": "2026-12-22",
+  "t:rimini firmava in caserma e poi andava a rubare in carcere un 45enne italiano accusato di cinque furti in un mese": "2026-12-31",
   "t:rimini fondazione carim destina 270mila euro al terzo settore": "2026-11-30",
   "t:rimini frattura il naso a un agente a miramare arrestato": "2026-11-22",
   "t:rimini frattura il naso a un agente della polizia di stato durante un controllo a miramare arrestato": "2026-11-24",
@@ -4782,6 +4792,7 @@
   "t:san marino celebra santa barbara fulcro della cerimonia piano dei mortai e prima torre": "2026-12-04",
   "t:san marino cena dell associazione amici di padre marcellino comunita memoria e solidarieta al centro della serata": "2026-11-21",
   "t:san marino centro sanitario di murata da lunedi 14 dicembre attivita trasferite all ospedale di stato": "2026-12-11",
+  "t:san marino che cosa cambia dal 1 gennaio casse dei negozi fatture carburanti casa e parcheggi a borgo": "2026-12-31",
   "t:san marino chiude il nido il bosco incantato di cailungo ora si dica in che condizioni sono stati tenuti i nostri bambini di marco severini direttore giornalesm": "2026-12-29",
   "t:san marino chiude la corsia centrale della superstrada per lavori di pulizia": "2026-12-21",
   "t:san marino chiuse temporaneamente le farmacie di fiorentino e gualdicciolo": "2026-12-10",
@@ -5372,6 +5383,7 @@
   "t:san marino pelliccioni attacca l icee nato per garantire equita ora rischia di diventare un controllo sui cittadini": "2026-11-21",
   "t:san marino pelliccioni le istituzioni hanno scelto la liberta a motus resta il rumore": "2026-11-22",
   "t:san marino pensioni e caregiver familiare le novita in arrivo nel 2027": "2026-12-31",
+  "t:san marino pensioni piu basse rivalutate al 100 e domande per i caregiver familiari le novita del 2027": "2026-12-31",
   "t:san marino pensioni rivalutazione al 3 quanto costerebbe al sistema pensionistico": "2026-12-24",
   "t:san marino pensioni verso la rivalutazione nel 2027 i sindacati il governo ha preso l impegno di rivalutarle": "2026-12-22",
   "t:san marino pensioni verso la rivalutazione nel 2027 l impegno del governo alle federazioni pensionati": "2026-12-22",
@@ -6717,6 +6729,7 @@
   "u:https://giornalesm.com/castel-san-pietro-malore-al-volante-muore-autista-ncc-aveva-due-turiste-del-nord-europa-a-bordo/": "2026-11-25",
   "u:https://giornalesm.com/castel-san-pietro-terme-bologna-operaio-50enne-marocchino-cade-da-tre-metri/": "2026-12-15",
   "u:https://giornalesm.com/cattolica-cade-in-casa-e-resta-a-terra-per-quasi-24-ore-88enne-salvata-dai-carabinieri/": "2026-11-20",
+  "u:https://giornalesm.com/cattolica-chiude-il-centro-per-disabili-i-delfini-20-ragazzi-senza-servizio-le-famiglie-chiedono-di-riaprirlo/": "2026-12-31",
   "u:https://giornalesm.com/cattolica-maltrattamenti-e-violenza-sessuale-sullex-moglie-a-processo-un-38enne-ucraino-dal-4-febbraio/": "2026-12-17",
   "u:https://giornalesm.com/cattolica-teatro-della-regina-venerdi-18-dicembre-veronica-pivetti-manuela-mandracchia-e-lucia-vasini-protagoniste-di-breaking-brecht-un-cabaret-musicale-tra-ironia-storia-e-attualita/": "2026-12-16",
   "u:https://giornalesm.com/cattolica-tentato-furto-notturno-in-una-struttura-alberghiera-dismessa-di-via-verdi-i-carabinieri-arrestano-in-flagranza-tre-uomini-originari-della-provincia-di-taranto/": "2026-11-26",
@@ -6889,6 +6902,7 @@
   "u:https://giornalesm.com/emergenza-abitativa-e-inclusione-sociale-nasce-a-misano-adriatico-il-ponte-sei-nuovi-posti-per-accompagnare-le-persone-fragili-verso-lautonomia/": "2026-12-03",
   "u:https://giornalesm.com/emergenza-freddo-nella-valle-del-savio-in-campo-la-rete-dei-servizi-sociali-e-del-terzo-settore-oltre-5-500-accessi-al-diurno-nel-primo-semestre/": "2026-11-30",
   "u:https://giornalesm.com/emergenza-freddo-nelle-scuole-del-pesarese-termosifoni-spenti-e-proteste-tra-gli-studenti/": "2026-12-04",
+  "u:https://giornalesm.com/emilia-romagna-dal-1-gennaio-niente-piu-spid-in-farmacia-chi-lo-ha-gia-puo-usarlo-ecco-dove-chiederlo/": "2026-12-31",
   "u:https://giornalesm.com/emilia-romagna-vaccino-antinfluenzale-gratis-per-tutti-dal-9-dicembre/": "2026-12-08",
   "u:https://giornalesm.com/energia-e-nucleare-la-ricetta-di-carnevale-maffe-allanis-entrare-come-partner-nel-distretto-romagnolo-dei-piccoli-reattori-modulari/": "2026-12-01",
   "u:https://giornalesm.com/entra-in-casa-per-rubare-poi-si-addormenta-nel-letto-ladro-condannato-a-4-anni/": "2026-12-09",
@@ -7469,6 +7483,7 @@
   "u:https://giornalesm.com/rimini-fellini-museum-dopo-i-danni-e-il-corno-divelto-arrivano-i-teli-dautore-per-tutelare-rina/": "2026-12-29",
   "u:https://giornalesm.com/rimini-feste-abusive-a-capodanno-oltre-30-segnalazioni-dal-silb-fipe-appello-alla-sicurezza/": "2026-12-29",
   "u:https://giornalesm.com/rimini-fino-al-6-gennaio-e-attivo-centro-facile-il-servizio-gratuito-di-trenini-che-collega-il-centro-storico-con-i-parcheggi-settebello-marzabotto-palacongressi-e-celle/": "2026-12-22",
+  "u:https://giornalesm.com/rimini-firmava-in-caserma-e-poi-andava-a-rubare-in-carcere-un-45enne-italiano-accusato-di-cinque-furti-in-un-mese/": "2026-12-31",
   "u:https://giornalesm.com/rimini-fondazione-carim-destina-270mila-euro-al-terzo-settore/": "2026-11-30",
   "u:https://giornalesm.com/rimini-frattura-il-naso-a-un-agente-a-miramare-arrestato/": "2026-11-22",
   "u:https://giornalesm.com/rimini-frattura-il-naso-a-un-agente-della-polizia-di-stato-durante-un-controllo-a-miramare-arrestato/": "2026-11-24",
@@ -7696,6 +7711,7 @@
   "u:https://giornalesm.com/san-marino-casole-tombola-di-natale-di-beneficenza-il-23-dicembre/": "2026-12-21",
   "u:https://giornalesm.com/san-marino-cena-dellassociazione-amici-di-padre-marcellino-comunita-memoria-e-solidarieta-al-centro-della-serata/": "2026-11-21",
   "u:https://giornalesm.com/san-marino-centro-sanitario-di-murata-da-lunedi-14-dicembre-attivita-trasferite-allospedale-di-stato/": "2026-12-11",
+  "u:https://giornalesm.com/san-marino-che-cosa-cambia-dal-1-gennaio-casse-dei-negozi-fatture-carburanti-casa-e-parcheggi-a-borgo/": "2026-12-31",
   "u:https://giornalesm.com/san-marino-chiude-il-nido-il-bosco-incantato-di-cailungo-ora-si-dica-in-che-condizioni-sono-stati-tenuti-i-nostri-bambini-di-marco-severini-direttore-giornalesm/": "2026-12-29",
   "u:https://giornalesm.com/san-marino-chiusura-al-traffico-di-strada-di-maiano-mercoledi-9-e-giovedi-10-dicembre-per-potature-di-alberi-stop-anche-ai-pedoni-e-divieto-di-sosta/": "2026-12-03",
   "u:https://giornalesm.com/san-marino-christmas-music-sabato-19-dicembre-la-seconda-edizione-a-santa-mustiola/": "2026-12-14",
@@ -8027,6 +8043,7 @@
   "u:https://giornalesm.com/san-marino-pdcs-vince-la-spagna-moderata-europeista-e-riformatrice-un-risultato-che-rafforza-tutta-la-famiglia-del-partito-popolare-europeo/": "2026-11-30",
   "u:https://giornalesm.com/san-marino-pelliccioni-attacca-licee-nato-per-garantire-equita-ora-rischia-di-diventare-un-controllo-sui-cittadini/": "2026-11-21",
   "u:https://giornalesm.com/san-marino-pelliccioni-le-istituzioni-hanno-scelto-la-liberta-a-motus-resta-il-rumore/": "2026-11-22",
+  "u:https://giornalesm.com/san-marino-pensioni-piu-basse-rivalutate-al-100-e-domande-per-i-caregiver-familiari-le-novita-del-2027/": "2026-12-31",
   "u:https://giornalesm.com/san-marino-pensioni-rivalutazione-al-3-quanto-costerebbe-al-sistema-pensionistico/": "2026-12-24",
   "u:https://giornalesm.com/san-marino-pensioni-verso-la-rivalutazione-nel-2027-limpegno-del-governo-alle-federazioni-pensionati/": "2026-12-22",
   "u:https://giornalesm.com/san-marino-periodico-cuore-vita-dicembre-2025-pagina-3-saluto-del-presidente-dr-sanzio-castelli/": "2026-12-10",
@@ -8603,6 +8620,7 @@
   "u:https://insider.sm/cisgiordania-demolite-case-di-coloni-ma-gli-attacchi-sono-da-record/": "2026-12-26",
   "u:https://insider.sm/cisgiordania-tre-chiese-attaccate-nella-notte/": "2026-12-02",
   "u:https://insider.sm/cittadinanza-per-nascita-negli-usa-secondo-stop-al-decreto-di-trump/": "2026-11-27",
+  "u:https://insider.sm/clara-sul-palco-del-lungomare-riccione-entra-nel-vivo-dei-festeggiamenti-di-capodanno/": "2026-12-31",
   "u:https://insider.sm/come-preparare-il-tagliere-di-capodanno-con-il-cheese-trilogy/": "2026-12-31",
   "u:https://insider.sm/come-si-riconosce-un-caviale-fresco-vista-olfatto-e-palato/": "2026-12-01",
   "u:https://insider.sm/comites-san-marino-emidio-troiani-e-il-nuovo-presidente/": "2026-12-21",
@@ -12479,6 +12497,7 @@
   "u:https://www.sanmarinortv.sm/sport/basket-c18/fortitudo-bologna-ad-avellino-per-puntare-alla-vetta-rimini-a-pistoia-per-continuare-a-sognare-a299426": "2026-12-04",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/fusco-abbiamo-provato-a-dare-il-massimo-anche-in-situazione-di-emergenza-a299193": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/il-derby-tra-fortitudo-e-pesaro-accende-la-150-giornata-di-a2-a299943": "2026-12-16",
+  "u:https://www.sanmarinortv.sm/sport/basket-c18/la-dole-rimini-chiude-il-2026-vincendo-91-73-contro-la-valtur-brindisi-a300427": "2026-12-31",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/la-fortitudo-bologna-continua-a-vincere-forli-cade-a-sassari-a299259": "2026-11-30",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/la-pallacanestro-titano-cade-in-casa-66-58-contro-lugo-non-bastano-24-punti-di-fusco-a299191": "2026-11-29",
   "u:https://www.sanmarinortv.sm/sport/basket-c18/la-pallacanestro-titano-torna-a-vincere-a299495": "2026-12-06",
