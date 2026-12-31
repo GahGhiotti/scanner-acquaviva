@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-30T23:44:57+00:00",
-  "fonte:San Marino RTV": "2026-12-31T17:01:14+00:00",
-  "fonte:GiornaleSM": "2026-12-31T17:01:14+00:00",
-  "fonte:Insider": "2026-12-31T17:01:15+00:00",
-  "fonte:Libertas": "2026-12-31T17:01:16+00:00",
-  "fonte:Google News": "2026-12-31T17:01:18+00:00",
+  "fonte:San Marino RTV": "2026-12-31T18:03:47+00:00",
+  "fonte:GiornaleSM": "2026-12-31T18:03:47+00:00",
+  "fonte:Insider": "2026-12-31T18:03:48+00:00",
+  "fonte:Libertas": "2026-12-31T18:03:50+00:00",
+  "fonte:Google News": "2026-12-31T18:03:51+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-30T23:44:57+00:00",
-  "fonte:Ordinanze Affari Interni": "2026-12-31T14:01:05+00:00"
+  "fonte:Ordinanze Affari Interni": "2026-12-31T18:03:57+00:00"
  },
  "pubblicati": [
   {
@@ -137,7 +137,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2026-12-31T17:02:31+00:00",
+   "quando": "2026-12-31T18:04:21+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -150,9 +150,7 @@
    "messaggi": [],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 4
-  }
+  "fonti_ko": {}
  },
  "visti": {
   "t:0 0 tra cosmos e domagnano": "2026-12-12",
@@ -1461,6 +1459,7 @@
   "t:dall europa alla casa tutte le partite aperte per san marino nel 2027": "2026-12-21",
   "t:dall inclusione lavorativa all emergenza casa i sindacati tracciano la rotta per il 2027": "2026-12-28",
   "t:dall urbanistica all intelligenza artificiale le sfide delle professioni tecniche al festival di san patrignano": "2026-12-10",
+  "t:dalla conferenza di inizio anno di meloni alle primarie le scadenze del 2027": "2026-12-31",
   "t:dalla cop31 ai veti dell onu perche san marino si accontenta della vetrina invece di guidare la rivolta contro i carrozzoni internazionali di enrico lazzari": "2026-11-24",
   "t:dalla demolizione dell ex colonia enel alla sfida dei balneari rimini traccia la rotta verso il 2027 il bilancio del sindaco jamil sadegholvaad": "2026-12-30",
   "t:dalla relazione nata su un app di incontri all incubo delle percosse e delle minacce di morte la denuncia della vittima a imola": "2026-12-22",
@@ -3069,6 +3068,7 @@
   "t:marlu raddoppia a budapest con un nuovo store all interno di arena mall": "2026-11-30",
   "t:marquez il titolo numero 10 e un passo nella leggenda": "2026-11-23",
   "t:martedi 1 dicembre 2026 il collegio garante valuta l ammissibilita di sette quesiti referendari san marino": "2026-11-30",
+  "t:maschere ti tu ti chi ze sei": "2026-12-31",
   "t:mattarella a san marino e l accordo con l europa i discorsi della reggenza": "2026-12-29",
   "t:mattarella il divario tra ricchi e resto della societa e sempre meno sostenibile": "2026-12-15",
   "t:matteo berrettini da forfait agli australian open per un infortunio al gomito": "2026-12-18",
@@ -12075,6 +12075,7 @@
   "u:https://www.sanmarinortv.sm/news/cultura-c6/le-pistole-sexy-del-punk-anarchico-anni-70-80-e-novanta-a299972": "2026-12-17",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/le-terre-nostre-di-tondelli-a299653": "2026-12-10",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/lo-spirito-milanese-delle-feste-e-un-macello-a299375": "2026-12-03",
+  "u:https://www.sanmarinortv.sm/news/cultura-c6/maschere-ti-tu-ti-chi-ze-sei-a300450": "2026-12-31",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/monoliti-le-bocche-di-pietra-armena-che-parlano-a300000": "2026-12-17",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/montegiardino-il-presepe-vivente-celebra-il-suo-trentennale-a300036": "2026-12-18",
   "u:https://www.sanmarinortv.sm/news/cultura-c6/mrs-da-jane-austen-sposata-con-gli-occhialini-a300374": "2026-12-29",
@@ -12220,6 +12221,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/cultura-aeronautica-rimini-lezione-speciale-per-160-studenti-a298905": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/italia-c7/cybersicurezza-marcato-aggravamento-del-quadro-a300434": "2026-12-31",
   "u:https://www.sanmarinortv.sm/news/italia-c7/da-discoteca-cult-a-casa-paradiso-rinasce-il-mito-delle-notti-riminesi-a299124": "2026-11-27",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/dalla-conferenza-di-inizio-anno-di-meloni-alle-primarie-le-scadenze-del-2027-a300446": "2026-12-31",
   "u:https://www.sanmarinortv.sm/news/italia-c7/dati-istat-aumentano-gli-occupati-a-ottobre-a299349": "2026-12-02",
   "u:https://www.sanmarinortv.sm/news/italia-c7/ddl-caccia-licia-colo-in-piazza-e-l-ennesimo-pugno-in-faccia-a299057": "2026-11-26",
   "u:https://www.sanmarinortv.sm/news/italia-c7/decreto-scuola-ancora-un-voto-di-fiducia-posto-dal-governo-a298970": "2026-11-24",
