@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-31T20:01:54+00:00",
-  "fonte:San Marino RTV": "2027-01-01T11:01:06+00:00",
-  "fonte:GiornaleSM": "2027-01-01T11:01:06+00:00",
-  "fonte:Insider": "2027-01-01T11:01:08+00:00",
-  "fonte:Libertas": "2027-01-01T11:01:08+00:00",
-  "fonte:Google News": "2027-01-01T11:01:10+00:00",
+  "fonte:San Marino RTV": "2027-01-01T11:23:00+00:00",
+  "fonte:GiornaleSM": "2027-01-01T11:23:00+00:00",
+  "fonte:Insider": "2027-01-01T11:23:01+00:00",
+  "fonte:Libertas": "2027-01-01T11:23:03+00:00",
+  "fonte:Google News": "2027-01-01T11:23:04+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-31T20:01:54+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T22:01:18+00:00"
  },
@@ -122,7 +122,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-01T11:02:20+00:00",
+   "quando": "2027-01-01T11:24:11+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -136,7 +136,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 14
+   "Ordinanze Affari Interni": 15
   }
  },
  "visti": {
@@ -5800,6 +5800,7 @@
   "t:sciopero generale lavoratori e studenti in piazza la cgil chiede di cambiare la manovra": "2026-11-20",
   "t:scommesse la virtus comunica la totale estraneita ai fatti": "2026-11-20",
   "t:sconfitta la gemini med vince la beach park": "2026-12-13",
+  "t:scontri a bologna durante lo sgombero del rave party abusivo nell ex caserma stamoto 26 agenti feriti e circa 200 persone identificate dalla polizia": "2027-01-01",
   "t:scontro a pesaro sul nuovo regolamento per i dehors e il canone di occupazione": "2026-12-09",
   "t:scontro frontale ad acquaviva tra due auto sammarinesi": "2026-11-20",
   "t:scontro frontale sul green festival l aass gela geminiani attacchi offensivi e intimidatori dopo il nostro no ai soldi tutto all avvocatura dello stato per profili penali": "2026-12-18",
@@ -8327,6 +8328,7 @@
   "u:https://giornalesm.com/sciopero-del-trasporto-pubblico-in-romagna-venerdi-4-dicembre-fasce-di-garanzia-e-orari-start-romagna/": "2026-11-30",
   "u:https://giornalesm.com/sciopero-generale-croatti-e-lanzi-m5s-migliaia-in-piazza-in-emilia-romagna-ora-il-governo-cambi-la-manovra/": "2026-11-21",
   "u:https://giornalesm.com/sciopero-generale-di-24-ore-proclamato-dai-sindacati-di-base-stop-ai-treni-dalle-21-di-stasera/": "2026-12-03",
+  "u:https://giornalesm.com/scontri-a-bologna-durante-lo-sgombero-del-rave-party-abusivo-nellex-caserma-stamoto-26-agenti-feriti-e-circa-200-persone-identificate-dalla-polizia/": "2027-01-01",
   "u:https://giornalesm.com/scontro-a-pesaro-sul-nuovo-regolamento-per-i-dehors-e-il-canone-di-occupazione/": "2026-12-09",
   "u:https://giornalesm.com/scontro-frontale-sul-green-festival-laass-gela-geminiani-attacchi-offensivi-e-intimidatori-dopo-il-nostro-no-ai-soldi-tutto-allavvocatura-dello-stato-per-profili-penali/": "2026-12-18",
   "u:https://giornalesm.com/scontro-frontale-sulla-via-emilia-a-savignano-sul-rubicone-due-feriti-gravi/": "2026-12-10",
