@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2027-01-01T17:01:11+00:00",
-  "fonte:San Marino RTV": "2027-01-01T18:00:54+00:00",
-  "fonte:GiornaleSM": "2027-01-01T18:00:54+00:00",
-  "fonte:Insider": "2027-01-01T18:00:56+00:00",
-  "fonte:Libertas": "2027-01-01T18:00:57+00:00",
-  "fonte:Google News": "2027-01-01T18:00:59+00:00",
+  "fonte:San Marino RTV": "2027-01-01T18:56:41+00:00",
+  "fonte:GiornaleSM": "2027-01-01T18:56:41+00:00",
+  "fonte:Insider": "2027-01-01T18:56:42+00:00",
+  "fonte:Libertas": "2027-01-01T18:56:43+00:00",
+  "fonte:Google News": "2027-01-01T18:56:44+00:00",
   "fonte:Consiglio Grande e Generale": "2027-01-01T17:01:11+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T22:01:18+00:00"
  },
@@ -122,7 +122,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-01T18:01:33+00:00",
+   "quando": "2027-01-01T18:57:12+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -136,7 +136,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 22
+   "Ordinanze Affari Interni": 23
   }
  },
  "visti": {
@@ -1316,6 +1316,7 @@
   "t:coriano tentato furto in abitazione nella notte arrestati due giovani": "2026-12-19",
   "t:corleone il sindaco vuole fermare i tour sulle tombe dei boss": "2026-12-16",
   "t:correntisti truffati e centinaia di migliaia di euro bruciati ex direttore di filiale di bsm patteggia a rimini sul titano udienza il 13 gennaio": "2026-12-22",
+  "t:corrida di san silvestro oltre 400 podisti al via vincono ginosa e camporesi": "2027-01-01",
   "t:corsa dei babbi natale sabato nel centro storico di san marino": "2026-12-11",
   "t:corsa scudetto virtus col calendario peggiore tre fiori e tre penne sognano": "2026-11-21",
   "t:corso di formazione per scalpellini e restauratori della pietra open day a gualdicciolo": "2026-11-22",
@@ -1341,6 +1342,7 @@
   "t:crans montana rimosso il telo bianco davanti al memoriale delle vittime": "2026-12-31",
   "t:crans montana un anno dopo la strage 17 indagati e cinque feriti ancora in ospedale": "2026-12-31",
   "t:crans montana un anno dopo la strage sky racconta la tragedia con dopo la notte": "2026-12-27",
+  "t:crans montana un anno dopo la tragedia le famiglie italiane chiedono verita e giustizia": "2027-01-01",
   "t:credenziali sotto le bombe chiaruzzi nuovo ambasciatore in ucraina durante gli attacchi missilistici": "2026-12-23",
   "t:crediti deteriorati scontro in consiglio sulla vigilanza renzi siamo di fronte a un muro di gomma": "2026-12-18",
   "t:crema di bianco marino per condire la pasta la ricetta": "2026-12-03",
@@ -4393,6 +4395,7 @@
   "t:rimini fondazione carim destina 270mila euro al terzo settore": "2026-11-30",
   "t:rimini frattura il naso a un agente a miramare arrestato": "2026-11-22",
   "t:rimini frattura il naso a un agente della polizia di stato durante un controllo a miramare arrestato": "2026-11-24",
+  "t:rimini frontale sulla statale 16 a viserba una donna in ospedale strada chiusa in entrambe le direzioni": "2027-01-01",
   "t:rimini furgone contro lo spartitraffico sulla statale 16 adriatica soccorso il conducente": "2026-12-29",
   "t:rimini furto del registratore di cassa in un negozio denunciato un uomo originario della campania emesso il foglio di via obbligatorio": "2026-12-29",
   "t:rimini furto di abbigliamento alle befane arrestato 40enne dai carabinieri liberi dal servizio": "2026-12-23",
@@ -8841,6 +8844,7 @@
   "u:https://insider.sm/coppa-titano-oggi-si-decidono-tre-semifinaliste/": "2026-12-09",
   "u:https://insider.sm/corale-san-marino-natale-con-queen-ed-elton-john/": "2026-12-08",
   "u:https://insider.sm/corleone-il-sindaco-vuole-fermare-i-tour-sulle-tombe-dei-boss/": "2026-12-16",
+  "u:https://insider.sm/corrida-di-san-silvestro-oltre-400-podisti-al-via-vincono-ginosa-e-camporesi/": "2027-01-01",
   "u:https://insider.sm/corso-per-operatori-socio-sanitari-30-posti-a-san-marino/": "2026-12-31",
   "u:https://insider.sm/cosa-accade-quando-lequilibrio-tra-i-poteri-salta-di-sara-conti/": "2026-12-03",
   "u:https://insider.sm/cosa-bere-con-il-caviale-vodka-champagne-o-solo-acqua/": "2026-12-22",
@@ -12348,6 +12352,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/coriano-tentato-furto-in-abitazione-nella-notte-arrestati-due-giovani-a300054": "2026-12-19",
   "u:https://www.sanmarinortv.sm/news/italia-c7/cosi-mio-padre-convinse-i-suoi-superiori-a-non-demolire-l-arco-d-augusto-di-rimini-a299080": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/italia-c7/covid-colpito-1-paziente-su-6-in-italia-gorini-oxford-vaccinare-i-soggetti-fragili-a299824": "2026-12-14",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/crans-montana-un-anno-dopo-la-tragedia-le-famiglie-italiane-chiedono-verita-e-giustizia-a300466": "2027-01-01",
   "u:https://www.sanmarinortv.sm/news/italia-c7/cultura-aeronautica-rimini-lezione-speciale-per-160-studenti-a298905": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/italia-c7/cybersicurezza-marcato-aggravamento-del-quadro-a300434": "2026-12-31",
   "u:https://www.sanmarinortv.sm/news/italia-c7/da-discoteca-cult-a-casa-paradiso-rinasce-il-mito-delle-notti-riminesi-a299124": "2026-11-27",
@@ -12435,6 +12440,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-cittadinanza-onoraria-al-cardinale-pizzaballa-il-sindaco-invia-l-invito-ufficiale-a300202": "2026-12-23",
   "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-controlli-di-natale-in-centro-storico-169-persone-identificate-a300297": "2026-12-26",
   "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-dietrofront-di-fratelli-d-italia-mussoni-verso-la-candidatura-a-sindaco-a300328": "2026-12-28",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-frontale-sulla-statale-16-a-viserba-una-donna-in-ospedale-strada-chiusa-in-entrambe-le-direzioni-a300465": "2027-01-01",
   "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-il-ponte-di-tiberio-torna-a-splendere-inaugurata-la-nuova-illuminazione-a299803": "2026-12-14",
   "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-lama-di-17-cm-nella-tasca-del-giubbotto-denunciato-un-44enne-a300370": "2026-12-29",
   "u:https://www.sanmarinortv.sm/news/italia-c7/rimini-madre-81enne-picchiata-e-fatta-cadere-dalle-scale-arrestato-il-figlio-a298981": "2026-11-24",
