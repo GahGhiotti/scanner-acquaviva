@@ -1,13 +1,13 @@
 {
  "inizializzata": true,
  "ultimo": {
-  "arengo": "2026-12-31T20:01:54+00:00",
-  "fonte:San Marino RTV": "2027-01-01T16:00:57+00:00",
-  "fonte:GiornaleSM": "2027-01-01T16:00:58+00:00",
-  "fonte:Insider": "2027-01-01T16:00:59+00:00",
-  "fonte:Libertas": "2027-01-01T16:01:01+00:00",
-  "fonte:Google News": "2027-01-01T16:01:02+00:00",
-  "fonte:Consiglio Grande e Generale": "2026-12-31T20:01:54+00:00",
+  "arengo": "2027-01-01T17:01:11+00:00",
+  "fonte:San Marino RTV": "2027-01-01T17:00:58+00:00",
+  "fonte:GiornaleSM": "2027-01-01T17:00:58+00:00",
+  "fonte:Insider": "2027-01-01T17:00:59+00:00",
+  "fonte:Libertas": "2027-01-01T17:01:00+00:00",
+  "fonte:Google News": "2027-01-01T17:01:01+00:00",
+  "fonte:Consiglio Grande e Generale": "2027-01-01T17:01:11+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T22:01:18+00:00"
  },
  "pubblicati": [
@@ -122,7 +122,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-01T16:01:33+00:00",
+   "quando": "2027-01-01T17:01:35+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -136,7 +136,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 20
+   "Ordinanze Affari Interni": 21
   }
  },
  "visti": {
@@ -2479,6 +2479,7 @@
   "t:insider delle 18 il tg di sabato 26 dicembre": "2026-12-26",
   "t:insider delle 18 il tg di sabato 28 novembre": "2026-11-28",
   "t:insider delle 18 il tg di sabato 5 dicembre": "2026-12-05",
+  "t:insider delle 18 il tg di venerdi 1 gennaio": "2027-01-01",
   "t:insider delle 18 il tg di venerdi 11 dicembre": "2026-12-11",
   "t:insider delle 18 il tg di venerdi 18 dicembre": "2026-12-18",
   "t:insider delle 18 il tg di venerdi 20 novembre": "2026-11-21",
@@ -4247,6 +4248,7 @@
   "t:riccione fuga di monossido di carbonio in un condominio due intossicati": "2026-12-19",
   "t:riccione fuga e resistenza ai carabinieri vicino ai locali notturni arrestato 25enne con chetamina mdma ed ecstasy": "2026-12-28",
   "t:riccione furto nella notte in un ristorante vicino al lungomare arrestato un 35enne": "2026-12-03",
+  "t:riccione in centinaia sfidano le fredde acque dell adriatico per il tradizionale tuffo di capodanno": "2027-01-01",
   "t:riccione in festa per marco bezzecchi il vicecampione del mondo incontra i tifosi": "2026-12-04",
   "t:riccione infrange la vetrata di un bar e ruba l incasso arrestato": "2026-12-16",
   "t:riccione investi ciclista caduta maxi risarcimento ai familiari": "2026-11-28",
@@ -4369,6 +4371,7 @@
   "t:rimini domani ai casetti l inaugurazione del nuovo campetto da calcio promesso a papa leone xiv": "2026-12-23",
   "t:rimini donna di 41 anni cade dalla finestra di un residence a rivazzurra ricoverata all infermi in codice rosso": "2026-12-07",
   "t:rimini e cattolica l oncologo lorenzo gianni riceve il riconoscimento umberto veronesi al laudato medico 2026": "2026-12-02",
+  "t:rimini e noraiz il primo nato del 2027 a san marino si attende ancora il primo fiocco": "2027-01-01",
   "t:rimini e san marino insieme guaitoli guida il gect": "2026-12-05",
   "t:rimini e san marino manuela guaitoli eletta presidente del gect ora lavoriamo per portare risorse europee sul territorio": "2026-12-05",
   "t:rimini eleonora torna veterinaria un anno dopo crans montana": "2026-12-27",
@@ -9110,6 +9113,7 @@
   "u:https://insider.sm/insider-delle-18-2026-12-29/": "2026-12-29",
   "u:https://insider.sm/insider-delle-18-2026-12-30/": "2026-12-30",
   "u:https://insider.sm/insider-delle-18-2026-12-31/": "2026-12-31",
+  "u:https://insider.sm/insider-delle-18-2027-01-01/": "2027-01-01",
   "u:https://insider.sm/intelligenza-artificiale-cosa-ci-aspetta-nel-2027-dagli-assistenti-autonomi-ai-robot/": "2027-01-01",
   "u:https://insider.sm/intelligenza-artificiale-e-lavoro-a-san-marino-la-cdls-chiede-un-tavolo-con-istituzioni-e-parti-sociali/": "2026-11-20",
   "u:https://insider.sm/intelligenza-artificiale-il-congresso-usa-convoca-musk-altman-e-zuckerberg-audizione-sui-rischi-dellai/": "2026-12-30",
@@ -11594,6 +11598,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/reggenza-in-visita-alle-scuole-da-montegiardino-a-murata-valorizzazione-del-territorio-arte-e-musica-a299223": "2026-11-30",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/reggenza-in-visita-alle-scuole-di-serravalle-domagnano-e-cailungo-spazio-a-creativita-musica-e-tradizioni-a299113": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/ricerca-storica-giovanni-maria-zonzini-dottorando-dell-universita-di-pavia-vince-il-premio-dell-alcohol-and-drugs-history-society-a300060": "2026-12-19",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/rimini-e-noraiz-il-primo-nato-del-2027-a-san-marino-si-attende-ancora-il-primo-fiocco-a300456": "2027-01-01",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/rimini-prima-per-laureati-l-entroterra-accelera-a299967": "2026-12-17",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/rinnovato-il-protocollo-di-intesa-tra-l-ordine-degli-ingegneri-e-architetti-di-san-marino-e-quello-italiano-a298614": "2026-11-20",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/riorganizzazione-dei-cimiteri-quattro-incontri-pubblici-a-dicembre-a299207": "2026-11-30",
@@ -12394,6 +12399,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/riccione-49enne-trovato-morto-in-auto-due-denunciati-per-non-aver-chiamato-subito-il-118-a299897": "2026-12-15",
   "u:https://www.sanmarinortv.sm/news/italia-c7/riccione-festeggia-giuseppe-droghini-104-anni-per-il-cittadino-piu-longevo-a299284": "2026-12-01",
   "u:https://www.sanmarinortv.sm/news/italia-c7/riccione-fuga-di-monossido-di-carbonio-in-un-condominio-due-intossicati-a300058": "2026-12-19",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/riccione-in-centinaia-sfidano-le-fredde-acque-dell-adriatico-per-il-tradizionale-tuffo-di-capodanno-a300464": "2027-01-01",
   "u:https://www.sanmarinortv.sm/news/italia-c7/riccione-infrange-la-vetrata-di-un-bar-e-ruba-l-incasso-arrestato-a299940": "2026-12-16",
   "u:https://www.sanmarinortv.sm/news/italia-c7/riccione-serata-danzante-senza-autorizzazioni-e-uscite-di-emergenza-chiuse-denunciata-la-titolare-a300265": "2026-12-24",
   "u:https://www.sanmarinortv.sm/news/italia-c7/riccione-tenta-di-disfarsi-della-cocaina-durante-un-controllo-arrestato-41enne-a299460": "2026-12-05",
