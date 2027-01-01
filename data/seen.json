@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2027-01-01T17:01:11+00:00",
-  "fonte:San Marino RTV": "2027-01-01T18:56:41+00:00",
-  "fonte:GiornaleSM": "2027-01-01T18:56:41+00:00",
-  "fonte:Insider": "2027-01-01T18:56:42+00:00",
-  "fonte:Libertas": "2027-01-01T18:56:43+00:00",
-  "fonte:Google News": "2027-01-01T18:56:44+00:00",
+  "fonte:San Marino RTV": "2027-01-01T19:00:58+00:00",
+  "fonte:GiornaleSM": "2027-01-01T19:00:58+00:00",
+  "fonte:Insider": "2027-01-01T19:00:59+00:00",
+  "fonte:Libertas": "2027-01-01T19:01:01+00:00",
+  "fonte:Google News": "2027-01-01T19:01:02+00:00",
   "fonte:Consiglio Grande e Generale": "2027-01-01T17:01:11+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T22:01:18+00:00"
  },
@@ -122,7 +122,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-01T18:57:12+00:00",
+   "quando": "2027-01-01T19:02:01+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -136,7 +136,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 23
+   "Ordinanze Affari Interni": 24
   }
  },
  "visti": {
@@ -1342,6 +1342,7 @@
   "t:crans montana rimosso il telo bianco davanti al memoriale delle vittime": "2026-12-31",
   "t:crans montana un anno dopo la strage 17 indagati e cinque feriti ancora in ospedale": "2026-12-31",
   "t:crans montana un anno dopo la strage sky racconta la tragedia con dopo la notte": "2026-12-27",
+  "t:crans montana un anno dopo la tragedia la rabbia delle famiglie italiane": "2027-01-01",
   "t:crans montana un anno dopo la tragedia le famiglie italiane chiedono verita e giustizia": "2027-01-01",
   "t:credenziali sotto le bombe chiaruzzi nuovo ambasciatore in ucraina durante gli attacchi missilistici": "2026-12-23",
   "t:crediti deteriorati scontro in consiglio sulla vigilanza renzi siamo di fronte a un muro di gomma": "2026-12-18",
@@ -12352,6 +12353,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/coriano-tentato-furto-in-abitazione-nella-notte-arrestati-due-giovani-a300054": "2026-12-19",
   "u:https://www.sanmarinortv.sm/news/italia-c7/cosi-mio-padre-convinse-i-suoi-superiori-a-non-demolire-l-arco-d-augusto-di-rimini-a299080": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/italia-c7/covid-colpito-1-paziente-su-6-in-italia-gorini-oxford-vaccinare-i-soggetti-fragili-a299824": "2026-12-14",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/crans-montana-un-anno-dopo-la-tragedia-la-rabbia-delle-famiglie-italiane-a300466": "2027-01-01",
   "u:https://www.sanmarinortv.sm/news/italia-c7/crans-montana-un-anno-dopo-la-tragedia-le-famiglie-italiane-chiedono-verita-e-giustizia-a300466": "2027-01-01",
   "u:https://www.sanmarinortv.sm/news/italia-c7/cultura-aeronautica-rimini-lezione-speciale-per-160-studenti-a298905": "2026-11-23",
   "u:https://www.sanmarinortv.sm/news/italia-c7/cybersicurezza-marcato-aggravamento-del-quadro-a300434": "2026-12-31",
