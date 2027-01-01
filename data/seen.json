@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-31T20:01:54+00:00",
-  "fonte:San Marino RTV": "2027-01-01T12:01:33+00:00",
-  "fonte:GiornaleSM": "2027-01-01T12:01:33+00:00",
-  "fonte:Insider": "2027-01-01T12:01:34+00:00",
-  "fonte:Libertas": "2027-01-01T12:01:34+00:00",
-  "fonte:Google News": "2027-01-01T12:01:36+00:00",
+  "fonte:San Marino RTV": "2027-01-01T13:01:26+00:00",
+  "fonte:GiornaleSM": "2027-01-01T13:01:26+00:00",
+  "fonte:Insider": "2027-01-01T13:01:28+00:00",
+  "fonte:Libertas": "2027-01-01T13:01:28+00:00",
+  "fonte:Google News": "2027-01-01T13:01:29+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-31T20:01:54+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T22:01:18+00:00"
  },
@@ -122,7 +122,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-01T12:02:44+00:00",
+   "quando": "2027-01-01T13:02:35+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -136,7 +136,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 16
+   "Ordinanze Affari Interni": 17
   }
  },
  "visti": {
@@ -807,6 +807,7 @@
   "t:borse europee contrastate nell ultima seduta dell anno volano petrolio e gas": "2027-01-01",
   "t:borse europee in calo milano perde il 2 48": "2026-11-21",
   "t:boschi libera la riforma igr ha richiesto coraggio politico ora sosteniamo le famiglie in difficolta e il ceto medio": "2026-12-16",
+  "t:botti di capodanno 68enne ferito a un occhio a montefiore conca": "2027-01-01",
   "t:botti di capodanno l appello di apas spendete quei soldi in solidarieta senza far soffrire gli animali": "2026-12-30",
   "t:botti e fuochi d artificio a ravenna il tar sospende l ordinanza del sindaco": "2026-12-28",
   "t:bowling thomas de marini e campione italiano a squadre": "2026-12-07",
@@ -4517,6 +4518,7 @@
   "t:rimini torna la corrida di san silvestro debutta il premio eleganza": "2026-12-30",
   "t:rimini torre pedrera notti di spaccio e violenza nelle vie interne associazione quartiere 5 i residenti hanno paura servono interventi rapidi di stefano benaglia": "2026-11-25",
   "t:rimini trattenuta del 2 5 sul tfr ai precari della scuola il tribunale ordina al ministero di restituire oltre 2 700 euro a una docente": "2026-12-14",
+  "t:rimini travolge una decina di auto in sosta e aggredisce gli agenti": "2027-01-01",
   "t:rimini tredicesime da 364 milioni di euro 191 milioni per gli acquisti": "2026-12-08",
   "t:rimini truffa finta specializzazione in bosnia dottoressa truffata si costituisce parte civile": "2026-12-01",
   "t:rimini truffe via whatsapp con la tecnica no click una ventina di segnalazioni al giorno alla polizia postale": "2026-12-21",
@@ -4900,6 +4902,7 @@
   "t:san marino consiglio scontro zeppa lonfernini video esteso": "2026-11-27",
   "t:san marino consiglio stretta su case popolari e noleggi": "2026-11-27",
   "t:san marino consolida il proprio merito di credito morningstar dbrs innalza il rating fitch migliora l outlook e s p conferma a": "2026-12-13",
+  "t:san marino consulenze per l europa e il fisco 110 000 euro a roberto baratta e 46 000 a piergiorgio valente per il 2027": "2027-01-01",
   "t:san marino conti in ordine rating in salita i numeri danno ragione alla linea del governo e maggioranza di il controllore": "2026-12-15",
   "t:san marino conti pubblici che tornano debito e banche sistemate e rating impressionanti cosa dicono i numeri di fine 2026 rispetto agli anni di adesso sm di marco severini": "2026-12-31",
   "t:san marino continua il ciclo di visite dei capitani reggenti alle scuole della repubblica la giornata raccontata in immagini": "2026-12-11",
@@ -5369,6 +5372,7 @@
   "t:san marino meteo schiarite e temperature in salita per la vigilia natale e santo stefano": "2026-12-21",
   "t:san marino meteo vento da moderato a forte fino a venerdi sabato soleggiato e gradevole sul titano domenica torna la pioggia": "2026-11-20",
   "t:san marino meteo weekend a tratti nuvoloso sul titano cieli grigi o velati tra sabato e domenica con timide schiarite": "2026-12-09",
+  "t:san marino mette 250mila euro per tenersi il rallylegend": "2027-01-01",
   "t:san marino michele chiaruzzi presenta le lettere credenziali al presidente ucraino zelensky": "2026-12-26",
   "t:san marino migliora il rating di morningstar dbrs e fitch alza l outlook il governo risultati concreti": "2026-12-13",
   "t:san marino migliorano i giudizi delle agenzie di rating dbrs alza il rating e fitch l outlook": "2026-12-13",
@@ -5407,6 +5411,7 @@
   "t:san marino nuovi titoli di stato per 50 milioni rendimento al 2 50": "2026-12-07",
   "t:san marino nuovo numero di voci libere dalla politica internazionale al dibattito sul fine vita": "2026-12-18",
   "t:san marino nuovo regolamento iss per le assunzioni e il personale": "2026-12-04",
+  "t:san marino oggi alle 17 il concerto di capodanno ultimo concerto del maestro gatta prima della pensione in scena monica hill": "2027-01-01",
   "t:san marino oggi la commissione sanita sul tavolo l ex cinema turismo e i diritti delle persone con disabilita": "2026-12-11",
   "t:san marino olimpus chiude il 2026 con podi nel cross e indoor": "2026-12-14",
   "t:san marino oltre 1 300 navi e yacht battono bandiera del titano cresce il registro navale tra controlli e sanzioni": "2026-12-09",
@@ -7855,6 +7860,7 @@
   "u:https://giornalesm.com/san-marino-consiglio-scontro-zeppa-lonfernini-video-esteso/": "2026-11-27",
   "u:https://giornalesm.com/san-marino-consiglio-stretta-su-case-popolari-e-noleggi/": "2026-11-27",
   "u:https://giornalesm.com/san-marino-consolida-il-proprio-merito-di-credito-morningstar-dbrs-innalza-il-rating-fitch-migliora-loutlook-e-sp-conferma-a/": "2026-12-13",
+  "u:https://giornalesm.com/san-marino-consulenze-per-leuropa-e-il-fisco-110-000-euro-a-roberto-baratta-e-46-000-a-piergiorgio-valente-per-il-2027/": "2027-01-01",
   "u:https://giornalesm.com/san-marino-conti-in-ordine-rating-in-salita-i-numeri-danno-ragione-alla-linea-del-governo-e-maggioranza-di-il-controllore/": "2026-12-15",
   "u:https://giornalesm.com/san-marino-continua-il-ciclo-di-visite-dei-capitani-reggenti-alle-scuole-della-repubblica-la-giornata-raccontata-in-immagini/": "2026-12-11",
   "u:https://giornalesm.com/san-marino-convenzioni-ilo-e-lavoro-evento-al-concordia-lunedi-23-novembre-al-concordia/": "2026-11-22",
@@ -8137,6 +8143,7 @@
   "u:https://giornalesm.com/san-marino-nuova-sorveglianza-bambini-0-2-anni-da-gennaio-2027/": "2026-11-23",
   "u:https://giornalesm.com/san-marino-nuove-regole-per-la-sosta-residenti-a-borgo/": "2026-12-27",
   "u:https://giornalesm.com/san-marino-nuovo-regolamento-iss-per-le-assunzioni-e-il-personale/": "2026-12-04",
+  "u:https://giornalesm.com/san-marino-oggi-alle-17-il-concerto-di-capodanno-ultimo-concerto-del-maestro-gatta-prima-della-pensione-in-scena-monica-hill/": "2027-01-01",
   "u:https://giornalesm.com/san-marino-olimpus-chiude-il-2026-con-podi-nel-cross-e-indoor/": "2026-12-14",
   "u:https://giornalesm.com/san-marino-oltre-1-300-navi-e-yacht-battono-bandiera-del-titano-cresce-il-registro-navale-tra-controlli-e-sanzioni/": "2026-12-09",
   "u:https://giornalesm.com/san-marino-oltre-mille-presenze-e-500-biglietti-venduti-per-snowborg-il-bilancio-della-serata-alla-funivia-di-borgo-maggiore/": "2026-12-29",
@@ -8656,6 +8663,7 @@
   "u:https://insider.sm/borse-europee-contrastate-nellultima-seduta-dellanno-volano-petrolio-e-gas/": "2027-01-01",
   "u:https://insider.sm/borse-europee-in-calo-milano-perde-il-248/": "2026-11-21",
   "u:https://insider.sm/boschi-libera-la-riforma-igr-ha-richiesto-coraggio-politico-ora-sosteniamo-le-famiglie-in-difficolta-e-il-ceto-medio/": "2026-12-16",
+  "u:https://insider.sm/botti-di-capodanno-68enne-ferito-a-un-occhio-a-montefiore-conca/": "2027-01-01",
   "u:https://insider.sm/bronzetti-ar-carovita-aiuti-in-base-al-reddito-delle-famiglie-investimenti-privati-per-rilanciare-turismo-e-sport/": "2026-12-16",
   "u:https://insider.sm/buco-da-oltre-3-milioni-di-euro-nei-conti-dei-clienti-patteggia-lex-direttore-di-filiale/": "2026-12-17",
   "u:https://insider.sm/bugli-pdcs-cybersicurezza-san-marino-deve-giocare-un-ruolo-da-protagonista-e-adeguarsi-agli-standard-europei/": "2026-12-14",
@@ -9364,6 +9372,7 @@
   "u:https://insider.sm/rimini-pugile-arrestato-in-lettonia-accusato-di-aver-organizzato-sabotaggi-per-conto-dei-servizi-segreti-russi/": "2026-12-22",
   "u:https://insider.sm/rimini-riaperto-il-ponte-di-tiberio-dopo-i-lavori-di-restauro/": "2026-12-05",
   "u:https://insider.sm/rimini-rinasce-lo-storico-paradiso-sul-colle-di-covignano-un-nuovo-spazio-per-arte-cultura-e-imprese/": "2026-11-27",
+  "u:https://insider.sm/rimini-travolge-una-decina-di-auto-in-sosta-e-aggredisce-gli-agenti/": "2027-01-01",
   "u:https://insider.sm/rimini-ucciso-a-88-anni-dopo-aver-negato-lelemosina-limputato-sara-processato/": "2026-12-18",
   "u:https://insider.sm/rimini-un-esercito-di-babbi-natale-di-corsa-per-la-solidarieta-successo-per-la-christmas-run/": "2026-12-27",
   "u:https://insider.sm/rimini-un-treno-su-tre-parte-in-ritardo/": "2026-12-02",
@@ -9578,6 +9587,7 @@
   "u:https://insider.sm/san-marino-lusl-chiede-lassegno-familiare-anche-per-chi-ha-figli-con-pensione-di-disabilita/": "2026-12-01",
   "u:https://insider.sm/san-marino-marinozzi-si-dimette-dalla-guida-dello-stato-civile/": "2026-12-28",
   "u:https://insider.sm/san-marino-matthias-martelli-porta-in-scena-il-san-francesco-di-dario-fo-e-franca-rame/": "2026-11-30",
+  "u:https://insider.sm/san-marino-mette-250mila-euro-per-tenersi-il-rallylegend/": "2027-01-01",
   "u:https://insider.sm/san-marino-michele-chiaruzzi-presenta-le-lettere-credenziali-al-presidente-ucraino-zelensky/": "2026-12-26",
   "u:https://insider.sm/san-marino-migliora-il-rating-di-morningstar-dbrs-e-fitch-alza-loutlook-il-governo-risultati-concreti/": "2026-12-13",
   "u:https://insider.sm/san-marino-missione-negli-emirati-per-fabbri-e-bevitori-consegnata-lonorificenza-a-toto-wolff/": "2026-12-07",
