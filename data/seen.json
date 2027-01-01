@@ -2,30 +2,15 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-31T20:01:54+00:00",
-  "fonte:San Marino RTV": "2027-01-01T09:01:00+00:00",
-  "fonte:GiornaleSM": "2027-01-01T09:01:00+00:00",
-  "fonte:Insider": "2027-01-01T09:01:02+00:00",
-  "fonte:Libertas": "2027-01-01T09:01:04+00:00",
-  "fonte:Google News": "2027-01-01T09:01:05+00:00",
+  "fonte:San Marino RTV": "2027-01-01T10:01:16+00:00",
+  "fonte:GiornaleSM": "2027-01-01T10:01:16+00:00",
+  "fonte:Insider": "2027-01-01T10:01:18+00:00",
+  "fonte:Libertas": "2027-01-01T10:01:19+00:00",
+  "fonte:Google News": "2027-01-01T10:01:20+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-31T20:01:54+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T22:01:18+00:00"
  },
  "pubblicati": [
-  {
-   "id": 97,
-   "data": "2026-12-29T09:02:18+00:00",
-   "articoli": [
-    {
-     "titolo": "San Marino, via libera all’assunzione di tre nuovi scalpellini all’Aaslp",
-     "url": "https://www.sanmarinortv.sm/news/economia-c5/san-marino-via-libera-all-assunzione-di-tre-nuovi-scalpellini-all-aaslp-a300354",
-     "fonte": "San Marino RTV",
-     "nome_fonte_config": "San Marino RTV",
-     "parola": "gualdicciolo",
-     "etichette": "Economia Tre corsisti hanno completato le 720 ore di formazione e superato l’esame finale. Un percorso per dare continuità a un mestiere legato all’identità sammarinese",
-     "corpo": "Dalla formazione al lavoro, per tramandare il mestiere dello scalpellino.     Il Consiglio di amministrazione dell’ Azienda Autonoma di Stato per i Lavori Pubblici ha dato il nulla osta all’assunzione di tre scalpellini e restauratori della pietra . La decisione è contenuta     nella delibera n. 570 del 1° dicembre 2026 , che dispone la trasmissione     della richiesta di avviamento al lavoro dei tre corsisti. Tutti hanno completato il percorso di 720 ore, suddivise in 120 di teoria     e 600 di pratica , superando l’esame finale dell’11 novembre. Si conclude     così la fase formativa del progetto organizzato nel 2026 per preparare nuove     professionalità nella lavorazione e nel restauro della pietra. Un investimento che risponde anche a una necessità dell’Azienda. La delibera     fotografa una squadra ridotta dai pensionamenti a quattro addetti,     a fronte delle dieci posizioni previste dal fabbisogno aziendale.     Da qui l’esigenza di \"garantire il ricambio generazionale e favorire la     trasmissione delle competenze artigianali specialistiche\". Il progetto, nato dalla collaborazione tra Aaslp e Centro di Formazione Professionale ,     era stato annunciato già nel novembre 2025 ,     prima di entrare nel vivo nei primi mesi del 2026. \"È un mestiere antico e     affascinante che dobbiamo stringere a noi, curare e tramandare\", aveva sottolineato     a RTV il presidente dell’Aaslp Marco Nicolini , richiamando il valore     di una professione profondamente legata alla st"
-    }
-   ]
-  },
   {
    "id": 98,
    "data": "2026-12-30T07:02:23+00:00",
@@ -137,7 +122,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-01T09:02:12+00:00",
+   "quando": "2027-01-01T10:01:55+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -151,7 +136,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 12
+   "Ordinanze Affari Interni": 13
   }
  },
  "visti": {
@@ -4987,6 +4972,7 @@
   "t:san marino due bandi per rilanciare l ex centrale del latte e riaprire il bar di ca rigo": "2026-11-29",
   "t:san marino due dipartimenti dell iss a pierluigi arcangeli un lettore chiede chiarimenti": "2026-12-11",
   "t:san marino due donne si prendono a botte una condannata per lesioni l altra per percosse": "2026-11-26",
+  "t:san marino due furti notturni a ventoso i ladri entrano in casa con la proprietaria presente e portano via monili d oro": "2027-01-01",
   "t:san marino due medaglie per il tiro a segno sammarinese ai campionati italiani a roma": "2026-12-09",
   "t:san marino due software di intelligenza artificiale per la prevenzione del tumore al seno": "2026-12-28",
   "t:san marino e acea firmano un accordo quadriennale per acqua energia e ambiente": "2026-11-23",
@@ -5945,6 +5931,7 @@
   "t:sm racingmedia kimi antonelli from here una giornata che ricordero per sempre": "2026-12-21",
   "t:smac 3 0 dal 1 gennaio 2027 cambiano le regole per gli esercenti": "2026-11-23",
   "t:smac 3 0 dal 1 gennaio cambiano le regole per gli esercenti convegno il 27 novembre": "2026-11-23",
+  "t:smac 3 0 in vigore da oggi obblighi regole per i pos e sanzioni per gli esercenti": "2027-01-01",
   "t:smog e qualita dell aria a rimini tre giorni di misure straordinarie in area urbana in attesa del nuovo bollettino arpae di lunedi 7 dicembre": "2026-12-04",
   "t:smog in emilia romagna confermato il bollino rosso esclususe rimini e forli cesena": "2026-12-08",
   "t:smuvi estratti i vincitori del concorso vinci misano 2027 e bilancio sul trasporto pubblico di san marino": "2026-12-27",
@@ -7888,6 +7875,7 @@
   "u:https://giornalesm.com/san-marino-doppio-appuntamento-per-mini-e-fabbri-tra-lavarone-e-pinzolo/": "2026-12-28",
   "u:https://giornalesm.com/san-marino-doppio-sold-out-per-from-here-levento-sul-titano-per-kimi-antonelli/": "2026-12-17",
   "u:https://giornalesm.com/san-marino-due-dipartimenti-delliss-a-pierluigi-arcangeli-un-lettore-chiede-chiarimenti/": "2026-12-11",
+  "u:https://giornalesm.com/san-marino-due-furti-notturni-a-ventoso-i-ladri-entrano-in-casa-con-la-proprietaria-presente-e-portano-via-monili-doro/": "2027-01-01",
   "u:https://giornalesm.com/san-marino-due-medaglie-per-il-tiro-a-segno-sammarinese-ai-campionati-italiani-a-roma/": "2026-12-09",
   "u:https://giornalesm.com/san-marino-e-leuropa-cdls-la-vera-sfida-comincia-adesso-costruire-opportunita-per-tutto-il-paese/": "2026-11-29",
   "u:https://giornalesm.com/san-marino-e-romagna-dormire-bene-in-dicembre-come-ritrovare-il-proprio-ritmo-tra-feste-e-impegni/": "2026-12-21",
@@ -8359,6 +8347,7 @@
   "u:https://giornalesm.com/slitta-a-questa-sera-la-chiusura-notturna-del-casello-di-pesaro-sulla-a14/": "2026-12-17",
   "u:https://giornalesm.com/sm-racingmedia-kimi-antonelli-from-here-una-giornata-che-ricordero-per-sempre/": "2026-12-21",
   "u:https://giornalesm.com/smac-3-0-dal-1-gennaio-cambiano-le-regole-per-gli-esercenti-convegno-il-27-novembre/": "2026-11-23",
+  "u:https://giornalesm.com/smac-3-0-in-vigore-da-oggi-obblighi-regole-per-i-pos-e-sanzioni-per-gli-esercenti/": "2027-01-01",
   "u:https://giornalesm.com/smog-e-qualita-dellaria-a-rimini-tre-giorni-di-misure-straordinarie-in-area-urbana-in-attesa-del-nuovo-bollettino-arpae-di-lunedi-7-dicembre/": "2026-12-04",
   "u:https://giornalesm.com/smuvi-estratti-i-vincitori-del-concorso-vinci-misano-2027-e-bilancio-sul-trasporto-pubblico-di-san-marino/": "2026-12-27",
   "u:https://giornalesm.com/snowborg-alla-funivia-di-borgo-maggiore-oltre-mille-partecipanti-e-500-biglietti-venduti-il-bilancio-completo-e-il-progetto-solidale-per-il-centro-anchio/": "2026-12-30",
