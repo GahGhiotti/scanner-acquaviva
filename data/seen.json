@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2027-01-01T17:01:11+00:00",
-  "fonte:San Marino RTV": "2027-01-01T19:00:58+00:00",
-  "fonte:GiornaleSM": "2027-01-01T19:00:58+00:00",
-  "fonte:Insider": "2027-01-01T19:00:59+00:00",
-  "fonte:Libertas": "2027-01-01T19:01:01+00:00",
-  "fonte:Google News": "2027-01-01T19:01:02+00:00",
+  "fonte:San Marino RTV": "2027-01-01T20:01:06+00:00",
+  "fonte:GiornaleSM": "2027-01-01T20:01:06+00:00",
+  "fonte:Insider": "2027-01-01T20:01:07+00:00",
+  "fonte:Libertas": "2027-01-01T20:01:08+00:00",
+  "fonte:Google News": "2027-01-01T20:01:10+00:00",
   "fonte:Consiglio Grande e Generale": "2027-01-01T17:01:11+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T22:01:18+00:00"
  },
@@ -122,7 +122,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-01T19:02:01+00:00",
+   "quando": "2027-01-01T20:01:34+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -136,7 +136,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 24
+   "Ordinanze Affari Interni": 25
   }
  },
  "visti": {
@@ -3955,6 +3955,7 @@
   "t:polo della moda santi lo stato paga ma chi rimborsa": "2026-11-26",
   "t:polo della moda santi rete incalza il governo il capitale del finanziamento viene effettivamente rimborsato": "2026-11-26",
   "t:polo e id cross da volkswagen reggini elettriche senza monofase": "2026-12-07",
+  "t:pompei petardo gli esplode tra le mani muore un 28enne": "2027-01-01",
   "t:ponte dell immacolata a santarcangelo uffici comunali chiusi lunedi 7 dicembre e modifiche al traffico domenica per il mercatino di natale": "2026-12-04",
   "t:ponte dell immacolata buone prospettive per gli hotel e tanti visitatori a san marino": "2026-12-06",
   "t:ponte dell immacolata il natale delle meraviglie attrae turisti e sammarinesi": "2026-12-08",
@@ -7465,6 +7466,7 @@
   "u:https://giornalesm.com/polizia-di-stato-uno-spot-per-augurare-buone-feste-ma-con-un-protagonista-speciale/": "2026-12-24",
   "u:https://giornalesm.com/polizia-locale-di-fano-dotata-di-bodycam-etilometri-e-metal-detector-entro-fine-anno/": "2026-12-15",
   "u:https://giornalesm.com/polo-e-id-cross-da-volkswagen-reggini-elettriche-senza-monofase/": "2026-12-07",
+  "u:https://giornalesm.com/pompei-petardo-gli-esplode-tra-le-mani-muore-un-28enne/": "2027-01-01",
   "u:https://giornalesm.com/ponte-dellimmacolata-a-santarcangelo-uffici-comunali-chiusi-lunedi-7-dicembre-e-modifiche-al-traffico-domenica-per-il-mercatino-di-natale/": "2026-12-04",
   "u:https://giornalesm.com/ponte-dellimmacolata-sicuro-a-riccione-bilancio-della-polizia-locale-controllati-150-veicoli-quattro-patenti-ritirate-e-una-denuncia-per-porto-abusivo-di-armi/": "2026-12-09",
   "u:https://giornalesm.com/porto-corsini-informazioni-sul-cedimento-di-una-parte-dellimpalcato-del-ponte-su-via-canale-magni/": "2026-12-04",
