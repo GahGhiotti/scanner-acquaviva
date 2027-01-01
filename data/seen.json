@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-31T20:01:54+00:00",
-  "fonte:San Marino RTV": "2027-01-01T11:23:00+00:00",
-  "fonte:GiornaleSM": "2027-01-01T11:23:00+00:00",
-  "fonte:Insider": "2027-01-01T11:23:01+00:00",
-  "fonte:Libertas": "2027-01-01T11:23:03+00:00",
-  "fonte:Google News": "2027-01-01T11:23:04+00:00",
+  "fonte:San Marino RTV": "2027-01-01T12:01:33+00:00",
+  "fonte:GiornaleSM": "2027-01-01T12:01:33+00:00",
+  "fonte:Insider": "2027-01-01T12:01:34+00:00",
+  "fonte:Libertas": "2027-01-01T12:01:34+00:00",
+  "fonte:Google News": "2027-01-01T12:01:36+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-31T20:01:54+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T22:01:18+00:00"
  },
@@ -122,7 +122,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-01T11:24:11+00:00",
+   "quando": "2027-01-01T12:02:44+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -136,7 +136,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 15
+   "Ordinanze Affari Interni": 16
   }
  },
  "visti": {
@@ -444,6 +444,7 @@
   "t:anche quest anno torna la carovana dei babbi natale alla guida delle loro vespe multicolore": "2026-12-24",
   "t:anci 2027 rimini ospitera la 44a assemblea nazionale taini una grande opportunita per rimini e la nostra provincia": "2026-11-30",
   "t:ancona coppia di giovani donne picchiata e colpita con spray urticante in via fano caccia agli aggressori nel quartiere grazie": "2026-11-24",
+  "t:ancona scontro nella notte di capodanno tra una volante della polizia e un auto della vigilanza privata due agenti in ospedale": "2027-01-01",
   "t:ancora sulle provviste d acqua dopo il comunicato di libera": "2026-11-23",
   "t:andrea arpili da rimini fino al manchester city passando da san marino": "2026-12-09",
   "t:andrea gjoni mi dovevo far perdonare l errore di domenica scorsa spero di esserci riuscito": "2026-12-10",
@@ -5453,6 +5454,7 @@
   "t:san marino piange bruno bernabei l uomo che uni costa ed entroterra": "2026-12-07",
   "t:san marino piccione trovato morto sulle scale l apas gli hanno sparato": "2026-11-22",
   "t:san marino piccolo tamponamento prima della rotatoria per acquaviva le foto": "2026-11-23",
+  "t:san marino pier paolo poire e il nuovo comandante temporaneo della polizia civile succede a werter selva": "2027-01-01",
   "t:san marino piu soldi in cassa e protezioni anti imprevisti per le banche bcsm riscrive le regole": "2026-11-28",
   "t:san marino polemica politica sui 120mila euro stanziati per la festa dedicata ad andrea kimi antonelli": "2026-12-07",
   "t:san marino politica san marino nicola renzi chiede scusa per il disastro adesso sm ma non ci crede nemmeno lui e lo fa capire": "2026-11-26",
@@ -6268,6 +6270,7 @@
   "t:truffa del finto gendarme a san marino minorenne ingannata e derubata dei gioielli di casa": "2026-11-20",
   "t:truffa delle caldaie da 110mila euro sammarinese condannato": "2026-11-27",
   "t:truffa delle ricariche smac a san marino la guardia di rocca intercetta a domagnano due 68enni marchigiani e sequestra 16 carte": "2026-12-09",
+  "t:truffe del finto carabiniere agli anziani in sei regioni arrestato un 56enne con bottino da 450mila euro": "2027-01-01",
   "t:truffe sui biglietti dei concerti denunce anche da san marino nei guai 30enne barese": "2026-11-20",
   "t:truffe telefoniche tra imola e medicina raffica di chiamate a 13 residenti nessuno cade nella trappola grazie alla prevenzione": "2026-12-29",
   "t:trump attacca gli immigrati alla cerimonia dell fbi": "2026-12-12",
@@ -6344,6 +6347,7 @@
   "t:ultimora bilancio carisp da 534milioni tutti assolti gli ex membri del cda": "2026-11-24",
   "t:umberto orsini al teatro galli con prima del temporale tre serate dal 15 dicembre": "2026-12-14",
   "t:umbria e san marino green fest l unione fa le idee": "2026-11-24",
+  "t:un 43enne riminese ha danneggiato una decina di auto a marebello la vigilia di capodanno e ha aggredito i poliziotti intervenuti trasportato in codice rosso all infermi": "2027-01-01",
   "t:un anno di governo cosa cambia a san marino nel 2027": "2026-12-29",
   "t:un anno di governo dieci segreterie al lavoro il 2027 sara l anno delle riforme da realizzare": "2026-12-29",
   "t:un anno di governo il lavoro delle dieci segreterie di stato e le priorita per il 2027": "2026-12-29",
@@ -6683,6 +6687,7 @@
   "u:https://giornalesm.com/an-marino-il-pdcs-promuove-il-bilancio-2027-e-chiede-fondi-su-casa-ed-energia/": "2026-11-24",
   "u:https://giornalesm.com/anci-2027-rimini-ospitera-la-44a-assemblea-nazionale-taini-una-grande-opportunita-per-rimini-e-la-nostra-provincia/": "2026-11-30",
   "u:https://giornalesm.com/ancona-coppia-di-giovani-donne-picchiata-e-colpita-con-spray-urticante-in-via-fano-caccia-agli-aggressori-nel-quartiere-grazie/": "2026-11-24",
+  "u:https://giornalesm.com/ancona-scontro-nella-notte-di-capodanno-tra-una-volante-della-polizia-e-unauto-della-vigilanza-privata-due-agenti-in-ospedale/": "2027-01-01",
   "u:https://giornalesm.com/apas-denuncia-una-battuta-di-caccia-vicino-al-canile-di-san-marino/": "2026-12-09",
   "u:https://giornalesm.com/apas-san-marino-capodanno-senza-botti-il-rispetto-e-la-solidarieta-siano-il-vero-modo-di-festeggiare/": "2026-12-28",
   "u:https://giornalesm.com/approvato-il-bilancio-2027-il-pdcs-un-passo-responsabile-per-conti-in-ordine-famiglie-lavoro-ed-europa/": "2026-12-22",
@@ -8154,6 +8159,7 @@
   "u:https://giornalesm.com/san-marino-pensioni-verso-la-rivalutazione-nel-2027-limpegno-del-governo-alle-federazioni-pensionati/": "2026-12-22",
   "u:https://giornalesm.com/san-marino-periodico-cuore-vita-dicembre-2025-pagina-3-saluto-del-presidente-dr-sanzio-castelli/": "2026-12-10",
   "u:https://giornalesm.com/san-marino-pesca-al-via-le-qualificazioni-per-la-squadra-che-partecipera-al-2-trofeo-dei-laghi-fuori-fiera-pescare-show/": "2026-12-09",
+  "u:https://giornalesm.com/san-marino-pier-paolo-poire-e-il-nuovo-comandante-temporaneo-della-polizia-civile-succede-a-werter-selva/": "2027-01-01",
   "u:https://giornalesm.com/san-marino-piu-soldi-in-cassa-e-protezioni-anti-imprevisti-per-le-banche-bcsm-riscrive-le-regole/": "2026-11-28",
   "u:https://giornalesm.com/san-marino-polemica-politica-sui-120mila-euro-stanziati-per-la-festa-dedicata-ad-andrea-kimi-antonelli/": "2026-12-07",
   "u:https://giornalesm.com/san-marino-politica-san-marino-nicola-renzi-chiede-scusa-per-il-disastro-adesso-sm-ma-non-ci-crede-nemmeno-lui-e-lo-fa-capire/": "2026-11-26",
@@ -8421,6 +8427,7 @@
   "u:https://giornalesm.com/truffa-del-finto-carabiniere-a-forli-arrestato-un-giovane-e-recuperata-refurtiva-da-5-300-euro/": "2026-12-22",
   "u:https://giornalesm.com/truffa-del-finto-carabiniere-e-frodi-informatiche-a-loiano-la-lezione-dellarma-per-riconoscere-i-raggiri/": "2026-12-23",
   "u:https://giornalesm.com/truffa-delle-ricariche-smac-a-san-marino-la-guardia-di-rocca-intercetta-a-domagnano-due-68enni-marchigiani-e-sequestra-16-carte/": "2026-12-09",
+  "u:https://giornalesm.com/truffe-del-finto-carabiniere-agli-anziani-in-sei-regioni-arrestato-un-56enne-con-bottino-da-450mila-euro/": "2027-01-01",
   "u:https://giornalesm.com/truffe-telefoniche-tra-imola-e-medicina-raffica-di-chiamate-a-13-residenti-nessuno-cade-nella-trappola-grazie-alla-prevenzione/": "2026-12-29",
   "u:https://giornalesm.com/tuo-figlio-ha-causato-un-incidente-porta-i-contanti-davanti-alla-chiesa-il-raggiro-sventato-a-pochi-giorni-dal-natale-nel-bolognese/": "2026-12-17",
   "u:https://giornalesm.com/turismo-e-impatto-economico-rimini-nella-top-five-ditalia-accanto-alle-grandi-citta-darte-unica-realta-romagnola-tra-le-prime-dieci/": "2026-12-11",
@@ -8428,6 +8435,7 @@
   "u:https://giornalesm.com/uefa-share-a-san-marino-il-focus-sul-grassroots-disability-football-2/": "2026-12-14",
   "u:https://giornalesm.com/ultima-replica-sammarinese-per-la-famiglia-al-7-cielo-a-borgo-maggiore/": "2026-12-23",
   "u:https://giornalesm.com/ultimora-rimini-rapina-a-mano-armata-alla-farmacia-grotta-rossa-svuota-la-cassa-e-fugge/": "2026-12-28",
+  "u:https://giornalesm.com/un-43enne-riminese-ha-danneggiato-una-decina-di-auto-a-marebello-la-vigilia-di-capodanno-e-ha-aggredito-i-poliziotti-intervenuti-trasportato-in-codice-rosso-allinfermi/": "2027-01-01",
   "u:https://giornalesm.com/un-fine-settimana-da-incorniciare-per-i-pongisti-della-juvenes-dogana-san-marino/": "2026-12-14",
   "u:https://giornalesm.com/un-front-office-dellarma-sotto-casa-debutta-alla-bolognina-la-stazione-mobile-del-comando-provinciale-di-bologna/": "2026-12-23",
   "u:https://giornalesm.com/un-imprenditore-italiano-di-61-anni-e-rimasto-ferito-in-un-incidente-sul-lavoro-con-un-muletto-in-unarea-commerciale-a-funo-di-argelato/": "2026-12-10",
