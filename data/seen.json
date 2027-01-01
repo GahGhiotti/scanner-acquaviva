@@ -2,11 +2,11 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2026-12-31T20:01:54+00:00",
-  "fonte:San Marino RTV": "2027-01-01T05:01:32+00:00",
-  "fonte:GiornaleSM": "2027-01-01T05:01:32+00:00",
-  "fonte:Insider": "2027-01-01T05:01:34+00:00",
-  "fonte:Libertas": "2027-01-01T05:01:35+00:00",
-  "fonte:Google News": "2027-01-01T05:01:36+00:00",
+  "fonte:San Marino RTV": "2027-01-01T06:00:59+00:00",
+  "fonte:GiornaleSM": "2027-01-01T06:00:59+00:00",
+  "fonte:Insider": "2027-01-01T06:01:00+00:00",
+  "fonte:Libertas": "2027-01-01T06:01:01+00:00",
+  "fonte:Google News": "2027-01-01T06:01:02+00:00",
   "fonte:Consiglio Grande e Generale": "2026-12-31T20:01:54+00:00",
   "fonte:Ordinanze Affari Interni": "2026-12-31T22:01:18+00:00"
  },
@@ -137,7 +137,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-01T05:02:43+00:00",
+   "quando": "2027-01-01T06:01:26+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -151,7 +151,7 @@
    "errore": ""
   },
   "fonti_ko": {
-   "Ordinanze Affari Interni": 8
+   "Ordinanze Affari Interni": 9
   }
  },
  "visti": {
@@ -865,6 +865,7 @@
   "t:calciomercato virtus vicina a nunzella amati prosegue a domagnano il faetano sceglie il ds e la libertas pesca un nazionale": "2026-11-21",
   "t:caldaie e condizionatori ordinati in eccesso truffa da 110mila euro condannato un sammarinese": "2026-11-27",
   "t:calderara di reno italiana 44enne allontanata per maltrattamenti": "2026-12-11",
+  "t:calendario completo coppa delle regioni uefa 2025": "2027-01-01",
   "t:calendario virtus dilettanti campionato sanmarinese san marino": "2026-11-20",
   "t:cambio al vertice di osla irish de biagi prende il posto di luigi tontini": "2026-11-22",
   "t:camion perde un blocco di cemento in mezzo a una rotonda a cesena": "2026-12-15",
@@ -10303,6 +10304,7 @@
   "u:https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXB1OVZybEdpOXNGaEp6VnN3VU1JWnc4QWtmZ1FqWTRCeldMTk5IQlhWVVd0YTY1Wm5FbC1WRl9MVmNXeE43WHRoOC1aZ2MxRFRKMF8xaWVPYVVGbzU2d1JyTHh4dVM3RUJmRnBPVlJoeV9ZUlh3alY5b3ZyUXhwZDNrcmZZaTRtN1EySHlXMFVpV09ua1V4T2lnaTM2WjYyYzExcGtaX2ltdmNpYXgxOHpTR1lkcmRkSUFmalVOaw?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMivwFBVV95cUxORVpQZVFZYUN6WnVmNnBDcUVkZU5CWGo2WUJYaW1FemVWOVAyMGJ5eU1UZjI3Mmlqdl8zeUhQZzJVbGMteFdkT2ZYX2JBaEZuN2RoMldFQzNfVkFIeWdMVEE3dFlkOWZXOHEzQVJfYWZNaEo5NWppMm45dERGbDlGTF9qWTd6ZU8tLWIxSEtsN0xIMGY0THRjang0N1J5b1ZXWV9iUHh0VlFwUVNvU0hxem5wMkZCUmZEU1RSQS1sUQ?oc=5": "2026-11-26",
   "u:https://news.google.com/rss/articles/CBMivwFBVV95cUxOZEV1Y1JlU3YwanZFbm41aWM3dU5OUTZkRmd6M244NHV4eEdEV0JsOUlmRExlYUtuRTRCN3JRMGJaWVJNTmdSU2ZSSmdWLXYwREROd0pXT1V1TXk1dE5XMFhDYlczLU5wSU40T0JzcmlJcGt4TFZZNUR6THFtSXNha21keXhHV0Z6QmVjS3BETEQ0ci1XX21FS1Zsak9SV0tJMWs3bzl5UlRkOV9TZXI4NVQwRXRzaVhQWDRrUzVvZ9IBwwFBVV95cUxPWnNoanlzMHRLYURSQmVYczVVbDFTeHBRSzJnMmZBRDBvV3dYWDZYc2t3Z05UQjJrRmtqSzBTMzgwQ242cEt2NWxRTkgzYVdQX2hzWDQ2cGI0TUx5UzlsbGhpbjBMcU5hLU5PN0pWVjRCQzcyamJuZTJxSjhOSmhJT28zNWtwMmRESUgzNV9LbEgySVhOSG1CeVZ2MHRqOXE0bV9ibU50bktwN2w5b3NjQkZXWVNGSDY0SDdYTXZoSGJxUkU?oc=5": "2026-12-04",
+  "u:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVk00N01ncHp2dXpVdzh2TzB0NnJ1ZGhkMWNsNVNGN0FSTV9OWFh6NXlkaE9fQXVSbTZHMUd0bjFWQ1ZGVnA0bXU4MGlFSl9wQUxVVWtPclBmbV9IS3QzZ1gyb2FIUUdLTmdacDYwMDBmaGJhQ2pHSk5rQnktUUVNTVZSU1NSRmxxZUNQQVFFd211TzJhdjhyeDBHWHgzajhENDdlRGg5Skluakpkc3hkOHhaUkRYVUxMNGYwTmpVZks?oc=5": "2027-01-01",
   "u:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbFZTbExTWldoWnZ4Nm5aV3dVQjBvWnRGTWFNVHRkMTdvUkIxSG8tN2FoLVVGX1JRcmVhblhiNFgxSXVMNXI2S1RtY1dHQnk4c0lMOFZ6VTFLd1VkYlUyYzhnNXFvTkpKd05KQTRpNUxLMmRZR2JOdUVnc05PaG82VlJ5OWZEbUJzS1UtMHdhdlUwa0R6MUVtZUQ1eHluV3FMZlZaeElQd09PMm9TclRuUVh6QXpRYWZmQ09hM0RobVI?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd3JKX1R6cHAySVlITVBjaDRHSUxQRUVpS2VPYzM2SWtGYWhNeGlWT2N5aFBFMlYwT3A0SUxsVVBYdnUyTFZfSEI2cDZTTW9rLVJncGZmRjhhSzl3eks2UFBVY2J6ZjFCOXJhSHREOV94QlU0c3hVNVl0NFdydm0xdUcyNmlCSS1iYWVKOXhqdjJqOW9QR19rWW0xS3M2a1FmOEhHdzZxVzFuRkxYSXk2bnUxWV9vRnZYcHVDbHhMSFk?oc=5": "2026-11-20",
   "u:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTRXNzVVOEd4OS1WUHloaUl1dEJqRndvbDB3VEhhSkY5VmtyTG9MWjJoMGtkSEhtUGVpMDVJZjNrUmI4WDNFVTh6dTBtZ05oa1dhZHg3WmYxUmV2LW90SVhIOWplT2NmV05vRVlZOW5KSWN0d3hPMW5XV2IwdHM1VkRHNUxqNnFHRVZ1ZHItWlkyaTBLbndSTk9wYkZpbHBlekFjdWRXMXFpZ3JnZG5qXzhTczJ6blBhM2x3YWg4d08?oc=5": "2026-11-20",
