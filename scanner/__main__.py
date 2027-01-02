@@ -234,7 +234,7 @@ def avviso_doppione(sospetto: dict) -> str:
 
 FONTI_IN_ERRORE: dict[str, str] = {}
 GIRI_PRIMA_DI_AVVISARE = 3  # una fonte che non risponde per 3 giri di fila (3 ore)
-RIPETI_OGNI_ORE = 6  # se la fonte resta giù, promemoria ogni 6 ore
+RIPETI_OGNI_ORE = 24  # stesso errore già segnalato: promemoria ogni 24 ore
 
 
 def spiega_errore_rete(errore: str) -> str:
@@ -276,20 +276,35 @@ def spiega_errore_telegram(errore: str) -> str:
     return f"Telegram non risponde come dovrebbe ({errore[:120]})."
 
 
-def controlla_fonti(memoria: Memoria, cfg: dict | None = None) -> list[str]:
-    """Conta da quanti giri di fila ogni fonte è in errore; avvisa dopo 3 giri."""
+def controlla_fonti(memoria: Memoria, cfg: dict | None = None, adesso: datetime | None = None) -> list[str]:
+    """Conta da quanti giri di fila ogni fonte è in errore e decide se avvisare.
+
+    Si avvisa quando la fonte supera la soglia (3 ore, o quella della fonte nel config).
+    Poi: se l'errore è lo stesso già segnalato, un promemoria ogni 24 ore;
+    se l'errore cambia, un avviso subito."""
+    adesso = adesso or datetime.now(timezone.utc)
     ko = memoria.diagnostica.setdefault("fonti_ko", {})
+    avvisi = memoria.diagnostica.setdefault("avvisi_fonti", {})
     for nome in list(ko):
         if nome not in FONTI_IN_ERRORE:
             del ko[nome]  # tornata a funzionare
+            avvisi.pop(nome, None)
     problemi = []
     for nome, errore in FONTI_IN_ERRORE.items():
         ko[nome] = ko.get(nome, 0) + 1
         limite = next((f.get("avviso_dopo_ore") for f in (cfg or {}).get("fonti", []) if f.get("nome") == nome), None)
-        soglia = limite or GIRI_PRIMA_DI_AVVISARE
-        # Avviso quando si supera la soglia, poi un promemoria ogni 6 ore (non ogni ora).
-        if ko[nome] >= soglia and (ko[nome] - soglia) % RIPETI_OGNI_ORE == 0:
-            problemi.append(f"la fonte «{nome}» non risponde da {ko[nome]} ore ({errore}).")
+        if ko[nome] < (limite or GIRI_PRIMA_DI_AVVISARE):
+            continue
+        prec = avvisi.get(nome)
+        if prec and prec.get("errore") == errore:
+            try:
+                passate = (adesso - datetime.fromisoformat(prec["quando"])).total_seconds() / 3600
+            except (KeyError, ValueError):
+                passate = RIPETI_OGNI_ORE
+            if passate < RIPETI_OGNI_ORE - 0.5:  # mezz'ora di margine sugli orari dei giri
+                continue
+        avvisi[nome] = {"errore": errore, "quando": adesso.isoformat(timespec="seconds")}
+        problemi.append(f"la fonte «{nome}» non risponde da {ko[nome]} ore ({errore}).")
     return problemi
 
 

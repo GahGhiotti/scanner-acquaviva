@@ -64,19 +64,44 @@ def test_errore_rete_in_italiano():
 
 
 def test_limite_per_fonte():
+    from datetime import datetime, timedelta, timezone
     m = M()
+    t = datetime(2027, 1, 2, 0, 0, tzinfo=timezone.utc)
     FONTI_IN_ERRORE.clear()
     FONTI_IN_ERRORE["Ordinanze Affari Interni"] = "tempo scaduto"
     cfg = {"fonti": [{"nome": "Ordinanze Affari Interni", "avviso_dopo_ore": 12}]}
+    ore = 0
+    def giro():
+        nonlocal ore
+        ore += 1
+        return controlla_fonti(m, cfg, t + timedelta(hours=ore))
     for _ in range(11):
-        assert controlla_fonti(m, cfg) == []
-    assert controlla_fonti(m, cfg)          # ora 12: avviso
-    for _ in range(5):
-        assert controlla_fonti(m, cfg) == []  # ore 13-17: silenzio
-    assert controlla_fonti(m, cfg)          # ora 18: promemoria
+        assert giro() == []
+    assert giro()                      # ora 12: primo avviso
+    for _ in range(23):
+        assert giro() == []            # stesso errore: silenzio per 24 ore
+    assert giro()                      # ora 36: promemoria
+    FONTI_IN_ERRORE["Ordinanze Affari Interni"] = "il sito ha un guasto interno"
+    assert giro()                      # errore diverso: avviso subito
     FONTI_IN_ERRORE.clear()
+    assert giro() == [] and m.diagnostica["avvisi_fonti"] == {}
 
 
+def test_ordinanze_anno_nuovo_non_ancora_pubblicato(monkeypatch):
+    import requests
+    from scanner import fonti as F
+
+    class R:
+        def __init__(self, url, code):
+            self.url, self.status_code, self.text = url, code, '<a href="Ordinanza1.pdf" aria-label="Ordinanza n.1-2026">x</a>'
+
+    def finto(url):
+        if "2027" in url:
+            e = requests.HTTPError("404"); e.response = R(url, 404); raise e
+        return R(url, 200)
+    monkeypatch.setattr(F, "scarica", finto)
+    arts = F.leggi_ordinanze({"nome": "Ordinanze Affari Interni"}, 2027)
+    assert len(arts) == 1 and "2026" in arts[0].url or "Ordinanza1" in arts[0].url
 def test_pulsanti_link(monkeypatch):
     import scanner.__main__ as S
     from scanner.telegram import tastiera
@@ -99,18 +124,3 @@ def test_pulsanti_link(monkeypatch):
     assert "deleteMessage" in chiamate
 
 
-def test_ordinanze_anno_nuovo_non_ancora_pubblicato(monkeypatch):
-    import requests
-    from scanner import fonti as F
-
-    class R:
-        def __init__(self, url, code):
-            self.url, self.status_code, self.text = url, code, '<a href="Ordinanza1.pdf" aria-label="Ordinanza n.1-2026">x</a>'
-
-    def finto(url):
-        if "2027" in url:
-            e = requests.HTTPError("404"); e.response = R(url, 404); raise e
-        return R(url, 200)
-    monkeypatch.setattr(F, "scarica", finto)
-    arts = F.leggi_ordinanze({"nome": "Ordinanze Affari Interni"}, 2027)
-    assert len(arts) == 1 and "2026" in arts[0].url or "Ordinanza1" in arts[0].url
