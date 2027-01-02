@@ -2,15 +2,31 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2027-01-02T13:06:24+00:00",
-  "fonte:San Marino RTV": "2027-01-02T18:00:55+00:00",
-  "fonte:GiornaleSM": "2027-01-02T18:00:55+00:00",
-  "fonte:Insider": "2027-01-02T18:00:57+00:00",
-  "fonte:Libertas": "2027-01-02T18:00:58+00:00",
-  "fonte:Google News": "2027-01-02T18:00:59+00:00",
+  "fonte:San Marino RTV": "2027-01-02T19:01:16+00:00",
+  "fonte:GiornaleSM": "2027-01-02T19:01:16+00:00",
+  "fonte:Insider": "2027-01-02T19:01:17+00:00",
+  "fonte:Libertas": "2027-01-02T19:01:19+00:00",
+  "fonte:Google News": "2027-01-02T19:01:20+00:00",
   "fonte:Consiglio Grande e Generale": "2027-01-02T13:06:24+00:00",
-  "fonte:Ordinanze Affari Interni": "2027-01-02T17:01:06+00:00"
+  "fonte:Ordinanze Affari Interni": "2027-01-02T19:01:24+00:00"
  },
- "pubblicati": [],
+ "pubblicati": [
+  {
+   "id": 101,
+   "data": "2027-01-02T19:01:30+00:00",
+   "articoli": [
+    {
+     "titolo": "Il maltempo: dopo il vento sferzante arriva la neve",
+     "url": "https://www.sanmarinortv.sm/news/attualita-c4/il-maltempo-dopo-il-vento-sferzante-arriva-la-neve-a300489",
+     "fonte": "San Marino RTV",
+     "nome_fonte_config": "San Marino RTV",
+     "parola": "gualdicciolo",
+     "etichette": "Attualità Molteplici gli interventi della Polizia Civile e della Protezione Civile. A Casole le raffiche hanno spostato la tensostruttura che ospita le Tombole di Natale, trascinando con sé pedane e tabellone",
+     "corpo": "Il vento sferza il Titano e lascia dietro di sé danni e disagi . Allerta gialla e circa 15 interventi della Polizia Civile soprattutto per alberi abbattuti e rami caduti . L'entrata di un'abitazione era stata ostruita ed è stata liberata. A Casole le raffiche hanno spostato la tensostruttura che ospita le Tombole di Natale, trascinando con sé pedane e tabellone. Per ragioni di sicurezza le attività sono sospese, con un sopralluogo  per valutare i danni. Segnalazioni anche in strada La Venezia, a Gualdicciolo, in piazza a Murata e al Campo del Fiume, a Faetano .  Come anticipato dall'allerta meteo, dalla serata di ieri un forte vento sud-occidentale sta interessando la Romagna, soprattutto le zone a ridosso dell'Appennino. Sul Titano le raffiche più intense sono state registrate a Chiesanuova : la centralina Fontescara ha segnato un picco di 114 chilometri orari intorno alle 4 del mattino. Sui rilievi appenninici, a Pennabilli, si sono raggiunti i 134 chilometri orari. Il libeccio ha inoltre fatto salire sensibilmente le temperature: alle 7 si registravano oltre 9 gradi a San Marino Città, 14 a Serravalle e 16 sulla spiaggia di Rimini. Il peggioramento proseguirà nella giornata di domani. Sul Titano è stata emessa un' allerta arancione per neve e gialla per vento e criticità idraulica e idrogeologica . Anche in Emilia-Romagna è allerta arancione per le nevicate sulla collina e montagna romagnola e per l'innalzamento dei livelli dei fiumi nel Bolognese, Modenese e Reggiano. Dun"
+    }
+   ]
+  }
+ ],
  "in_attesa": [],
  "valutare_in_attesa": [],
  "valutare_pendenti": {
@@ -86,41 +102,29 @@
    "inviato": "2027-01-02T10:01:12+00:00",
    "link": true,
    "scartata": true
-  },
-  "54679c833a9e": {
-   "titolo": "Il maltempo: dopo il vento sferzante arriva la neve",
-   "url": "https://www.sanmarinortv.sm/news/attualita-c4/il-maltempo-dopo-il-vento-sferzante-arriva-la-neve-a300489",
-   "fonte": "San Marino RTV",
-   "nome_fonte_config": "San Marino RTV",
-   "parola": "gualdicciolo",
-   "etichette": "Attualità Molteplici gli interventi della Polizia Civile e della Protezione Civile. A Casole le raffiche hanno spostato la tensostruttura che ospita le Tombole di Natale, trascinando con sé pedane e tabellone",
-   "corpo": "Il vento sferza il Titano e lascia dietro di sé danni e disagi . Allerta gialla e circa 15 interventi della Polizia Civile soprattutto per alberi abbattuti e rami caduti . L'entrata di un'abitazione era stata ostruita ed è stata liberata. A Casole le raffiche hanno spostato la tensostruttura che ospita le Tombole di Natale, trascinando con sé pedane e tabellone. Per ragioni di sicurezza le attività sono sospese, con un sopralluogo  per valutare i danni. Segnalazioni anche in strada La Venezia, a Gualdicciolo, in piazza a Murata e al Campo del Fiume, a Faetano .  Come anticipato dall'allerta meteo, dalla serata di ieri un forte vento sud-occidentale sta interessando la Romagna, soprattutto le zone a ridosso dell'Appennino. Sul Titano le raffiche più intense sono state registrate a Chiesanuova : la centralina Fontescara ha segnato un picco di 114 chilometri orari intorno alle 4 del mattino. Sui rilievi appenninici, a Pennabilli, si sono raggiunti i 134 chilometri orari. Il libeccio ha inoltre fatto salire sensibilmente le temperature: alle 7 si registravano oltre 9 gradi a San Marino Città, 14 a Serravalle e 16 sulla spiaggia di Rimini. Il peggioramento proseguirà nella giornata di domani. Sul Titano è stata emessa un' allerta arancione per neve e gialla per vento e criticità idraulica e idrogeologica . Anche in Emilia-Romagna è allerta arancione per le nevicate sulla collina e montagna romagnola e per l'innalzamento dei livelli dei fiumi nel Bolognese, Modenese e Reggiano. Dun",
-   "estratto": "…alluogo per valutare i danni segnalazioni anche in strada la venezia a gualdicciolo in piazza a murata e al campo del fiume a faetano come anticipato da…",
-   "volte": 1,
-   "msg_id": 139,
-   "inviato": "2027-01-02T18:01:54+00:00",
-   "link": true
   }
  },
- "ultimo_update": 46534525,
+ "ultimo_update": 46534526,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-02T18:02:15+00:00",
+   "quando": "2027-01-02T19:01:29+00:00",
    "webhook": "",
-   "in_coda_prima": 0,
+   "in_coda_prima": 1,
    "in_coda": 0,
    "tipi_permessi": [
     "message",
     "callback_query"
    ],
-   "aggiornamenti": 0,
-   "tipi": [],
-   "messaggi": [],
+   "aggiornamenti": 1,
+   "tipi": [
+    "message"
+   ],
+   "messaggi": [
+    "/start pub_54679c833a9e"
+   ],
    "errore": ""
   },
-  "fonti_ko": {
-   "Ordinanze Affari Interni": 1
-  },
+  "fonti_ko": {},
   "avvisi_fonti": {}
  },
  "visti": {
@@ -1321,6 +1325,7 @@
   "t:corrida di san silvestro oltre 400 podisti al via vincono ginosa e camporesi": "2027-01-01",
   "t:corsa dei babbi natale sabato nel centro storico di san marino": "2026-12-11",
   "t:corsa scudetto virtus col calendario peggiore tre fiori e tre penne sognano": "2026-11-21",
+  "t:corso di formazione per oss iscrizioni aperte": "2027-01-02",
   "t:corso di formazione per scalpellini e restauratori della pietra open day a gualdicciolo": "2026-11-22",
   "t:corso per operatore socio sanitario lezioni al via il 1 marzo 2027": "2026-12-31",
   "t:corso per operatori socio sanitari 30 posti a san marino": "2026-12-31",
@@ -3057,6 +3062,7 @@
   "t:maltempo in emilia romagna piogge intense raffiche di vento e neve in collina": "2027-01-01",
   "t:maltempo negli stati uniti oltre 260mila persone senza corrente caos negli aeroporti": "2026-11-29",
   "t:maltempo nel bolognese massima attenzione alla viabilita potenziati i controlli dei carabinieri dopo l allerta della protezione civile": "2026-12-21",
+  "t:maltempo oltre 150 interventi nelle marche strade chiuse nel pesarese": "2027-01-02",
   "t:maltempo piogge e neve sull italia nuova perturbazione in arrivo nel weekend": "2026-12-18",
   "t:maltempo tra rimini e san marino pioggia vento forte e rischio frane": "2026-12-20",
   "t:maltrattamenti e minacce di morte nel bolognese arrestato in flagranza un 59enne dopo l irruzione in casa": "2026-12-29",
@@ -6403,6 +6409,7 @@
   "t:trump chiude il g20 di miami e annuncia un confronto con xi sull ia": "2026-12-17",
   "t:trump concede la grazia o riduce la pena a 63 persone": "2026-12-05",
   "t:trump dopo l iran cresce la tensione con cuba ipotesi di un intervento militare": "2026-12-27",
+  "t:trump e eisenkot la guida suprema khamenei e morto": "2027-01-02",
   "t:trump e xi a cena al g20 di doral sul tavolo dazi e intelligenza artificiale": "2026-12-17",
   "t:trump e xi accordo sul controllo umano dell ia nelle decisioni militari": "2026-11-21",
   "t:trump gli auguri del ringraziamento diventano un attacco a immigrati e oppositori": "2026-11-28",
@@ -11659,6 +11666,7 @@
   "u:https://www.sanmarinortv.sm/news/attualita-c4/consegnato-alla-caritas-il-ricavato-del-calendario-vocazioni-di-checco-guidi-a299905": "2026-12-15",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/contrattazione-collettiva-e-rappresentativita-primo-incontro-con-le-parti-sociali-dopo-il-rinnovo-del-comitato-dei-garanti-a299946": "2026-12-16",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/cooperazione-culturale-e-artistica-san-marino-e-ouro-preto-unite-da-un-memorandum-d-intesa-a298610": "2026-11-20",
+  "u:https://www.sanmarinortv.sm/news/attualita-c4/corso-di-formazione-per-oss-iscrizioni-aperte-a300491": "2027-01-02",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/cucina-italiana-una-serata-per-celebrare-territori-e-filiere-d-eccellenza-a298888": "2026-11-22",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/da-segreteria-e-aass-iniziative-poco-sostenibili-a299297": "2026-12-01",
   "u:https://www.sanmarinortv.sm/news/attualita-c4/dall-inclusione-lavorativa-all-emergenza-casa-i-sindacati-tracciano-la-rotta-per-il-2027-a300348": "2026-12-28",
@@ -12561,6 +12569,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/legge-sul-clima-obiettivo-neutralita-carbonica-entro-il-2050-a299359": "2026-12-02",
   "u:https://www.sanmarinortv.sm/news/italia-c7/lupo-tra-le-case-a-montefiore-conca-l-opposizione-il-comune-si-attivi-subito-video-a299744": "2026-12-12",
   "u:https://www.sanmarinortv.sm/news/italia-c7/magica-gilly-a-domenica-in-stupisce-il-mago-silvan-a300356": "2026-12-28",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/maltempo-oltre-150-interventi-nelle-marche-strade-chiuse-nel-pesarese-a300494": "2027-01-02",
   "u:https://www.sanmarinortv.sm/news/italia-c7/manovra-di-bilancio-senza-discussione-ma-c-e-spazio-per-le-mancette-a300332": "2026-12-28",
   "u:https://www.sanmarinortv.sm/news/italia-c7/manovra-via-libera-in-commissione-da-quota-64-al-condono-ecco-le-misure-a300063": "2026-12-19",
   "u:https://www.sanmarinortv.sm/news/italia-c7/matteo-renzi-non-diro-mai-che-meloni-e-fascista-piuttosto-e-un-governo-di-sfascisti-a299718": "2026-12-11",
@@ -12695,6 +12704,7 @@
   "u:https://www.sanmarinortv.sm/news/mondo-c8/spagna-al-voto-affluenza-record-alle-18-ha-votato-il-68-13-15-punti-in-piu-rispetto-al-2023-a299176": "2026-11-29",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/tensioni-usa-cuba-diaz-canel-ne-resa-ne-sorpresa-moniti-a-trump-dal-congresso-a300311": "2026-12-27",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/trump-attacca-zelensky-non-vuole-un-accordo-dovrebbe-dimettersi-a299916": "2026-12-16",
+  "u:https://www.sanmarinortv.sm/news/mondo-c8/trump-e-eisenkot-la-guida-suprema-khamenei-e-morto-a300496": "2027-01-02",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/trump-torna-a-premere-sulla-fed-vogliamo-i-tassi-piu-bassi-al-mondo-a299589": "2026-12-09",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/trump-valuta-un-intervento-militare-a-cuba-entro-fine-anno-a299738": "2026-12-12",
   "u:https://www.sanmarinortv.sm/news/mondo-c8/ucraina-offensiva-di-droni-sulla-russia-la-lituania-rafforza-il-confine-con-kaliningrad-a299315": "2026-12-02",
