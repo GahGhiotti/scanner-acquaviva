@@ -2,13 +2,13 @@
  "inizializzata": true,
  "ultimo": {
   "arengo": "2027-01-01T17:01:11+00:00",
-  "fonte:San Marino RTV": "2027-01-02T07:50:06+00:00",
-  "fonte:GiornaleSM": "2027-01-02T07:50:06+00:00",
-  "fonte:Insider": "2027-01-02T07:50:07+00:00",
-  "fonte:Libertas": "2027-01-02T07:50:08+00:00",
-  "fonte:Google News": "2027-01-02T07:50:09+00:00",
+  "fonte:San Marino RTV": "2027-01-02T08:00:57+00:00",
+  "fonte:GiornaleSM": "2027-01-02T08:00:57+00:00",
+  "fonte:Insider": "2027-01-02T08:00:59+00:00",
+  "fonte:Libertas": "2027-01-02T08:01:00+00:00",
+  "fonte:Google News": "2027-01-02T08:01:01+00:00",
   "fonte:Consiglio Grande e Generale": "2027-01-01T17:01:11+00:00",
-  "fonte:Ordinanze Affari Interni": "2027-01-02T07:50:19+00:00"
+  "fonte:Ordinanze Affari Interni": "2027-01-02T08:01:09+00:00"
  },
  "pubblicati": [
   {
@@ -92,7 +92,7 @@
  "ultimo_update": 46534524,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-02T07:50:45+00:00",
+   "quando": "2027-01-02T08:01:32+00:00",
    "webhook": "",
    "in_coda_prima": 0,
    "in_coda": 0,
@@ -583,6 +583,7 @@
   "t:bagnacavallo fermo in mezzo alla strada ubriaco e armato di cutter calcia un carabiniere e distrugge il vetro della gazzella": "2026-12-21",
   "t:bagnacavallo piange l ex sindaco giancarlo fenati spentosi a 87 anni": "2026-12-15",
   "t:bagno di romagna accorpate le stazioni carabinieri a san piero in bagno": "2026-11-27",
+  "t:bagno di romagna cane intrappolato per giorni in una grotta salvato dai vigili del fuoco video": "2027-01-02",
   "t:banca centrale della repubblica di san marino rafforza il proprio organico avviata la selezione di personale": "2026-12-14",
   "t:banca centrale di san marino aperte nuove selezioni di personale domande entro il 10 gennaio": "2026-12-15",
   "t:banca centrale scontro sul segreto d ufficio opposizioni all attacco la trasparenza e un presupposto democratico": "2026-12-22",
@@ -12332,6 +12333,7 @@
   "u:https://www.sanmarinortv.sm/news/italia-c7/assalto-alla-gioielleria-pesaresi-di-viserbella-ladri-messi-in-fuga-da-una-vicina-foto-a299740": "2026-12-12",
   "u:https://www.sanmarinortv.sm/news/italia-c7/avs-senza-accordo-sul-programma-non-possono-esserci-le-primarie-a300029": "2026-12-18",
   "u:https://www.sanmarinortv.sm/news/italia-c7/babbo-natale-fermato-dai-carabinieri-scambiato-per-un-ladro-mentre-consegnava-i-regali-a300325": "2026-12-28",
+  "u:https://www.sanmarinortv.sm/news/italia-c7/bagno-di-romagna-cane-intrappolato-per-giorni-in-una-grotta-salvato-dai-vigili-del-fuoco-video-a300470": "2027-01-02",
   "u:https://www.sanmarinortv.sm/news/italia-c7/bologna-capotreno-ucciso-ergastolo-per-marin-jelenic-a299084": "2026-11-27",
   "u:https://www.sanmarinortv.sm/news/italia-c7/bologna-giovane-trovata-morta-in-via-san-vitale-potrebbe-trattarsi-di-una-22enne-brasiliana-scomparsa-a300404": "2026-12-30",
   "u:https://www.sanmarinortv.sm/news/italia-c7/bologna-giovane-trovata-morta-in-via-san-vitale-riconosciuta-da-un-amica-la-22enne-brasiliana-scomparsa-a300404": "2026-12-30",
