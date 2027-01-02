@@ -234,6 +234,7 @@ def avviso_doppione(sospetto: dict) -> str:
 
 FONTI_IN_ERRORE: dict[str, str] = {}
 GIRI_PRIMA_DI_AVVISARE = 3  # una fonte che non risponde per 3 giri di fila (3 ore)
+RIPETI_OGNI_ORE = 6  # se la fonte resta giù, promemoria ogni 6 ore
 
 
 def spiega_errore_rete(errore: str) -> str:
@@ -285,12 +286,14 @@ def controlla_fonti(memoria: Memoria, cfg: dict | None = None) -> list[str]:
     for nome, errore in FONTI_IN_ERRORE.items():
         ko[nome] = ko.get(nome, 0) + 1
         limite = next((f.get("avviso_dopo_ore") for f in (cfg or {}).get("fonti", []) if f.get("nome") == nome), None)
-        if ko[nome] >= (limite or GIRI_PRIMA_DI_AVVISARE):
+        soglia = limite or GIRI_PRIMA_DI_AVVISARE
+        # Avviso quando si supera la soglia, poi un promemoria ogni 6 ore (non ogni ora).
+        if ko[nome] >= soglia and (ko[nome] - soglia) % RIPETI_OGNI_ORE == 0:
             problemi.append(f"la fonte «{nome}» non risponde da {ko[nome]} ore ({errore}).")
     return problemi
 
 
-def segnala_manutenzione(token: str, privato: str, problemi: list[str]) -> None:
+def segnala_manutenzione(token: str, privato: str, problemi: list[str], silenzioso: bool = False) -> None:
     """Avviso ogni giro finché c'è il problema: su Telegram in privato (se il bot funziona)
     e come errore del giro su GitHub, che manda una email."""
     testo = "🛠 MANUTENZIONE RICHIESTA\nScanner in sospeso perché:\n" + "\n".join(f"• {p}" for p in problemi)
@@ -298,7 +301,10 @@ def segnala_manutenzione(token: str, privato: str, problemi: list[str]) -> None:
         print(f"::error title=Manutenzione richiesta::Scanner in sospeso perché {p}")
     if token and privato:
         try:
-            invia(token, privato, testo, html_mode=False)
+            if silenzioso:  # di notte: arriva senza suono né vibrazione
+                chiama(token, "sendMessage", {"chat_id": privato, "text": testo, "disable_notification": True})
+            else:
+                invia(token, privato, testo, html_mode=False)
         except Exception:
             pass  # se Telegram è il problema, resta l'email di GitHub
 
@@ -505,12 +511,14 @@ def main() -> int:
         print("\nProva finita: nessun messaggio inviato, memoria non salvata.")
         return 0
     memoria.inizializzata = True
-    problemi += controlla_fonti(memoria, cfg)
+    fonti_giu = controlla_fonti(memoria, cfg)
     memoria.salva()
     print("Memoria salvata.")
-    if problemi:
-        segnala_manutenzione(token, privato, problemi)
+    if problemi:  # problemi di Telegram: il giro fallisce e GitHub manda anche l'email
+        segnala_manutenzione(token, privato, problemi + fonti_giu, silenzioso=e_notte(cfg))
         return 1
+    if fonti_giu:  # una fonte giù: basta l'avviso su Telegram, niente email
+        segnala_manutenzione(token, privato, fonti_giu, silenzioso=e_notte(cfg))
     return 0
 
 

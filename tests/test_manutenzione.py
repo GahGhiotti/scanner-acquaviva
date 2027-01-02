@@ -70,7 +70,10 @@ def test_limite_per_fonte():
     cfg = {"fonti": [{"nome": "Ordinanze Affari Interni", "avviso_dopo_ore": 12}]}
     for _ in range(11):
         assert controlla_fonti(m, cfg) == []
-    assert controlla_fonti(m, cfg)
+    assert controlla_fonti(m, cfg)          # ora 12: avviso
+    for _ in range(5):
+        assert controlla_fonti(m, cfg) == []  # ore 13-17: silenzio
+    assert controlla_fonti(m, cfg)          # ora 18: promemoria
     FONTI_IN_ERRORE.clear()
 
 
@@ -94,3 +97,20 @@ def test_pulsanti_link(monkeypatch):
     coda.append([{"update_id": 7, "message": {"message_id": 30, "from": {"id": 9}, "text": "/start pub_k1"}}])
     assert [a.titolo for a in S.leggi_pulsanti("tok", "9", Mem, False)] == ["T"]
     assert "deleteMessage" in chiamate
+
+
+def test_ordinanze_anno_nuovo_non_ancora_pubblicato(monkeypatch):
+    import requests
+    from scanner import fonti as F
+
+    class R:
+        def __init__(self, url, code):
+            self.url, self.status_code, self.text = url, code, '<a href="Ordinanza1.pdf" aria-label="Ordinanza n.1-2026">x</a>'
+
+    def finto(url):
+        if "2027" in url:
+            e = requests.HTTPError("404"); e.response = R(url, 404); raise e
+        return R(url, 200)
+    monkeypatch.setattr(F, "scarica", finto)
+    arts = F.leggi_ordinanze({"nome": "Ordinanze Affari Interni"}, 2027)
+    assert len(arts) == 1 and "2026" in arts[0].url or "Ordinanza1" in arts[0].url

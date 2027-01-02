@@ -313,9 +313,22 @@ ORDINANZE = "https://www.interni.sm/pub1/InterniSM/Ordinanze/Ordinanze{anno}.htm
 
 
 def leggi_ordinanze(fonte: dict, anno: int) -> list[Articolo]:
-    """Ordinanze di chiusura strade e simili: il testo si legge dal PDF."""
-    r = scarica(ORDINANZE.format(anno=anno))
-    return estrai_ordinanze(r.text, fonte, r.url)
+    """Ordinanze di chiusura strade e simili: il testo si legge dal PDF.
+
+    La pagina è una per anno. A gennaio quella del nuovo anno può non esistere
+    ancora (errore 404): non è un guasto, si legge solo l'anno prima. Nelle prime
+    settimane dell'anno si leggono entrambe, per non perdere le ordinanze di fine dicembre."""
+    articoli = []
+    try:
+        r = scarica(ORDINANZE.format(anno=anno))
+        articoli += estrai_ordinanze(r.text, fonte, r.url)
+    except requests.HTTPError as e:
+        if e.response is None or e.response.status_code != 404:
+            raise
+    if not articoli or datetime.now().month == 1:
+        r = scarica(ORDINANZE.format(anno=anno - 1))
+        articoli += estrai_ordinanze(r.text, fonte, r.url)
+    return articoli
 
 
 def estrai_ordinanze(html: str, fonte: dict, base_url: str) -> list[Articolo]:
