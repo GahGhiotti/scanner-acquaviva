@@ -1,14 +1,14 @@
 {
  "inizializzata": true,
  "ultimo": {
-  "arengo": "2027-01-01T17:01:11+00:00",
-  "fonte:San Marino RTV": "2027-01-02T12:00:59+00:00",
-  "fonte:GiornaleSM": "2027-01-02T12:00:59+00:00",
-  "fonte:Insider": "2027-01-02T12:01:00+00:00",
-  "fonte:Libertas": "2027-01-02T12:01:01+00:00",
-  "fonte:Google News": "2027-01-02T12:01:03+00:00",
-  "fonte:Consiglio Grande e Generale": "2027-01-01T17:01:11+00:00",
-  "fonte:Ordinanze Affari Interni": "2027-01-02T12:01:17+00:00"
+  "arengo": "2027-01-02T13:06:24+00:00",
+  "fonte:San Marino RTV": "2027-01-02T13:06:13+00:00",
+  "fonte:GiornaleSM": "2027-01-02T13:06:13+00:00",
+  "fonte:Insider": "2027-01-02T13:06:14+00:00",
+  "fonte:Libertas": "2027-01-02T13:06:16+00:00",
+  "fonte:Google News": "2027-01-02T13:06:17+00:00",
+  "fonte:Consiglio Grande e Generale": "2027-01-02T13:06:24+00:00",
+  "fonte:Ordinanze Affari Interni": "2027-01-02T13:06:20+00:00"
  },
  "pubblicati": [],
  "in_attesa": [],
@@ -91,21 +91,17 @@
  "ultimo_update": 46534525,
  "diagnostica": {
   "pulsanti": {
-   "quando": "2027-01-02T12:01:44+00:00",
+   "quando": "2027-01-02T13:06:46+00:00",
    "webhook": "",
-   "in_coda_prima": 1,
+   "in_coda_prima": 0,
    "in_coda": 0,
    "tipi_permessi": [
     "message",
     "callback_query"
    ],
-   "aggiornamenti": 1,
-   "tipi": [
-    "message"
-   ],
-   "messaggi": [
-    "/start no_74da730ed2d2"
-   ],
+   "aggiornamenti": 0,
+   "tipi": [],
+   "messaggi": [],
    "errore": ""
   },
   "fonti_ko": {},
@@ -1499,6 +1495,7 @@
   "t:di cosa parlera il rettore dell universita di san marino durante la cerimonia di inaugurazione dell anno accademico": "2026-11-23",
   "t:di maio rigore inventato ma abbiamo avuto troppa paura palma il pareggio sarebbe stato il risultato piu giusto": "2026-12-07",
   "t:dialetto sport e creativita i capitani reggenti in visita nelle scuole": "2026-11-28",
+  "t:diario di classe e diritti civili la commissione riparte": "2027-01-02",
   "t:diciannove ore di dibattito zero emendamenti accolti": "2026-12-19",
   "t:diciannove ragazzi si perdono sul monte cerreto recuperati dai vigili del fuoco a tramonti": "2026-11-22",
   "t:diciannove scout perdono l orientamento sul monte cerreto salvati dai vigili del fuoco": "2026-12-10",
@@ -8964,6 +8961,7 @@
   "u:https://insider.sm/derby-di-basket-tensione-alle-stelle-nel-dopopartita-assalto-ai-pullman-dei-tifosi-pesaresi/": "2026-11-28",
   "u:https://insider.sm/design-libri-e-cultura-luniversita-di-san-marino-apre-un-nuovo-spazio-nel-centro-storico/": "2026-12-15",
   "u:https://insider.sm/dialetto-sport-e-creativita-i-capitani-reggenti-in-visita-nelle-scuole/": "2026-11-28",
+  "u:https://insider.sm/diario-di-classe-e-diritti-civili-la-commissione-riparte/": "2027-01-02",
   "u:https://insider.sm/diciannove-ore-di-dibattito-zero-emendamenti-accolti/": "2026-12-19",
   "u:https://insider.sm/dieci-grammi-o-mezzo-chilo-i-formati-del-caviale-marino-rex/": "2026-11-24",
   "u:https://insider.sm/dinosauri-grinch-e-veglione-cinque-giorni-di-festa-a-san-marino/": "2026-12-27",
